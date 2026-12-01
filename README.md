@@ -37,6 +37,28 @@ Nyckeln sparas lokalt i din webbläsare (`localStorage`) på datorn.
 - Kartunderlag: © OpenStreetMap-bidragsgivare.
 - Vissa kamerabilder/länkar kan vara tillfälligt otillgängliga beroende på källa.
 
+## Publicera gratis (så den ligger kvar)
+
+### Alternativ A – Netlify (rekommenderas)
+Fungerar bra eftersom projektet inkluderar en Netlify-funktion som proxyar Trafikverket-API:t (undviker CORS).
+
+1. Skapa ett konto på https://app.netlify.com/ (gratis).
+2. Gå till **Add new site** > **Deploy manually** (eller "Drag and drop").
+3. Dra in hela mappen `Swemaps`.
+4. Netlify ger dig en publik URL som t.ex. `https://ditt-namn.netlify.app`.
+
+Du kan också koppla en GitHub-repo för automatiska uppdateringar.
+
+### Alternativ B – GitHub Pages (gratis, väldigt beständigt)
+1. Skapa ett nytt repo på GitHub och pusha innehållet i `Swemaps`.
+2. I GitHub: **Settings > Pages > Deploy from branch**.
+3. Välj branch `main` och rotmapp `/`.
+
+Obs: GitHub Pages är statisk hosting och har ingen inbyggd proxy. OSM-webbkameror fungerar, men Trafikverkets API kan blockeras av CORS i webbläsaren. För Trafikverkets lager är Netlify-alternativet bättre.
+
+### Alternativ C – Vercel
+Projektet innehåller även `api/trafikverket.mjs` för Vercel-kompatibel proxy. Importera repot/mappen i Vercel och deploya.
+
 ## Filer
 
 - `index.html` – appens gränssnitt
@@ -44,4 +66,6 @@ Nyckeln sparas lokalt i din webbläsare (`localStorage`) på datorn.
 - `app.js` – kartlogik, datainhämtning och filter
 - `server.py` – lokal statisk server + Trafikverket-proxy
 - `start.bat` – enkel start på Windows
+- `netlify.toml` + `netlify/functions/trafikverket.mjs` – Netlify-proxy
+- `api/trafikverket.mjs` – Vercel-proxy
 - `README.md` – den här guiden
