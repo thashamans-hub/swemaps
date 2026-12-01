@@ -39,6 +39,15 @@
     clearKey: document.getElementById('clear-key'),
     search: document.getElementById('search'),
     onlyActive: document.getElementById('only-active'),
+    openMulti: document.getElementById('open-multi'),
+    clearMulti: document.getElementById('clear-multi'),
+    multiCount: document.getElementById('multi-count'),
+    multiView: document.getElementById('multi-view'),
+    multiGrid: document.getElementById('multi-grid'),
+    multiSub: document.getElementById('multi-sub'),
+    multiRefreshAll: document.getElementById('multi-refresh-all'),
+    multiFullscreen: document.getElementById('multi-fullscreen'),
+    multiClose: document.getElementById('multi-close'),
   };
 
   const state = {
@@ -47,6 +56,7 @@
     webcams: [],
     search: '',
     onlyActive: true,
+    multi: [],
   };
 
   // --- Utilities ---
@@ -148,6 +158,134 @@
   const safetyIcon = icon('#d97706', '#92400e');
   const webcamIcon = icon('#1f7a8c', '#145766');
 
+  // --- Multi-view / fullscreen / refresh ---
+  function camKey(cam) {
+    return String(cam.id || `${cam.kind}:${cam.lat},${cam.lon}:${cam.name}`);
+  }
+
+  function withCacheBust(url) {
+    if (!/^https?:\/\//i.test(url || '')) return url;
+    const sep = url.includes('?') ? '&' : '?';
+    return `${url}${sep}_cb=${Date.now()}`;
+  }
+
+  function mediaHtml(cam, large = false) {
+    const url = cam.url || '';
+    const safeUrl = /^https?:\/\//i.test(url) ? url : '';
+    const name = escapeHtml(cam.name || 'Kamera');
+    if (!safeUrl) return `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
+    if (cam.kind === 'traffic' || isImageUrl(safeUrl)) {
+      const cls = large ? 'cam-img cam-img-large' : 'cam-img';
+      return `<img class="${cls}" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+    }
+    return `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
+  }
+
+  function updateMultiMeta() {
+    const n = state.multi.length;
+    if (els.multiCount) els.multiCount.textContent = `${n} kameror valda`;
+    if (els.multiSub) els.multiSub.textContent = `${n} kameror`;
+  }
+
+  function renderMulti() {
+    updateMultiMeta();
+    if (!els.multiGrid) return;
+    if (!state.multi.length) {
+      els.multiGrid.innerHTML = `<div class="muted">Inga kameror valda ännu. Klicka på en kamera i kartan och välj "Lägg till i multivisning".</div>`;
+      return;
+    }
+    els.multiGrid.innerHTML = state.multi.map((cam) => {
+      const key = escapeHtml(camKey(cam));
+      const name = escapeHtml(cam.name || 'Kamera');
+      const meta = escapeHtml([cam.kindLabel, cam.location].filter(Boolean).join(' · '));
+      return `<article class="multi-card" data-key="${key}">
+        <div class="multi-card-media">${mediaHtml(cam, false)}</div>
+        <div class="multi-card-body">
+          <h3 class="multi-card-title">${name}</h3>
+          <div class="multi-card-meta">${meta}</div>
+          <div class="multi-card-actions">
+            <button class="btn small" data-action="refresh" data-key="${key}">Uppdatera</button>
+            <button class="btn small" data-action="fullscreen" data-key="${key}">Helskärm</button>
+            <button class="btn small danger" data-action="remove" data-key="${key}">Ta bort</button>
+          </div>
+        </div>
+      </article>`;
+    }).join('');
+  }
+
+  function addToMulti(cam) {
+    const key = camKey(cam);
+    if (state.multi.some(c => camKey(c) === key)) {
+      log(`"${cam.name || 'Kamera'}" finns redan i multivisning.`, 'info');
+      els.multiView?.classList.remove('hidden');
+      return;
+    }
+    state.multi.push({ ...cam });
+    renderMulti();
+    els.multiView?.classList.remove('hidden');
+    log(`Lade till "${cam.name || 'Kamera'}" i multivisning.`, 'ok');
+  }
+
+  function removeFromMulti(key) {
+    state.multi = state.multi.filter(c => camKey(c) !== key);
+    renderMulti();
+  }
+
+  function refreshMediaElement(container) {
+    if (!container) return;
+    const img = container.querySelector('img');
+    if (img) {
+      img.src = withCacheBust(img.src);
+      return;
+    }
+    const iframe = container.querySelector('iframe');
+    if (iframe) {
+      iframe.src = withCacheBust(iframe.src);
+    }
+  }
+
+  function refreshMultiByKey(key) {
+    const card = els.multiGrid?.querySelector(`.multi-card[data-key="${CSS.escape(key)}"]`);
+    if (card) refreshMediaElement(card.querySelector('.multi-card-media'));
+  }
+
+  function fullscreenElement(el) {
+    if (!el) return;
+    const req = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
+    if (req) req.call(el);
+  }
+
+  function closeFullscreen() {
+    const exit = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen;
+    if (exit && (document.fullscreenElement || document.webkitFullscreenElement)) exit.call(document);
+  }
+
+  window.SweMaps = {
+    addToMultiById(id, kind) {
+      let cam = null;
+      if (kind === 'traffic') {
+        const c = state.traffic.find(x => String(x.Id) === String(id));
+        if (c) cam = { id: c.Id, kind:'traffic', kindLabel:'Trafikkamera', name: c.Name || c.Id, url: c.PhotoUrl || '', location: c.Location || '', lat: null, lon: null };
+      } else if (kind === 'safety') {
+        const c = state.safety.find(x => String(x.Id) === String(id));
+        if (c) cam = { id: c.Id, kind:'safety', kindLabel:'Trafiksäkerhetskamera', name: c.Name || c.Id, url: '', location: '', lat: null, lon: null };
+      } else if (kind === 'webcam') {
+        const c = state.webcams.find(x => String(x.id) === String(id));
+        if (c) cam = { id: c.id, kind:'webcam', kindLabel:'Webbkamera', name: c.name, url: c.url || '', location: c.operator || '', lat: c.lat, lon: c.lon };
+      }
+      if (cam) addToMulti(cam);
+    },
+    refreshPopupImage(btn) {
+      const popup = btn.closest('.leaflet-popup-content');
+      if (popup) refreshMediaElement(popup);
+    },
+    popupFullscreen(btn) {
+      const popup = btn.closest('.leaflet-popup-content');
+      const media = popup?.querySelector('.cam-img, .cam-embed-wrap, .cam-embed');
+      if (media) fullscreenElement(media.tagName === 'IFRAME' ? media.parentElement : media);
+    }
+  };
+
   // --- Traffic cameras (Trafikverket) ---
   function buildTrafikverketRequest(apiKey) {
     return {
@@ -222,19 +360,21 @@
     const safePhoto = photo.startsWith('http://') || photo.startsWith('https://') ? photo : '';
     const metaParts = [active, loc, dir, time].filter(Boolean);
     const img = safePhoto
-      ? `<img class="cam-img" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Bild kunde inte laddas</div>'">`
+      ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Bild kunde inte laddas</div>'">`
       : `<div class="no-img">Ingen bild tillgänglig</div>`;
-    const link = safePhoto
-      ? `<a class="cam-link external" href="${escapeHtml(safePhoto)}" target="_blank" rel="noopener">Öppna bild</a>`
-      : '';
-    return `<div class="cam-popup">
+    const id = escapeHtml(String(cam.Id || ''));
+    return `<div class="cam-popup cam-popup-large">
       ${img}
       <div class="cam-body">
         <div class="cam-kind traffic">Trafikkamera</div>
         <h3>${name}</h3>
         ${desc ? `<p>${desc}</p>` : ''}
         ${metaParts.length ? `<div class="meta">${escapeHtml(metaParts.join(' · '))}</div>` : ''}
-        <div class="cam-actions">${link}</div>
+        <div class="popup-tools">
+          <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
+          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
+          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','traffic')">Lägg till i multivisning</button>
+        </div>
       </div>
     </div>`;
   }
@@ -251,7 +391,7 @@
       const hay = normalizeText([cam.Name, cam.Description, cam.Location, cam.Id].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: trafficIcon, title: cam.Name || cam.Id || 'Trafikkamera' });
-      marker.bindPopup(() => trafficPopup(cam), { maxWidth: 320 });
+      marker.bindPopup(() => trafficPopup(cam), { maxWidth: 560, minWidth: 320 });
       trafficCluster.addLayer(marker);
       shown++;
     }
@@ -430,6 +570,7 @@ out center tags;`;
     const safeUrl = /^https?:\/\//i.test(rawUrl) ? rawUrl : '';
     const safeWebsite = (cam.website && /^https?:\/\//i.test(cam.website) && cam.website !== rawUrl) ? cam.website : '';
     const meta = [op].filter(Boolean).join(' · ');
+    const id = escapeHtml(String(cam.id || ''));
 
     let media = `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
     if (safeUrl) {
@@ -440,11 +581,6 @@ out center tags;`;
       }
     }
 
-    const links = [
-      safeUrl ? `<a class="cam-link external" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener">Öppna extern länk</a>` : '',
-      safeWebsite ? `<a class="cam-link external" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">Webbplats</a>` : ''
-    ].filter(Boolean).join('');
-
     return `<div class="cam-popup cam-popup-large">
       ${media}
       <div class="cam-body">
@@ -452,7 +588,12 @@ out center tags;`;
         <h3>${name}</h3>
         ${desc ? `<p>${desc}</p>` : ''}
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
-        <div class="cam-actions">${links || '<span class="meta">Ingen länk tillgänglig</span>'}</div>
+        <div class="popup-tools">
+          <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
+          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
+          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','webcam')">Lägg till i multivisning</button>
+        </div>
+        ${safeWebsite ? `<div class="cam-actions"><a class="cam-link external" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">Webbplats</a></div>` : ''}
       </div>
     </div>`;
   }
@@ -572,6 +713,31 @@ out center tags;`;
     renderSafety();
     renderWebcams();
   }, 200));
+
+  // --- Multi-view events ---
+  els.openMulti?.addEventListener('click', () => { els.multiView.classList.remove('hidden'); renderMulti(); });
+  els.multiClose?.addEventListener('click', () => { els.multiView.classList.add('hidden'); closeFullscreen(); });
+  els.clearMulti?.addEventListener('click', () => { state.multi = []; renderMulti(); log('Multivisningen rensades.', 'info'); });
+  els.multiRefreshAll?.addEventListener('click', () => {
+    els.multiGrid?.querySelectorAll('.multi-card-media').forEach(refreshMediaElement);
+    log('Uppdaterade alla kameror i multivisning.', 'ok');
+  });
+  els.multiFullscreen?.addEventListener('click', () => {
+    if (document.fullscreenElement || document.webkitFullscreenElement) closeFullscreen();
+    else fullscreenElement(els.multiView);
+  });
+  els.multiGrid?.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-action]');
+    if (!btn) return;
+    const key = btn.getAttribute('data-key');
+    const action = btn.getAttribute('data-action');
+    if (action === 'remove') removeFromMulti(key);
+    if (action === 'refresh') refreshMultiByKey(key);
+    if (action === 'fullscreen') {
+      const card = btn.closest('.multi-card');
+      fullscreenElement(card?.querySelector('.multi-card-media'));
+    }
+  });
 
   // --- Init ---
   async function init() {

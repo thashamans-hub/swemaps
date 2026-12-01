@@ -68,6 +68,16 @@
         </label>
       </section>
 
+      <section class="panel">
+        <h2>Multivisning</h2>
+        <p class="muted">Lägg till kameror från kartan för att se flera samtidigt.</p>
+        <div class="row">
+          <button id="open-multi" class="btn primary">Öppna multivisning</button>
+          <button id="clear-multi" class="btn">Rensa</button>
+        </div>
+        <p class="muted small" id="multi-count">0 kameror valda</p>
+      </section>
+
       <section class="panel status-panel">
         <h2>Status</h2>
         <div id="status" class="status-log" aria-live="polite"></div>
@@ -86,6 +96,21 @@
           <div id="overlay-text">Laddar karta…</div>
         </div>
       </div>
+
+      <section id="multi-view" class="multi-view hidden" aria-label="Multivisning">
+        <div class="multi-head">
+          <div>
+            <h2>Multivisning</h2>
+            <p id="multi-sub">0 kameror</p>
+          </div>
+          <div class="multi-actions">
+            <button id="multi-refresh-all" class="btn">Uppdatera alla</button>
+            <button id="multi-fullscreen" class="btn">Helskärm</button>
+            <button id="multi-close" class="btn">Stäng</button>
+          </div>
+        </div>
+        <div id="multi-grid" class="multi-grid"></div>
+      </section>
     </main>
   </div>
 
