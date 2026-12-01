@@ -21,7 +21,7 @@
       </div>
 
       <section class="panel">
-        <h2>Gratis kameror</h2>
+        <h2>Gratis kameror (med bild/live)</h2>
         <label class="toggle-row">
           <input type="checkbox" id="toggle-traffic" checked>
           <span class="swatch swatch-traffic"></span>
@@ -29,16 +29,21 @@
           <span class="count" id="count-traffic">0</span>
         </label>
         <label class="toggle-row">
-          <input type="checkbox" id="toggle-safety" checked>
-          <span class="swatch swatch-safety"></span>
-          <span>Trafiksäkerhetskameror (inbyggda, inga livebilder)</span>
-          <span class="count" id="count-safety">0</span>
-        </label>
-        <label class="toggle-row">
           <input type="checkbox" id="toggle-webcam" checked>
           <span class="swatch swatch-webcam"></span>
           <span>Publika webbkameror (OSM/WorldCam)</span>
           <span class="count" id="count-webcam">0</span>
+        </label>
+      </section>
+
+      <section class="panel">
+        <h2>Utan livebild (valfritt)</h2>
+        <p class="muted">Fartkameraplatser - inga livebilder finns i källan.</p>
+        <label class="toggle-row">
+          <input type="checkbox" id="toggle-safety">
+          <span class="swatch swatch-safety"></span>
+          <span>Trafiksäkerhetskameror</span>
+          <span class="count" id="count-safety">0</span>
         </label>
       </section>
 
