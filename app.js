@@ -8,6 +8,7 @@
   const STORAGE_KEY = 'swemaps.trafikverket.key';
   const TRAFIKVERKET_DIRECT_URL = 'https://api.trafikinfo.trafikverket.se/v2/data.json';
   const TRAFIKVERKET_PROXY_URL = '/api/trafikverket';
+  const STATIC_TRAFFIC_URL = './data/trafikverket-cameras.json';
   const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
 
   function getTrafikverketUrls() {
@@ -250,9 +251,30 @@
     return shown;
   }
 
+  async function loadStaticTraffic() {
+    try {
+      const res = await fetch(STATIC_TRAFFIC_URL, { cache: 'no-store' });
+      if (!res.ok) return false;
+      const data = await res.json();
+      const cams = Array.isArray(data) ? data : (data.cameras || data.Camera || []);
+      if (!Array.isArray(cams) || cams.length === 0) return false;
+      state.traffic = cams;
+      const shown = renderTraffic();
+      log(`Laddade ${cams.length} inbyggda trafikkameror (${shown} visas med aktuellt filter).`, 'ok');
+      if (shown > 0) fitToVisible();
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
   async function loadTraffic() {
     const key = els.apiKey.value.trim();
     if (!key) {
+      if (state.traffic.length > 0) {
+        log('Visar inbyggda trafikkameror. Lägg in API-nyckel för att hämta live-data.', 'info');
+        return;
+      }
       state.traffic = [];
       renderTraffic();
       log('Ingen Trafikverket-nyckel angiven. Lägg in en nyckel för att visa trafikkameror.', 'error');
@@ -267,8 +289,7 @@
       if (shown > 0) fitToVisible();
     } catch (err) {
       console.error(err);
-      state.traffic = [];
-      renderTraffic();
+      if (state.traffic.length === 0) renderTraffic();
       const msg = String(err && err.message ? err.message : err);
       if (/Failed to fetch|NetworkError|Load failed|CORS/i.test(msg)) {
         log('Kunde inte hämta Trafikverket-data direkt från webbläsaren (CORS/nätverk). Starta appen via start.bat/server.py eller kör från en lokal server.', 'error');
@@ -441,11 +462,10 @@ out center tags;`;
 
     updateLayerVisibility();
 
-    const tasks = [loadWebcams()];
+    const tasks = [loadWebcams(), loadStaticTraffic()];
     if (saved) tasks.push(loadTraffic());
     else {
-      renderTraffic();
-      log('Ingen Trafikverket-nyckel sparad. Lägg in en gratis nyckel för att hämta alla trafikkameror.', 'info');
+      log('Ingen Trafikverket-nyckel sparad. Visar inbyggda kameror om de finns, annars lägg in en gratis nyckel för live-data.', 'info');
     }
 
     await Promise.allSettled(tasks);
