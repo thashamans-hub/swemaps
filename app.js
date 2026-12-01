@@ -1,0 +1,457 @@
+/* SweMaps - Sveriges kameror på en karta
+ * Trafikkameror: Trafikverket Open API (kräver gratis API-nyckel)
+ * Webbkameror: OpenStreetMap via Overpass API
+ */
+(() => {
+  'use strict';
+
+  const STORAGE_KEY = 'swemaps.trafikverket.key';
+  const TRAFIKVERKET_DIRECT_URL = 'https://api.trafikinfo.trafikverket.se/v2/data.json';
+  const TRAFIKVERKET_PROXY_URL = '/api/trafikverket';
+  const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
+
+  function getTrafikverketUrls() {
+    const urls = [];
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      urls.push(TRAFIKVERKET_PROXY_URL); // lokal proxy via server.py
+      urls.push('/.netlify/functions/trafikverket'); // Netlify function
+      urls.push('/api/trafikverket'); // generell proxy-path
+    }
+    // Unika URL:er
+    return [...new Set(urls)];
+  }
+
+  const els = {
+    mapOverlay: document.getElementById('map-overlay'),
+    overlayText: document.getElementById('overlay-text'),
+    status: document.getElementById('status'),
+    toggleTraffic: document.getElementById('toggle-traffic'),
+    toggleWebcam: document.getElementById('toggle-webcam'),
+    countTraffic: document.getElementById('count-traffic'),
+    countWebcam: document.getElementById('count-webcam'),
+    apiKey: document.getElementById('api-key'),
+    saveKey: document.getElementById('save-key'),
+    clearKey: document.getElementById('clear-key'),
+    search: document.getElementById('search'),
+    onlyActive: document.getElementById('only-active'),
+  };
+
+  const state = {
+    traffic: [],
+    webcams: [],
+    search: '',
+    onlyActive: true,
+  };
+
+  // --- Utilities ---
+  function log(message, type = 'info') {
+    const entry = document.createElement('div');
+    entry.className = `status-entry ${type}`.trim();
+    const time = new Date().toLocaleTimeString('sv-SE', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    const t = document.createElement('span');
+    t.className = 'status-time';
+    t.textContent = time;
+    entry.appendChild(t);
+    entry.appendChild(document.createTextNode(message));
+    els.status.prepend(entry);
+  }
+
+  function setOverlay(show, text) {
+    if (text) els.overlayText.textContent = text;
+    els.mapOverlay.classList.toggle('hidden', !show);
+  }
+
+  function escapeHtml(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function parseWGS84(wgs84) {
+    if (!wgs84 || typeof wgs84 !== 'string') return null;
+    const m = wgs84.match(/POINT\s*\(\s*([-\d.]+)\s+([-\d.]+)\s*\)/i);
+    if (!m) return null;
+    const lon = Number(m[1]);
+    const lat = Number(m[2]);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return null;
+    if (lat < 55 || lat > 70 || lon < 10 || lon > 25) {
+      // Still allow but it's outside typical Sweden bbox; keep it.
+    }
+    return { lat, lon };
+  }
+
+  function normalizeText(v) {
+    return String(v || '').toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+  }
+
+  function debounce(fn, ms) {
+    let t;
+    return (...args) => { clearTimeout(t); t = setTimeout(() => fn(...args), ms); };
+  }
+
+  // --- Map ---
+  const map = L.map('map', { preferCanvas: true }).setView([62.95, 16.5], 5);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bidragsgivare'
+  }).addTo(map);
+
+  function makeCluster(className) {
+    return L.markerClusterGroup({
+      chunkedLoading: true,
+      chunkInterval: 150,
+      maxClusterRadius: 48,
+      spiderfyOnMaxZoom: true,
+      disableClusteringAtZoom: 15,
+      iconCreateFunction(cluster) {
+        const childCount = cluster.getChildCount();
+        let size = 'small';
+        if (childCount >= 100) size = 'large';
+        else if (childCount >= 20) size = 'medium';
+        return new L.DivIcon({
+          html: `<div><span>${childCount}</span></div>`,
+          className: `marker-cluster marker-cluster-${size} ${className}`,
+          iconSize: new L.Point(40, 40)
+        });
+      }
+    });
+  }
+
+  const trafficCluster = makeCluster('traffic-cluster');
+  const webcamCluster = makeCluster('webcam-cluster');
+  trafficCluster.addTo(map);
+  webcamCluster.addTo(map);
+
+  function icon(color, stroke) {
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="28" height="40" viewBox="0 0 28 40"><path fill="${color}" stroke="${stroke}" stroke-width="1.5" d="M14 1C7.1 1 1.5 6.6 1.5 13.5c0 9.4 11.1 24 11.6 24.6a1.2 1.2 0 0 0 1.8 0c.5-.6 11.6-15.2 11.6-24.6C26.5 6.6 20.9 1 14 1z"/><circle cx="14" cy="13" r="5.2" fill="rgba(255,255,255,0.92)"/></svg>`;
+    return L.divIcon({
+      className: '',
+      html: svg,
+      iconSize: [28, 40],
+      iconAnchor: [14, 39],
+      popupAnchor: [0, -34]
+    });
+  }
+
+  const trafficIcon = icon('#d94f3d', '#9e3325');
+  const webcamIcon = icon('#1f7a8c', '#145766');
+
+  // --- Traffic cameras (Trafikverket) ---
+  function buildTrafikverketRequest(apiKey) {
+    return {
+      REQUEST: {
+        LOGIN: { authenticationkey: apiKey },
+        QUERY: [{
+          OBJECTTYPE: 'Camera',
+          SCHEMAVERSION: '1',
+          INCLUDE: [
+            'Id', 'Name', 'Description', 'Type', 'Active', 'Deleted',
+            'Geometry.WGS84', 'PhotoUrl', 'PhotoTime', 'Direction',
+            'HasFullSizePhoto', 'Location', 'Bearing', 'CameraGroup'
+          ]
+        }]
+      }
+    };
+  }
+
+  async function fetchTrafficCameras(apiKey) {
+    const body = buildTrafikverketRequest(apiKey);
+    const urls = getTrafikverketUrls();
+    let lastErr = null;
+
+    for (const url of urls) {
+      try {
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body)
+        });
+        const text = await res.text().catch(() => '');
+        let data = null;
+        try { data = text ? JSON.parse(text) : null; } catch (_) { /* non-JSON */ }
+
+        if (!res.ok) {
+          const msg = data?.RESPONSE?.RESULT?.[0]?.ERROR?.MESSAGE || data?.error || text.slice(0, 160) || `${res.status} ${res.statusText}`;
+          throw new Error(`HTTP ${res.status}: ${msg}`);
+        }
+
+        const result = data?.RESPONSE?.RESULT?.[0];
+        if (result?.ERROR) {
+          const err = result.ERROR;
+          const msg = Array.isArray(err) ? err.map(e => e.MESSAGE || JSON.stringify(e)).join('; ') : (err.MESSAGE || JSON.stringify(err));
+          throw new Error(msg);
+        }
+
+        const cameras = result?.Camera || [];
+        return Array.isArray(cameras) ? cameras : [cameras];
+      } catch (err) {
+        lastErr = err;
+        const msg = String(err && err.message ? err.message : err);
+        // Om lokal proxy inte finns, prova direkt-URL.
+        if (url === TRAFIKVERKET_PROXY_URL && /404|Failed to fetch|NetworkError/i.test(msg)) {
+          continue;
+        }
+        // Vid CORS/nätfel på direkt-URL finns inget mer att prova.
+        throw err;
+      }
+    }
+
+    throw lastErr || new Error('Okänt fel vid hämtning av trafikkameror.');
+  }
+
+  function trafficPopup(cam) {
+    const name = escapeHtml(cam.Name || cam.Id || 'Trafikkamera');
+    const desc = escapeHtml(cam.Description || '');
+    const dir = cam.Direction != null ? `Riktning: ${escapeHtml(cam.Direction)}°` : '';
+    const loc = escapeHtml(cam.Location || '');
+    const active = cam.Active ? 'Aktiv' : 'Inaktiv';
+    const time = cam.PhotoTime ? new Date(cam.PhotoTime).toLocaleString('sv-SE') : '';
+    const photo = cam.PhotoUrl ? String(cam.PhotoUrl) : '';
+    const safePhoto = photo.startsWith('http://') || photo.startsWith('https://') ? photo : '';
+    const metaParts = [active, loc, dir, time].filter(Boolean);
+    const img = safePhoto
+      ? `<img class="cam-img" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Bild kunde inte laddas</div>'">`
+      : `<div class="no-img">Ingen bild tillgänglig</div>`;
+    const link = safePhoto
+      ? `<a class="cam-link external" href="${escapeHtml(safePhoto)}" target="_blank" rel="noopener">Öppna bild</a>`
+      : '';
+    return `<div class="cam-popup">
+      ${img}
+      <div class="cam-body">
+        <div class="cam-kind traffic">Trafikkamera</div>
+        <h3>${name}</h3>
+        ${desc ? `<p>${desc}</p>` : ''}
+        ${metaParts.length ? `<div class="meta">${escapeHtml(metaParts.join(' · '))}</div>` : ''}
+        <div class="cam-actions">${link}</div>
+      </div>
+    </div>`;
+  }
+
+  function renderTraffic() {
+    trafficCluster.clearLayers();
+    const q = normalizeText(state.search);
+    let shown = 0;
+    for (const cam of state.traffic) {
+      if (cam.Deleted) continue;
+      if (state.onlyActive && !cam.Active) continue;
+      const pos = parseWGS84(cam.Geometry?.WGS84);
+      if (!pos) continue;
+      const hay = normalizeText([cam.Name, cam.Description, cam.Location, cam.Id].filter(Boolean).join(' '));
+      if (q && !hay.includes(q)) continue;
+      const marker = L.marker([pos.lat, pos.lon], { icon: trafficIcon, title: cam.Name || cam.Id || 'Trafikkamera' });
+      marker.bindPopup(() => trafficPopup(cam), { maxWidth: 320 });
+      trafficCluster.addLayer(marker);
+      shown++;
+    }
+    els.countTraffic.textContent = String(shown);
+    return shown;
+  }
+
+  async function loadTraffic() {
+    const key = els.apiKey.value.trim();
+    if (!key) {
+      state.traffic = [];
+      renderTraffic();
+      log('Ingen Trafikverket-nyckel angiven. Lägg in en nyckel för att visa trafikkameror.', 'error');
+      return;
+    }
+    log('Hämtar trafikkameror från Trafikverket...');
+    try {
+      const cams = await fetchTrafficCameras(key);
+      state.traffic = cams;
+      const shown = renderTraffic();
+      log(`Hämtade ${cams.length} trafikkameror från Trafikverket (${shown} visas med aktuellt filter).`, 'ok');
+      if (shown > 0) fitToVisible();
+    } catch (err) {
+      console.error(err);
+      state.traffic = [];
+      renderTraffic();
+      const msg = String(err && err.message ? err.message : err);
+      if (/Failed to fetch|NetworkError|Load failed|CORS/i.test(msg)) {
+        log('Kunde inte hämta Trafikverket-data direkt från webbläsaren (CORS/nätverk). Starta appen via start.bat/server.py eller kör från en lokal server.', 'error');
+      } else {
+        log(`Fel vid hämtning från Trafikverket: ${msg}`, 'error');
+      }
+    }
+  }
+
+  // --- Webcams (OSM / Overpass) ---
+  function buildOverpassQuery() {
+    return `[out:json][timeout:90];
+area["ISO3166-1"="SE"][admin_level=2]->.se;
+(
+  nwr["man_made"="webcam"](area.se);
+  nwr["contact:webcam"](area.se);
+  nwr["webcam"](area.se);
+);
+out center tags;`;
+  }
+
+  function pickWebcamUrl(tags) {
+    const keys = ['contact:webcam', 'webcam', 'url:webcam', 'camera:url', 'url', 'website', 'contact:website'];
+    for (const k of keys) {
+      const v = tags[k];
+      if (typeof v === 'string' && /^https?:\/\//i.test(v)) return v;
+    }
+    for (const v of Object.values(tags)) {
+      if (typeof v === 'string' && /^https?:\/\//i.test(v) && /webcam|kamera|camera/i.test(v)) return v;
+    }
+    return '';
+  }
+
+  async function fetchWebcams() {
+    const res = await fetch(OVERPASS_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+      body: buildOverpassQuery()
+    });
+    if (!res.ok) throw new Error(`Overpass HTTP ${res.status}`);
+    const data = await res.json();
+    const elements = Array.isArray(data.elements) ? data.elements : [];
+    const seen = new Set();
+    const cams = [];
+    for (const el of elements) {
+      const lat = el.lat ?? el.center?.lat;
+      const lon = el.lon ?? el.center?.lon;
+      if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+      const tags = el.tags || {};
+      const url = pickWebcamUrl(tags);
+      const name = tags.name || tags['camera:name'] || tags.ref || tags.operator || 'Publik webbkamera';
+      const key = `${lat.toFixed(5)},${lon.toFixed(5)}|${url}|${name}`.toLower();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      cams.push({
+        id: `${el.type}/${el.id}`,
+        lat, lon,
+        name,
+        url,
+        description: tags.description || tags.note || '',
+        operator: tags.operator || '',
+        website: /^https?:\/\//i.test(tags.website || '') ? tags.website : '',
+        tags
+      });
+    }
+    return cams;
+  }
+
+  function webcamPopup(cam) {
+    const name = escapeHtml(cam.name);
+    const desc = escapeHtml(cam.description);
+    const op = escapeHtml(cam.operator);
+    const url = cam.url ? escapeHtml(cam.url) : '';
+    const website = cam.website && cam.website !== cam.url ? escapeHtml(cam.website) : '';
+    const meta = [op].filter(Boolean).join(' · ');
+    const links = [
+      url ? `<a class="cam-link external" href="${url}" target="_blank" rel="noopener">Öppna webbkamera</a>` : '',
+      website ? `<a class="cam-link external" href="${website}" target="_blank" rel="noopener">Webbplats</a>` : ''
+    ].filter(Boolean).join('');
+    return `<div class="cam-popup">
+      <div class="no-img">Publik webbkamera</div>
+      <div class="cam-body">
+        <div class="cam-kind webcam">Webbkamera (OSM)</div>
+        <h3>${name}</h3>
+        ${desc ? `<p>${desc}</p>` : ''}
+        ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
+        <div class="cam-actions">${links || '<span class="meta">Ingen länk i OSM-data</span>'}</div>
+      </div>
+    </div>`;
+  }
+
+  function renderWebcams() {
+    webcamCluster.clearLayers();
+    const q = normalizeText(state.search);
+    let shown = 0;
+    for (const cam of state.webcams) {
+      const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id].filter(Boolean).join(' '));
+      if (q && !hay.includes(q)) continue;
+      const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
+      marker.bindPopup(() => webcamPopup(cam), { maxWidth: 320 });
+      webcamCluster.addLayer(marker);
+      shown++;
+    }
+    els.countWebcam.textContent = String(shown);
+    return shown;
+  }
+
+  async function loadWebcams() {
+    log('Hämtar publika webbkameror från OpenStreetMap (Overpass)...');
+    try {
+      const cams = await fetchWebcams();
+      state.webcams = cams;
+      const shown = renderWebcams();
+      log(`Hämtade ${cams.length} webbkameror från OpenStreetMap (${shown} visas).`, 'ok');
+    } catch (err) {
+      console.error(err);
+      state.webcams = [];
+      renderWebcams();
+      log(`Kunde inte hämta OSM-webbkameror: ${err.message || err}. Du kan försöka igen senare.`, 'error');
+    }
+  }
+
+  // --- View helpers ---
+  function fitToVisible() {
+    const layers = [];
+    if (els.toggleTraffic.checked) trafficCluster.eachLayer(l => layers.push(l));
+    if (els.toggleWebcam.checked) webcamCluster.eachLayer(l => layers.push(l));
+    if (!layers.length) return;
+    const group = L.featureGroup(layers);
+    const bounds = group.getBounds();
+    if (bounds.isValid()) map.fitBounds(bounds.pad(0.08), { maxZoom: 12 });
+  }
+
+  function updateLayerVisibility() {
+    if (els.toggleTraffic.checked) map.addLayer(trafficCluster); else map.removeLayer(trafficCluster);
+    if (els.toggleWebcam.checked) map.addLayer(webcamCluster); else map.removeLayer(webcamCluster);
+  }
+
+  // --- Events ---
+  els.saveKey.addEventListener('click', async () => {
+    const key = els.apiKey.value.trim();
+    if (key) localStorage.setItem(STORAGE_KEY, key);
+    else localStorage.removeItem(STORAGE_KEY);
+    await loadTraffic();
+  });
+
+  els.clearKey.addEventListener('click', () => {
+    els.apiKey.value = '';
+    localStorage.removeItem(STORAGE_KEY);
+    state.traffic = [];
+    renderTraffic();
+    log('Trafikverket-nyckel rensad.', 'info');
+  });
+
+  els.toggleTraffic.addEventListener('change', () => { updateLayerVisibility(); renderTraffic(); });
+  els.toggleWebcam.addEventListener('change', () => { updateLayerVisibility(); renderWebcams(); });
+  els.onlyActive.addEventListener('change', () => { state.onlyActive = els.onlyActive.checked; renderTraffic(); });
+
+  els.search.addEventListener('input', debounce((e) => {
+    state.search = e.target.value || '';
+    renderTraffic();
+    renderWebcams();
+  }, 200));
+
+  // --- Init ---
+  async function init() {
+    setOverlay(true, 'Laddar kameror...');
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) els.apiKey.value = saved;
+
+    updateLayerVisibility();
+
+    const tasks = [loadWebcams()];
+    if (saved) tasks.push(loadTraffic());
+    else {
+      renderTraffic();
+      log('Ingen Trafikverket-nyckel sparad. Lägg in en gratis nyckel för att hämta alla trafikkameror.', 'info');
+    }
+
+    await Promise.allSettled(tasks);
+    setOverlay(false);
+    log('Klar. Använd lagren, sökfältet och kartan för att utforska kameror.', 'ok');
+  }
+
+  init();
+})();
