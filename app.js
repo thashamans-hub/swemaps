@@ -418,25 +418,41 @@ out center tags;`;
     return cams;
   }
 
+  function isImageUrl(url) {
+    return /\.(jpg|jpeg|png|gif|webp|bmp)(\?|#|$)/i.test(url || '');
+  }
+
   function webcamPopup(cam) {
     const name = escapeHtml(cam.name);
     const desc = escapeHtml(cam.description);
     const op = escapeHtml(cam.operator);
-    const url = cam.url ? escapeHtml(cam.url) : '';
-    const website = cam.website && cam.website !== cam.url ? escapeHtml(cam.website) : '';
+    const rawUrl = cam.url || '';
+    const safeUrl = /^https?:\/\//i.test(rawUrl) ? rawUrl : '';
+    const safeWebsite = (cam.website && /^https?:\/\//i.test(cam.website) && cam.website !== rawUrl) ? cam.website : '';
     const meta = [op].filter(Boolean).join(' · ');
+
+    let media = `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
+    if (safeUrl) {
+      if (isImageUrl(safeUrl)) {
+        media = `<img class="cam-img cam-img-large" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+      } else {
+        media = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
+      }
+    }
+
     const links = [
-      url ? `<a class="cam-link external" href="${url}" target="_blank" rel="noopener">Öppna webbkamera</a>` : '',
-      website ? `<a class="cam-link external" href="${website}" target="_blank" rel="noopener">Webbplats</a>` : ''
+      safeUrl ? `<a class="cam-link external" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener">Öppna extern länk</a>` : '',
+      safeWebsite ? `<a class="cam-link external" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">Webbplats</a>` : ''
     ].filter(Boolean).join('');
-    return `<div class="cam-popup">
-      <div class="no-img">Publik webbkamera</div>
+
+    return `<div class="cam-popup cam-popup-large">
+      ${media}
       <div class="cam-body">
-        <div class="cam-kind webcam">Webbkamera (OSM)</div>
+        <div class="cam-kind webcam">Webbkamera</div>
         <h3>${name}</h3>
         ${desc ? `<p>${desc}</p>` : ''}
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
-        <div class="cam-actions">${links || '<span class="meta">Ingen länk i OSM-data</span>'}</div>
+        <div class="cam-actions">${links || '<span class="meta">Ingen länk tillgänglig</span>'}</div>
       </div>
     </div>`;
   }
@@ -449,7 +465,7 @@ out center tags;`;
       const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
-      marker.bindPopup(() => webcamPopup(cam), { maxWidth: 320 });
+      marker.bindPopup(() => webcamPopup(cam), { maxWidth: 560, minWidth: 320 });
       webcamCluster.addLayer(marker);
       shown++;
     }
