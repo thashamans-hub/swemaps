@@ -21,32 +21,32 @@
       </div>
 
       <section class="panel">
-        <h2>Lager</h2>
+        <h2>Gratis kameror</h2>
         <label class="toggle-row">
           <input type="checkbox" id="toggle-traffic" checked>
           <span class="swatch swatch-traffic"></span>
-          <span>Trafikkameror (Trafikverket)</span>
+          <span>Trafikkameror (Trafikverket, inbyggda)</span>
           <span class="count" id="count-traffic">0</span>
         </label>
         <label class="toggle-row">
           <input type="checkbox" id="toggle-safety" checked>
           <span class="swatch swatch-safety"></span>
-          <span>Trafiksäkerhetskameror</span>
+          <span>Trafiksäkerhetskameror (inbyggda, inga livebilder)</span>
           <span class="count" id="count-safety">0</span>
         </label>
         <label class="toggle-row">
           <input type="checkbox" id="toggle-webcam" checked>
           <span class="swatch swatch-webcam"></span>
-          <span>Publika webbkameror (OSM)</span>
+          <span>Publika webbkameror (OSM/WorldCam)</span>
           <span class="count" id="count-webcam">0</span>
         </label>
       </section>
 
       <section class="panel">
-        <h2>Trafikverket API</h2>
-        <p class="muted">Trafikkameror hämtas från Trafikverkets öppna API. Du behöver en gratis API-nyckel.</p>
+        <h2>Kräver API-nyckel (valfritt)</h2>
+        <p class="muted">Den här delen används bara om du vill hämta live-data direkt från Trafikverkets API. Gratis kameror ovan fungerar utan nyckel.</p>
         <label class="field">
-          <span>API-nyckel</span>
+          <span>Trafikverket API-nyckel (kräver API-nyckel)</span>
           <input type="password" id="api-key" placeholder="Klistra in din nyckel" autocomplete="off">
         </label>
         <div class="row">
