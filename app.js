@@ -9,6 +9,7 @@
   const TRAFIKVERKET_DIRECT_URL = 'https://api.trafikinfo.trafikverket.se/v2/data.json';
   const TRAFIKVERKET_PROXY_URL = '/api/trafikverket';
   const STATIC_TRAFFIC_URL = './data/trafikverket-cameras.json';
+  const STATIC_SAFETY_URL = './data/trafikverket-safety-cameras.json';
   const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
 
   function getTrafikverketUrls() {
@@ -27,8 +28,10 @@
     overlayText: document.getElementById('overlay-text'),
     status: document.getElementById('status'),
     toggleTraffic: document.getElementById('toggle-traffic'),
+    toggleSafety: document.getElementById('toggle-safety'),
     toggleWebcam: document.getElementById('toggle-webcam'),
     countTraffic: document.getElementById('count-traffic'),
+    countSafety: document.getElementById('count-safety'),
     countWebcam: document.getElementById('count-webcam'),
     apiKey: document.getElementById('api-key'),
     saveKey: document.getElementById('save-key'),
@@ -39,6 +42,7 @@
 
   const state = {
     traffic: [],
+    safety: [],
     webcams: [],
     search: '',
     onlyActive: true,
@@ -122,8 +126,10 @@
   }
 
   const trafficCluster = makeCluster('traffic-cluster');
+  const safetyCluster = makeCluster('safety-cluster');
   const webcamCluster = makeCluster('webcam-cluster');
   trafficCluster.addTo(map);
+  safetyCluster.addTo(map);
   webcamCluster.addTo(map);
 
   function icon(color, stroke) {
@@ -138,6 +144,7 @@
   }
 
   const trafficIcon = icon('#d94f3d', '#9e3325');
+  const safetyIcon = icon('#d97706', '#92400e');
   const webcamIcon = icon('#1f7a8c', '#145766');
 
   // --- Traffic cameras (Trafikverket) ---
@@ -299,6 +306,57 @@
     }
   }
 
+  // --- Traffic safety cameras (Trafikverket) ---
+  function safetyPopup(cam) {
+    const name = escapeHtml(cam.Name || cam.Id || 'Trafiksäkerhetskamera');
+    const bearing = cam.Bearing != null ? `Riktning: ${escapeHtml(cam.Bearing)}°` : '';
+    const county = Array.isArray(cam.CountyNo) && cam.CountyNo.length ? `Län: ${cam.CountyNo.map(escapeHtml).join(', ')}` : '';
+    const meta = [county, bearing].filter(Boolean).join(' · ');
+    return `<div class="cam-popup">
+      <div class="no-img">Trafiksäkerhetskamera</div>
+      <div class="cam-body">
+        <div class="cam-kind traffic" style="color:#92400e">Trafiksäkerhetskamera</div>
+        <h3>${name}</h3>
+        ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
+      </div>
+    </div>`;
+  }
+
+  function renderSafety() {
+    safetyCluster.clearLayers();
+    const q = normalizeText(state.search);
+    let shown = 0;
+    for (const cam of state.safety) {
+      if (cam.Deleted) continue;
+      const pos = parseWGS84(cam.Geometry?.WGS84);
+      if (!pos) continue;
+      const hay = normalizeText([cam.Name, cam.Id, ...(Array.isArray(cam.CountyNo) ? cam.CountyNo : [])].filter(Boolean).join(' '));
+      if (q && !hay.includes(q)) continue;
+      const marker = L.marker([pos.lat, pos.lon], { icon: safetyIcon, title: cam.Name || cam.Id || 'Trafiksäkerhetskamera' });
+      marker.bindPopup(() => safetyPopup(cam), { maxWidth: 320 });
+      safetyCluster.addLayer(marker);
+      shown++;
+    }
+    els.countSafety.textContent = String(shown);
+    return shown;
+  }
+
+  async function loadStaticSafety() {
+    try {
+      const res = await fetch(STATIC_SAFETY_URL, { cache: 'no-store' });
+      if (!res.ok) return false;
+      const data = await res.json();
+      const cams = Array.isArray(data) ? data : (data.cameras || data.TrafficSafetyCamera || []);
+      if (!Array.isArray(cams) || cams.length === 0) return false;
+      state.safety = cams;
+      const shown = renderSafety();
+      log(`Laddade ${cams.length} trafiksäkerhetskameror (${shown} visas).`, 'ok');
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
   // --- Webcams (OSM / Overpass) ---
   function buildOverpassQuery() {
     return `[out:json][timeout:90];
@@ -416,6 +474,7 @@ out center tags;`;
   function fitToVisible() {
     const layers = [];
     if (els.toggleTraffic.checked) trafficCluster.eachLayer(l => layers.push(l));
+    if (els.toggleSafety.checked) safetyCluster.eachLayer(l => layers.push(l));
     if (els.toggleWebcam.checked) webcamCluster.eachLayer(l => layers.push(l));
     if (!layers.length) return;
     const group = L.featureGroup(layers);
@@ -425,6 +484,7 @@ out center tags;`;
 
   function updateLayerVisibility() {
     if (els.toggleTraffic.checked) map.addLayer(trafficCluster); else map.removeLayer(trafficCluster);
+    if (els.toggleSafety.checked) map.addLayer(safetyCluster); else map.removeLayer(safetyCluster);
     if (els.toggleWebcam.checked) map.addLayer(webcamCluster); else map.removeLayer(webcamCluster);
   }
 
@@ -445,12 +505,14 @@ out center tags;`;
   });
 
   els.toggleTraffic.addEventListener('change', () => { updateLayerVisibility(); renderTraffic(); });
+  els.toggleSafety.addEventListener('change', () => { updateLayerVisibility(); renderSafety(); });
   els.toggleWebcam.addEventListener('change', () => { updateLayerVisibility(); renderWebcams(); });
   els.onlyActive.addEventListener('change', () => { state.onlyActive = els.onlyActive.checked; renderTraffic(); });
 
   els.search.addEventListener('input', debounce((e) => {
     state.search = e.target.value || '';
     renderTraffic();
+    renderSafety();
     renderWebcams();
   }, 200));
 
@@ -462,7 +524,7 @@ out center tags;`;
 
     updateLayerVisibility();
 
-    const tasks = [loadWebcams(), loadStaticTraffic()];
+    const tasks = [loadWebcams(), loadStaticTraffic(), loadStaticSafety()];
     if (saved) tasks.push(loadTraffic());
     else {
       log('Ingen Trafikverket-nyckel sparad. Visar inbyggda kameror om de finns, annars lägg in en gratis nyckel för live-data.', 'info');
