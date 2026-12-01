@@ -453,12 +453,17 @@
     const bearing = cam.Bearing != null ? `Riktning: ${escapeHtml(cam.Bearing)}°` : '';
     const county = Array.isArray(cam.CountyNo) && cam.CountyNo.length ? `Län: ${cam.CountyNo.map(escapeHtml).join(', ')}` : '';
     const meta = [county, bearing].filter(Boolean).join(' · ');
-    return `<div class="cam-popup">
-      <div class="no-img">Trafiksäkerhetskamera</div>
+    const id = escapeHtml(String(cam.Id || ''));
+    return `<div class="cam-popup cam-popup-large">
+      <div class="no-img">Ingen livebild tillgänglig (hastighetskamera)</div>
       <div class="cam-body">
         <div class="cam-kind traffic" style="color:#92400e">Trafiksäkerhetskamera</div>
         <h3>${name}</h3>
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
+        <div class="popup-tools">
+          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
+          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','safety')">Lägg till i multivisning</button>
+        </div>
       </div>
     </div>`;
   }
@@ -474,7 +479,7 @@
       const hay = normalizeText([cam.Name, cam.Id, ...(Array.isArray(cam.CountyNo) ? cam.CountyNo : [])].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: safetyIcon, title: cam.Name || cam.Id || 'Trafiksäkerhetskamera' });
-      marker.bindPopup(() => safetyPopup(cam), { maxWidth: 320 });
+      marker.bindPopup(() => safetyPopup(cam), { maxWidth: 560, minWidth: 320 });
       safetyCluster.addLayer(marker);
       shown++;
     }
