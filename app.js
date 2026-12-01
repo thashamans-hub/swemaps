@@ -10,6 +10,7 @@
   const TRAFIKVERKET_PROXY_URL = '/api/trafikverket';
   const STATIC_TRAFFIC_URL = './data/trafikverket-cameras.json';
   const STATIC_SAFETY_URL = './data/trafikverket-safety-cameras.json';
+  const STATIC_WEBCAM_URL = './data/osm-webcams.json';
   const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
 
   function getTrafikverketUrls() {
@@ -359,12 +360,13 @@
 
   // --- Webcams (OSM / Overpass) ---
   function buildOverpassQuery() {
-    return `[out:json][timeout:90];
+    return `[out:json][timeout:120];
 area["ISO3166-1"="SE"][admin_level=2]->.se;
 (
   nwr["man_made"="webcam"](area.se);
   nwr["contact:webcam"](area.se);
   nwr["webcam"](area.se);
+  nwr["url:webcam"](area.se);
 );
 out center tags;`;
   }
@@ -455,18 +457,57 @@ out center tags;`;
     return shown;
   }
 
+  async function loadStaticWebcams() {
+    const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json'];
+    const all = [];
+    for (const url of files) {
+      try {
+        const res = await fetch(url, { cache: 'no-store' });
+        if (!res.ok) continue;
+        const data = await res.json();
+        const cams = Array.isArray(data) ? data : (data.cameras || []);
+        if (Array.isArray(cams)) all.push(...cams);
+      } catch (_) { /* ignore */ }
+    }
+    if (!all.length) return false;
+    // dedupe
+    const seen = new Set();
+    const merged = [];
+    for (const cam of all) {
+      const lat = Number(cam.lat);
+      const lon = Number(cam.lon);
+      if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+      const key = `${lat.toFixed(5)},${lon.toFixed(5)}|${String(cam.url||'').toLowerCase()}|${String(cam.name||'').toLowerCase()}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      merged.push(cam);
+    }
+    state.webcams = merged;
+    const shown = renderWebcams();
+    log(`Laddade ${merged.length} inbyggda webbkameror (${shown} visas).`, 'ok');
+    return true;
+  }
+
   async function loadWebcams() {
     log('Hämtar publika webbkameror från OpenStreetMap (Overpass)...');
     try {
       const cams = await fetchWebcams();
-      state.webcams = cams;
-      const shown = renderWebcams();
-      log(`Hämtade ${cams.length} webbkameror från OpenStreetMap (${shown} visas).`, 'ok');
+      if (Array.isArray(cams) && cams.length > 0) {
+        state.webcams = cams;
+        const shown = renderWebcams();
+        log(`Hämtade ${cams.length} webbkameror från OpenStreetMap live (${shown} visas).`, 'ok');
+      } else if (state.webcams.length === 0) {
+        renderWebcams();
+        log('Inga webbkameror hämtades från Overpass.', 'error');
+      }
     } catch (err) {
       console.error(err);
-      state.webcams = [];
-      renderWebcams();
-      log(`Kunde inte hämta OSM-webbkameror: ${err.message || err}. Du kan försöka igen senare.`, 'error');
+      if (state.webcams.length === 0) {
+        renderWebcams();
+        log(`Kunde inte hämta OSM-webbkameror: ${err.message || err}. Du kan försöka igen senare.`, 'error');
+      } else {
+        log(`Live-uppdatering av OSM-webbkameror misslyckades: ${err.message || err}. Visar inbyggda webbkameror.`, 'error');
+      }
     }
   }
 
@@ -524,7 +565,7 @@ out center tags;`;
 
     updateLayerVisibility();
 
-    const tasks = [loadWebcams(), loadStaticTraffic(), loadStaticSafety()];
+    const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety()];
     if (saved) tasks.push(loadTraffic());
     else {
       log('Ingen Trafikverket-nyckel sparad. Visar inbyggda kameror om de finns, annars lägg in en gratis nyckel för live-data.', 'info');
