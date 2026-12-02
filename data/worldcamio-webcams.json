@@ -6408,5 +6408,75 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1793914637"
+  },
+  {
+    "id": "wcio/argus:opencctv_trafikverket_trafikverket-SE_STA_CAMERA_Orion_50435494",
+    "lat": 59.646409,
+    "lon": 17.017773,
+    "name": "VMS Ullundatunneln",
+    "url": "https://worldcam.io/api/cameras/argus%3Aopencctv_trafikverket_trafikverket-SE_STA_CAMERA_Orion_50435494/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "argus",
+    "website": "https://worldcam.io/cameras/argus%3Aopencctv_trafikverket_trafikverket-SE_STA_CAMERA_Orion_50435494"
+  },
+  {
+    "id": "wcio/argus:opencctv_camstreamer_camstreamer-772077466-webbkamera-goeteborgs-golf-klubb",
+    "lat": 57.6140106,
+    "lon": 11.932523,
+    "name": "Webbkamera - Göteborgs Golf klubb",
+    "url": "https://worldcam.io/api/cameras/argus%3Aopencctv_camstreamer_camstreamer-772077466-webbkamera-goeteborgs-golf-klubb/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "argus",
+    "website": "https://worldcam.io/cameras/argus%3Aopencctv_camstreamer_camstreamer-772077466-webbkamera-goeteborgs-golf-klubb"
+  },
+  {
+    "id": "wcio/opencctv:camstreamer-871761435-medview-goeteborgs-golfklubb",
+    "lat": 57.70887,
+    "lon": 11.97456,
+    "name": "MEDview - Göteborgs Golfklubb",
+    "url": "https://worldcam.io/api/cameras/opencctv%3Acamstreamer-871761435-medview-goeteborgs-golfklubb/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "opencctv",
+    "website": "https://worldcam.io/cameras/opencctv%3Acamstreamer-871761435-medview-goeteborgs-golfklubb"
+  },
+  {
+    "id": "wcio/argus:opencctv_camstreamer_camstreamer-39504-oerestads-golfklubb",
+    "lat": 55.694095,
+    "lon": 13.062497,
+    "name": "Örestads Golfklubb",
+    "url": "https://worldcam.io/api/cameras/argus%3Aopencctv_camstreamer_camstreamer-39504-oerestads-golfklubb/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "argus",
+    "website": "https://worldcam.io/cameras/argus%3Aopencctv_camstreamer_camstreamer-39504-oerestads-golfklubb"
+  },
+  {
+    "id": "wcio/opencctv:trafikverket-SE_STA_CAMERA_Geni_4869_K1",
+    "lat": 55.641445,
+    "lon": 13.106795,
+    "name": "Malmö Ö",
+    "url": "https://worldcam.io/api/cameras/opencctv%3Atrafikverket-SE_STA_CAMERA_Geni_4869_K1/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "opencctv",
+    "website": "https://worldcam.io/cameras/opencctv%3Atrafikverket-SE_STA_CAMERA_Geni_4869_K1"
+  },
+  {
+    "id": "wcio/opencctv:trafikverket-SE_STA_CAMERA_Geni_5000_K1",
+    "lat": 59.948855,
+    "lon": 17.655845,
+    "name": "Uppsala",
+    "url": "https://worldcam.io/api/cameras/opencctv%3Atrafikverket-SE_STA_CAMERA_Geni_5000_K1/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "opencctv",
+    "website": "https://worldcam.io/cameras/opencctv%3Atrafikverket-SE_STA_CAMERA_Geni_5000_K1"
+  },
+  {
+    "id": "wcio/opencctv:trafikverket-SE_STA_CAMERA_Geni_5025_K1",
+    "lat": 67.856423,
+    "lon": 20.294303,
+    "name": "Kiruna",
+    "url": "https://worldcam.io/api/cameras/opencctv%3Atrafikverket-SE_STA_CAMERA_Geni_5025_K1/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "opencctv",
+    "website": "https://worldcam.io/cameras/opencctv%3Atrafikverket-SE_STA_CAMERA_Geni_5025_K1"
   }
 ]
