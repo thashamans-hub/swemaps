@@ -631,7 +631,7 @@
       try {
         const chunkId = id.replace(/_/g, '-');
         const res = await fetch(`./data/lan/${chunkId}.json`, { cache: 'no-store' });
-        if (!res.ok) return;
+        if (!res.ok) { console.warn('chunk not ok', chunkId, res.status); return; }
         const d = await res.json();
         if (Array.isArray(d.traffic)) {
           const seen = new Set(state.traffic.map(c => String(c.Id || '')));
