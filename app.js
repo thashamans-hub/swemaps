@@ -609,6 +609,7 @@
       if (!pos) continue;
       if (!lanSelected(cam)) continue;
       if (state.hideBroken && camIsBroken(cam)) continue;
+      if (!inView(pos.lat, pos.lon)) continue;
       const hay = normalizeText([cam.Name, cam.Description, cam.Location, cam.Id].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: trafficIcon, title: cam.Name || cam.Id || 'Trafikkamera' });
@@ -702,6 +703,7 @@
       if (!pos) continue;
       if (!lanSelected(cam)) continue;
       if (state.hideBroken && camIsBroken(cam)) continue;
+      if (!inView(pos.lat, pos.lon)) continue;
       const hay = normalizeText([cam.Name, cam.Id, ...(Array.isArray(cam.CountyNo) ? cam.CountyNo : [])].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: safetyIcon, title: cam.Name || cam.Id || 'Trafiksäkerhetskamera' });
@@ -904,6 +906,10 @@ out center tags;`;
     else { els.sourceFilter.value = ''; state.sourceFilter = ''; }
   }
 
+  function inView(lat, lon, pad = 0.25) {
+    try { return map.getBounds().pad(pad).contains([lat, lon]); } catch (_) { return true; }
+  }
+
   function renderWebcams() {
     webcamCluster.clearLayers();
     const q = normalizeText(state.search);
@@ -919,6 +925,7 @@ out center tags;`;
       if (state.categoryFilter && camCategory(cam) !== state.categoryFilter) continue;
       const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id, ...camSources(cam)].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
+      if (!inView(cam.lat, cam.lon)) continue;
       const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
       marker.bindPopup(() => webcamPopup(cam), { maxWidth: 560, minWidth: 320 });
       webcamCluster.addLayer(marker);
@@ -1375,8 +1382,8 @@ out center tags;`;
       history.replaceState(null, '', url);
     } catch (_) {}
   }
-  function schedulePermalink() { clearTimeout(_plinkTimer); _plinkTimer = setTimeout(writePermalink, 400); }
-  map.on('moveend', schedulePermalink);
+  function schedulePermalink() { clearTimeout(schedulePermalink._t); schedulePermalink._t = setTimeout(writePermalink, 400); }
+  map.on('moveend', () => { clearTimeout(schedulePermalink._rt); schedulePermalink._rt = setTimeout(rerenderAll, 150); });
 
   async function init() {
     setOverlay(true, 'Laddar kameror...');
