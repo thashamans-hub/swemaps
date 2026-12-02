@@ -156,8 +156,8 @@
     { id:'vastra_gotaland', name:'Västra Götaland', poly:[[59.40,10.80],[59.35,14.70],[58.20,14.80],[58.15,15.35],[58.20,13.00],[57.70,13.00],[57.55,13.35],[57.60,11.85],[58.00,11.10],[58.90,11.10]] },
     { id:'ostergotland', name:'Östergötland', poly:[[59.05,14.70],[58.95,16.90],[58.15,17.20],[58.15,15.35],[58.20,14.80],[58.70,14.60]] },
     { id:'sodermanland', name:'Södermanland', poly:[[59.55,15.70],[59.45,17.70],[58.65,17.90],[58.95,16.90],[59.05,14.70],[59.35,14.70]] },
-    { id:'stockholm', name:'Stockholm', poly:[[60.30,17.20],[60.10,19.10],[59.20,19.00],[58.65,17.90],[59.45,17.70],[59.55,15.70],[59.85,17.30]] },
-    { id:'uppsala', name:'Uppsala', poly:[[60.70,16.70],[60.55,18.60],[60.10,19.10],[60.30,17.20],[59.85,17.30],[59.95,16.70]] },
+    { id:'stockholm', name:'Stockholm', poly:[[59.82,17.50],[60.10,18.50],[60.10,19.10],[59.20,19.00],[58.65,17.90],[59.45,17.70],[59.55,16.20]] },
+    { id:'uppsala', name:'Uppsala', poly:[[60.60,17.30],[60.55,18.60],[60.10,19.10],[59.90,18.00],[59.70,17.60],[59.50,17.20],[59.75,16.90],[60.20,16.90],[60.50,17.10]] },
     { id:'vastmanland', name:'Västmanland', poly:[[60.30,15.40],[60.10,17.30],[59.85,17.30],[59.55,15.70],[59.70,15.40]] },
     { id:'orebro', name:'Örebro', poly:[[60.30,14.20],[60.30,15.40],[59.70,15.40],[59.55,15.70],[59.35,14.70],[59.20,14.30],[59.60,14.20]] },
     { id:'varmland', name:'Värmland', poly:[[61.10,11.60],[61.05,14.50],[60.30,14.20],[59.60,14.20],[59.20,14.30],[59.35,14.70],[59.40,10.80],[60.10,11.70]] },
@@ -991,7 +991,7 @@ out center tags;`;
       await ensureLanData(ids);
       if (!state.webcams.length) {
         // fallback to legacy source files
-        const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json', './data/webcamtaxi-webcams.json', './data/webcamcollections-webcams.json', './data/opencctv-se-webcams.json', './data/worldcamio-webcams.json', './data/livecamsmap-webcams.json', './data/vaplan-webcams.json'];
+        const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json', './data/webcamtaxi-webcams.json', './data/webcamcollections-webcams.json', './data/opencctv-se-webcams.json', './data/worldcamio-webcams.json', './data/livecamsmap-webcams.json', './data/vaplan-webcams.json', './data/manual-webcams.json'];
         const all = [];
         for (const url of files) {
           try { const res = await fetch(url, { cache: 'no-store' }); if (!res.ok) continue; const data = await res.json(); const cams = Array.isArray(data) ? data : (data.cameras || []); if (Array.isArray(cams)) all.push(...cams); } catch (_) {}
