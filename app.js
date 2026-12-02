@@ -759,6 +759,18 @@ out center tags;`;
     return /\.(jpg|jpeg|png|gif|webp|bmp)(\?|#|$)/i.test(url || '');
   }
 
+  function normalizeWebcam(cam) {
+    const c = { ...cam };
+    c.type = c.type || 'webcam';
+    c.kind = c.kind || 'webcam';
+    c.source = c.source || camSources(c).join(', ');
+    c.status = c.status || camStatusLabel(c);
+    const h = state.health[camHealthId(c)];
+    c.lastSeen = h?.checkedAt ? new Date(h.checkedAt * 1000).toISOString() : (c.lastSeen || null);
+    c.refreshInterval = c.refreshInterval || (isImageUrl(String(c.url||'')) ? 60 : null);
+    return c;
+  }
+
   function reportCamUrl(cam) {
     const title = `Trasig kamera: ${String(cam.name||cam.Name||cam.id||cam.Id||'okänd').slice(0,80)}`;
     const body = [
@@ -923,7 +935,7 @@ out center tags;`;
       byKey.set(key, item);
       merged.push(item);
     }
-    state.webcams = merged;
+    state.webcams = merged.map(normalizeWebcam);
     populateSourceFilter();
     const shown = renderWebcams();
     renderLanButtons();
@@ -961,7 +973,7 @@ out center tags;`;
           const item = { ...c, lat, lon, name, url, sources: Array.isArray(c.sources)&&c.sources.length ? c.sources : [{label:srcLabel,url,website:c.website||''}] };
           byKey.set(key, item); merged.push(item);
         }
-        state.webcams = merged;
+        state.webcams = merged.map(normalizeWebcam);
         populateSourceFilter();
         const shown = renderWebcams();
         renderLanButtons();
@@ -1051,7 +1063,7 @@ out center tags;`;
     log('Hämtar webbkameror från Windy...');
     try {
       const cams = await fetchWindyWebcams(key);
-      state.windyWebcams = cams;
+      state.windyWebcams = cams.map(normalizeWebcam);
       populateSourceFilter();
       const shown = renderWebcams();
       renderLanButtons();
