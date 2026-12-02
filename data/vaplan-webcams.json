@@ -1,0 +1,1942 @@
+[
+  {
+    "id": "vaplan/lulea-0",
+    "lat": 65.5831187,
+    "lon": 22.1459535,
+    "name": "Lulea - Vaplan",
+    "url": "http://www2.lulea.se/web-camera/live_00001.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/Lulea/lulea.htm"
+  },
+  {
+    "id": "vaplan/lulea-1",
+    "lat": 65.5831187,
+    "lon": 22.1459535,
+    "name": "Lulea - Vaplan",
+    "url": "http://www.brfsodrahamn.se/webcam/webcam.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/Lulea/lulea.htm"
+  },
+  {
+    "id": "vaplan/lulea-2",
+    "lat": 65.5831187,
+    "lon": 22.1459535,
+    "name": "Lulea - Vaplan",
+    "url": "http://www2.lulea.se/web-camera/skargard/Klubbviken.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/Lulea/lulea.htm"
+  },
+  {
+    "id": "vaplan/lulea-3",
+    "lat": 65.5831187,
+    "lon": 22.1459535,
+    "name": "Lulea - Vaplan",
+    "url": "http://www.unimaster.se/Sat/NOAAt.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/Lulea/lulea.htm"
+  },
+  {
+    "id": "vaplan/lulea-4",
+    "lat": 65.5831187,
+    "lon": 22.1459535,
+    "name": "Lulea - Vaplan",
+    "url": "http://www2.lulea.se/web-camera/skargard/Liggskar.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/Lulea/lulea.htm"
+  },
+  {
+    "id": "vaplan/jamtland-harjedalen-5",
+    "lat": 62.9464581,
+    "lon": 12.436292,
+    "name": "Jamtland Harjedalen - Vaplan",
+    "url": "http://www.vaplan.com/DCS-930L-kamera3.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/aaa_jamtland_harjedalen/jamtland_harjedalen.htm"
+  },
+  {
+    "id": "vaplan/jamtland-harjedalen-6",
+    "lat": 62.9464581,
+    "lon": 12.436292,
+    "name": "Jamtland Harjedalen - Vaplan",
+    "url": "http://privat.bahnhof.se/wb553664/DCS-930LB.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/aaa_jamtland_harjedalen/jamtland_harjedalen.htm"
+  },
+  {
+    "id": "vaplan/jamtland-harjedalen-7",
+    "lat": 62.9464581,
+    "lon": 12.436292,
+    "name": "Jamtland Harjedalen - Vaplan",
+    "url": "http://www.lansmansgarden.nu/bilder/kamera/kamera1.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/aaa_jamtland_harjedalen/jamtland_harjedalen.htm"
+  },
+  {
+    "id": "vaplan/jamtland-harjedalen-8",
+    "lat": 62.9464581,
+    "lon": 12.436292,
+    "name": "Jamtland Harjedalen - Vaplan",
+    "url": "http://www.83015.se/hamrebild.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/aaa_jamtland_harjedalen/jamtland_harjedalen.htm"
+  },
+  {
+    "id": "vaplan/jamtland-harjedalen-9",
+    "lat": 62.9464581,
+    "lon": 12.436292,
+    "name": "Jamtland Harjedalen - Vaplan",
+    "url": "http://155.4.82.36:19231/record/current.jpg?rand=447183",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/aaa_jamtland_harjedalen/jamtland_harjedalen.htm"
+  },
+  {
+    "id": "vaplan/angelholm-10",
+    "lat": 56.2429224,
+    "lon": 12.8619375,
+    "name": "Angelholm - Vaplan",
+    "url": "http://webbkamera.engelholm.se/mjpg/video.mjpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/angelholm/angelholm.htm"
+  },
+  {
+    "id": "vaplan/angelholm-11",
+    "lat": 56.2429224,
+    "lon": 12.8619375,
+    "name": "Angelholm - Vaplan",
+    "url": "http://webbkamera.engelholm.se/view/index.shtml",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/angelholm/angelholm.htm"
+  },
+  {
+    "id": "vaplan/arjeplog-12",
+    "lat": 66.416667,
+    "lon": 17.0,
+    "name": "Arjeplog - Vaplan",
+    "url": "http://194.103.218.15/axis-cgi/mjpg/video.cgi?resolution=480x360&clock=1&date=1&text=1&textstring=Torget%20-%20Arjeplog&dummy=1256408382955",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/arjeplog/arjeplog.htm"
+  },
+  {
+    "id": "vaplan/arjeplog-13",
+    "lat": 66.416667,
+    "lon": 17.0,
+    "name": "Arjeplog - Vaplan",
+    "url": "http://194.103.218.16/axis-cgi/mjpg/video.cgi?resolution=480x360&clock=1&date=1&text=1&textstring=Hornavan%20-%20Arjeplog&dummy=1477782316616",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/arjeplog/arjeplog.htm"
+  },
+  {
+    "id": "vaplan/arjeplog-14",
+    "lat": 66.416667,
+    "lon": 17.0,
+    "name": "Arjeplog - Vaplan",
+    "url": "http://194.103.218.15/axis-cgi/mjpg/video.cgi?resolution=480x360&clock=1&date=1&text=1&textstring=Torget%20-%20Arjeplog&dummy=1477782316616",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/arjeplog/arjeplog.htm"
+  },
+  {
+    "id": "vaplan/arjeplog-15",
+    "lat": 66.416667,
+    "lon": 17.0,
+    "name": "Arjeplog - Vaplan",
+    "url": "http://194.103.219.232/axis-cgi/mjpg/video.cgi?resolution=480x360&clock=1&date=1&text=1&textstring=Galtispouda%20-%20Arjeplog&dummy=1477782316617",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/arjeplog/arjeplog.htm"
+  },
+  {
+    "id": "vaplan/arvidsjaur-16",
+    "lat": 65.666667,
+    "lon": 19.25,
+    "name": "Arvidsjaur - Vaplan",
+    "url": "http://www1.arvidsjaur.se/liveimg.dll?path=/images/image.jpg&fps=5&duration=3600&timeout=60?dummy=garb",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/arvidsjaur/arvidsjaur.htm"
+  },
+  {
+    "id": "vaplan/bastad-17",
+    "lat": 56.4268963,
+    "lon": 12.8608789,
+    "name": "Bastad - Vaplan",
+    "url": "http://www.cafeutsikten.eu/webb/cam/video.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/bastad/bastad.htm"
+  },
+  {
+    "id": "vaplan/bastad-18",
+    "lat": 56.4268963,
+    "lon": 12.8608789,
+    "name": "Bastad - Vaplan",
+    "url": "http://www.hovshallar.com/webcam/webcam_image.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/bastad/bastad.htm"
+  },
+  {
+    "id": "vaplan/bastad-19",
+    "lat": 56.4268963,
+    "lon": 12.8608789,
+    "name": "Bastad - Vaplan",
+    "url": "http://www.cafeutsikten.eu/webb/vaderkamera/vaderkamera.htm",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/bastad/bastad.htm"
+  },
+  {
+    "id": "vaplan/boden-20",
+    "lat": 65.8275004,
+    "lon": 21.6964105,
+    "name": "Boden - Vaplan",
+    "url": "http://pagla-skidstadion.mine.nu:8080/jpg/image.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/boden/boden.htm"
+  },
+  {
+    "id": "vaplan/bollnas-21",
+    "lat": 61.3513005,
+    "lon": 16.3972013,
+    "name": "Bollnas - Vaplan",
+    "url": "http://62.108.201.7/record/current.jpg?rand=4327794",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/bollnas/bollnasl.htm"
+  },
+  {
+    "id": "vaplan/borlange-22",
+    "lat": 60.4856426,
+    "lon": 15.4234561,
+    "name": "Borlange - Vaplan",
+    "url": "http://195.149.143.178/%7Eftp12/webcam_rommealpin_1_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/borlange/falun_borlange.htm"
+  },
+  {
+    "id": "vaplan/borlange-23",
+    "lat": 60.4856426,
+    "lon": 15.4234561,
+    "name": "Borlange - Vaplan",
+    "url": "http://195.149.143.178/%7Eftp12/webcam_rommealpin_3_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/borlange/falun_borlange.htm"
+  },
+  {
+    "id": "vaplan/borlange-24",
+    "lat": 60.4856426,
+    "lon": 15.4234561,
+    "name": "Borlange - Vaplan",
+    "url": "http://195.149.143.178/%7Eftp12/webcam_romme_4_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/borlange/falun_borlange.htm"
+  },
+  {
+    "id": "vaplan/borlange-25",
+    "lat": 60.4856426,
+    "lon": 15.4234561,
+    "name": "Borlange - Vaplan",
+    "url": "http://195.149.143.178/%7Eftp12/webcam_rommealpin_2_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/borlange/falun_borlange.htm"
+  },
+  {
+    "id": "vaplan/borlange-26",
+    "lat": 60.4856426,
+    "lon": 15.4234561,
+    "name": "Borlange - Vaplan",
+    "url": "http://www.kallviksbacken.se/webcam/Parken.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/borlange/falun_borlange.htm"
+  },
+  {
+    "id": "vaplan/branas-27",
+    "lat": 60.6610703,
+    "lon": 12.9632208,
+    "name": "Branas - Vaplan",
+    "url": "http://www.branas.se/webbkamera/Branas/bilder_00002.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/branas/branas.htm"
+  },
+  {
+    "id": "vaplan/branas-28",
+    "lat": 60.6610703,
+    "lon": 12.9632208,
+    "name": "Branas - Vaplan",
+    "url": "http://www.kungsberget.se/webbkamera/kbg_webkam.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/branas/branas.htm"
+  },
+  {
+    "id": "vaplan/branas-29",
+    "lat": 60.6610703,
+    "lon": 12.9632208,
+    "name": "Branas - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/branaskarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/branas/branas.htm"
+  },
+  {
+    "id": "vaplan/branas-30",
+    "lat": 60.6610703,
+    "lon": 12.9632208,
+    "name": "Branas - Vaplan",
+    "url": "http://www.branas.se/webbkamera/Branas/bilder_00001.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/branas/branas.htm"
+  },
+  {
+    "id": "vaplan/eskilstuna-31",
+    "lat": 59.3717379,
+    "lon": 16.5051474,
+    "name": "Eskilstuna - Vaplan",
+    "url": "http://ekkoncern.se/ekuriren/webcam/webcam.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/eskilstuna/eskilstuna.htm"
+  },
+  {
+    "id": "vaplan/eskilstuna-32",
+    "lat": 59.3717379,
+    "lon": 16.5051474,
+    "name": "Eskilstuna - Vaplan",
+    "url": "http://www2.efk.nu/webkamera/pryme.jpg?1232038284",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/eskilstuna/eskilstuna.htm"
+  },
+  {
+    "id": "vaplan/eskilstuna-33",
+    "lat": 59.3717379,
+    "lon": 16.5051474,
+    "name": "Eskilstuna - Vaplan",
+    "url": "http://www.efk.nu/wp/wp-content/cam3/image.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/eskilstuna/eskilstuna.htm"
+  },
+  {
+    "id": "vaplan/eskilstuna-34",
+    "lat": 59.3717379,
+    "lon": 16.5051474,
+    "name": "Eskilstuna - Vaplan",
+    "url": "http://www.efk.nu/wp/wp-content/cam3/cam4.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/eskilstuna/eskilstuna.htm"
+  },
+  {
+    "id": "vaplan/eskilstuna-35",
+    "lat": 59.3717379,
+    "lon": 16.5051474,
+    "name": "Eskilstuna - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/sodertaljekarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/eskilstuna/eskilstuna.htm"
+  },
+  {
+    "id": "vaplan/falkenberg-36",
+    "lat": 56.904894,
+    "lon": 12.4912926,
+    "name": "Falkenberg - Vaplan",
+    "url": "http://212.162.177.75/axis-cgi/mjpg/video.cgi?resolution=480x360&dummy=1391954824353",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/falkenberg/falkenberg.htm"
+  },
+  {
+    "id": "vaplan/falkenberg-37",
+    "lat": 56.904894,
+    "lon": 12.4912926,
+    "name": "Falkenberg - Vaplan",
+    "url": "http://www.vaplan.com/nya_kartor_2014/falkenberg.JPG",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/falkenberg/falkenberg.htm"
+  },
+  {
+    "id": "vaplan/falkenberg-38",
+    "lat": 56.904894,
+    "lon": 12.4912926,
+    "name": "Falkenberg - Vaplan",
+    "url": "http://www.falkenberg-energi.se/startsida/webcam",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/falkenberg/falkenberg.htm"
+  },
+  {
+    "id": "vaplan/gavle-39",
+    "lat": 60.6750132,
+    "lon": 17.1467019,
+    "name": "Gavle - Vaplan",
+    "url": "http://www.essk-wx.com/camera01/image.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/gavle/gavle.htm"
+  },
+  {
+    "id": "vaplan/gavle-40",
+    "lat": 60.6750132,
+    "lon": 17.1467019,
+    "name": "Gavle - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/gavlekarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/gavle/gavle.htm"
+  },
+  {
+    "id": "vaplan/gavle-41",
+    "lat": 60.6750132,
+    "lon": 17.1467019,
+    "name": "Gavle - Vaplan",
+    "url": "http://bocken.gavle.se/kamera/bocken.jpg?i=1417163406676",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/gavle/gavle.htm"
+  },
+  {
+    "id": "vaplan/goteborg-42",
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "name": "Goteborg - Vaplan",
+    "url": "http://torslanda.org/hjuvik2.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/goteborg/goteborg.htm"
+  },
+  {
+    "id": "vaplan/goteborg-43",
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "name": "Goteborg - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/goteborgskarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/goteborg/goteborg.htm"
+  },
+  {
+    "id": "vaplan/goteborg-44",
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "name": "Goteborg - Vaplan",
+    "url": "http://www.crona.eu/rpicam.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/goteborg/goteborg.htm"
+  },
+  {
+    "id": "vaplan/goteborg-45",
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "name": "Goteborg - Vaplan",
+    "url": "http://kamera.vv.se/kamera/vva/Alvsborgsbron.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/goteborg/goteborg.htm"
+  },
+  {
+    "id": "vaplan/goteborg-46",
+    "lat": 57.7072326,
+    "lon": 11.9670171,
+    "name": "Goteborg - Vaplan",
+    "url": "http://liveevent.se/gothiatowers/gothiatowers_1_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/goteborg/goteborg.htm"
+  },
+  {
+    "id": "vaplan/gotland-47",
+    "lat": 57.4174802,
+    "lon": 18.5369579,
+    "name": "Gotland - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/visby_stora_torget/webcam_10_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/gotland/gotland.htm"
+  },
+  {
+    "id": "vaplan/gotland-48",
+    "lat": 57.4174802,
+    "lon": 18.5369579,
+    "name": "Gotland - Vaplan",
+    "url": "http://valle.webcamtoddy.com/%7Evisbyhamn/visbyhamn_1_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/gotland/gotland.htm"
+  },
+  {
+    "id": "vaplan/gotland-49",
+    "lat": 57.4174802,
+    "lon": 18.5369579,
+    "name": "Gotland - Vaplan",
+    "url": "http://valle.webcamtoddy.com/%7Evisbyhamn/visbyhamn_2_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/gotland/gotland.htm"
+  },
+  {
+    "id": "vaplan/gotland-50",
+    "lat": 57.4174802,
+    "lon": 18.5369579,
+    "name": "Gotland - Vaplan",
+    "url": "http://valle.webcamtoddy.com/%7Evisbyhamn/visbyhamn_3_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/gotland/gotland.htm"
+  },
+  {
+    "id": "vaplan/gotland-51",
+    "lat": 57.4174802,
+    "lon": 18.5369579,
+    "name": "Gotland - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/gotlandnet/webcam_visby2_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/gotland/gotland.htm"
+  },
+  {
+    "id": "vaplan/halmstad-52",
+    "lat": 56.6739826,
+    "lon": 12.8574827,
+    "name": "Halmstad - Vaplan",
+    "url": "http://www.liveevent.se/webbkamera/halmstadgk/webcam_hgk_1_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/halmstad/halmstad.htm"
+  },
+  {
+    "id": "vaplan/halmstad-53",
+    "lat": 56.6739826,
+    "lon": 12.8574827,
+    "name": "Halmstad - Vaplan",
+    "url": "http://62.181.210.148:1026/axis-cgi/mjpg/video.cgi?resolution=1280x800&dummy=1391962993539",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/halmstad/halmstad.htm"
+  },
+  {
+    "id": "vaplan/halmstad-54",
+    "lat": 56.6739826,
+    "lon": 12.8574827,
+    "name": "Halmstad - Vaplan",
+    "url": "http://217.209.148.40/axis-cgi/mjpg/video.cgi?resolution=1280x800&dummy=1391963029943",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/halmstad/halmstad.htm"
+  },
+  {
+    "id": "vaplan/halmstad-55",
+    "lat": 56.6739826,
+    "lon": 12.8574827,
+    "name": "Halmstad - Vaplan",
+    "url": "http://liveevent.se/webbkamera/mtabygg/mta_3_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/halmstad/halmstad.htm"
+  },
+  {
+    "id": "vaplan/halmstad-56",
+    "lat": 56.6739826,
+    "lon": 12.8574827,
+    "name": "Halmstad - Vaplan",
+    "url": "http://62.181.210.148:1024/axis-cgi/mjpg/video.cgi?resolution=1280x800&dummy=1391962903892",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/halmstad/halmstad.htm"
+  },
+  {
+    "id": "vaplan/haparanda-57",
+    "lat": 65.835667,
+    "lon": 24.1357213,
+    "name": "Haparanda - Vaplan",
+    "url": "http://www.kukkolaforsen.se/d_bild/fullsize.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/haparanda/haparanda_kalix.htm"
+  },
+  {
+    "id": "vaplan/haparanda-58",
+    "lat": 65.835667,
+    "lon": 24.1357213,
+    "name": "Haparanda - Vaplan",
+    "url": "http://www.kalix.se/images/webbkamera/strandgatan.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/haparanda/haparanda_kalix.htm"
+  },
+  {
+    "id": "vaplan/haparanda-59",
+    "lat": 65.835667,
+    "lon": 24.1357213,
+    "name": "Haparanda - Vaplan",
+    "url": "http://www.kalix.se/images/webbkamera/nygatan-kopmannagatan.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/haparanda/haparanda_kalix.htm"
+  },
+  {
+    "id": "vaplan/haparanda-60",
+    "lat": 65.835667,
+    "lon": 24.1357213,
+    "name": "Haparanda - Vaplan",
+    "url": "http://webkamera.overtornea.se/view/view.shtml?imagePath=/mjpg/video.mjpg&size=2",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/haparanda/haparanda_kalix.htm"
+  },
+  {
+    "id": "vaplan/helsingborg-61",
+    "lat": 56.0442098,
+    "lon": 12.703706,
+    "name": "Helsingborg - Vaplan",
+    "url": "http://bjorka.no-ip.org/image_00001.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/helsingborg/helsingborgl.htm"
+  },
+  {
+    "id": "vaplan/helsingborg-62",
+    "lat": 56.0442098,
+    "lon": 12.703706,
+    "name": "Helsingborg - Vaplan",
+    "url": "http://www.kof.nu/falkarna/bilder_2013/pfalk_be_130603.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/helsingborg/helsingborgl.htm"
+  },
+  {
+    "id": "vaplan/hemavan-tarnaby-63",
+    "lat": 65.8160692,
+    "lon": 15.087924,
+    "name": "Hemavan Tarnaby - Vaplan",
+    "url": "http://www.storuman.se/Webcams/Tarnaby/tarnaby.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/hemavan_tarnaby/hemavan_tarnaby.htm"
+  },
+  {
+    "id": "vaplan/hemavan-tarnaby-64",
+    "lat": 65.8160692,
+    "lon": 15.087924,
+    "name": "Hemavan Tarnaby - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/stromma/hemavan-tarnaby/hemavan_1_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/hemavan_tarnaby/hemavan_tarnaby.htm"
+  },
+  {
+    "id": "vaplan/hemavan-tarnaby-65",
+    "lat": 65.8160692,
+    "lon": 15.087924,
+    "name": "Hemavan Tarnaby - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/stromma/hemavan-tarnaby/hemavan_2_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/hemavan_tarnaby/hemavan_tarnaby.htm"
+  },
+  {
+    "id": "vaplan/hemavan-tarnaby-66",
+    "lat": 65.8160692,
+    "lon": 15.087924,
+    "name": "Hemavan Tarnaby - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/stromma/hemavan-tarnaby/hemavan_7_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/hemavan_tarnaby/hemavan_tarnaby.htm"
+  },
+  {
+    "id": "vaplan/hemavan-tarnaby-67",
+    "lat": 65.8160692,
+    "lon": 15.087924,
+    "name": "Hemavan Tarnaby - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/stromma/hemavan-tarnaby/hemavan_5_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/hemavan_tarnaby/hemavan_tarnaby.htm"
+  },
+  {
+    "id": "vaplan/jarvso-68",
+    "lat": 61.7158943,
+    "lon": 16.1693209,
+    "name": "Jarvso - Vaplan",
+    "url": "http://87.249.182.203/axis-cgi/jpg/image.cgi?resolution=640x480",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jarvso/jarvso.htm"
+  },
+  {
+    "id": "vaplan/jarvso-69",
+    "lat": 61.7158943,
+    "lon": 16.1693209,
+    "name": "Jarvso - Vaplan",
+    "url": "http://87.249.182.203:81/axis-cgi/jpg/image.cgi?resolution=640x480",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jarvso/jarvso.htm"
+  },
+  {
+    "id": "vaplan/jarvso-70",
+    "lat": 61.7158943,
+    "lon": 16.1693209,
+    "name": "Jarvso - Vaplan",
+    "url": "http://80.65.207.150:81//axis-cgi/jpg/image.cgi?resolution=640x480",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jarvso/jarvso.htm"
+  },
+  {
+    "id": "vaplan/jokkmokk-71",
+    "lat": 66.666667,
+    "lon": 19.25,
+    "name": "Jokkmokk - Vaplan",
+    "url": "http://212.181.20.166/axis-cgi/jpg/image.cgi?resolution=352x288&dummy=1203719998218",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jokkmokk/jokkmokk.htm"
+  },
+  {
+    "id": "vaplan/jokkmokk-72",
+    "lat": 66.666667,
+    "lon": 19.25,
+    "name": "Jokkmokk - Vaplan",
+    "url": "http://195.196.95.68/fullsize.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jokkmokk/jokkmokk.htm"
+  },
+  {
+    "id": "vaplan/jokkmokk-73",
+    "lat": 66.666667,
+    "lon": 19.25,
+    "name": "Jokkmokk - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/jokkmokkarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jokkmokk/jokkmokk.htm"
+  },
+  {
+    "id": "vaplan/jokkmokk-74",
+    "lat": 66.666667,
+    "lon": 19.25,
+    "name": "Jokkmokk - Vaplan",
+    "url": "http://se.jokkmokk.jp/photo/nr4/latest.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jokkmokk/jokkmokk.htm"
+  },
+  {
+    "id": "vaplan/jokkmokk-75",
+    "lat": 66.666667,
+    "lon": 19.25,
+    "name": "Jokkmokk - Vaplan",
+    "url": "http://se.jokkmokk.jp/photo/nr3/latest.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jokkmokk/jokkmokk.htm"
+  },
+  {
+    "id": "vaplan/jonkoping-76",
+    "lat": 57.7825634,
+    "lon": 14.165719,
+    "name": "Jonkoping - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/taberg/webcam_15_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jonkoping/jonkoping.htm"
+  },
+  {
+    "id": "vaplan/jonkoping-77",
+    "lat": 57.7825634,
+    "lon": 14.165719,
+    "name": "Jonkoping - Vaplan",
+    "url": "http://www.taberg.info/webbkamera/",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jonkoping/jonkoping.htm"
+  },
+  {
+    "id": "vaplan/jonkoping-78",
+    "lat": 57.7825634,
+    "lon": 14.165719,
+    "name": "Jonkoping - Vaplan",
+    "url": "http://webcam.hj.se/?language=swe&quality=low",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/jonkoping/jonkoping.htm"
+  },
+  {
+    "id": "vaplan/kalmar-79",
+    "lat": 56.6628826,
+    "lon": 16.3662382,
+    "name": "Kalmar - Vaplan",
+    "url": "http://valle.webcamtoddy.com/%7Ecakalmar/ca_kalmar_1_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kalmar/kalmar.htm"
+  },
+  {
+    "id": "vaplan/kalmar-80",
+    "lat": 56.6628826,
+    "lon": 16.3662382,
+    "name": "Kalmar - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/kalmargk/webcam_kalmargk_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kalmar/kalmar.htm"
+  },
+  {
+    "id": "vaplan/kalmar-81",
+    "lat": 56.6628826,
+    "lon": 16.3662382,
+    "name": "Kalmar - Vaplan",
+    "url": "http://www.trafiken.nu/cameraimages/4111_136.jpg?n=10",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kalmar/kalmar.htm"
+  },
+  {
+    "id": "vaplan/kalmar-82",
+    "lat": 56.6628826,
+    "lon": 16.3662382,
+    "name": "Kalmar - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/kalmarkarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kalmar/kalmar.htm"
+  },
+  {
+    "id": "vaplan/kalmar-83",
+    "lat": 56.6628826,
+    "lon": 16.3662382,
+    "name": "Kalmar - Vaplan",
+    "url": "http://www.trafiken.nu/sv/KalmarOland/Startsida/Testkamera/Alla-kameror/",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kalmar/kalmar.htm"
+  },
+  {
+    "id": "vaplan/karlshamn-84",
+    "lat": 56.1701723,
+    "lon": 14.8631279,
+    "name": "Karlshamn - Vaplan",
+    "url": "http://webkamera.karlshamn.se/axis-cgi/jpg/image.cgi?resolution=640x480&dummy=1247257068519",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/karlshamn/karlshamn.htm"
+  },
+  {
+    "id": "vaplan/karlshamn-85",
+    "lat": 56.1701723,
+    "lon": 14.8631279,
+    "name": "Karlshamn - Vaplan",
+    "url": "http://webkamera.karlshamn.se/axis-cgi/mjpg/video.cgi?resolution=640x480&dummy=garb",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/karlshamn/karlshamn.htm"
+  },
+  {
+    "id": "vaplan/karlskrona-86",
+    "lat": 56.1621073,
+    "lon": 15.5866422,
+    "name": "Karlskrona - Vaplan",
+    "url": "http://www.checkpointcharlie.se/%7Echeckpoi/webcam/karlskrona/karlskrona_1_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/karlskrona/karlskrona.htm"
+  },
+  {
+    "id": "vaplan/karlskrona-87",
+    "lat": 56.1621073,
+    "lon": 15.5866422,
+    "name": "Karlskrona - Vaplan",
+    "url": "http://www.checkpointcharlie.se/%7Echeckpoi/webcam/karlskrona/karlskrona_2_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/karlskrona/karlskrona.htm"
+  },
+  {
+    "id": "vaplan/kiruna-88",
+    "lat": 67.8496111,
+    "lon": 20.30625,
+    "name": "Kiruna - Vaplan",
+    "url": "http://193.45.228.92/axis-cgi/jpg/image.cgi?resolution=480x360&dummy=1276122354555",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kiruna/kiruna.htm"
+  },
+  {
+    "id": "vaplan/kiruna-89",
+    "lat": 67.8496111,
+    "lon": 20.30625,
+    "name": "Kiruna - Vaplan",
+    "url": "http://193.45.231.73/axis-cgi/jpg/image.cgi?resolution=480x360&dummy=1276122543216",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kiruna/kiruna.htm"
+  },
+  {
+    "id": "vaplan/kiruna-90",
+    "lat": 67.8496111,
+    "lon": 20.30625,
+    "name": "Kiruna - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/kirunakarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kiruna/kiruna.htm"
+  },
+  {
+    "id": "vaplan/kristianstad-91",
+    "lat": 56.0293778,
+    "lon": 14.1566859,
+    "name": "Kristianstad - Vaplan",
+    "url": "http://www.weather.vattenriket.kristianstad.se/stad-m.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kristianstad/kristianstad.htm"
+  },
+  {
+    "id": "vaplan/kristianstad-92",
+    "lat": 56.0293778,
+    "lon": 14.1566859,
+    "name": "Kristianstad - Vaplan",
+    "url": "http://www.weather.vattenriket.kristianstad.se/ister-l.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kristianstad/kristianstad.htm"
+  },
+  {
+    "id": "vaplan/kristianstad-93",
+    "lat": 56.0293778,
+    "lon": 14.1566859,
+    "name": "Kristianstad - Vaplan",
+    "url": "http://www.vangabacken.com/bilder/index_03.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kristianstad/kristianstad.htm"
+  },
+  {
+    "id": "vaplan/kristianstad-94",
+    "lat": 56.0293778,
+    "lon": 14.1566859,
+    "name": "Kristianstad - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/kristianstadskarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kristianstad/kristianstad.htm"
+  },
+  {
+    "id": "vaplan/kristianstad-95",
+    "lat": 56.0293778,
+    "lon": 14.1566859,
+    "name": "Kristianstad - Vaplan",
+    "url": "http://www.vangabacken.com/webcam.php",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kristianstad/kristianstad.htm"
+  },
+  {
+    "id": "vaplan/kurravaara-96",
+    "lat": 67.9440206,
+    "lon": 20.3571617,
+    "name": "Kurravaara - Vaplan",
+    "url": "http://webcam.kurravaara.net/out.jpg?q=30&id=0.21539447215440266&r=1361085183826",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kurravaara/kurravaara.htm"
+  },
+  {
+    "id": "vaplan/kurravaara-97",
+    "lat": 67.9440206,
+    "lon": 20.3571617,
+    "name": "Kurravaara - Vaplan",
+    "url": "http://webcam.kurravaara.net/",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/kurravaara/kurravaara.htm"
+  },
+  {
+    "id": "vaplan/laholm-98",
+    "lat": 56.5132738,
+    "lon": 13.043458,
+    "name": "Laholm - Vaplan",
+    "url": "http://www.laholmsgk.se/netcam/18th.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/laholm/laholm.htm"
+  },
+  {
+    "id": "vaplan/laholm-99",
+    "lat": 56.5132738,
+    "lon": 13.043458,
+    "name": "Laholm - Vaplan",
+    "url": "http://liveevent.se/webbkamera/mtabygg/mta_1_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/laholm/laholm.htm"
+  },
+  {
+    "id": "vaplan/malmo-100",
+    "lat": 55.6052931,
+    "lon": 13.0001566,
+    "name": "Malmo - Vaplan",
+    "url": "http://w2.sydsvenskan.se/kamera/img/fullsize1.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/malmo/malmo.htm"
+  },
+  {
+    "id": "vaplan/malmo-101",
+    "lat": 55.6052931,
+    "lon": 13.0001566,
+    "name": "Malmo - Vaplan",
+    "url": "http://w2.sydsvenskan.se/kamera/img/fullsize2.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/malmo/malmo.htm"
+  },
+  {
+    "id": "vaplan/malmo-102",
+    "lat": 55.6052931,
+    "lon": 13.0001566,
+    "name": "Malmo - Vaplan",
+    "url": "http://w2.sydsvenskan.se/kamera/img/fullsize3.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/malmo/malmo.htm"
+  },
+  {
+    "id": "vaplan/malmo-103",
+    "lat": 55.6052931,
+    "lon": 13.0001566,
+    "name": "Malmo - Vaplan",
+    "url": "http://w2.sydsvenskan.se/kamera/img/fullsize4.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/malmo/malmo.htm"
+  },
+  {
+    "id": "vaplan/malmo-104",
+    "lat": 55.6052931,
+    "lon": 13.0001566,
+    "name": "Malmo - Vaplan",
+    "url": "http://w2.sydsvenskan.se/kamera/img/stortorget.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/malmo/malmo.htm"
+  },
+  {
+    "id": "vaplan/morrum-105",
+    "lat": 56.1928572,
+    "lon": 14.7532545,
+    "name": "Morrum - Vaplan",
+    "url": "http://78.41.240.198/templates/asp/fpdb/morrumpic.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/morrum/morrom.htm"
+  },
+  {
+    "id": "vaplan/morrum-106",
+    "lat": 56.1928572,
+    "lon": 14.7532545,
+    "name": "Morrum - Vaplan",
+    "url": "http://www.morrum.com/sv/Iframe/Webbkamera/",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/morrum/morrom.htm"
+  },
+  {
+    "id": "vaplan/motala-107",
+    "lat": 58.5420395,
+    "lon": 15.041261,
+    "name": "Motala - Vaplan",
+    "url": "http://194.68.222.22/jpg/image.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/motala/motala.htm"
+  },
+  {
+    "id": "vaplan/norrtalje-108",
+    "lat": 59.766667,
+    "lon": 18.7,
+    "name": "Norrtalje - Vaplan",
+    "url": "http://www.norrtelje-energi.se/webcam.php?1289991465877",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/norrtalje/norrtalje.htm"
+  },
+  {
+    "id": "vaplan/norrtalje-109",
+    "lat": 59.766667,
+    "lon": 18.7,
+    "name": "Norrtalje - Vaplan",
+    "url": "http://www.norrtelje-energi.se/webcam.php?1289991545607",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/norrtalje/norrtalje.htm"
+  },
+  {
+    "id": "vaplan/oland-110",
+    "lat": 56.7815962,
+    "lon": 16.6621561,
+    "name": "Oland - Vaplan",
+    "url": "http://www.kopingsvik.se/webcam/grondal.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/oland/oland.htm"
+  },
+  {
+    "id": "vaplan/oland-111",
+    "lat": 56.7815962,
+    "lon": 16.6621561,
+    "name": "Oland - Vaplan",
+    "url": "http://www.kopingsvik.se/webcam/bomans_stugor.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/oland/oland.htm"
+  },
+  {
+    "id": "vaplan/oland-112",
+    "lat": 56.7815962,
+    "lon": 16.6621561,
+    "name": "Oland - Vaplan",
+    "url": "http://www.owc.nu/webcam/webcam320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/oland/oland.htm"
+  },
+  {
+    "id": "vaplan/oland-113",
+    "lat": 56.7815962,
+    "lon": 16.6621561,
+    "name": "Oland - Vaplan",
+    "url": "http://www.kronocampingoland.se/saxnasturism/ispy.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/oland/oland.htm"
+  },
+  {
+    "id": "vaplan/oland-114",
+    "lat": 56.7815962,
+    "lon": 16.6621561,
+    "name": "Oland - Vaplan",
+    "url": "http://www.kronocampingoland.se/saxnasturism/ispy2.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/oland/oland.htm"
+  },
+  {
+    "id": "vaplan/orebro-115",
+    "lat": 59.2747287,
+    "lon": 15.2151181,
+    "name": "Orebro - Vaplan",
+    "url": "http://na.se/misc/webcam/kamerabild.jpg?1323423083570",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/orebro/orebro.htm"
+  },
+  {
+    "id": "vaplan/orebro-116",
+    "lat": 59.2747287,
+    "lon": 15.2151181,
+    "name": "Orebro - Vaplan",
+    "url": "http://www.ip1ftp.se/storstenshojden/current2.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/orebro/orebro.htm"
+  },
+  {
+    "id": "vaplan/orebro-117",
+    "lat": 59.2747287,
+    "lon": 15.2151181,
+    "name": "Orebro - Vaplan",
+    "url": "http://trafik.orb.airport.se/Kamerabild1.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/orebro/orebro.htm"
+  },
+  {
+    "id": "vaplan/orebro-118",
+    "lat": 59.2747287,
+    "lon": 15.2151181,
+    "name": "Orebro - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/orebrokarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/orebro/orebro.htm"
+  },
+  {
+    "id": "vaplan/orebro-119",
+    "lat": 59.2747287,
+    "lon": 15.2151181,
+    "name": "Orebro - Vaplan",
+    "url": "http://www2.bslk.se/ext/cur.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/orebro/orebro.htm"
+  },
+  {
+    "id": "vaplan/orkelljunga-120",
+    "lat": 56.2827878,
+    "lon": 13.2828212,
+    "name": "Orkelljunga - Vaplan",
+    "url": "http://www.orkelljunga.se/wk/bilder/Centrum2.jpg?resolution=440x330=1130164888437Centrum.jpg?resolution=440x3301322989855404",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/orkelljunga/orkelljunga.htm"
+  },
+  {
+    "id": "vaplan/orkelljunga-121",
+    "lat": 56.2827878,
+    "lon": 13.2828212,
+    "name": "Orkelljunga - Vaplan",
+    "url": "http://www.orkelljunga.se/wk/bilder/Centrum1.jpg?resolution=440x330=1130164888437Centrum.jpg?resolution=440x3301322989766192",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/orkelljunga/orkelljunga.htm"
+  },
+  {
+    "id": "vaplan/orkelljunga-122",
+    "lat": 56.2827878,
+    "lon": 13.2828212,
+    "name": "Orkelljunga - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/orkeljungakarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/orkelljunga/orkelljunga.htm"
+  },
+  {
+    "id": "vaplan/ornskoldsvik-123",
+    "lat": 63.2888613,
+    "lon": 18.7160209,
+    "name": "Ornskoldsvik - Vaplan",
+    "url": "http://www.krokstavadret.se/kroksta2.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/ornskoldsvik/ornskoldsvik.htm"
+  },
+  {
+    "id": "vaplan/ornskoldsvik-124",
+    "lat": 63.2888613,
+    "lon": 18.7160209,
+    "name": "Ornskoldsvik - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/ornskoldsvikskarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/ornskoldsvik/ornskoldsvik.htm"
+  },
+  {
+    "id": "vaplan/pajala-125",
+    "lat": 67.25,
+    "lon": 23.0,
+    "name": "Pajala - Vaplan",
+    "url": "http://195.196.36.242/mjpg/video.mjpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/pajala/pajala.htm"
+  },
+  {
+    "id": "vaplan/pajala-126",
+    "lat": 67.25,
+    "lon": 23.0,
+    "name": "Pajala - Vaplan",
+    "url": "http://195.196.35.91/axis-cgi/jpg/image.cgi?resolution=352x288",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/pajala/pajala.htm"
+  },
+  {
+    "id": "vaplan/pajala-127",
+    "lat": 67.25,
+    "lon": 23.0,
+    "name": "Pajala - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/pajalakarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/pajala/pajala.htm"
+  },
+  {
+    "id": "vaplan/pitea-128",
+    "lat": 65.3134652,
+    "lon": 21.4900252,
+    "name": "Pitea - Vaplan",
+    "url": "http://www.pitea.se/webcam",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/pitea/pitea.htm"
+  },
+  {
+    "id": "vaplan/riksgransen-129",
+    "lat": 68.4149018,
+    "lon": 18.1204995,
+    "name": "Riksgransen - Vaplan",
+    "url": "http://www.riksgransen.se/media/webcam/cam01/image_saved.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/riksgransen/riksgransen.htm"
+  },
+  {
+    "id": "vaplan/riksgransen-130",
+    "lat": 68.4149018,
+    "lon": 18.1204995,
+    "name": "Riksgransen - Vaplan",
+    "url": "http://www.riksgransen.se/media/webcam/cam02/image_saved.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/riksgransen/riksgransen.htm"
+  },
+  {
+    "id": "vaplan/riksgransen-131",
+    "lat": 68.4149018,
+    "lon": 18.1204995,
+    "name": "Riksgransen - Vaplan",
+    "url": "http://83.150.146.150/mjpg/video.mjpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/riksgransen/riksgransen.htm"
+  },
+  {
+    "id": "vaplan/riksgransen-132",
+    "lat": 68.4149018,
+    "lon": 18.1204995,
+    "name": "Riksgransen - Vaplan",
+    "url": "http://www.vaplan.com/nya_kartor_2014/riksgransen.JPG",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/riksgransen/riksgransen.htm"
+  },
+  {
+    "id": "vaplan/sandviken-133",
+    "lat": 60.6218652,
+    "lon": 16.7759991,
+    "name": "Sandviken - Vaplan",
+    "url": "http://moduler.sandvikenhus.se/redimo/webkamera/kamera1.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sandviken/sandvikenl.htm"
+  },
+  {
+    "id": "vaplan/sandviken-134",
+    "lat": 60.6218652,
+    "lon": 16.7759991,
+    "name": "Sandviken - Vaplan",
+    "url": "http://moduler.sandvikenhus.se/redimo/webkamera/kamera2.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sandviken/sandvikenl.htm"
+  },
+  {
+    "id": "vaplan/sandviken-135",
+    "lat": 60.6218652,
+    "lon": 16.7759991,
+    "name": "Sandviken - Vaplan",
+    "url": "http://moduler.sandvikenhus.se/redimo/webkamera/kamera3.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sandviken/sandvikenl.htm"
+  },
+  {
+    "id": "vaplan/skovde-136",
+    "lat": 58.3896329,
+    "lon": 13.8456344,
+    "name": "Skovde - Vaplan",
+    "url": "http://195.149.143.178/%7Etv4/skovde/tv4_skovde_1_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/skovde/skovde.htm"
+  },
+  {
+    "id": "vaplan/skovde-137",
+    "lat": 58.3896329,
+    "lon": 13.8456344,
+    "name": "Skovde - Vaplan",
+    "url": "http://www.skovde.se/Toppmeny/Webbkamera/Hertig-Johans-torg/",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/skovde/skovde.htm"
+  },
+  {
+    "id": "vaplan/skovde-138",
+    "lat": 58.3896329,
+    "lon": 13.8456344,
+    "name": "Skovde - Vaplan",
+    "url": "http://www.skovde.se/Toppmeny/Webbkamera/Billingens-fritidsomrade/",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/skovde/skovde.htm"
+  },
+  {
+    "id": "vaplan/soderhamn-139",
+    "lat": 61.2998501,
+    "lon": 17.0607599,
+    "name": "Soderhamn - Vaplan",
+    "url": "http://81.94.77.18/record/current.jpg?rand=6036770",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/soderhamn/soderhamn.htm"
+  },
+  {
+    "id": "vaplan/sodertalje-140",
+    "lat": 59.1964289,
+    "lon": 17.6271663,
+    "name": "Sodertalje - Vaplan",
+    "url": "http://www.sodertaljesk.se/webcam/webcam1_00001.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sodertalje/sodertalje.htm"
+  },
+  {
+    "id": "vaplan/sodertalje-141",
+    "lat": 59.1964289,
+    "lon": 17.6271663,
+    "name": "Sodertalje - Vaplan",
+    "url": "http://www.sodertaljesk.se/webcam/webcam.asp",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sodertalje/sodertalje.htm"
+  },
+  {
+    "id": "vaplan/solleftea-142",
+    "lat": 63.383333,
+    "lon": 16.916667,
+    "name": "Solleftea - Vaplan",
+    "url": "http://golfcam.redirectme.net/axis-cgi/mjpg/video.cgi?camera=&resolution=704x576&1278789515177",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/solleftea/solleftea.htm"
+  },
+  {
+    "id": "vaplan/solleftea-143",
+    "lat": 63.383333,
+    "lon": 16.916667,
+    "name": "Solleftea - Vaplan",
+    "url": "http://194.103.3.70/axis-cgi/mjpg/video.cgi?resolution=640x480&dummy=1278789638085",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/solleftea/solleftea.htm"
+  },
+  {
+    "id": "vaplan/sorsele-144",
+    "lat": 65.75,
+    "lon": 16.75,
+    "name": "Sorsele - Vaplan",
+    "url": "http://www.vildmarksdata.se/webcam/large/image.jpg?http://www.vildmarksdata.se/webcam/image.jpg?dummy=1248902534573",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sorsele/sorsele.htm"
+  },
+  {
+    "id": "vaplan/sorsele-145",
+    "lat": 65.75,
+    "lon": 16.75,
+    "name": "Sorsele - Vaplan",
+    "url": "http://www.sorsele.eu/webcam2/largeimage.jpg?dummy=1257790550392",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sorsele/sorsele.htm"
+  },
+  {
+    "id": "vaplan/sorsele-146",
+    "lat": 65.75,
+    "lon": 16.75,
+    "name": "Sorsele - Vaplan",
+    "url": "http://www.lapplandskatan.nu/camera/large/image.jpg?dummy=1257790832084",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sorsele/sorsele.htm"
+  },
+  {
+    "id": "vaplan/sorsele-147",
+    "lat": 65.75,
+    "lon": 16.75,
+    "name": "Sorsele - Vaplan",
+    "url": "http://www.vildmarksdata.se/webcam/large/image.jpg?dummy=1204391031265",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sorsele/sorsele.htm"
+  },
+  {
+    "id": "vaplan/sorsele-148",
+    "lat": 65.75,
+    "lon": 16.75,
+    "name": "Sorsele - Vaplan",
+    "url": "http://www.sorsele.eu/webcam2.asp",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sorsele/sorsele.htm"
+  },
+  {
+    "id": "vaplan/stockholm-149",
+    "lat": 59.3251172,
+    "lon": 18.0710935,
+    "name": "Stockholm - Vaplan",
+    "url": "http://83.140.123.183/ImageHarvester/Images/3009-slussen_panorama_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/stockholm/stockholm.htm"
+  },
+  {
+    "id": "vaplan/storuman-150",
+    "lat": 65.4,
+    "lon": 16.416667,
+    "name": "Storuman - Vaplan",
+    "url": "http://www.storuman.se/webcams/storuman/storuman.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/storuman/storuman.htm"
+  },
+  {
+    "id": "vaplan/stromsnasbruk-151",
+    "lat": 56.552468,
+    "lon": 13.7319732,
+    "name": "Stromsnasbruk - Vaplan",
+    "url": "http://stromsnasbruk.axiscam.net:8080/axis-cgi/jpg/image.cgi?resolution=640x480&dummy=1247340600844",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/stromsnasbruk/stromsnasbruk.htm"
+  },
+  {
+    "id": "vaplan/stromsnasbruk-152",
+    "lat": 56.552468,
+    "lon": 13.7319732,
+    "name": "Stromsnasbruk - Vaplan",
+    "url": "http://www.henriksen.se/webcam.html",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/stromsnasbruk/stromsnasbruk.htm"
+  },
+  {
+    "id": "vaplan/sundsvall-153",
+    "lat": 62.3907552,
+    "lon": 17.3071024,
+    "name": "Sundsvall - Vaplan",
+    "url": "http://www2.sundsvall.se/live/readImage.asp?dummy=1352289122030",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sundsvall/sundsvall.htm"
+  },
+  {
+    "id": "vaplan/sunne-154",
+    "lat": 59.85,
+    "lon": 13.15,
+    "name": "Sunne - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/sunnekarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sunne/sunne.htm"
+  },
+  {
+    "id": "vaplan/sunne-155",
+    "lat": 59.85,
+    "lon": 13.15,
+    "name": "Sunne - Vaplan",
+    "url": "http://www.skisunne.se/camera/jpg/image.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/sunne/sunne.htm"
+  },
+  {
+    "id": "vaplan/torsby-156",
+    "lat": 60.5,
+    "lon": 13.083333,
+    "name": "Torsby - Vaplan",
+    "url": "http://www.swedcam.se/hovfjallet/vinterbild.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/torsby/torsby.htm"
+  },
+  {
+    "id": "vaplan/torsby-157",
+    "lat": 60.5,
+    "lon": 13.083333,
+    "name": "Torsby - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/torsbykarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/torsby/torsby.htm"
+  },
+  {
+    "id": "vaplan/trelleborg-158",
+    "lat": 55.37592,
+    "lon": 13.1461522,
+    "name": "Trelleborg - Vaplan",
+    "url": "http://www.liveview.trelleborgshamn.se/live/readImage.asp?dummy=1329981624519",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/trelleborg/trelleborg.htm"
+  },
+  {
+    "id": "vaplan/trelleborg-159",
+    "lat": 55.37592,
+    "lon": 13.1461522,
+    "name": "Trelleborg - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/trelleborgkarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/trelleborg/trelleborg.htm"
+  },
+  {
+    "id": "vaplan/tylosand-160",
+    "lat": 56.6485402,
+    "lon": 12.7317778,
+    "name": "Tylosand - Vaplan",
+    "url": "http://www.tylosand.net/stranden/vader/hugesize.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/tylosand/tylosand.htm"
+  },
+  {
+    "id": "vaplan/ullared-161",
+    "lat": 57.1360985,
+    "lon": 12.7155832,
+    "name": "Ullared - Vaplan",
+    "url": "http://www.gekas.se/webbkamera/kamera2.htm",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/ullared/ullared.htm"
+  },
+  {
+    "id": "vaplan/ullared-162",
+    "lat": 57.1360985,
+    "lon": 12.7155832,
+    "name": "Ullared - Vaplan",
+    "url": "http://www.gekas.se/webbkamera/kamera1.htm",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/ullared/ullared.htm"
+  },
+  {
+    "id": "vaplan/umea-163",
+    "lat": 63.8256568,
+    "lon": 20.2630745,
+    "name": "Umea - Vaplan",
+    "url": "http://www.liveevent.se/webbkamera/trafikverket/umea/umea_1_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/umea/umea.htm"
+  },
+  {
+    "id": "vaplan/umea-164",
+    "lat": 63.8256568,
+    "lon": 20.2630745,
+    "name": "Umea - Vaplan",
+    "url": "http://www.liveevent.se/elax/elax_1_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/umea/umea.htm"
+  },
+  {
+    "id": "vaplan/umea-165",
+    "lat": 63.8256568,
+    "lon": 20.2630745,
+    "name": "Umea - Vaplan",
+    "url": "http://nydalakameran.net.umea.se/mjpg/video.mjpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/umea/umea.htm"
+  },
+  {
+    "id": "vaplan/umea-166",
+    "lat": 63.8256568,
+    "lon": 20.2630745,
+    "name": "Umea - Vaplan",
+    "url": "http://gammliakameran.net.umea.se/mjpg/video.mjpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/umea/umea.htm"
+  },
+  {
+    "id": "vaplan/umea-167",
+    "lat": 63.8256568,
+    "lon": 20.2630745,
+    "name": "Umea - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/umeakarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/umea/umea.htm"
+  },
+  {
+    "id": "vaplan/uppsala-168",
+    "lat": 59.8586126,
+    "lon": 17.6387436,
+    "name": "Uppsala - Vaplan",
+    "url": "http://www.uu.se/carpediem/carpediem.jpeg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/uppsala/uppsala.htm"
+  },
+  {
+    "id": "vaplan/uppsala-169",
+    "lat": 59.8586126,
+    "lon": 17.6387436,
+    "name": "Uppsala - Vaplan",
+    "url": "http://webbkamera.uppsala.com/axis-cgi/mjpg/video.cgi?resolution=480x360&clock=1&date=1&text=1&textstring=uppsala.com&dummy=1266759954137",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/uppsala/uppsala.htm"
+  },
+  {
+    "id": "vaplan/utklippan-170",
+    "lat": 55.955887,
+    "lon": 15.7043503,
+    "name": "Utklippan - Vaplan",
+    "url": "http://www.sm7ucz.se/P6130213.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/utklippan/utklippan.htm"
+  },
+  {
+    "id": "vaplan/utklippan-171",
+    "lat": 55.955887,
+    "lon": 15.7043503,
+    "name": "Utklippan - Vaplan",
+    "url": "http://www.sm7ucz.se/bild.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/utklippan/utklippan.htm"
+  },
+  {
+    "id": "vaplan/vadstena-172",
+    "lat": 58.4488105,
+    "lon": 14.8915928,
+    "name": "Vadstena - Vaplan",
+    "url": "http://www.vadstenastad.se:8088/cam_1.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vadstena/vadstena.htm"
+  },
+  {
+    "id": "vaplan/vallasen-173",
+    "lat": 61.8181428,
+    "lon": 15.8418026,
+    "name": "Vallasen - Vaplan",
+    "url": "http://www.vallasen.se/img/fullsize.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vallasen/vallasen.htm"
+  },
+  {
+    "id": "vaplan/vallasen-174",
+    "lat": 61.8181428,
+    "lon": 15.8418026,
+    "name": "Vallasen - Vaplan",
+    "url": "http://www.vallasen.se/img/fullsize2.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vallasen/vallasen.htm"
+  },
+  {
+    "id": "vaplan/varberg-175",
+    "lat": 57.1057412,
+    "lon": 12.2502949,
+    "name": "Varberg - Vaplan",
+    "url": "http://webcam01.varbergenergi.se/axis-cgi/jpg/image.cgi?resolution=704x576",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/varberg/varberg.htm"
+  },
+  {
+    "id": "vaplan/vasteras-176",
+    "lat": 59.6110992,
+    "lon": 16.5463679,
+    "name": "Vasteras - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/vasteras/vasteras_1_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vasteras/vasteras.htm"
+  },
+  {
+    "id": "vaplan/vasteras-177",
+    "lat": 59.6110992,
+    "lon": 16.5463679,
+    "name": "Vasteras - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/vasteras/vasteras_2_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vasteras/vasteras.htm"
+  },
+  {
+    "id": "vaplan/vasteras-178",
+    "lat": 59.6110992,
+    "lon": 16.5463679,
+    "name": "Vasteras - Vaplan",
+    "url": "http://vasterasgk.webbplats.se/kamera/webcam.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vasteras/vasteras.htm"
+  },
+  {
+    "id": "vaplan/vasteras-179",
+    "lat": 59.6110992,
+    "lon": 16.5463679,
+    "name": "Vasteras - Vaplan",
+    "url": "http://www.liveevent.nu/peab_7/peab_7_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vasteras/vasteras.htm"
+  },
+  {
+    "id": "vaplan/vasteras-180",
+    "lat": 59.6110992,
+    "lon": 16.5463679,
+    "name": "Vasteras - Vaplan",
+    "url": "http://www.liveevent.nu/riksbyggen/riksbyggen_1_640.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vasteras/vasteras.htm"
+  },
+  {
+    "id": "vaplan/vastervik-181",
+    "lat": 57.7594186,
+    "lon": 16.6385035,
+    "name": "Vastervik - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/vastervik/webcam_14_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vastervik/vastervik.htm"
+  },
+  {
+    "id": "vaplan/vastervik-182",
+    "lat": 57.7594186,
+    "lon": 16.6385035,
+    "name": "Vastervik - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/vastervik/webcam_13_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vastervik/vastervik.htm"
+  },
+  {
+    "id": "vaplan/vastervik-183",
+    "lat": 57.7594186,
+    "lon": 16.6385035,
+    "name": "Vastervik - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/unostorn/webcam_5_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vastervik/vastervik.htm"
+  },
+  {
+    "id": "vaplan/vastervik-184",
+    "lat": 57.7594186,
+    "lon": 16.6385035,
+    "name": "Vastervik - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/unostorn/webcam_6_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vastervik/vastervik.htm"
+  },
+  {
+    "id": "vaplan/vastervik-185",
+    "lat": 57.7594186,
+    "lon": 16.6385035,
+    "name": "Vastervik - Vaplan",
+    "url": "http://87.237.210.145/%7Echeckpoi/webcam/vasterviksgolf/webcam_4_320.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vastervik/vastervik.htm"
+  },
+  {
+    "id": "vaplan/vilhelmina-186",
+    "lat": 64.833333,
+    "lon": 16.0,
+    "name": "Vilhelmina - Vaplan",
+    "url": "http://webcam6.vilhelmina.se/?fbclid=IwAR29mRrhbY_q5LSVbrL5XW6Z2nAbwh8phPfZTgpQtFIKF8MSIjvB_2AhkO8#view",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vilhelmina/vilhelmina.htm"
+  },
+  {
+    "id": "vaplan/vilhelmina-187",
+    "lat": 64.833333,
+    "lon": 16.0,
+    "name": "Vilhelmina - Vaplan",
+    "url": "http://webcam1.vilhelmina.se/axis-cgi/jpg/image.cgi?camera=?resolution=352x288",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vilhelmina/vilhelmina.htm"
+  },
+  {
+    "id": "vaplan/vilhelmina-188",
+    "lat": 64.833333,
+    "lon": 16.0,
+    "name": "Vilhelmina - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/wilhelmminakarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vilhelmina/vilhelmina.htm"
+  },
+  {
+    "id": "vaplan/vilhelmina-189",
+    "lat": 64.833333,
+    "lon": 16.0,
+    "name": "Vilhelmina - Vaplan",
+    "url": "http://vader.vilhelmina.se/vader/vilhelmina.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vilhelmina/vilhelmina.htm"
+  },
+  {
+    "id": "vaplan/vilhelmina-190",
+    "lat": 64.833333,
+    "lon": 16.0,
+    "name": "Vilhelmina - Vaplan",
+    "url": "http://webcam1.vilhelmina.se/view/view.shtml",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/vilhelmina/vilhelmina.htm"
+  },
+  {
+    "id": "vaplan/ystad-191",
+    "lat": 55.4295203,
+    "lon": 13.8201171,
+    "name": "Ystad - Vaplan",
+    "url": "http://www.ystad.se/webkamera/kamera_3_000M.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/ystad/ystad.htm"
+  },
+  {
+    "id": "vaplan/ystad-192",
+    "lat": 55.4295203,
+    "lon": 13.8201171,
+    "name": "Ystad - Vaplan",
+    "url": "http://www.vaplan.com/grundbilder/ystadkarta.jpg",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/ystad/ystad.htm"
+  },
+  {
+    "id": "vaplan/ystad-193",
+    "lat": 55.4295203,
+    "lon": 13.8201171,
+    "name": "Ystad - Vaplan",
+    "url": "http://www.ystad.se/turism/webcam-ystad/",
+    "description": "Källa: vaplan.com",
+    "operator": "",
+    "website": "http://www.vaplan.com/webbkameror_i_sverige/ystad/ystad.htm"
+  }
+]
