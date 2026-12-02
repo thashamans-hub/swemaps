@@ -422,7 +422,7 @@
     },
     popupFullscreen(btn) {
       const popup = btn.closest('.leaflet-popup-content');
-      const media = popup?.querySelector('.cam-img, .cam-embed-wrap, .cam-embed');
+      const media = popup?.querySelector('.cam-media, .cam-img, .cam-embed-wrap, .cam-embed');
       if (media) fullscreenElement(media.tagName === 'IFRAME' ? media.parentElement : media);
     }
   };
