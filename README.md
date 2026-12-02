@@ -73,6 +73,14 @@ py scripts/crawl_cameras.py --discover
 
 Crawlern hämtar från kända gratiskällor (t.ex. WorldCam.io, LiveCamsMap, OpenCCTV), dedupar mot befintliga JSON-filer och skriver bara nya kameror. `--discover` gör en best-effort-sökning efter nya kandidat-källor och sparar dem i `data/discovered-sources.json` för granskning.
 
+Efter nya kameror, bygg om län-chunks:
+
+```bash
+py scripts/split_by_lan.py
+```
+
+GitHub Actions finns för schemalagd hälsokontroll (`.github/workflows/health-check.yml`) och crawl (`.github/workflows/crawl-cameras.yml`).
+
 ## Filer
 
 - `index.html` – appens gränssnitt
