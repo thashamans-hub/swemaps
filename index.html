@@ -193,9 +193,16 @@
     </aside>
 
     <main class="map-wrap">
-      <div class="map-controls">
+            <div class="map-controls">
         <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny">☰ Meny</button>
         <button id="near-me" class="btn map-btn" type="button" aria-label="Nära mig">📍 Nära mig</button>
+        <button id="explorer-toggle" class="btn map-btn" type="button" aria-label="Utforskare">🧭 Utforska</button>
+        <select id="basemap-select" class="btn map-btn map-select" aria-label="Kartstil">
+          <option value="auto">Karta: Auto</option>
+          <option value="light">Karta: Ljus</option>
+          <option value="dark">Karta: Mörk</option>
+          <option value="satellite">Karta: Satellit</option>
+        </select>
       </div>
       <div id="map" role="application" aria-label="Karta med kameror"></div>
       <button id="lan-banner" class="lan-banner" type="button">Visar bara Skåne – klicka för att visa alla län</button>
@@ -206,6 +213,23 @@
         </div>
       </div>
 
+      <aside id="explorer" class="explorer hidden" aria-label="Kamerautforskare">
+        <div class="explorer-head">
+          <div>
+            <h2>Utforska i vy</h2>
+            <p id="explorer-meta" class="muted small">0 kameror</p>
+          </div>
+          <div class="row">
+            <select id="explorer-sort" class="btn map-select" aria-label="Sortering">
+              <option value="distance">Närmast centrum</option>
+              <option value="name">Namn</option>
+              <option value="stable">Stabilast</option>
+            </select>
+            <button id="explorer-close" class="btn" type="button">Stäng</button>
+          </div>
+        </div>
+        <div id="explorer-list" class="explorer-list"></div>
+      </aside>
       <div class="map-hud" id="map-hud">
         <div class="hud-pill"><span class="hud-dot traffic"></span><strong id="hud-traffic">0</strong><span>trafik</span></div>
         <div class="hud-pill"><span class="hud-dot safety"></span><strong id="hud-safety">0</strong><span>säkerhet</span></div>
@@ -276,6 +300,6 @@
   <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
 </script>
-  <script src="app.js?v=mega-6"></script>
+  <script src="app.js?v=mega-7"></script>
 </body>
 </html>

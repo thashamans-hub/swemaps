@@ -10,12 +10,13 @@ SweMaps är en snabb, statisk kartapp för svenska kameror – byggd för att hi
 - **Kamerakällor**: Trafikverket trafikkameror, Trafikverket trafiksäkerhetskameror (utan livebild), OSM-webbkameror (live Overpass), samt inbyggda källor: WorldCam, Webcamtaxi, WebcamCollections, OpenCCTV, WorldCam.io, LiveCamsMap, Vaplan, samt manuellt kuraterade kameror.
 - **Län-chunks & prestanda**: data laddas per län/chunk, rendering filtreras på aktuell kartvy (bbox) för snabbare upplevelse.
 - **Skåne först**: snabb start med Skåne, välj län/alla län via top-panel.
-- **Epic UI**: glassmorphism, HUD med live-antal i vy, mörkt läge med mörk baskarta (CartoDB Dark Matter), responsiv mobil-drawer.
+- **Epic UI**: glassmorphism, HUD med live-antal i vy, mörkt läge, basemap-väljare (Auto/Ljus/Mörk/Satellit), responsiv mobil-drawer.
 - **Sök & filter**: global sök, sök i filterpanel, bara aktiva trafikkameror, dölj trasiga (hälsokoll), bara bild-URL, bara favoriter, källa, kategori, återställ filter.
 - **Favoriter & senast visade**: sparas lokalt i webbläsaren, med export/import (JSON).
 - **Kameravisning**: popup i karta, uppdatera bild, helskärm/bildvisare med zoom/pan/tidsstämpel, lägg till i multivisning, kopiera koordinat, Google Maps, rapportera fel.
 - **Multivisning**: se flera kameror samtidigt.
 - **Slumpa kamera**: hoppa till en slumpad kamera i aktuell vy.
+- **Utforska i vy**: sidopanel med kameror i aktuell karta, sortering (närmast/namn/stabilast) och snabbfokus.
 - **Delning**: permalänk kopierar aktuell vy/filter/län.
 - **PWA**: manifest + service worker för installering/offline-shell.
 - **Onboarding & A11y**: första-besök-guide, fokusmarkering, reduced-motion, dialog-ARIA.

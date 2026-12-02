@@ -92,6 +92,13 @@
     importFavsBtn: document.getElementById('import-favs-btn'),
     onboardingModal: document.getElementById('onboarding-modal'),
     onboardingClose: document.getElementById('onboarding-close'),
+    explorer: document.getElementById('explorer'),
+    explorerToggle: document.getElementById('explorer-toggle'),
+    explorerClose: document.getElementById('explorer-close'),
+    explorerList: document.getElementById('explorer-list'),
+    explorerMeta: document.getElementById('explorer-meta'),
+    explorerSort: document.getElementById('explorer-sort'),
+    basemapSelect: document.getElementById('basemap-select'),
   };
 
   const state = {
@@ -279,20 +286,26 @@
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bidragsgivare'
   });
   const darkTiles = L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    maxZoom: 20,
-    subdomains: 'abcd',
-    attribution: '&copy; OpenStreetMap &copy; CARTO'
+    maxZoom: 20, subdomains: 'abcd', attribution: '&copy; OpenStreetMap &copy; CARTO'
+  });
+  const satelliteTiles = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 19, attribution: 'Tiles &copy; Esri'
   });
   let activeBaseLayer = null;
+  function getDesiredBaseLayer() {
+    const mode = state.mapStyle || 'auto';
+    if (mode === 'light') return lightTiles;
+    if (mode === 'dark') return darkTiles;
+    if (mode === 'satellite') return satelliteTiles;
+    return state.dark ? darkTiles : lightTiles;
+  }
   function applyBaseLayer() {
-    const wantDark = state.dark;
-    const next = wantDark ? darkTiles : lightTiles;
+    const next = getDesiredBaseLayer();
     if (activeBaseLayer === next) return;
     if (activeBaseLayer) map.removeLayer(activeBaseLayer);
     next.addTo(map);
     next.bringToBack();
     activeBaseLayer = next;
-    document.body.classList.toggle('use-tile-filter', false);
   }
 
   function makeCluster(className) {
@@ -1339,6 +1352,54 @@ out center tags;`;
     showToast('Filter återställda.');
   }
 
+  function camStability(cam) {
+    const h = state.health[camHealthId(cam)];
+    if (!h) return -1;
+    if (h.ok) return 1000 - Math.min(999, Number(h.failCount||0)*100) - Math.min(99, Number(h.ms||0)/100);
+    return -100 - Number(h.failCount||0);
+  }
+  function renderExplorer() {
+    if (!els.explorerList || !els.explorer) return;
+    const cams = getVisibleCameras();
+    const center = map.getCenter();
+    const sort = els.explorerSort?.value || 'distance';
+    const scored = cams.map(c => {
+      const name = c.cam.name || c.cam.Name || c.cam.id || c.cam.Id || 'Kamera';
+      const d = center.distanceTo([c.pos.lat, c.pos.lon]);
+      const stable = camStability(c.cam);
+      return { ...c, name, d, stable };
+    });
+    if (sort === 'name') scored.sort((a,b)=>a.name.localeCompare(b.name,'sv'));
+    else if (sort === 'stable') scored.sort((a,b)=>b.stable - a.stable || a.d - b.d);
+    else scored.sort((a,b)=>a.d - b.d);
+    const top = scored.slice(0, 120);
+    if (els.explorerMeta) els.explorerMeta.textContent = `${cams.length} kameror i vy${cams.length>top.length ? ` (visar ${top.length})` : ''}`;
+    els.explorerList.innerHTML = top.map(c => {
+      const h = state.health[camHealthId(c.cam)];
+      const badge = h ? (h.ok ? '<span class="explorer-badge">OK</span>' : '<span class="explorer-badge bad">Fel</span>') : '';
+      const meta = c.kind === 'traffic' ? 'Trafikkamera' : c.kind === 'safety' ? 'Trafiksäkerhet' : 'Webbkamera';
+      const dist = c.d < 1000 ? `${Math.round(c.d)} m` : `${(c.d/1000).toFixed(1)} km`;
+      return `<button type="button" class="explorer-item" data-kind="${c.kind}" data-lat="${c.pos.lat}" data-lon="${c.pos.lon}" data-id="${escapeHtml(String(c.cam.id||c.cam.Id||''))}">
+        <span class="explorer-dot ${c.kind}"></span>
+        <div><h3>${escapeHtml(c.name)}</h3><p>${meta} · ${dist}</p></div>
+        ${badge}
+      </button>`;
+    }).join('') || '<div class="muted small" style="padding:8px">Inga kameror i aktuell vy.</div>';
+  }
+  function focusCamPos(lat, lon, kind, id) {
+    map.setView([lat, lon], Math.max(map.getZoom(), 14), { animate: true });
+    setTimeout(() => {
+      const cluster = kind === 'traffic' ? trafficCluster : kind === 'safety' ? safetyCluster : webcamCluster;
+      let best = null, bestD = Infinity;
+      for (const l of cluster.getLayers()) {
+        const ll = l.getLatLng?.(); if (!ll) continue;
+        const d = Math.abs(ll.lat-lat)+Math.abs(ll.lng-lon);
+        if (d < bestD) { bestD=d; best=l; }
+      }
+      if (best) cluster.zoomToShowLayer(best, () => best.openPopup());
+    }, 350);
+  }
+
   function fitToVisible() {
     const layers = [];
     if (els.toggleTraffic.checked) trafficCluster.eachLayer(l => layers.push(l));
@@ -1417,6 +1478,30 @@ out center tags;`;
   // New UI handlers
   els.randomCam?.addEventListener('click', randomVisibleCamera);
   els.resetFilters?.addEventListener('click', resetFilters);
+
+  // Explorer
+  els.explorerToggle?.addEventListener('click', () => {
+    if (!els.explorer) return;
+    const open = els.explorer.classList.contains('hidden');
+    els.explorer.classList.toggle('hidden', !open);
+    if (open) renderExplorer();
+  });
+  els.explorerClose?.addEventListener('click', () => els.explorer?.classList.add('hidden'));
+  els.explorerSort?.addEventListener('change', () => renderExplorer());
+  els.explorerList?.addEventListener('click', (e) => {
+    const btn = e.target.closest('.explorer-item');
+    if (!btn) return;
+    const lat = Number(btn.dataset.lat), lon = Number(btn.dataset.lon);
+    const kind = btn.dataset.kind, id = btn.dataset.id;
+    if (Number.isFinite(lat) && Number.isFinite(lon)) focusCamPos(lat, lon, kind, id);
+  });
+
+  // Basemap
+  els.basemapSelect?.addEventListener('change', () => {
+    state.mapStyle = els.basemapSelect.value || 'auto';
+    localStorage.setItem('swemaps.mapStyle', state.mapStyle);
+    applyBaseLayer();
+  });
   function openShortcuts(open) {
     if (!els.shortcutsModal) return;
     els.shortcutsModal.classList.toggle('hidden', !open);
@@ -1550,6 +1635,7 @@ out center tags;`;
     const total = (t||0)+(s||0)+(w||0);
     updateHud(t,s,w);
     updateSearchMeta(total);
+    if (!els.explorer?.classList.contains('hidden')) renderExplorer();
     schedulePermalink();
     if (els.statsPanel && !els.statsPanel.classList.contains('hidden')) renderStats();
   }
@@ -1703,6 +1789,7 @@ out center tags;`;
     readPermalink();
     loadFavs(); loadRecents(); renderFavs(); renderRecents();
     updateLayerVisibility();
+    if (els.basemapSelect) els.basemapSelect.value = state.mapStyle || 'auto';
 
     const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety(), loadHealth()];
     if (saved) tasks.push(loadTraffic());
