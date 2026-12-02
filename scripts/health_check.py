@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Check webcam image URLs and write data/health.json.
+Usage:
+  py scripts/health_check.py
+  py scripts/health_check.py --limit 200
+  py scripts/health_check.py --timeout 8
+"""
+from __future__ import annotations
+import argparse, json, ssl, time, urllib.request, concurrent.futures
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+OUT = DATA / "health.json"
+CTX = ssl._create_unverified_context()
+UA = {"User-Agent": "SweMapsHealthCheck/1.0"}
+
+def is_image_like(url: str) -> bool:
+    u = (url or "").lower()
+    return u.startswith("http://") or u.startswith("https://")
+
+def load_cams():
+    cams = []
+    for p in DATA.glob("*.json"):
+        if p.name == "health.json" or p.name == "discovered-sources.json":
+            continue
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        items = d if isinstance(d, list) else []
+        if isinstance(d, dict):
+            for k in ("cameras","Camera","TrafficSafetyCamera"):
+                if isinstance(d.get(k), list):
+                    items = d[k]; break
+        for c in items:
+            if not isinstance(c, dict): continue
+            cid = c.get("id") or c.get("Id")
+            url = c.get("url") or c.get("PhotoUrl") or ""
+            if not cid or not is_image_like(str(url)): continue
+            cams.append({"id": str(cid), "url": str(url)})
+    # dedupe by id
+    seen=set(); out=[]
+    for c in cams:
+        if c["id"] in seen: continue
+        seen.add(c["id"]); out.append(c)
+    return out
+
+def check_one(cam):
+    url = cam["url"]
+    t0 = time.time()
+    status = 0
+    ok = False
+    err = ""
+    try:
+        req = urllib.request.Request(url, headers=UA, method="HEAD")
+        with urllib.request.urlopen(req, timeout=TIMEOUT, context=CTX) as r:
+            status = getattr(r, "status", 200)
+            ct = (r.headers.get("Content-Type") or "").lower()
+            ok = 200 <= status < 400
+            if ct and ("text/html" in ct) and "image" not in ct and "jpeg" not in ct and "png" not in ct:
+                # many cams serve html pages; treat as reachable but not direct image
+                ok = True
+    except Exception as e:
+        # fallback GET
+        try:
+            req = urllib.request.Request(url, headers={**UA, "Range":"bytes=0-1024"})
+            with urllib.request.urlopen(req, timeout=TIMEOUT, context=CTX) as r:
+                status = getattr(r, "status", 200)
+                ok = 200 <= status < 400
+        except Exception as e2:
+            err = str(e2)[:160]
+            ok = False
+    ms = int((time.time()-t0)*1000)
+    return cam["id"], {"ok": ok, "status": status, "ms": ms, "checkedAt": int(time.time()), "err": err}
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--timeout", type=int, default=8)
+    ap.add_argument("--workers", type=int, default=20)
+    args = ap.parse_args()
+    global TIMEOUT
+    TIMEOUT = args.timeout
+
+    cams = load_cams()
+    if args.limit: cams = cams[:args.limit]
+    print(f"Checking {len(cams)} cameras...")
+
+    prev = {}
+    if OUT.exists():
+        try: prev = json.loads(OUT.read_text(encoding="utf-8")).get("cams", {})
+        except Exception: pass
+
+    results = dict(prev)
+    done = 0
+    okc = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
+        for cid, info in ex.map(check_one, cams):
+            results[cid] = info
+            done += 1
+            if info["ok"]: okc += 1
+            if done % 200 == 0:
+                print(f"{done}/{len(cams)} ok={okc}")
+
+    out = {"generatedAt": int(time.time()), "total": len(results), "ok": sum(1 for v in results.values() if v.get("ok")), "cams": results}
+    OUT.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    print(f"Wrote {OUT} ok={out['ok']}/{out['total']}")
+
+if __name__ == "__main__":
+    main()

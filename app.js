@@ -44,6 +44,7 @@
     clearWindyKey: document.getElementById('clear-windy-key'),
     search: document.getElementById('search'),
     onlyActive: document.getElementById('only-active'),
+    hideBroken: document.getElementById('hide-broken'),
     lanList: document.getElementById('lan-list'),
     lanAll: document.getElementById('lan-all'),
     lanNone: document.getElementById('lan-none'),
@@ -66,6 +67,8 @@
     windyWebcams: [],
     search: '',
     onlyActive: true,
+    hideBroken: false,
+    health: {},
     multi: [],
     selectedLans: new Set(['skane']),
   };
@@ -524,7 +527,8 @@
     const time = cam.PhotoTime ? new Date(cam.PhotoTime).toLocaleString('sv-SE') : '';
     const photo = cam.PhotoUrl ? String(cam.PhotoUrl) : '';
     const safePhoto = photo.startsWith('http://') || photo.startsWith('https://') ? photo : '';
-    const metaParts = [active, loc, dir, time].filter(Boolean);
+    const health = camHealthLabel(cam);
+    const metaParts = [active, loc, dir, time, health].filter(Boolean);
     const img = safePhoto
       ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Bild kunde inte laddas</div>'">`
       : `<div class="no-img">Ingen bild tillgänglig</div>`;
@@ -556,6 +560,7 @@
       const pos = parseWGS84(cam.Geometry?.WGS84);
       if (!pos) continue;
       if (!lanSelected(cam)) continue;
+      if (state.hideBroken && camIsBroken(cam)) continue;
       const hay = normalizeText([cam.Name, cam.Description, cam.Location, cam.Id].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: trafficIcon, title: cam.Name || cam.Id || 'Trafikkamera' });
@@ -647,6 +652,7 @@
       const pos = parseWGS84(cam.Geometry?.WGS84);
       if (!pos) continue;
       if (!lanSelected(cam)) continue;
+      if (state.hideBroken && camIsBroken(cam)) continue;
       const hay = normalizeText([cam.Name, cam.Id, ...(Array.isArray(cam.CountyNo) ? cam.CountyNo : [])].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: safetyIcon, title: cam.Name || cam.Id || 'Trafiksäkerhetskamera' });
@@ -746,7 +752,8 @@ out center tags;`;
     const rawUrl = cam.url || '';
     const safeUrl = /^https?:\/\//i.test(rawUrl) ? rawUrl : '';
     const safeWebsite = (cam.website && /^https?:\/\//i.test(cam.website) && cam.website !== rawUrl) ? cam.website : '';
-    const meta = [op].filter(Boolean).join(' · ');
+    const health = camHealthLabel(cam);
+    const meta = [op, health].filter(Boolean).join(' · ');
     const id = escapeHtml(String(cam.id || ''));
 
     let media = `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
@@ -784,6 +791,7 @@ out center tags;`;
     let shown = 0;
     for (const cam of [...state.webcams, ...state.windyWebcams]) {
       if (!lanSelected(cam)) continue;
+      if (state.hideBroken && camIsBroken(cam)) continue;
       const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
@@ -935,6 +943,31 @@ out center tags;`;
     }
   }
 
+  // --- Health ---
+  function camHealthId(cam) { return String(cam.id || cam.Id || ''); }
+  function camIsBroken(cam) {
+    const h = state.health[camHealthId(cam)];
+    return !!(h && h.ok === false);
+  }
+  function camHealthLabel(cam) {
+    const h = state.health[camHealthId(cam)];
+    if (!h) return '';
+    return h.ok ? 'Svarar' : 'Svarar ej';
+  }
+  async function loadHealth() {
+    try {
+      const res = await fetch('./data/health.json', { cache: 'no-store' });
+      if (!res.ok) return false;
+      const d = await res.json();
+      state.health = (d && d.cams && typeof d.cams === 'object') ? d.cams : {};
+      const ok = Object.values(state.health).filter(x => x && x.ok).length;
+      log(`Laddade hälsodata för ${Object.keys(state.health).length} kameror (${ok} svarar).`, 'ok');
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
   // --- View helpers ---
   function fitToVisible() {
     const layers = [];
@@ -989,6 +1022,7 @@ out center tags;`;
   els.toggleSafety.addEventListener('change', () => { updateLayerVisibility(); renderSafety(); });
   els.toggleWebcam.addEventListener('change', () => { updateLayerVisibility(); renderWebcams(); });
   els.onlyActive.addEventListener('change', () => { state.onlyActive = els.onlyActive.checked; renderTraffic(); });
+  els.hideBroken?.addEventListener('change', () => { state.hideBroken = !!els.hideBroken.checked; rerenderAll(); });
 
   els.search.addEventListener('input', debounce((e) => {
     state.search = e.target.value || '';
@@ -1049,7 +1083,7 @@ out center tags;`;
 
     updateLayerVisibility();
 
-    const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety()];
+    const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety(), loadHealth()];
     if (saved) tasks.push(loadTraffic());
     if (savedWindy) tasks.push(loadWindyWebcams());
     if (!saved) {
@@ -1057,7 +1091,7 @@ out center tags;`;
     }
 
     await Promise.allSettled(tasks);
-    renderLanButtons();
+    rerenderAll();
     setOverlay(false);
     log('Klar. Skåne visas först - klicka på län för att ladda fler kameror.', 'ok');
   }
