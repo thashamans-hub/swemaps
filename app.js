@@ -404,7 +404,13 @@
     if (!btn) return;
     const fs = document.fullscreenElement || document.webkitFullscreenElement;
     const img = fs?.matches?.('img') ? fs : fs?.querySelector?.('img');
-    btn.classList.toggle('hidden', !img);
+    if (img && fs) {
+      if (btn.parentElement !== fs) fs.appendChild(btn);
+      btn.classList.remove('hidden');
+    } else {
+      btn.classList.add('hidden');
+      if (btn.parentElement !== document.body) document.body.appendChild(btn);
+    }
     btn.textContent = img?.classList.contains('enhanced') ? 'Normal bild' : 'Förbättra bild';
   }
 
