@@ -4,6 +4,8 @@
  */
 (() => {
   'use strict';
+  window.addEventListener('error', (e) => { try { const el=document.getElementById('status'); if(el){ const d=document.createElement('div'); d.className='status-entry error'; d.textContent='JS-fel: '+(e.message||e.error||'okänt'); el.prepend(d);} } catch(_){} });
+  window.addEventListener('unhandledrejection', (e) => { try { const el=document.getElementById('status'); if(el){ const d=document.createElement('div'); d.className='status-entry error'; d.textContent='Promise-fel: '+(e.reason?.message||e.reason||'okänt'); el.prepend(d);} } catch(_){} });
 
   const STORAGE_KEY = 'swemaps.trafikverket.key';
   const STORAGE_KEY_WINDY = 'swemaps.windy.key';
@@ -271,7 +273,7 @@
   }
 
   // --- Map ---
-  const map = L.map('map', { preferCanvas: true, zoomControl: true }).setView([62.95, 16.5], 5);
+  const map = L.map('map', { preferCanvas: true, zoomControl: true, maxZoom: 19 }).setView([62.95, 16.5], 5);
   const lightTiles = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bidragsgivare'
