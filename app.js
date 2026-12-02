@@ -47,6 +47,7 @@
     hideBroken: document.getElementById('hide-broken'),
     onlyImage: document.getElementById('only-image'),
     sourceFilter: document.getElementById('source-filter'),
+    categoryFilter: document.getElementById('category-filter'),
     favList: document.getElementById('fav-list'),
     recentList: document.getElementById('recent-list'),
     clearFavs: document.getElementById('clear-favs'),
@@ -75,6 +76,7 @@
     hideBroken: false,
     onlyImage: false,
     sourceFilter: '',
+    categoryFilter: '',
     health: {},
     favorites: [],
     recents: [],
@@ -835,6 +837,15 @@ out center tags;`;
     const fallback = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i, '').trim();
     return fallback ? [fallback] : [];
   }
+  function camCategory(cam) {
+    const h = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.website, ...(camSources(cam)||[])].join(' '));
+    if (/(trafik|vag|road|e\d+|motorway|tunnel|bro\b)/.test(h)) return 'road';
+    if (/(hamn|marina|port|bat|farja|fjord)/.test(h)) return 'harbor';
+    if (/(skid|slalom|lift|fjall|backe|pist|snow)/.test(h)) return 'ski';
+    if (/(torg|centrum|stad|city|square)/.test(h)) return 'city';
+    if (/(natur|vader|weather|fjall|hav|kust|strand|skog|alv)/.test(h)) return 'nature';
+    return 'other';
+  }
   function populateSourceFilter() {
     if (!els.sourceFilter) return;
     const current = els.sourceFilter.value || state.sourceFilter || '';
@@ -858,6 +869,7 @@ out center tags;`;
         const srcs = camSources(cam);
         if (!srcs.includes(state.sourceFilter)) continue;
       }
+      if (state.categoryFilter && camCategory(cam) !== state.categoryFilter) continue;
       const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id, ...camSources(cam)].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
@@ -1295,6 +1307,7 @@ out center tags;`;
       if (p.get('img') === '1') { state.onlyImage = true; if (els.onlyImage) els.onlyImage.checked = true; }
       if (p.get('broken') === '1') { state.hideBroken = true; if (els.hideBroken) els.hideBroken.checked = true; }
       const src = p.get('src'); if (src) { state.sourceFilter = src; }
+      const cat = p.get('cat'); if (cat) { state.categoryFilter = cat; if (els.categoryFilter) els.categoryFilter.value = cat; }
     } catch (_) {}
   }
   let _plinkTimer = null;
@@ -1310,6 +1323,7 @@ out center tags;`;
       if (state.onlyImage) p.set('img', '1');
       if (state.hideBroken) p.set('broken', '1');
       if (state.sourceFilter) p.set('src', state.sourceFilter);
+      if (state.categoryFilter) p.set('cat', state.categoryFilter);
       const url = `${location.pathname}?${p.toString()}`;
       history.replaceState(null, '', url);
     } catch (_) {}
