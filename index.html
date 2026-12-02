@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2f6b3f">
+  <meta name="description" content="Karta över svenska trafik- och webbkameror.">
+  <link rel="manifest" href="./manifest.webmanifest">
   <title>SweMaps – Sveriges kameror</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
@@ -20,6 +23,11 @@
           <h1>SweMaps</h1>
           <p>Sveriges kameror på kartan</p>
         </div>
+      </div>
+      <div class="toolbar-row">
+        <button id="share-link" class="btn" type="button">Dela</button>
+        <button id="theme-toggle" class="btn" type="button">Mörkt läge</button>
+        <button id="stats-toggle" class="btn" type="button">Statistik</button>
       </div>
 
             <section class="panel">
@@ -108,6 +116,10 @@
           <input type="checkbox" id="only-image">
           <span>Bara kameror med bild-URL</span>
         </label>
+        <label class="toggle-row compact">
+          <input type="checkbox" id="only-favs">
+          <span>Bara favoriter</span>
+        </label>
         <label class="field">
           <span>Källa</span>
           <select id="source-filter"><option value="">Alla källor</option></select>
@@ -124,6 +136,11 @@
             <option value="other">Övrigt</option>
           </select>
         </label>
+      </section>
+
+      <section class="panel hidden" id="stats-panel">
+        <h2>Statistik</h2>
+        <div id="stats-content" class="stats-grid muted small"></div>
       </section>
 
       <section class="panel">
@@ -207,6 +224,9 @@
   </div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="app.js?v=lan-chunks-3"></script>
+  <script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
+</script>
+  <script src="app.js?v=mega-1"></script>
 </body>
 </html>

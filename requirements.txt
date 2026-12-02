@@ -1,0 +1,5 @@
+# SweMaps - Python dependencies
+# Core app and scripts use Python standard library only.
+# Optional (for development):
+#   ruff>=0.6.0
+#   pytest>=8.0.0
