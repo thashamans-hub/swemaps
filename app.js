@@ -623,6 +623,7 @@
   }
 
   async function ensureLanData(lanIds) {
+    window.__dbgState = state;
     const ids = (Array.isArray(lanIds) ? lanIds : [lanIds]);
     const want = (ids.includes('all') || ids.includes('__all__')) ? [...LANS.map(l=>l.id), 'other'] : [...ids];
     const toLoad = want.filter(id => !state.loadedLanChunks.has(id));
