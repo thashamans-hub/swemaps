@@ -1187,7 +1187,7 @@ out center tags;`;
   }, 200));
 
   // --- County events ---
-  function rerenderAll() { renderLanButtons(); renderTraffic(); renderSafety(); renderWebcams(); }
+  function rerenderAll() { renderLanButtons(); renderTraffic(); renderSafety(); renderWebcams(); schedulePermalink(); }
   els.lanAll?.addEventListener('click', () => { state.selectedLans = new Set(['__all__']); rerenderAll(); fitToVisible(); });
   els.lanNone?.addEventListener('click', () => { state.selectedLans = new Set(['skane']); rerenderAll(); fitToVisible(); });
   els.lanList?.addEventListener('click', (e) => {
@@ -1256,6 +1256,42 @@ out center tags;`;
   });
 
   // --- Init ---
+  function readPermalink() {
+    try {
+      const p = new URLSearchParams(location.search);
+      const lat = Number(p.get('lat')), lon = Number(p.get('lon')), z = Number(p.get('z'));
+      if (Number.isFinite(lat) && Number.isFinite(lon)) state._initView = { lat, lon, z: Number.isFinite(z) ? z : 10 };
+      const lan = p.get('lan');
+      if (lan) {
+        if (lan === 'all') state.selectedLans = new Set(['all']);
+        else state.selectedLans = new Set(lan.split(',').map(s=>s.trim()).filter(Boolean));
+      }
+      const q = p.get('q'); if (q) { state.search = q; if (els.search) els.search.value = q; }
+      if (p.get('img') === '1') { state.onlyImage = true; if (els.onlyImage) els.onlyImage.checked = true; }
+      if (p.get('broken') === '1') { state.hideBroken = true; if (els.hideBroken) els.hideBroken.checked = true; }
+      const src = p.get('src'); if (src) { state.sourceFilter = src; }
+    } catch (_) {}
+  }
+  let _plinkTimer = null;
+  function writePermalink() {
+    try {
+      const c = map.getCenter();
+      const p = new URLSearchParams();
+      p.set('lat', c.lat.toFixed(5));
+      p.set('lon', c.lng.toFixed(5));
+      p.set('z', String(map.getZoom()));
+      p.set('lan', state.selectedLans.has('all') ? 'all' : [...state.selectedLans].join(','));
+      if (state.search) p.set('q', state.search);
+      if (state.onlyImage) p.set('img', '1');
+      if (state.hideBroken) p.set('broken', '1');
+      if (state.sourceFilter) p.set('src', state.sourceFilter);
+      const url = `${location.pathname}?${p.toString()}`;
+      history.replaceState(null, '', url);
+    } catch (_) {}
+  }
+  function schedulePermalink() { clearTimeout(_plinkTimer); _plinkTimer = setTimeout(writePermalink, 400); }
+  map.on('moveend', schedulePermalink);
+
   async function init() {
     setOverlay(true, 'Laddar kameror...');
     const saved = localStorage.getItem(STORAGE_KEY);
@@ -1263,6 +1299,7 @@ out center tags;`;
     if (saved) els.apiKey.value = saved;
     if (savedWindy && els.windyKey) els.windyKey.value = savedWindy;
 
+    readPermalink();
     loadFavs(); loadRecents(); renderFavs(); renderRecents();
     updateLayerVisibility();
 
@@ -1275,7 +1312,10 @@ out center tags;`;
 
     await Promise.allSettled(tasks);
     rerenderAll();
+    if (state._initView) map.setView([state._initView.lat, state._initView.lon], state._initView.z);
+    if (state.sourceFilter && els.sourceFilter) { els.sourceFilter.value = state.sourceFilter; renderWebcams(); renderLanButtons(); }
     setOverlay(false);
+    writePermalink();
     log('Klar. Skåne visas först - klicka på län för att ladda fler kameror.', 'ok');
   }
 
