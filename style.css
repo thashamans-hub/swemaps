@@ -374,3 +374,12 @@ body {
 .lan-btn:hover { background: rgba(47,107,63,0.08); }
 .lan-btn.active { background: #2f6b3f; color: #fff; border-color: #2f6b3f; }
 .lan-btn .lan-count { opacity: .75; margin-left: 4px; font-weight: 600; }
+
+.lan-banner {
+  position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
+  z-index: 650; border: 1px solid rgba(47,107,63,0.25); background: rgba(255,252,246,0.96);
+  color: #2f6b3f; padding: 8px 14px; border-radius: 999px; font: inherit; font-size: 0.82rem; font-weight: 700;
+  box-shadow: 0 8px 20px rgba(40,32,16,0.12); cursor: pointer;
+}
+.lan-banner:hover { background: #fff; }
+.lan-banner.hidden { display: none; }

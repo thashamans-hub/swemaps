@@ -76,9 +76,9 @@
 
       <section class="panel">
         <h2>Län</h2>
-        <p class="muted">Börja med Skåne. Klicka på län för att ladda kameror där.</p>
+        <p class="muted"><strong>Skåne visas först</strong> för snabbare start. Klicka på ett eller flera län, eller välj “Alla län” för att se alla kameror.</p>
         <div class="row" style="margin-bottom:8px">
-          <button id="lan-all" class="btn">Alla län</button>
+          <button id="lan-all" class="btn primary">Visa alla län</button>
           <button id="lan-none" class="btn">Bara Skåne</button>
         </div>
         <div id="lan-list" class="lan-list"></div>
@@ -118,6 +118,7 @@
 
     <main class="map-wrap">
       <div id="map"></div>
+      <button id="lan-banner" class="lan-banner" type="button">Visar bara Skåne – klicka för att visa alla län</button>
       <div class="map-overlay" id="map-overlay">
         <div class="overlay-card">
           <div class="spinner"></div>

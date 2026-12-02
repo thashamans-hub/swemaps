@@ -47,6 +47,7 @@
     lanList: document.getElementById('lan-list'),
     lanAll: document.getElementById('lan-all'),
     lanNone: document.getElementById('lan-none'),
+    lanBanner: document.getElementById('lan-banner'),
     openMulti: document.getElementById('open-multi'),
     clearMulti: document.getElementById('clear-multi'),
     multiCount: document.getElementById('multi-count'),
@@ -208,6 +209,10 @@
       const c = counts[l.id] || 0;
       return `<button class="lan-btn ${active ? 'active' : ''}" data-lan="${l.id}">${escapeHtml(l.name)}<span class="lan-count">${c}</span></button>`;
     }).join('');
+    if (els.lanBanner) {
+      const onlySkane = state.selectedLans.size === 1 && state.selectedLans.has('skane');
+      els.lanBanner.classList.toggle('hidden', !onlySkane);
+    }
   }
 
   // --- Map ---
@@ -944,6 +949,7 @@ out center tags;`;
     if (state.selectedLans.size === LANS.length) state.selectedLans = new Set(['__all__']);
     rerenderAll();
   });
+  els.lanBanner?.addEventListener('click', () => { state.selectedLans = new Set(['__all__']); rerenderAll(); fitToVisible(); });
 
   // --- Multi-view events ---
   els.openMulti?.addEventListener('click', () => { els.multiView.classList.remove('hidden'); renderMulti(); });
