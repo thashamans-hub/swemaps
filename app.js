@@ -690,7 +690,7 @@ out center tags;`;
       const tags = el.tags || {};
       const url = pickWebcamUrl(tags);
       const name = tags.name || tags['camera:name'] || tags.ref || tags.operator || 'Publik webbkamera';
-      const key = `${lat.toFixed(5)},${lon.toFixed(5)}|${url}|${name}`.toLower();
+      const key = `${lat.toFixed(5)},${lon.toFixed(5)}|${String(url || '')}|${String(name || '')}`.toLowerCase();
       if (seen.has(key)) continue;
       seen.add(key);
       cams.push({
