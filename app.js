@@ -82,6 +82,7 @@
     recents: [],
     multi: [],
     selectedLans: new Set(['skane']),
+    loadedLanChunks: new Set(),
   };
 
   // --- Utilities ---
@@ -621,115 +622,68 @@
     return shown;
   }
 
+  async function ensureLanData(lanIds) {
+    const ids = (Array.isArray(lanIds) ? lanIds : [lanIds]);
+    const want = (ids.includes('all') || ids.includes('__all__')) ? [...LANS.map(l=>l.id), 'other'] : [...ids];
+    const toLoad = want.filter(id => !state.loadedLanChunks.has(id));
+    if (!toLoad.length) return;
+    await Promise.all(toLoad.map(async (id) => {
+      try {
+        const chunkId = id.replace(/_/g, '-');
+        const res = await fetch(`./data/lan/${chunkId}.json`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const d = await res.json();
+        if (Array.isArray(d.traffic)) {
+          const seen = new Set(state.traffic.map(c => String(c.Id || '')));
+          for (const c of d.traffic) { const k=String(c.Id||''); if (k && seen.has(k)) continue; if (k) seen.add(k); state.traffic.push(c); }
+        }
+        if (Array.isArray(d.safety)) {
+          const seen = new Set(state.safety.map(c => String(c.Id || '')));
+          for (const c of d.safety) { const k=String(c.Id||''); if (k && seen.has(k)) continue; if (k) seen.add(k); state.safety.push(c); }
+        }
+        state.loadedLanChunks.add(id);
+      } catch (_) {}
+    }));
+  }
+
   async function loadStaticTraffic() {
     try {
-      const res = await fetch(STATIC_TRAFFIC_URL, { cache: 'no-store' });
-      if (!res.ok) return false;
-      const data = await res.json();
-      const cams = Array.isArray(data) ? data : (data.cameras || data.Camera || []);
-      if (!Array.isArray(cams) || cams.length === 0) return false;
-      state.traffic = cams;
+      const ids = state.selectedLans.has('all') ? ['all'] : [...state.selectedLans];
+      await ensureLanData(ids);
+      if (!state.traffic.length) {
+        // fallback to full file
+        const res = await fetch(STATIC_TRAFFIC_URL, { cache: 'no-store' });
+        if (res.ok) {
+          const data = await res.json();
+          const cams = Array.isArray(data) ? data : (data.cameras || data.Camera || []);
+          if (Array.isArray(cams)) state.traffic = cams;
+        }
+      }
       const shown = renderTraffic();
       renderLanButtons();
-      log(`Laddade ${cams.length} inbyggda trafikkameror (${shown} visas med aktuellt filter).`, 'ok');
+      log(`Laddade ${state.traffic.length} trafikkameror (${shown} visas med aktuellt filter).`, state.traffic.length ? 'ok' : 'error');
       if (shown > 0) fitToVisible();
-      return true;
-    } catch (_) {
-      return false;
-    }
-  }
-
-  async function loadTraffic() {
-    const key = els.apiKey.value.trim();
-    if (!key) {
-      if (state.traffic.length > 0) {
-        log('Visar inbyggda trafikkameror. Lägg in API-nyckel för att hämta live-data.', 'info');
-        return;
-      }
-      state.traffic = [];
-      renderTraffic();
-      log('Ingen Trafikverket-nyckel angiven. Lägg in en nyckel för att visa trafikkameror.', 'error');
-      return;
-    }
-    log('Hämtar trafikkameror från Trafikverket...');
-    try {
-      const cams = await fetchTrafficCameras(key);
-      state.traffic = cams;
-      const shown = renderTraffic();
-      renderLanButtons();
-      log(`Hämtade ${cams.length} trafikkameror från Trafikverket (${shown} visas med aktuellt filter).`, 'ok');
-      if (shown > 0) fitToVisible();
-    } catch (err) {
-      console.error(err);
-      if (state.traffic.length === 0) renderTraffic();
-      const msg = String(err && err.message ? err.message : err);
-      if (/Failed to fetch|NetworkError|Load failed|CORS/i.test(msg)) {
-        log('Kunde inte hämta Trafikverket-data direkt från webbläsaren (CORS/nätverk). Starta appen via start.bat/server.py eller kör från en lokal server.', 'error');
-      } else {
-        log(`Fel vid hämtning från Trafikverket: ${msg}`, 'error');
-      }
-    }
-  }
-
-  // --- Traffic safety cameras (Trafikverket) ---
-  function safetyPopup(cam) {
-    const name = escapeHtml(cam.Name || cam.Id || 'Trafiksäkerhetskamera');
-    const bearing = cam.Bearing != null ? `Riktning: ${escapeHtml(cam.Bearing)}°` : '';
-    const county = Array.isArray(cam.CountyNo) && cam.CountyNo.length ? `Län: ${cam.CountyNo.map(escapeHtml).join(', ')}` : '';
-    const meta = [county, bearing].filter(Boolean).join(' · ');
-    const id = escapeHtml(String(cam.Id || ''));
-    return `<div class="cam-popup cam-popup-large">
-      <div class="no-img">Ingen livebild tillgänglig (hastighetskamera)</div>
-      <div class="cam-body">
-        <div class="cam-kind traffic" style="color:#92400e">Trafiksäkerhetskamera</div>
-        <h3>${name}</h3>
-        ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
-        <div class="popup-tools">
-          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
-          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','safety')">Lägg till i multivisning</button>
-          <button class="cam-btn" data-fav-toggle="safety:${id}" data-fav-name="${name}">☆ Favorit</button>
-        </div>
-      </div>
-    </div>`;
-  }
-
-  function renderSafety() {
-    safetyCluster.clearLayers();
-    const q = normalizeText(state.search);
-    let shown = 0;
-    for (const cam of state.safety) {
-      if (cam.Deleted) continue;
-      const pos = parseWGS84(cam.Geometry?.WGS84);
-      if (!pos) continue;
-      if (!lanSelected(cam)) continue;
-      if (state.hideBroken && camIsBroken(cam)) continue;
-      if (!inView(pos.lat, pos.lon)) continue;
-      const hay = normalizeText([cam.Name, cam.Id, ...(Array.isArray(cam.CountyNo) ? cam.CountyNo : [])].filter(Boolean).join(' '));
-      if (q && !hay.includes(q)) continue;
-      const marker = L.marker([pos.lat, pos.lon], { icon: safetyIcon, title: cam.Name || cam.Id || 'Trafiksäkerhetskamera' });
-      marker.bindPopup(() => safetyPopup(cam), { maxWidth: 560, minWidth: 320 });
-      safetyCluster.addLayer(marker);
-      shown++;
-    }
-    els.countSafety.textContent = String(shown);
-    return shown;
+      return state.traffic.length > 0;
+    } catch (_) { return false; }
   }
 
   async function loadStaticSafety() {
     try {
-      const res = await fetch(STATIC_SAFETY_URL, { cache: 'no-store' });
-      if (!res.ok) return false;
-      const data = await res.json();
-      const cams = Array.isArray(data) ? data : (data.cameras || data.TrafficSafetyCamera || []);
-      if (!Array.isArray(cams) || cams.length === 0) return false;
-      state.safety = cams;
+      const ids = state.selectedLans.has('all') ? ['all'] : [...state.selectedLans];
+      await ensureLanData(ids);
+      if (!state.safety.length) {
+        const res = await fetch(STATIC_SAFETY_URL, { cache: 'no-store' });
+        if (res.ok) {
+          const data = await res.json();
+          const cams = Array.isArray(data) ? data : (data.cameras || data.TrafficSafetyCamera || []);
+          if (Array.isArray(cams)) state.safety = cams;
+        }
+      }
       const shown = renderSafety();
       renderLanButtons();
-      log(`Laddade ${cams.length} trafiksäkerhetskameror (${shown} visas).`, 'ok');
-      return true;
-    } catch (_) {
-      return false;
-    }
+      log(`Laddade ${state.safety.length} trafiksäkerhetskameror (${shown} visas).`, state.safety.length ? 'ok' : 'error');
+      return state.safety.length > 0;
+    } catch (_) { return false; }
   }
 
   // --- Webcams (OSM / Overpass) ---
@@ -1254,20 +1208,25 @@ out center tags;`;
 
   // --- County events ---
   function rerenderAll() { renderLanButtons(); renderTraffic(); renderSafety(); renderWebcams(); schedulePermalink(); }
-  els.lanAll?.addEventListener('click', () => { state.selectedLans = new Set(['__all__']); rerenderAll(); fitToVisible(); });
-  els.lanNone?.addEventListener('click', () => { state.selectedLans = new Set(['skane']); rerenderAll(); fitToVisible(); });
-  els.lanList?.addEventListener('click', (e) => {
+  async function selectLansAndLoad(next) {
+    state.selectedLans = next;
+    const ids = next.has('__all__') ? ['all'] : [...next];
+    await ensureLanData(ids);
+    rerenderAll();
+  }
+  els.lanAll?.addEventListener('click', async () => { await selectLansAndLoad(new Set(['__all__'])); fitToVisible(); });
+  els.lanNone?.addEventListener('click', async () => { await selectLansAndLoad(new Set(['skane'])); fitToVisible(); });
+  els.lanList?.addEventListener('click', async (e) => {
     const btn = e.target.closest('.lan-btn');
     if (!btn) return;
     const lan = btn.getAttribute('data-lan');
-    if (state.selectedLans.has('__all__')) state.selectedLans = new Set(LANS.map(l => l.id));
-    if (state.selectedLans.has(lan)) state.selectedLans.delete(lan);
-    else state.selectedLans.add(lan);
-    if (state.selectedLans.size === 0) state.selectedLans = new Set(['skane']);
-    if (state.selectedLans.size === LANS.length) state.selectedLans = new Set(['__all__']);
-    rerenderAll();
+    let next = state.selectedLans.has('__all__') ? new Set(LANS.map(l => l.id)) : new Set(state.selectedLans);
+    if (next.has(lan)) next.delete(lan); else next.add(lan);
+    if (next.size === 0) next = new Set(['skane']);
+    if (next.size === LANS.length) next = new Set(['__all__']);
+    await selectLansAndLoad(next);
   });
-  els.lanBanner?.addEventListener('click', () => { state.selectedLans = new Set(['__all__']); rerenderAll(); fitToVisible(); });
+  els.lanBanner?.addEventListener('click', async () => { await selectLansAndLoad(new Set(['__all__'])); fitToVisible(); });
 
   // --- Favorites events ---
   els.clearFavs?.addEventListener('click', () => { state.favorites=[]; saveFavs(); renderFavs(); });
