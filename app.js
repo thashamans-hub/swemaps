@@ -622,6 +622,50 @@
     return shown;
   }
 
+  function safetyPopup(cam) {
+    const name = escapeHtml(cam.Name || cam.Id || 'Trafiksäkerhetskamera');
+    const bearing = cam.Bearing != null ? `Riktning: ${escapeHtml(cam.Bearing)}°` : '';
+    const county = Array.isArray(cam.CountyNo) && cam.CountyNo.length ? `Län: ${cam.CountyNo.map(escapeHtml).join(', ')}` : '';
+    const meta = [county, bearing].filter(Boolean).join(' · ');
+    const id = escapeHtml(String(cam.Id || ''));
+    return `<div class="cam-popup cam-popup-large">
+      <div class="no-img">Ingen livebild tillgänglig (hastighetskamera)</div>
+      <div class="cam-body">
+        <div class="cam-kind traffic" style="color:#92400e">Trafiksäkerhetskamera</div>
+        <h3>${name}</h3>
+        ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
+        <div class="popup-tools">
+          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
+          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','safety')">Lägg till i multivisning</button>
+          <button class="cam-btn" data-fav-toggle="safety:${id}" data-fav-name="${name}">☆ Favorit</button>
+          <a class="cam-btn" href="${escapeHtml(reportCamUrl({id:cam.Id,name:cam.Name,kind:'safety',url:'',lat:parseWGS84(cam.Geometry?.WGS84)?.lat,lon:parseWGS84(cam.Geometry?.WGS84)?.lon,website:''}))}" target="_blank" rel="noopener">Rapportera fel</a>
+        </div>
+      </div>
+    </div>`;
+  }
+
+  function renderSafety() {
+    safetyCluster.clearLayers();
+    const q = normalizeText(state.search);
+    let shown = 0;
+    for (const cam of state.safety) {
+      if (cam.Deleted) continue;
+      const pos = parseWGS84(cam.Geometry?.WGS84);
+      if (!pos) continue;
+      if (!lanSelected(cam)) continue;
+      if (state.hideBroken && camIsBroken(cam)) continue;
+      if (!inView(pos.lat, pos.lon)) continue;
+      const hay = normalizeText([cam.Name, cam.Id, ...(Array.isArray(cam.CountyNo) ? cam.CountyNo : [])].filter(Boolean).join(' '));
+      if (q && !hay.includes(q)) continue;
+      const marker = L.marker([pos.lat, pos.lon], { icon: safetyIcon, title: cam.Name || cam.Id || 'Trafiksäkerhetskamera' });
+      marker.bindPopup(() => safetyPopup(cam), { maxWidth: 560, minWidth: 320 });
+      safetyCluster.addLayer(marker);
+      shown++;
+    }
+    els.countSafety.textContent = String(shown);
+    return shown;
+  }
+
   async function ensureLanData(lanIds) {
     const ids = (Array.isArray(lanIds) ? lanIds : [lanIds]);
     const want = (ids.includes('all') || ids.includes('__all__')) ? [...LANS.map(l=>l.id), 'other'] : [...ids];
