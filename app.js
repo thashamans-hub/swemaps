@@ -428,6 +428,38 @@
     btn.textContent = img?.classList.contains('enhanced') ? 'Normal bild' : 'Förbättra bild';
   }
 
+  // --- Image viewer ---
+  const imgViewer = document.getElementById('img-viewer');
+  const imgViewerImg = document.getElementById('img-viewer-img');
+  const imgViewerTitle = document.getElementById('img-viewer-title');
+  const imgViewerMeta = document.getElementById('img-viewer-meta');
+  const imgViewerOpen = document.getElementById('img-viewer-open');
+  const imgViewerStage = document.getElementById('img-viewer-stage');
+  const iv = { scale: 1, x: 0, y: 0, drag:false, sx:0, sy:0, ox:0, oy:0 };
+  function applyIv() { if (imgViewerImg) imgViewerImg.style.transform = `translate(${iv.x}px,${iv.y}px) scale(${iv.scale})`; }
+  function openImageViewer(src, title, openUrl) {
+    if (!imgViewer || !imgViewerImg) return;
+    iv.scale = 1; iv.x = 0; iv.y = 0; applyIv();
+    imgViewerImg.onerror = () => { imgViewerMeta.textContent = 'Kunde inte ladda bilden. Försök uppdatera eller öppna källan.'; };
+    imgViewerImg.src = src || '';
+    imgViewerImg.alt = title || 'Kamera';
+    imgViewerTitle.textContent = title || 'Kamera';
+    imgViewerMeta.textContent = `Visad: ${new Date().toLocaleString('sv-SE')} | Scrolla för zoom, dra för att panorera`;
+    if (imgViewerOpen) { imgViewerOpen.href = openUrl || src || '#'; imgViewerOpen.style.display = (openUrl||src) ? '' : 'none'; }
+    imgViewer.classList.remove('hidden');
+    imgViewer.setAttribute('aria-hidden','false');
+  }
+  function closeImageViewer() { imgViewer?.classList.add('hidden'); imgViewer?.setAttribute('aria-hidden','true'); }
+  document.getElementById('img-viewer-close')?.addEventListener('click', closeImageViewer);
+  document.getElementById('img-viewer-reset')?.addEventListener('click', () => { iv.scale=1; iv.x=0; iv.y=0; applyIv(); });
+  imgViewer?.addEventListener('click', (e) => { if (e.target === imgViewer) closeImageViewer(); });
+  imgViewerStage?.addEventListener('wheel', (e) => { e.preventDefault(); const d = e.deltaY < 0 ? 1.1 : 0.9; iv.scale = Math.min(8, Math.max(1, iv.scale * d)); if (iv.scale===1){iv.x=0;iv.y=0;} applyIv(); }, {passive:false});
+  imgViewerStage?.addEventListener('pointerdown', (e) => { if (iv.scale<=1) return; iv.drag=true; iv.sx=e.clientX; iv.sy=e.clientY; iv.ox=iv.x; iv.oy=iv.y; imgViewerStage.classList.add('dragging'); imgViewerStage.setPointerCapture(e.pointerId); });
+  imgViewerStage?.addEventListener('pointermove', (e) => { if (!iv.drag) return; iv.x = iv.ox + (e.clientX-iv.sx); iv.y = iv.oy + (e.clientY-iv.sy); applyIv(); });
+  imgViewerStage?.addEventListener('pointerup', () => { iv.drag=false; imgViewerStage.classList.remove('dragging'); });
+  imgViewerStage?.addEventListener('pointercancel', () => { iv.drag=false; imgViewerStage.classList.remove('dragging'); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !imgViewer?.classList.contains('hidden')) closeImageViewer(); });
+
   document.addEventListener('fullscreenchange', updateFsEnhance);
   document.addEventListener('webkitfullscreenchange', updateFsEnhance);
   document.getElementById('fs-enhance')?.addEventListener('click', () => {
@@ -462,7 +494,10 @@
     popupFullscreen(btn) {
       const popup = btn.closest('.leaflet-popup-content');
       const media = popup?.querySelector('.cam-media, .cam-img, .cam-embed-wrap, .cam-embed');
-      if (media) fullscreenElement(media.tagName === 'IFRAME' ? media.parentElement : media);
+      if (!media) return;
+      const img = media.matches('img') ? media : media.querySelector('img');
+      if (img) { openImageViewer(img.currentSrc || img.src, media.getAttribute('data-title') || img.alt || 'Kamera', media.getAttribute('data-src') || img.src); return; }
+      fullscreenElement(media.tagName === 'IFRAME' ? media.parentElement : media);
     }
   };
 

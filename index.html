@@ -189,6 +189,18 @@
 
   <svg width="0" height="0" style="position:absolute"><filter id="cam-sharpen"><feConvolveMatrix order="3" kernelMatrix="0 -1 0 -1 5 -1 0 -1 0" divisor="1"/></filter></svg>
   <button id="fs-enhance" class="fs-enhance hidden" type="button">Förbättra bild</button>
+  <div id="img-viewer" class="img-viewer hidden" aria-hidden="true">
+    <div class="img-viewer-bar">
+      <div id="img-viewer-title" class="img-viewer-title"></div>
+      <div class="img-viewer-actions">
+        <a id="img-viewer-open" class="cam-btn" href="#" target="_blank" rel="noopener">Öppna källa</a>
+        <button id="img-viewer-reset" class="cam-btn" type="button">Återställ</button>
+        <button id="img-viewer-close" class="cam-btn" type="button">Stäng</button>
+      </div>
+    </div>
+    <div id="img-viewer-stage" class="img-viewer-stage"><img id="img-viewer-img" alt="" /></div>
+    <div id="img-viewer-meta" class="img-viewer-meta"></div>
+  </div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script src="app.js"></script>

@@ -460,3 +460,15 @@ body {
 .btn:focus-visible, .cam-btn:focus-visible, .lan-pick:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #2f6b3f; outline-offset: 2px; }
 .skip-link { position:absolute; left:-999px; top:auto; width:1px; height:1px; overflow:hidden; }
 .skip-link:focus { left:12px; top:12px; width:auto; height:auto; padding:10px 12px; background:#fff; z-index:2000; border-radius:8px; }
+
+/* Image viewer */
+.img-viewer { position:fixed; inset:0; z-index:2000; background:rgba(0,0,0,0.94); color:#fff; display:flex; flex-direction:column; }
+.img-viewer.hidden { display:none; }
+.img-viewer-bar { display:flex; justify-content:space-between; gap:12px; align-items:center; padding:10px 14px; background:rgba(20,20,20,0.8); }
+.img-viewer-title { font-weight:700; font-size:0.95rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.img-viewer-actions { display:flex; gap:8px; flex-wrap:wrap; }
+.img-viewer .cam-btn { background:rgba(255,255,255,0.12); color:#fff; border-color:rgba(255,255,255,0.2); }
+.img-viewer-stage { flex:1; overflow:hidden; display:flex; align-items:center; justify-content:center; cursor:grab; }
+.img-viewer-stage.dragging { cursor:grabbing; }
+.img-viewer-stage img { max-width:none; max-height:none; user-select:none; -webkit-user-drag:none; transform-origin:center center; }
+.img-viewer-meta { padding:8px 14px; font-size:0.8rem; color:#ddd; background:rgba(20,20,20,0.8); }
