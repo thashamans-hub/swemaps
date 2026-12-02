@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SweMaps Webcam",
+  "type": "object",
+  "required": [
+    "lat",
+    "lon",
+    "name"
+  ],
+  "properties": {
+    "id": {
+      "type": [
+        "string",
+        "number"
+      ]
+    },
+    "lat": {
+      "type": "number",
+      "minimum": 55,
+      "maximum": 70
+    },
+    "lon": {
+      "type": "number",
+      "minimum": 10,
+      "maximum": 25
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "operator": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

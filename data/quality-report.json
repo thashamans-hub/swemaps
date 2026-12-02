@@ -1,0 +1,16 @@
+{
+  "generatedAt": 1796227529,
+  "stats": {
+    "files": 10,
+    "webcams": 1498,
+    "traffic": 1593,
+    "safety": 2826,
+    "badCoords": 0,
+    "missingName": 0,
+    "missingUrl": 0,
+    "duplicateIds": 0,
+    "duplicateCoords": 194
+  },
+  "issues": [],
+  "issueCount": 0
+}

@@ -85,6 +85,11 @@
     hudTotal: document.getElementById('hud-total'),
     toast: document.getElementById('toast'),
     imgViewer: document.getElementById('img-viewer'),
+    exportFavs: document.getElementById('export-favs'),
+    importFavs: document.getElementById('import-favs'),
+    importFavsBtn: document.getElementById('import-favs-btn'),
+    onboardingModal: document.getElementById('onboarding-modal'),
+    onboardingClose: document.getElementById('onboarding-close'),
   };
 
   const state = {
@@ -897,18 +902,13 @@ out center tags;`;
   }
 
   function reportCamUrl(cam) {
-    const title = `Trasig kamera: ${String(cam.name||cam.Name||cam.id||cam.Id||'okänd').slice(0,80)}`;
-    const body = [
-      `Kamera: ${cam.name||cam.Name||''}`,
-      `ID: ${cam.id||cam.Id||''}`,
-      `Typ: ${cam.kind||''}`,
-      `URL: ${cam.url||cam.PhotoUrl||''}`,
-      `Källa/webbplats: ${cam.website||''}`,
-      `Koordinat: ${cam.lat ?? ''}, ${cam.lon ?? ''}`,
-      '',
-      'Beskriv problemet:'
-    ].join('\n');
-    return `https://github.com/thashamans-hub/swemaps/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+    const name = String(cam.name||cam.Name||'').slice(0,120);
+    const id = String(cam.id||cam.Id||'');
+    const url = String(cam.url||cam.PhotoUrl||'');
+    const coords = (cam.lat!=null && cam.lon!=null) ? `${cam.lat},${cam.lon}` : '';
+    const title = `[Kamera]: ${name || id || 'okänd'}`.slice(0,120);
+    const params = new URLSearchParams({ template: 'camera-report.yml', title, camera_id: id, name, url, coords });
+    return `https://github.com/thashamans-hub/swemaps/issues/new?${params.toString()}`;
   }
 
   function camStatusLabel(cam) {
@@ -1424,6 +1424,41 @@ out center tags;`;
   els.shortcutsClose?.addEventListener('click', () => openShortcuts(false));
   els.shortcutsModal?.addEventListener('click', (e) => { if (e.target === els.shortcutsModal) openShortcuts(false); });
 
+  // Favorites export/import
+  els.exportFavs?.addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(state.favorites, null, 2)], {type:'application/json'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'swemaps-favoriter.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    showToast('Favoriter exporterade.');
+  });
+  els.importFavsBtn?.addEventListener('click', () => els.importFavs?.click());
+  els.importFavs?.addEventListener('change', async (e) => {
+    const f = e.target.files?.[0]; if (!f) return;
+    try {
+      const data = JSON.parse(await f.text());
+      if (!Array.isArray(data)) throw new Error('Ogiltigt format');
+      const byKey = new Map(state.favorites.map(x => [x.key, x]));
+      for (const it of data) { if (it && it.key) byKey.set(it.key, it); }
+      state.favorites = [...byKey.values()].slice(0, 500);
+      saveFavs(); renderFavs(); rerenderAll();
+      showToast('Favoriter importerade.');
+    } catch (err) { log('Kunde inte importera favoriter: ' + err.message, 'error'); showToast('Import misslyckades.'); }
+    e.target.value = '';
+  });
+
+  // Onboarding
+  function openOnboarding(open) {
+    if (!els.onboardingModal) return;
+    els.onboardingModal.classList.toggle('hidden', !open);
+    els.onboardingModal.setAttribute('aria-hidden', open ? 'false' : 'true');
+  }
+  els.onboardingClose?.addEventListener('click', () => { localStorage.setItem('swemaps.onboarded','1'); openOnboarding(false); });
+  els.onboardingModal?.addEventListener('click', (e) => { if (e.target === els.onboardingModal) { localStorage.setItem('swemaps.onboarded','1'); openOnboarding(false); } });
+  if (!localStorage.getItem('swemaps.onboarded')) { setTimeout(() => openOnboarding(true), 600); }
+
   document.addEventListener('keydown', (e) => {
     const tag = (e.target?.tagName || '').toLowerCase();
     const typing = tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable;
@@ -1432,6 +1467,7 @@ out center tags;`;
     const drawerOpen = !!sidebarEl?.classList.contains('open');
     const setDrawerSafe = (open) => { sidebarEl?.classList.toggle('open', !!open); backdropEl?.classList.toggle('open', !!open); };
     if (e.key === 'Escape') {
+      if (els.onboardingModal && !els.onboardingModal.classList.contains('hidden')) { localStorage.setItem('swemaps.onboarded','1'); els.onboardingModal.classList.add('hidden'); return; }
       if (els.shortcutsModal && !els.shortcutsModal.classList.contains('hidden')) { openShortcuts(false); return; }
       const iv = document.getElementById('img-viewer'); if (iv && !iv.classList.contains('hidden')) { closeImageViewer(); return; }
       if (els.multiView && !els.multiView.classList.contains('hidden')) { els.multiView.classList.add('hidden'); closeFullscreen(); return; }

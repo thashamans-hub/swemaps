@@ -14,6 +14,8 @@ DATA = ROOT / "data"
 OUT = DATA / "health.json"
 CTX = ssl._create_unverified_context()
 UA = {"User-Agent": "SweMapsHealthCheck/1.0"}
+PREV = {}
+TIMEOUT = 8
 
 def is_image_like(url: str) -> bool:
     u = (url or "").lower()
@@ -52,27 +54,33 @@ def check_one(cam):
     status = 0
     ok = False
     err = ""
+    ct = ""
     try:
         req = urllib.request.Request(url, headers=UA, method="HEAD")
         with urllib.request.urlopen(req, timeout=TIMEOUT, context=CTX) as r:
             status = getattr(r, "status", 200)
             ct = (r.headers.get("Content-Type") or "").lower()
             ok = 200 <= status < 400
-            if ct and ("text/html" in ct) and "image" not in ct and "jpeg" not in ct and "png" not in ct:
-                # many cams serve html pages; treat as reachable but not direct image
-                ok = True
-    except Exception as e:
-        # fallback GET
+    except Exception:
         try:
             req = urllib.request.Request(url, headers={**UA, "Range":"bytes=0-1024"})
             with urllib.request.urlopen(req, timeout=TIMEOUT, context=CTX) as r:
                 status = getattr(r, "status", 200)
+                ct = (r.headers.get("Content-Type") or "").lower()
                 ok = 200 <= status < 400
         except Exception as e2:
             err = str(e2)[:160]
             ok = False
     ms = int((time.time()-t0)*1000)
-    return cam["id"], {"ok": ok, "status": status, "ms": ms, "checkedAt": int(time.time()), "err": err}
+    prev = PREV.get(cam["id"], {}) if isinstance(PREV, dict) else {}
+    fail_count = int(prev.get("failCount") or 0)
+    if ok:
+        fail_count = 0
+        last_ok = int(time.time())
+    else:
+        fail_count += 1
+        last_ok = prev.get("lastOkAt")
+    return cam["id"], {"ok": ok, "status": status, "ms": ms, "checkedAt": int(time.time()), "lastOkAt": last_ok, "failCount": fail_count, "contentType": ct[:80], "err": err}
 
 def main():
     ap = argparse.ArgumentParser()
@@ -80,19 +88,20 @@ def main():
     ap.add_argument("--timeout", type=int, default=8)
     ap.add_argument("--workers", type=int, default=20)
     args = ap.parse_args()
-    global TIMEOUT
+    global TIMEOUT, PREV
     TIMEOUT = args.timeout
 
     cams = load_cams()
     if args.limit: cams = cams[:args.limit]
     print(f"Checking {len(cams)} cameras...")
 
-    prev = {}
+    global PREV
+    PREV = {}
     if OUT.exists():
-        try: prev = json.loads(OUT.read_text(encoding="utf-8")).get("cams", {})
+        try: PREV = json.loads(OUT.read_text(encoding="utf-8")).get("cams", {})
         except Exception: pass
 
-    results = dict(prev)
+    results = dict(PREV)
     done = 0
     okc = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:

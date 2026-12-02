@@ -16,7 +16,7 @@
   <a class="skip-link" href="#map">Hoppa till kartan</a>
   <div id="app">
     <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
-  <aside class="sidebar" id="sidebar" aria-label="Sidopanel">
+  <aside class="sidebar" id="sidebar" aria-label="Sidopanel" role="complementary">
       <div class="brand">
         <div class="brand-mark">SM</div>
         <div>
@@ -159,8 +159,11 @@
         <h2>Favoriter</h2>
         <p class="muted">Spara kameror du vill hitta snabbt.</p>
         <div id="fav-list" class="fav-list muted small">Inga favoriter ännu.</div>
-        <div class="row" style="margin-top:8px">
-          <button id="clear-favs" class="btn">Rensa favoriter</button>
+        <div class="row" style="margin-top:8px;flex-wrap:wrap">
+          <button id="export-favs" class="btn" type="button">Exportera</button>
+          <button id="import-favs-btn" class="btn" type="button">Importera</button>
+          <button id="clear-favs" class="btn" type="button">Rensa</button>
+          <input id="import-favs" type="file" accept="application/json" hidden>
         </div>
       </section>
 
@@ -194,7 +197,7 @@
         <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny">☰ Meny</button>
         <button id="near-me" class="btn map-btn" type="button" aria-label="Nära mig">📍 Nära mig</button>
       </div>
-      <div id="map"></div>
+      <div id="map" role="application" aria-label="Karta med kameror"></div>
       <button id="lan-banner" class="lan-banner" type="button">Visar bara Skåne – klicka för att visa alla län</button>
       <div class="map-overlay" id="map-overlay">
         <div class="overlay-card">
@@ -240,7 +243,20 @@
     <div id="img-viewer-stage" class="img-viewer-stage"><img id="img-viewer-img" alt="" /></div>
     <div id="img-viewer-meta" class="img-viewer-meta"></div>
   </div>
-  <div id="shortcuts-modal" class="modal hidden" aria-hidden="true">
+  <div id="onboarding-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Välkommen">
+    <div class="modal-card">
+      <div class="modal-head"><h2>Välkommen till SweMaps</h2><button id="onboarding-close" class="btn" type="button">Kom igång</button></div>
+      <div class="modal-body">
+        <p class="muted">Snabb karta över svenska trafik- och webbkameror.</p>
+        <div class="shortcut-row"><kbd>/</kbd><span>Sök kameror och platser</span></div>
+        <div class="shortcut-row"><kbd>R</kbd><span>Slumpa en kamera i vyn</span></div>
+        <div class="shortcut-row"><kbd>T</kbd><span>Växla mörkt/ljust läge</span></div>
+        <div class="shortcut-row"><kbd>S</kbd><span>Dela aktuell vy</span></div>
+        <p class="muted small">Tips: Skåne visas först för snabb start. Välj län eller "Visa alla län" för mer.</p>
+      </div>
+    </div>
+  </div>
+  <div id="shortcuts-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Kortkommandon">
     <div class="modal-card">
       <div class="modal-head"><h2>Kortkommandon</h2><button id="shortcuts-close" class="btn" type="button">Stäng</button></div>
       <div class="modal-body">
@@ -260,6 +276,6 @@
   <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
 </script>
-  <script src="app.js?v=mega-4"></script>
+  <script src="app.js?v=mega-5"></script>
 </body>
 </html>

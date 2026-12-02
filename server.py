@@ -34,6 +34,50 @@ class Handler(SimpleHTTPRequestHandler):
             return
         self.send_error(404, "Not Found")
 
+    def do_GET(self):
+        if self.path.startswith("/api/image-proxy"):
+            self.handle_image_proxy()
+            return
+        return super().do_GET()
+
+    def handle_image_proxy(self):
+        from urllib.parse import urlparse, parse_qs
+        qs = parse_qs(urlparse(self.path).query)
+        url = (qs.get("url") or [""])[0].strip()
+        if not (url.startswith("http://") or url.startswith("https://")):
+            self.send_error(400, "Missing or invalid url")
+            return
+        try:
+            req = Request(url, headers={"User-Agent":"SweMapsImageProxy/1.0","Accept":"image/*,*/*;q=0.8"})
+            with urlopen(req, timeout=12) as resp:
+                data = resp.read(5 * 1024 * 1024 + 1)
+                if len(data) > 5 * 1024 * 1024:
+                    self.send_error(413, "Image too large")
+                    return
+                ct = resp.headers.get("Content-Type", "application/octet-stream")
+                status = resp.status
+            self.send_response(status)
+            self.send_header("Content-Type", ct)
+            self.send_header("Cache-Control", "public, max-age=300, s-maxage=900")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+        except HTTPError as e:
+            data = e.read() or str(e).encode("utf-8", errors="replace")
+            self.send_response(e.code)
+            self.send_header("Content-Type", "application/octet-stream")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            self.wfile.write(data)
+        except Exception as e:
+            payload = json.dumps({"error": str(e)}).encode("utf-8")
+            self.send_response(502)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            self.wfile.write(payload)
+
     def handle_trafikverket_proxy(self):
         length = int(self.headers.get("Content-Length", "0") or "0")
         body = self.rfile.read(length) if length > 0 else b""

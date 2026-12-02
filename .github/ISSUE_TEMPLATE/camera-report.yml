@@ -1,0 +1,48 @@
+name: Kamerarapport
+description: Rapportera fel kamera, trasig bild eller felaktig metadata
+title: "[Kamera]: "
+labels: ["camera-report"]
+body:
+  - type: input
+    id: camera_id
+    attributes:
+      label: Kamera-ID
+      placeholder: t.ex. windy/1498769200
+    validations:
+      required: false
+  - type: input
+    id: name
+    attributes:
+      label: Kameranamn
+    validations:
+      required: false
+  - type: input
+    id: url
+    attributes:
+      label: Bild/stream-URL
+    validations:
+      required: false
+  - type: input
+    id: coords
+    attributes:
+      label: Koordinater
+      placeholder: lat,lon
+  - type: dropdown
+    id: issue
+    attributes:
+      label: Problemtyp
+      options:
+        - Trasig bild/stream
+        - Fel plats
+        - Fel namn/metadata
+        - Duplicat
+        - Annat
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Detaljer
+      description: Vad är fel och vad borde det vara?
+    validations:
+      required: true

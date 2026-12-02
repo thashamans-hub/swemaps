@@ -12,12 +12,13 @@ SweMaps är en snabb, statisk kartapp för svenska kameror – byggd för att hi
 - **Skåne först**: snabb start med Skåne, välj län/alla län via top-panel.
 - **Epic UI**: glassmorphism, HUD med live-antal i vy, mörkt läge med mörk baskarta (CartoDB Dark Matter), responsiv mobil-drawer.
 - **Sök & filter**: global sök, sök i filterpanel, bara aktiva trafikkameror, dölj trasiga (hälsokoll), bara bild-URL, bara favoriter, källa, kategori, återställ filter.
-- **Favoriter & senast visade**: sparas lokalt i webbläsaren.
+- **Favoriter & senast visade**: sparas lokalt i webbläsaren, med export/import (JSON).
 - **Kameravisning**: popup i karta, uppdatera bild, helskärm/bildvisare med zoom/pan/tidsstämpel, lägg till i multivisning, kopiera koordinat, Google Maps, rapportera fel.
 - **Multivisning**: se flera kameror samtidigt.
 - **Slumpa kamera**: hoppa till en slumpad kamera i aktuell vy.
 - **Delning**: permalänk kopierar aktuell vy/filter/län.
 - **PWA**: manifest + service worker för installering/offline-shell.
+- **Onboarding & A11y**: första-besök-guide, fokusmarkering, reduced-motion, dialog-ARIA.
 - **Tangentbordsgenvägar**: `/` sök, `T` tema, `S` dela, `R` slumpa, `F` meny/fokus, `?` hjälp, `Esc` stäng.
 - **Valfria nycklar**: Trafikverket API-nyckel och Windy Webcams API-nyckel.
 - **Valfri bildproxy**: eget proxy-prefix för CORS/cache (t.ex. `https://wsrv.nl/?url=`).
@@ -90,6 +91,23 @@ data/
 
 - `data/manual-webcams.json` - kuraterade kameror som mergas in i län-chunks via `py scripts/split_by_lan.py`.
 
+
+
+## Kvalitet & automation
+
+- `py scripts/validate_data.py` - validerar data och skriver `data/quality-report.json`.
+- `py scripts/health_check.py` - rikare hälsokoll (status, latens, failCount, lastOkAt).
+- `data/camera.schema.json` - enkel JSON-schema för webbkameraobjekt.
+- `.github/workflows/ci.yml` - py_compile, node --check, datavalidering.
+- `.github/ISSUE_TEMPLATE/camera-report.yml` - kamerarapportmall; popup-länken förifyller fält.
+
+## Bildproxy (CORS/cache)
+
+- Lokal: `server.py` har `/api/image-proxy?url=...`
+- Netlify: `netlify/functions/image-proxy.mjs`
+- Vercel: `api/image-proxy.mjs`
+
+Sätt proxy-prefix i UI (t.ex. `/api/image-proxy?url=`) för bättre bildkompatibilitet.
 ## Datakällor & ansvar
 
 - Trafikverket: officiellt öppet API/data (med nyckel för live).
