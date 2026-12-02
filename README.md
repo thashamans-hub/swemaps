@@ -88,6 +88,11 @@ data/
 .github/workflows/          # Automation
 ```
 
+## Statiska källor
+
+- `data/osm-webcams.json` - OSM-webbkameror (Overpass-extrakt) som statisk fallback.
+- `data/windy-se-webcams.json` - inbyggd Windy/Webcams.travel-SE-lista.
+
 ## Manuella källor
 
 - `data/manual-webcams.json` - kuraterade kameror som mergas in i län-chunks via `py scripts/split_by_lan.py`.

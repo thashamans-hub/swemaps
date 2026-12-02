@@ -1,0 +1,3742 @@
+[
+  {
+    "id": "osm/node/1225877977",
+    "lat": 59.9118301,
+    "lon": 10.7329247,
+    "name": "Raadhuskaia",
+    "url": "https://www.oslohavn.no/webcam/raadhusintranett.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Oslo Havn",
+    "website": "https://www.oslohavn.no/no/meny/webkamera/"
+  },
+  {
+    "id": "osm/node/1329541658",
+    "lat": 59.9704165,
+    "lon": 10.6491082,
+    "name": "Utsikt fra Voksenlia",
+    "url": "http://voksenlia.net/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Steinar Midtskogen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1354630613",
+    "lat": 59.061926,
+    "lon": 10.9833161,
+    "name": "Webkamera KJERRINGHOLMEN",
+    "url": "https://www.kjerringholmen.com/webkamera/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1406887114",
+    "lat": 61.4972378,
+    "lon": 23.7653579,
+    "name": "WebCamera",
+    "url": "http://panoramablick.com/finnland_tampere.htm",
+    "description": "Web camera over Tammerkoski river",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417673808",
+    "lat": 59.1803454,
+    "lon": 10.2061295,
+    "name": "E18 Fokserød (116 moh - sanderfjod)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=111712",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417673912",
+    "lat": 68.4597241,
+    "lon": 15.1811255,
+    "name": "E10 Raftsundet (13moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=231975",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417673980",
+    "lat": 66.555035,
+    "lon": 15.3237127,
+    "name": "E6 Saltfjellet mot saltdalen (674 moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=163123",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674017",
+    "lat": 68.8690666,
+    "lon": 17.4771424,
+    "name": "Fv848 Fornes (9moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=208384",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674046",
+    "lat": 59.5176448,
+    "lon": 10.7251726,
+    "name": "E6 Sonsveien",
+    "url": "http://webkamera.vegvesen.no/kamera?id=113087",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674047",
+    "lat": 61.1696755,
+    "lon": 10.4107463,
+    "name": "E6 Fåberg",
+    "url": "http://webkamera.vegvesen.no/kamera?id=109105",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674075",
+    "lat": 59.5110713,
+    "lon": 10.2078461,
+    "name": "Grelland",
+    "url": "https://www.vegvesen.no/trafikk/vaerveikamera/0729012?lng=10.20783&lat=59.51106&zoom=16",
+    "description": "Kamera og værstasjon  Retning Larvik",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674160",
+    "lat": 63.5083611,
+    "lon": 10.1336087,
+    "name": "Rørvik ferjekai",
+    "url": "http://webkamera.vegvesen.no/kamera?id=207738",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674247",
+    "lat": 68.6181915,
+    "lon": 17.6429954,
+    "name": "E6 Øse (271moh - retning Bjerkvik)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=100083",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674279",
+    "lat": 66.0529557,
+    "lon": 13.5820721,
+    "name": "E6 Osen (Korgfjellet)",
+    "url": "https://www.vegvesen.no/public/webkamera/kamera?id=100082",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674302",
+    "lat": 61.8405419,
+    "lon": 11.9927765,
+    "name": "Rv26 Skarvan",
+    "url": "http://webkamera.vegvesen.no/kamera?id=109114",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674313",
+    "lat": 67.2230384,
+    "lon": 15.4123894,
+    "name": "E6 Tussvika (93moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=100081",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674319",
+    "lat": 59.3308149,
+    "lon": 10.3789855,
+    "name": "E18 Tveiten (13 moh - retning Drammen)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=209649",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674403",
+    "lat": 67.004223,
+    "lon": 14.898736,
+    "name": "Fv813 Beiarfjellet (598moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=199416",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674420",
+    "lat": 63.1383909,
+    "lon": 10.2548906,
+    "name": "E6 Horg (42 moh - retning Trondheim)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=197147",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674470",
+    "lat": 59.3499443,
+    "lon": 10.8983637,
+    "name": "E6 Karlshus (54 moh - retninf Svinesund)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=109137",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674541",
+    "lat": 59.301183,
+    "lon": 11.6721983,
+    "name": "Fv21 Strømsfoss (117 moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=109117",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674602",
+    "lat": 68.626946,
+    "lon": 16.592498,
+    "name": "E10 Tjeldsundbrua øst (30moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=100085",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674814",
+    "lat": 63.6559905,
+    "lon": 12.2144329,
+    "name": "Fv. 72 Innsmoen",
+    "url": "https://webkamera.atlas.vegvesen.no/public/kamera?id=113241",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674918",
+    "lat": 61.5746887,
+    "lon": 11.004462,
+    "name": "Rv3 Koppang (283moh - retning Rena)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=109128",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674957",
+    "lat": 62.4825785,
+    "lon": 10.3894506,
+    "name": "Kvikneskogen (692 moh Retning Trondelag)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=109201",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674975",
+    "lat": 68.5299953,
+    "lon": 17.4254564,
+    "name": "E10 Trollvikdal (162moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=208374",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1568010458",
+    "lat": 60.1708237,
+    "lon": 10.3923653,
+    "name": "nettkamera Ringkollen",
+    "url": "http://www.skiforeningen.no/cgi/webcam.cgi?id=4",
+    "description": "The camera is in the garage in the parking lot where the trails start. There is also a weather station with its own website.",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1568010468",
+    "lat": 60.4537016,
+    "lon": 10.6444033,
+    "name": "webcam Lygnasæter",
+    "url": "http://hadeland-ski.no/bilde_lygna.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Øståsen Skiløyper",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1671401684",
+    "lat": 60.076422,
+    "lon": 10.6554247,
+    "name": "Webcam and weather station at Kikutstua",
+    "url": "http://www.kikutstua.no/index.php?side=vaer",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Skiforeningen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1699104246",
+    "lat": 55.7177443,
+    "lon": 13.2177804,
+    "name": "Webbkamera",
+    "url": "http://axis.com",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/2073338256",
+    "lat": 60.9415352,
+    "lon": 11.1912646,
+    "name": "STENFJELLHYTTA - UTSIKT MOT SØR-VEST",
+    "url": "https://www.hht.no/stenfjellhytta-kamera-sv-siste-bilder/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/2536217600",
+    "lat": 63.546461,
+    "lon": 23.6888793,
+    "name": "Kaustinen Webcam",
+    "url": "http://webcam.kaustinen.fi/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4345802101",
+    "lat": 63.4407721,
+    "lon": 10.409824,
+    "name": "Brattøra",
+    "url": "http://tsftp.no/Trondheim/cam145_1_image.jpg",
+    "description": "Havnegata/Brattørkaia",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346086233",
+    "lat": 63.4364798,
+    "lon": 10.3916649,
+    "name": "Trondheim Havn",
+    "url": "http://trondheimhavn.no/brattorbassenget-webkamera.aspx",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346086236",
+    "lat": 63.4364883,
+    "lon": 10.3916471,
+    "name": "Trondheim Havn",
+    "url": "http://trondheimhavn.no/innseiling-webkamera.aspx",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346086237",
+    "lat": 63.4364915,
+    "lon": 10.391665,
+    "name": "Trondheim Havn",
+    "url": "http://trondheimhavn.no/turistskipskaia-webkamera.aspx",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346086245",
+    "lat": 63.4408468,
+    "lon": 10.409747,
+    "name": "Pirsenteret",
+    "url": "https://tsftp.no/Trondheim/cam145_2_image.jpg",
+    "description": "Godsterminal og Pirsenteret på Brattøra",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346086247",
+    "lat": 63.4412903,
+    "lon": 10.4022738,
+    "name": "Trondheim Havn",
+    "url": "http://trondheimhavn.no/turistskipskaia-webkamera.aspx",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346113211",
+    "lat": 63.4406588,
+    "lon": 10.410426,
+    "name": "Nordre avslastingsvei",
+    "url": "https://tsftp.no/Trondheim/cam145_9_image.jpg",
+    "description": "Riksvei 706 på Brattøra",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346113212",
+    "lat": 63.4434179,
+    "lon": 10.4033544,
+    "name": "Turistskipskaia",
+    "url": "http://tsftp.no/Trondheim/cam157_9_1.jpg",
+    "description": "Her legger cruiseskipene til ved anløp til Trondheim",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346113214",
+    "lat": 63.4408049,
+    "lon": 10.4097839,
+    "name": "Rockheim",
+    "url": "https://tsftp.no/Trondheim/cam145_5_image.jpg",
+    "description": "Utsikt mot det nasjonale museet for populærmusikk",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4346113215",
+    "lat": 63.4409407,
+    "lon": 10.4098377,
+    "name": "Pir II Syd",
+    "url": "https://tsftp.no/Trondheim/cam145_3_image.jpg",
+    "description": "Gods- og industriområde",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4347148906",
+    "lat": 63.4323457,
+    "lon": 10.3675112,
+    "name": "Skansen / Ila",
+    "url": "https://tsftp.no/Trondheim/cam63_1.jpg",
+    "description": "Småbåt- og gjestehavnplass",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4347148907",
+    "lat": 63.4326075,
+    "lon": 10.3666637,
+    "name": "Ila",
+    "url": "http://tsftp.no/Trondheim/cam58_ila.jpg",
+    "description": "Her losses og lastes korn- og andre bulkvarer",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4347148909",
+    "lat": 63.4349865,
+    "lon": 10.3982704,
+    "name": "Kanalen",
+    "url": "https://tsftp.no/Trondheim/cam82_1.jpg",
+    "description": "Småbåthavn ved Trondheim Sentralstasjon",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4347148910",
+    "lat": 63.4364764,
+    "lon": 10.391649,
+    "name": "Trondheim Havn",
+    "url": "http://trondheimhavn.no/ila-webkamera.aspx",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4347148911",
+    "lat": 63.436483,
+    "lon": 10.3916367,
+    "name": "Trondheim Havn",
+    "url": "http://trondheimhavn.no/ila-webkamera.aspx",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4347148912",
+    "lat": 63.441311,
+    "lon": 10.4108168,
+    "name": "Kullkranpiren",
+    "url": "https://tsftp.no/Trondheim/cam145_8_image.jpg",
+    "description": "Her losses og lastes stål til gjenvinning",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4347148913",
+    "lat": 63.4430389,
+    "lon": 10.426372,
+    "name": "Ladehammerkaia",
+    "url": "http://tsftp.no/Trondheim/cam54_1.jpg",
+    "description": "Aktivt industriområde",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4347194671",
+    "lat": 63.4408913,
+    "lon": 10.4098051,
+    "name": "Hurtigrutekaia",
+    "url": "http://tsftp.no/Trondheim/cam145_4_image.jpg",
+    "description": "Stillbilder fra Trondheims mest trafikkerte kai",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/4385224174",
+    "lat": 59.9622431,
+    "lon": 10.9748168,
+    "name": "E6 Djupdalen",
+    "url": "https://www.vegvesen.no/trafikkinformasjon/reiseinformasjon/trafikkmeldinger/webkamera/#/vis/804808/video",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178759482",
+    "lat": 63.3792687,
+    "lon": 10.3169293,
+    "name": "Webbkamera",
+    "url": "https://www.vegvesen.no/Trafikkinformasjon/Reiseinformasjon/Trafikkmeldinger/Webkamera?kamera=1775594&zoom=16",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178759483",
+    "lat": 63.4262408,
+    "lon": 10.6639578,
+    "name": "Webbkamera",
+    "url": "https://www.vegvesen.no/Trafikkinformasjon/Reiseinformasjon/Trafikkmeldinger/Webkamera?kamera=263031",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178759484",
+    "lat": 63.3236549,
+    "lon": 10.2444734,
+    "name": "Webbkamera",
+    "url": "https://www.vegvesen.no/Trafikkinformasjon/Reiseinformasjon/Trafikkmeldinger/Webkamera?kamera=844219",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178759485",
+    "lat": 63.3763367,
+    "lon": 10.3125642,
+    "name": "Webbkamera",
+    "url": "http://82.194.220.158:1030/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178759486",
+    "lat": 63.3781867,
+    "lon": 10.311614,
+    "name": "Webbkamera",
+    "url": "https://metnet.no/custcams/granasen1/laget/webcam_hd.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178759487",
+    "lat": 63.4175492,
+    "lon": 10.2609034,
+    "name": "Webbkamera",
+    "url": "http://skiklubben.no/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178759488",
+    "lat": 63.4209642,
+    "lon": 10.3887359,
+    "name": "Webbkamera",
+    "url": "https://no.webcams.travel/webcam/fullscreen/1383606601",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178867048",
+    "lat": 63.4207541,
+    "lon": 10.3891508,
+    "name": "Webbkamera",
+    "url": "https://no.webcams.travel/webcam/fullscreen/1383606603",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/5178867051",
+    "lat": 63.4165648,
+    "lon": 10.4170719,
+    "name": "Webbkamera",
+    "url": "http://www.seljeseth.com/P15/webcam/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/6226005407",
+    "lat": 66.2299612,
+    "lon": 13.8736444,
+    "name": "E6 Yttervika",
+    "url": "https://www.vegvesen.no/public/webkamera/kamera?id=2544434",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/6997134489",
+    "lat": 60.7999479,
+    "lon": 21.4097256,
+    "name": "Webbkamera",
+    "url": "http://83.146.244.118/video1.mjpeg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/6997134490",
+    "lat": 60.7980332,
+    "lon": 21.4040027,
+    "name": "Webbkamera",
+    "url": "http://83.146.208.254:81/cgi-bin/guestimage.html",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/6997134491",
+    "lat": 60.7980312,
+    "lon": 21.4039971,
+    "name": "Webbkamera",
+    "url": "http://83.146.208.254/cgi-bin/guestimage.html",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/7111001375",
+    "lat": 63.3483735,
+    "lon": 10.3706261,
+    "name": "Webbkamera",
+    "url": "https://www.vegvesen.no/Trafikkinformasjon/Reiseinformasjon/Trafikkmeldinger/Webkamera?kamera=2839444&zoom=15",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8244685419",
+    "lat": 59.4223942,
+    "lon": 24.7737102,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam050.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8244685420",
+    "lat": 59.4231229,
+    "lon": 24.7765882,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam049.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8262484528",
+    "lat": 59.4084518,
+    "lon": 24.6853208,
+    "name": "Tallinna linn",
+    "url": "https://ristmikud.tallinn.ee/last/cam067.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Tallinna linn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8285110010",
+    "lat": 59.432653,
+    "lon": 24.7633203,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam008.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8285110011",
+    "lat": 59.4326496,
+    "lon": 24.7633368,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam081.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8285110013",
+    "lat": 59.432774,
+    "lon": 24.7634412,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam080.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8308243434",
+    "lat": 59.4108491,
+    "lon": 24.6654572,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam085.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8308243435",
+    "lat": 59.4108301,
+    "lon": 24.6641989,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam086.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8308935329",
+    "lat": 59.4083553,
+    "lon": 24.6846192,
+    "name": "Tallinna linn",
+    "url": "https://ristmikud.tallinn.ee/last/cam068.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Tallinna linn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8316802322",
+    "lat": 59.4021735,
+    "lon": 24.7288122,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam123.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8339014994",
+    "lat": 59.42704,
+    "lon": 24.7716131,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam100.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8339014995",
+    "lat": 59.4271372,
+    "lon": 24.7715128,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam099.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8374973719",
+    "lat": 59.4213863,
+    "lon": 24.7699931,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam054.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8374973721",
+    "lat": 59.4204447,
+    "lon": 24.7684793,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam046.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8375016090",
+    "lat": 59.4210756,
+    "lon": 24.7658276,
+    "name": "Tallinn",
+    "url": "https://ristmikud.tallinn.ee/last/cam109.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Tallinn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8389995579",
+    "lat": 59.4045876,
+    "lon": 24.7372057,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam233.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8409361782",
+    "lat": 59.42719,
+    "lon": 24.7214328,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam007.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8409361784",
+    "lat": 59.4275086,
+    "lon": 24.7203678,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam134.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8409361785",
+    "lat": 59.4276283,
+    "lon": 24.7203528,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam133.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8409361787",
+    "lat": 59.4270548,
+    "lon": 24.7203082,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam132.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8415804351",
+    "lat": 59.4144304,
+    "lon": 24.7397334,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam096.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8511429113",
+    "lat": 59.4344544,
+    "lon": 24.7519626,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam001.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8511429114",
+    "lat": 59.4344492,
+    "lon": 24.7519482,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam002.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8511429116",
+    "lat": 59.4347719,
+    "lon": 24.7481825,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam055.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8511439817",
+    "lat": 59.4348074,
+    "lon": 24.7477434,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam057.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8511439818",
+    "lat": 59.434777,
+    "lon": 24.7481907,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam056.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8762309193",
+    "lat": 59.5645043,
+    "lon": 10.2670441,
+    "name": "Vekta",
+    "url": "http://root:S0mmer2o21@nordrejarlsbergbrygge.ddns.net:8086/ISAPI/Streaming/Channels/101/picture",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8792958972",
+    "lat": 59.3764881,
+    "lon": 24.7466371,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam058.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8792958973",
+    "lat": 59.37648,
+    "lon": 24.7466456,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam059.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8852411799",
+    "lat": 63.441261,
+    "lon": 10.4107538,
+    "name": "Transittkaia",
+    "url": "http://tsftp.no/Trondheim/cam145_7_image.jpg",
+    "description": "Her losses og lastes stål til bygg- og anleggsbransjen",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8852411800",
+    "lat": 63.4325904,
+    "lon": 10.3666436,
+    "name": "Trolla / Høvringen",
+    "url": "http://tsftp.no/Trondheim/cam145_6_image.jpg",
+    "description": "Tankanlegg for lagring og distribusjon av bensiner, diesel og lette fyringsoljer",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8852411801",
+    "lat": 63.4410037,
+    "lon": 10.409898,
+    "name": "Munkholmen",
+    "url": "http://tsftp.no/Trondheim/cam145_11_image.jpg",
+    "description": "Turistattraksjon som har fått sitt navn etter klosterdriften fram til 1537",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8852411802",
+    "lat": 63.4410413,
+    "lon": 10.4099307,
+    "name": "Munkholmbåten",
+    "url": "http://tsftp.no/Trondheim/cam145_12_image.jpg",
+    "description": "Munkholmbåten frakter passasjerer ut til øya",
+    "operator": "Trondheim Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8852446646",
+    "lat": 63.7843406,
+    "lon": 11.4377841,
+    "name": "Verdal",
+    "url": "http://tsftp.no/Trondheim/verdal225.jpg",
+    "description": "Midt-Norges største utskipingskai for kalk",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8852459976",
+    "lat": 64.4642645,
+    "lon": 11.4922785,
+    "name": "Namsos",
+    "url": "http://tsftp.no/Trondheim/k13_30.jpg",
+    "description": "Tømmer- og stykkgodskai",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8931143878",
+    "lat": 59.4273953,
+    "lon": 24.7422563,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam070.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8931143905",
+    "lat": 59.4273892,
+    "lon": 24.7422555,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam069.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8944843510",
+    "lat": 59.429396,
+    "lon": 24.7569636,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam114.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8944866559",
+    "lat": 59.4293936,
+    "lon": 24.7569658,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam113.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8944866567",
+    "lat": 59.4325228,
+    "lon": 24.7401705,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam003.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8946798793",
+    "lat": 59.425823,
+    "lon": 24.8009012,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam115.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8946801385",
+    "lat": 59.4223987,
+    "lon": 24.7885123,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam078.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8960636573",
+    "lat": 59.4033859,
+    "lon": 24.7303624,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam088.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8960636582",
+    "lat": 59.4034687,
+    "lon": 24.7301904,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam089.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8960636592",
+    "lat": 59.4033949,
+    "lon": 24.7303714,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam087.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8960730399",
+    "lat": 59.4022721,
+    "lon": 24.7104641,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam025.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8960730410",
+    "lat": 59.4022719,
+    "lon": 24.710471,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam027.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8977616846",
+    "lat": 59.4098756,
+    "lon": 24.7362367,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam105.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8983872378",
+    "lat": 59.4328248,
+    "lon": 24.7460268,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam065.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8983872383",
+    "lat": 59.4293952,
+    "lon": 24.7569565,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam112.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8983872386",
+    "lat": 59.4328251,
+    "lon": 24.746056,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam066.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/8983922484",
+    "lat": 59.431508,
+    "lon": 24.7373768,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam014.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9001728501",
+    "lat": 59.4396799,
+    "lon": 24.7075206,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam147.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9001728502",
+    "lat": 59.4395886,
+    "lon": 24.7080604,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam146.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9006852270",
+    "lat": 59.4391492,
+    "lon": 24.775074,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam128.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9006852298",
+    "lat": 59.4391489,
+    "lon": 24.7750653,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam127.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9006925944",
+    "lat": 59.4413706,
+    "lon": 24.7712755,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam179.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9006925954",
+    "lat": 59.4357118,
+    "lon": 24.7573146,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam248.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9006926008",
+    "lat": 59.4424036,
+    "lon": 24.7744273,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam181.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9006926015",
+    "lat": 59.4356817,
+    "lon": 24.7578724,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam247.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9006943540",
+    "lat": 59.4422902,
+    "lon": 24.7752106,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam180.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9006943552",
+    "lat": 59.4404969,
+    "lon": 24.7653716,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam178.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9026571700",
+    "lat": 59.4284426,
+    "lon": 24.7760419,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam039.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9026571703",
+    "lat": 59.4282727,
+    "lon": 24.7760048,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam037.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9026617628",
+    "lat": 59.428269,
+    "lon": 24.7760016,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam038.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9026781961",
+    "lat": 59.4348604,
+    "lon": 24.7641993,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam082.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9026781975",
+    "lat": 59.4347672,
+    "lon": 24.7646222,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam083.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9041090231",
+    "lat": 59.40987,
+    "lon": 24.7362311,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam106.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9043801201",
+    "lat": 59.4342016,
+    "lon": 24.7682176,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam155.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9043898518",
+    "lat": 59.4289314,
+    "lon": 24.7264149,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam033.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9043898519",
+    "lat": 59.4312059,
+    "lon": 24.7386217,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam019.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9043898530",
+    "lat": 59.4312097,
+    "lon": 24.7386235,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam018.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9212499975",
+    "lat": 59.4242121,
+    "lon": 24.7860292,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam009.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9458192160",
+    "lat": 60.158677,
+    "lon": 24.7352659,
+    "name": "Hotel Matts Matinkylä, Espoo - Live Street view",
+    "url": "yes",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": "https://www.youtube.com/watch?v=LLFt5TkX0uQ"
+  },
+  {
+    "id": "osm/node/9573145792",
+    "lat": 59.4342782,
+    "lon": 24.7687691,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam154.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9573145793",
+    "lat": 59.4331606,
+    "lon": 24.7783412,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam151.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9609195445",
+    "lat": 59.409612,
+    "lon": 24.7359653,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam016.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9670471413",
+    "lat": 59.4374604,
+    "lon": 24.7570702,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam250.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9705777362",
+    "lat": 59.4037071,
+    "lon": 24.7342439,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam026.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9740023644",
+    "lat": 59.4273908,
+    "lon": 24.7422484,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam125.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9749833820",
+    "lat": 59.4319263,
+    "lon": 24.7845491,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam153.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9757760870",
+    "lat": 59.3883602,
+    "lon": 24.7184053,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam107.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9757760875",
+    "lat": 59.3883565,
+    "lon": 24.718397,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam108.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9876952543",
+    "lat": 59.4320697,
+    "lon": 24.7853115,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam156.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9877087884",
+    "lat": 59.4242093,
+    "lon": 24.7860307,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam084.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9934341320",
+    "lat": 59.428122,
+    "lon": 24.7262455,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam032.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9934341329",
+    "lat": 59.433893,
+    "lon": 24.7222512,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam215.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9934341332",
+    "lat": 59.4338921,
+    "lon": 24.7222414,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam214.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9937632464",
+    "lat": 59.4365591,
+    "lon": 24.7330857,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam061.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9937632465",
+    "lat": 59.4365745,
+    "lon": 24.7330998,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam062.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9937721922",
+    "lat": 59.4328498,
+    "lon": 24.7163818,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam063.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9983775773",
+    "lat": 59.4316299,
+    "lon": 24.7818035,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam157.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/9983775774",
+    "lat": 59.431659,
+    "lon": 24.7825592,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam160.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/10271020502",
+    "lat": 56.9496377,
+    "lon": 24.1062362,
+    "name": "Webbkamera",
+    "url": "https://balticlivecam.com/cameras/latvia/riga/domcik/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/10989628591",
+    "lat": 59.4009293,
+    "lon": 24.6950207,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam206.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/10989628592",
+    "lat": 59.4011483,
+    "lon": 24.6941959,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam207.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11009364703",
+    "lat": 59.49286,
+    "lon": 18.2548637,
+    "name": "Webbkamera",
+    "url": "https://trafiken.nu/stockholm/kameror/276-roslagsvagen/stava/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11093721980",
+    "lat": 60.0814129,
+    "lon": 22.0108103,
+    "name": "Webbkamera",
+    "url": "http://www.groto.dy.fi/view/view.shtml?id=7469&imagePath=%2Fmjpg%2Fvideo.mjpg&size=1&camera=1",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11099604586",
+    "lat": 60.1478225,
+    "lon": 24.7545155,
+    "name": "Nokkalan Majakka Webcam",
+    "url": "yes",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/nokkalan-majakka-espoo.html"
+  },
+  {
+    "id": "osm/node/11099648010",
+    "lat": 60.1663455,
+    "lon": 24.9431946,
+    "name": "Erottaja Webcam",
+    "url": "yes",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/helsinki-erottaja-square.html"
+  },
+  {
+    "id": "osm/node/11099663809",
+    "lat": 60.3251896,
+    "lon": 24.7395693,
+    "name": "Serena Webcam",
+    "url": "yes",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/serena-waterpark-ski-cam.html"
+  },
+  {
+    "id": "osm/node/11167590341",
+    "lat": 59.4364841,
+    "lon": 24.7514783,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam124.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11224585207",
+    "lat": 61.455876,
+    "lon": 23.8485122,
+    "name": "Webbkamera",
+    "url": "https://flycam.panomax.com/poas-tieteenkatu18",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11775366778",
+    "lat": 59.435512,
+    "lon": 24.764472,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam140.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11775366779",
+    "lat": 59.43575,
+    "lon": 24.7648571,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam150.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11806590898",
+    "lat": 63.1027181,
+    "lon": 21.5932616,
+    "name": "Webbkamera",
+    "url": "https://rtsp.me/embed/GbrTEkhK/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11806608252",
+    "lat": 62.8133433,
+    "lon": 21.2401626,
+    "name": "Webbkamera",
+    "url": "https://rtsp.me/embed/zB3QFHiZ/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11806635004",
+    "lat": 63.2046415,
+    "lon": 21.4894697,
+    "name": "Webbkamera",
+    "url": "https://rtsp.me/embed/b37zaHrb/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11833044409",
+    "lat": 59.4302139,
+    "lon": 24.7779814,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam042.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11833044410",
+    "lat": 59.4302127,
+    "lon": 24.7779988,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam043.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11941707860",
+    "lat": 56.9424874,
+    "lon": 24.1141091,
+    "name": "Webbkamera",
+    "url": "https://balticlivecam.com/cameras/latvia/riga/riga-central-market/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11956502415",
+    "lat": 59.4347308,
+    "lon": 24.7332768,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam210.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11983502213",
+    "lat": 59.4484123,
+    "lon": 24.7116464,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam148.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11983502214",
+    "lat": 59.4482546,
+    "lon": 24.7123537,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam149.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12003695284",
+    "lat": 59.4400926,
+    "lon": 24.7393091,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam212.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12043164464",
+    "lat": 56.9496445,
+    "lon": 24.1105985,
+    "name": "Webbkamera",
+    "url": "https://balticlivecam.com/cameras/latvia/riga/freedom-monument-square/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12063512345",
+    "lat": 59.4424805,
+    "lon": 24.7427107,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam201.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12063512346",
+    "lat": 59.4426193,
+    "lon": 24.7427824,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam200.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12084807666",
+    "lat": 59.4489315,
+    "lon": 24.6983964,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam138.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12084807667",
+    "lat": 59.4490689,
+    "lon": 24.697868,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam139.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12105768194",
+    "lat": 56.9457379,
+    "lon": 24.0922497,
+    "name": "Webbkamera",
+    "url": "https://balticlivecam.com/cameras/latvia/riga/11-november-embankment/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12105791441",
+    "lat": 56.9471733,
+    "lon": 24.1121769,
+    "name": "Webbkamera",
+    "url": "https://balticlivecam.com/cameras/latvia/riga/audeju-street/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12105809292",
+    "lat": 56.9441262,
+    "lon": 24.0942302,
+    "name": "Webbkamera",
+    "url": "https://balticlivecam.com/cameras/latvia/riga/panorama-of-riga/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12105809293",
+    "lat": 56.9497213,
+    "lon": 24.1103287,
+    "name": "Webbkamera",
+    "url": "https://balticlivecam.com/cameras/latvia/riga/livu-square/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12105814713",
+    "lat": 56.9512227,
+    "lon": 24.0839406,
+    "name": "Webbkamera",
+    "url": "https://balticlivecam.com/cameras/latvia/riga/vansu-bridge/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12161786136",
+    "lat": 59.402552,
+    "lon": 24.7256825,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam130.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12161786152",
+    "lat": 59.404995,
+    "lon": 24.738777,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam234.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12161979021",
+    "lat": 59.4051554,
+    "lon": 24.7005602,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam135.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12161979022",
+    "lat": 59.4049694,
+    "lon": 24.701163,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam072.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12178633781",
+    "lat": 59.4438332,
+    "lon": 24.7497719,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam141.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12178633782",
+    "lat": 59.4438416,
+    "lon": 24.7497689,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam142.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12178633783",
+    "lat": 59.4438395,
+    "lon": 24.7497865,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam143.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12404278835",
+    "lat": 59.4400471,
+    "lon": 24.7385765,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam211.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12412776180",
+    "lat": 56.2125164,
+    "lon": 15.5938558,
+    "name": "Karlskrona Västra österut",
+    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638150.jpg?type=fullsize&maxage=140",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12412776181",
+    "lat": 56.2125292,
+    "lon": 15.5938244,
+    "name": "Karlskrona Västra västerut",
+    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638149.jpg?type=fullsize&maxage=140",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12445630204",
+    "lat": 59.4605633,
+    "lon": 24.9055697,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam166.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12496592698",
+    "lat": 59.3880058,
+    "lon": 24.6836258,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam075.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12590061541",
+    "lat": 59.4351601,
+    "lon": 24.7599601,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam245.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12708067246",
+    "lat": 59.4231285,
+    "lon": 24.7425442,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam228.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12742197701",
+    "lat": 61.5165194,
+    "lon": 23.6819785,
+    "name": "Webbkamera",
+    "url": "https://skyviewlive.roundshot.com/hiedanranta/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12742211901",
+    "lat": 61.5074181,
+    "lon": 23.818857,
+    "name": "Webbkamera",
+    "url": "https://skyviewlive.roundshot.com/tays/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12747535125",
+    "lat": 59.4325205,
+    "lon": 24.7162633,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam064.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12751905035",
+    "lat": 59.4025241,
+    "lon": 24.7256491,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam129.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12751905039",
+    "lat": 59.4051275,
+    "lon": 24.7012217,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam071.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12751905064",
+    "lat": 59.4099089,
+    "lon": 24.6742886,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam244.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12751905075",
+    "lat": 59.402329,
+    "lon": 24.7163653,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam199.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12751905076",
+    "lat": 59.4023277,
+    "lon": 24.7214452,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam198.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12751905077",
+    "lat": 59.403703,
+    "lon": 24.7342255,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam030.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12751905080",
+    "lat": 59.4099021,
+    "lon": 24.6742795,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam243.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12770517978",
+    "lat": 59.4317082,
+    "lon": 24.740093,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam015.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12844451343",
+    "lat": 59.3939323,
+    "lon": 24.7240006,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam095.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12854725258",
+    "lat": 62.543607,
+    "lon": 24.1875442,
+    "name": "Kelikamera VT18 (Jyväskylään)",
+    "url": "https://www.kelikamerat.info/kelikamerat/Etela-Pohjanmaa/Ahtari/tie-18/vt18_Inha",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": "https://www.kelikamerat.info/kelikamerat/Etela-Pohjanmaa/Ahtari/tie-18/vt18_Inha"
+  },
+  {
+    "id": "osm/node/12854725259",
+    "lat": 62.5436121,
+    "lon": 24.1875246,
+    "name": "Kelikamera VT18 (Ähtäriin)",
+    "url": "https://www.kelikamerat.info/kelikamerat/etela-pohjanmaa/ahtari/tie-18/vt18_inha/ahtariin/c1051502",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12888727684",
+    "lat": 59.4117762,
+    "lon": 24.8020479,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam136.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12888727690",
+    "lat": 59.4021806,
+    "lon": 24.8138621,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam047.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12955175447",
+    "lat": 59.4391524,
+    "lon": 24.7750683,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam126.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12964619629",
+    "lat": 59.3834688,
+    "lon": 24.6695798,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam208.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12964619630",
+    "lat": 59.3835349,
+    "lon": 24.6702724,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam209.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12970176318",
+    "lat": 59.3922992,
+    "lon": 24.7227242,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam052.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12970176319",
+    "lat": 59.3923022,
+    "lon": 24.722737,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam053.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12986106245",
+    "lat": 60.2739749,
+    "lon": 24.8047259,
+    "name": "Tie 50 Vantaa Vihdintie",
+    "url": "https://liikennetilanne.fintraffic.fi/kelikamerat/?cameraId=C01572&cameraPanId=C0157200",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Fintraffic",
+    "website": "https://liikennetilanne.fintraffic.fi/kelikamerat/?cameraId=C01572&cameraPanId=C0157200"
+  },
+  {
+    "id": "osm/node/12996274233",
+    "lat": 59.4534994,
+    "lon": 24.7031733,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam145.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12999655880",
+    "lat": 59.4450356,
+    "lon": 24.8150155,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam051.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12999728609",
+    "lat": 59.4670487,
+    "lon": 24.831236,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam020.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12999728610",
+    "lat": 59.4669387,
+    "lon": 24.8314542,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam021.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12999728620",
+    "lat": 59.4663424,
+    "lon": 24.8325443,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam195.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13012041831",
+    "lat": 59.4208461,
+    "lon": 24.7716035,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam238.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13012041832",
+    "lat": 59.421738,
+    "lon": 24.7750673,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam239.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13012041833",
+    "lat": 59.4230951,
+    "lon": 24.7823996,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam237.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13012041857",
+    "lat": 59.4340394,
+    "lon": 24.8307566,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam118.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13012041878",
+    "lat": 59.4338811,
+    "lon": 24.8313368,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam117.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015723751",
+    "lat": 59.4080361,
+    "lon": 24.6478895,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam203.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015723752",
+    "lat": 59.4080223,
+    "lon": 24.648465,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam202.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015723788",
+    "lat": 59.4131222,
+    "lon": 24.6348521,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam192.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015723789",
+    "lat": 59.4129451,
+    "lon": 24.6357234,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam191.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015723790",
+    "lat": 59.4132003,
+    "lon": 24.6342931,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam022.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015723793",
+    "lat": 59.4132568,
+    "lon": 24.6340646,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam028.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015737360",
+    "lat": 59.4227301,
+    "lon": 24.6460451,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam220.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015786475",
+    "lat": 59.4256071,
+    "lon": 24.6564542,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam120.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13015786476",
+    "lat": 59.4256099,
+    "lon": 24.6564662,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam119.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13043274659",
+    "lat": 59.3879965,
+    "lon": 24.6836208,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam074.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13043274660",
+    "lat": 59.3879942,
+    "lon": 24.6836332,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam073.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13046475692",
+    "lat": 59.5630483,
+    "lon": 10.2644181,
+    "name": "Hovedbrygge",
+    "url": "http://nordrejarlsbergbrygge.ddns.net:8080/ISAPI/Streaming/Channels/101/picture",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13053282931",
+    "lat": 59.4676291,
+    "lon": 24.8321154,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam189.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13053473913",
+    "lat": 59.444499,
+    "lon": 24.7972713,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam187.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13067271778",
+    "lat": 59.429356,
+    "lon": 24.7053362,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam035.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13067271779",
+    "lat": 59.4292351,
+    "lon": 24.7045587,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam036.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13074104773",
+    "lat": 59.4041712,
+    "lon": 24.6553178,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam122.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13074243849",
+    "lat": 59.4674888,
+    "lon": 24.9042008,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam170.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13074304338",
+    "lat": 59.4602976,
+    "lon": 24.9052293,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam165.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13110651759",
+    "lat": 59.4310341,
+    "lon": 24.7820944,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam167.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13110651761",
+    "lat": 59.4316547,
+    "lon": 24.7825746,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam158.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13110651762",
+    "lat": 59.431662,
+    "lon": 24.7825718,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam159.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13110651772",
+    "lat": 59.4432699,
+    "lon": 24.8042471,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam023.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13120768460",
+    "lat": 59.7454371,
+    "lon": 10.2562271,
+    "name": "Webbkamera",
+    "url": "https://kunde.byggekamera.no/?p=533&c=665",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13120768619",
+    "lat": 59.7454439,
+    "lon": 10.256264,
+    "name": "Webbkamera",
+    "url": "https://kunde.byggekamera.no/?p=533&c=664",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13123715809",
+    "lat": 59.4436729,
+    "lon": 24.7810498,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam182.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13123715813",
+    "lat": 59.4372622,
+    "lon": 24.7643049,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam077.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13125087013",
+    "lat": 59.4136259,
+    "lon": 24.7588924,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam235.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13125087014",
+    "lat": 59.4136719,
+    "lon": 24.7586962,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam236.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13158306584",
+    "lat": 59.4403478,
+    "lon": 24.7582661,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam253.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13158306587",
+    "lat": 59.4394445,
+    "lon": 24.7592552,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam252.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13158306588",
+    "lat": 59.4399503,
+    "lon": 24.7641507,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam177.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13158312305",
+    "lat": 59.4403726,
+    "lon": 24.7851673,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam004.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13171560937",
+    "lat": 59.43532,
+    "lon": 24.7607521,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam246.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13171560950",
+    "lat": 59.443447,
+    "lon": 24.7510993,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam260.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13171560961",
+    "lat": 59.4365476,
+    "lon": 24.7525064,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam104.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13171560962",
+    "lat": 59.436552,
+    "lon": 24.7525184,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam103.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13175509141",
+    "lat": 59.4437971,
+    "lon": 24.7520249,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam258.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13175509142",
+    "lat": 59.4431904,
+    "lon": 24.7519169,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam259.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13175509143",
+    "lat": 59.4410477,
+    "lon": 24.7534048,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam111.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13175509144",
+    "lat": 59.4410433,
+    "lon": 24.7534153,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam110.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13176643267",
+    "lat": 59.4177843,
+    "lon": 24.7648241,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam024.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13176643270",
+    "lat": 59.4224766,
+    "lon": 24.7875737,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam079.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13188801625",
+    "lat": 65.2534803,
+    "lon": 13.3149813,
+    "name": "Webbkamera",
+    "url": "vegvesen.no",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13190966809",
+    "lat": 59.454824,
+    "lon": 24.8710836,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam040.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13190966810",
+    "lat": 59.4550623,
+    "lon": 24.8703846,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam060.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13193520848",
+    "lat": 59.4436901,
+    "lon": 24.7590499,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam254.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13193520849",
+    "lat": 59.4436967,
+    "lon": 24.7590562,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam255.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13256040434",
+    "lat": 59.3162602,
+    "lon": 24.5194001,
+    "name": "road condition monitoring",
+    "url": "https://tarktee.ee/",
+    "description": "road condition monitoring",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13256040435",
+    "lat": 59.3161321,
+    "lon": 24.5201919,
+    "name": "Webbkamera",
+    "url": "https://tarktee.ee/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13326010838",
+    "lat": 59.4308922,
+    "lon": 24.7822292,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam168.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13328333294",
+    "lat": 56.2132261,
+    "lon": 15.581552,
+    "name": "1004 Rosenholm K.krona",
+    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/RoadConditionCamera_39635500.jpg?type=fullsize&maxage=140",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13328333295",
+    "lat": 56.2063106,
+    "lon": 15.6419719,
+    "name": "Karlskrona Östra österut",
+    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638196.jpg?type=fullsize&maxage=140",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13328333296",
+    "lat": 56.2063059,
+    "lon": 15.6420044,
+    "name": "Karlskrona Östra västerut",
+    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638194.jpg?type=fullsize&maxage=140",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13328333297",
+    "lat": 56.2063083,
+    "lon": 15.6419882,
+    "name": "Karlskrona Östra norrut",
+    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638195.jpg?type=fullsize&maxage=140",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13330678634",
+    "lat": 59.4341149,
+    "lon": 24.7236944,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam213.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13373891684",
+    "lat": 59.4093861,
+    "lon": 24.7352569,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam017.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13373891687",
+    "lat": 59.4093766,
+    "lon": 24.7354264,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam101.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13373891688",
+    "lat": 59.4093729,
+    "lon": 24.7354115,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam102.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13373944357",
+    "lat": 59.4105848,
+    "lon": 24.7343564,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam161.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13373957275",
+    "lat": 59.4105434,
+    "lon": 24.7343096,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam175.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13386883255",
+    "lat": 59.4424948,
+    "lon": 24.7901953,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam184.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13386887560",
+    "lat": 59.4396399,
+    "lon": 24.7632363,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam176.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13406378187",
+    "lat": 59.4070202,
+    "lon": 24.6190263,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam013.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13406378188",
+    "lat": 59.4070758,
+    "lon": 24.6192324,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam012.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13424416213",
+    "lat": 59.4370527,
+    "lon": 24.7575614,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam251.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13424504537",
+    "lat": 59.4281231,
+    "lon": 24.7262449,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam034.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13424504539",
+    "lat": 59.4289334,
+    "lon": 24.7264194,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam031.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13424572893",
+    "lat": 59.4276672,
+    "lon": 24.7746506,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam045.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13424572894",
+    "lat": 59.4278677,
+    "lon": 24.7742911,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam044.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426187441",
+    "lat": 59.4541063,
+    "lon": 24.8941463,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam249.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426187442",
+    "lat": 59.4519294,
+    "lon": 24.8918458,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam230.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426187443",
+    "lat": 59.4523014,
+    "lon": 24.8917259,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam231.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426187444",
+    "lat": 59.4464766,
+    "lon": 24.8981028,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam224.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426187445",
+    "lat": 59.4464776,
+    "lon": 24.8981116,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam225.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426187446",
+    "lat": 59.4671272,
+    "lon": 24.9041289,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam169.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426187447",
+    "lat": 59.4910812,
+    "lon": 24.8797098,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam173.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426187448",
+    "lat": 59.4908084,
+    "lon": 24.8802045,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam174.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426356498",
+    "lat": 59.4200302,
+    "lon": 24.79188,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam005.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426356499",
+    "lat": 59.4201012,
+    "lon": 24.7917818,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam006.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426363903",
+    "lat": 59.409992,
+    "lon": 24.6318388,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam010.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426363904",
+    "lat": 59.4097052,
+    "lon": 24.6312958,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam011.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426363916",
+    "lat": 59.4038349,
+    "lon": 24.6687772,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam029.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426363917",
+    "lat": 59.4022175,
+    "lon": 24.8133171,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam048.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426363918",
+    "lat": 59.4375455,
+    "lon": 24.7646318,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam076.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426672104",
+    "lat": 59.4538222,
+    "lon": 24.7041511,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam144.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426913364",
+    "lat": 59.4156543,
+    "lon": 24.8446082,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam090.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426913375",
+    "lat": 59.4293848,
+    "lon": 24.8355474,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam091.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426913376",
+    "lat": 59.4290149,
+    "lon": 24.8350319,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam092.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426913377",
+    "lat": 59.3602266,
+    "lon": 24.629647,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam093.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426913378",
+    "lat": 59.3602179,
+    "lon": 24.6296481,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam094.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426913381",
+    "lat": 59.4410773,
+    "lon": 24.8969288,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam097.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426913384",
+    "lat": 59.403994,
+    "lon": 24.6558754,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam121.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13426913385",
+    "lat": 59.4419765,
+    "lon": 24.8667623,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam131.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202404",
+    "lat": 59.4448741,
+    "lon": 24.7583193,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam257.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202405",
+    "lat": 59.4440988,
+    "lon": 24.7588652,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam256.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202409",
+    "lat": 59.4101737,
+    "lon": 24.6686758,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam242.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202411",
+    "lat": 59.441179,
+    "lon": 24.7386827,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam240.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202412",
+    "lat": 59.4225988,
+    "lon": 24.7426884,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam229.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202413",
+    "lat": 59.4289704,
+    "lon": 24.6189885,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam227.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202414",
+    "lat": 59.4267653,
+    "lon": 24.631148,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam223.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202415",
+    "lat": 59.426757,
+    "lon": 24.631178,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam222.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202416",
+    "lat": 59.4209754,
+    "lon": 24.6419681,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam221.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202417",
+    "lat": 59.4237996,
+    "lon": 24.6468947,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam218.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202418",
+    "lat": 59.4234135,
+    "lon": 24.6453798,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam219.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202419",
+    "lat": 59.4419799,
+    "lon": 24.8667486,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam217.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202420",
+    "lat": 59.4419825,
+    "lon": 24.8667566,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam216.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202421",
+    "lat": 59.3751819,
+    "lon": 24.7175898,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam205.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202422",
+    "lat": 59.3751853,
+    "lon": 24.717587,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam204.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202423",
+    "lat": 59.4680726,
+    "lon": 24.8340207,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam197.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202424",
+    "lat": 59.4680737,
+    "lon": 24.8340129,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam196.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202425",
+    "lat": 59.4630383,
+    "lon": 24.8267046,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam194.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202426",
+    "lat": 59.4630897,
+    "lon": 24.8270692,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam193.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427202429",
+    "lat": 59.4674916,
+    "lon": 24.8323835,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam190.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463439",
+    "lat": 59.4273418,
+    "lon": 24.7782539,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam188.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463440",
+    "lat": 59.4427344,
+    "lon": 24.7943614,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam186.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463441",
+    "lat": 59.4433425,
+    "lon": 24.796735,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam185.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463442",
+    "lat": 59.4433831,
+    "lon": 24.78217,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam183.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463443",
+    "lat": 59.3555344,
+    "lon": 24.6288182,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam172.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463444",
+    "lat": 59.3555373,
+    "lon": 24.6288215,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam171.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463445",
+    "lat": 59.4018985,
+    "lon": 24.7282552,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam164.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463448",
+    "lat": 59.3952327,
+    "lon": 24.5940055,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam163.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463449",
+    "lat": 59.395349,
+    "lon": 24.5937679,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam162.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463453",
+    "lat": 59.4328334,
+    "lon": 24.7793684,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam152.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13427463456",
+    "lat": 59.4080217,
+    "lon": 24.8061622,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam137.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13455773264",
+    "lat": 59.4407208,
+    "lon": 24.8966645,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam098.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13455773265",
+    "lat": 59.4434696,
+    "lon": 24.7432009,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam232.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13484629628",
+    "lat": 59.5309601,
+    "lon": 10.2642901,
+    "name": "Bogen",
+    "url": "https://www.vegvesen.no/trafikk/vaerveikamera/0729015?lng=10.26653&lat=59.53119&zoom=16",
+    "description": "Retning Sande",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13484634300",
+    "lat": 59.5110587,
+    "lon": 10.2078198,
+    "name": "Grelland",
+    "url": "https://www.vegvesen.no/trafikk/vaerveikamera/0729012?lng=10.20783&lat=59.51106&zoom=16",
+    "description": "Kamera og værstasjon  Retning Larvik",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13484635288",
+    "lat": 59.5701163,
+    "lon": 10.0597887,
+    "name": "Hemsdalen",
+    "url": "https://www.vegvesen.no/trafikk/vaerveikamera/0729009?lng=10.05979&lat=59.57012&zoom=16",
+    "description": "Retning Eidsfoss",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13588878347",
+    "lat": 59.4712059,
+    "lon": 24.8874146,
+    "name": "Vaade Teletornist",
+    "url": "https://sv.levira.com/teletorn/smil:teletorn.smil/playlist.m3u8?DVR",
+    "description": "Källa: OpenStreetMap",
+    "operator": "SA Tallinna Teletorn, 90012142",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13628681115",
+    "lat": 59.4290858,
+    "lon": 24.6197251,
+    "name": "Webbkamera",
+    "url": "https://ristmikud.tallinn.ee/last/cam226.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13786856851",
+    "lat": 58.5728616,
+    "lon": 23.5111197,
+    "name": "AS Saarte Liinid",
+    "url": "https://g2.ipcamlive.com/player/player.php?alias=610b7a2f40433",
+    "description": "Källa: OpenStreetMap",
+    "operator": "AS Saarte Liinid",
+    "website": "https://saarteliinid.ee/virtsu/"
+  },
+  {
+    "id": "osm/node/13850571431",
+    "lat": 66.0545842,
+    "lon": 17.897022,
+    "name": "Webbkamera",
+    "url": "http://194.103.218.16/axis-cgi/mjpg/video.cgi",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/13938337312",
+    "lat": 61.5059217,
+    "lon": 23.7677789,
+    "name": "Railcam Tampere, Finland",
+    "url": "https://www.youtube.com/watch?v=s2ZNpFPJKr8",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Railcam Tampere, Finland",
+    "website": ""
+  },
+  {
+    "id": "osm/node/14157769205",
+    "lat": 59.8997991,
+    "lon": 10.7220342,
+    "name": "Kavringen",
+    "url": "https://www.oslohavn.no/webcam/kavringen.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Oslo Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/node/14157769206",
+    "lat": 59.9026648,
+    "lon": 10.7415762,
+    "name": "Vippetangen",
+    "url": "https://www.oslohavn.no/webcam/vippetangen.jpg",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Oslo Havn",
+    "website": ""
+  },
+  {
+    "id": "osm/way/735479075",
+    "lat": 59.626061,
+    "lon": 16.4832531,
+    "name": "Vedbobacken",
+    "url": "http://www.vedbobacken.se/webkamera/",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Västerås Ski Center",
+    "website": "https://www.vedbobacken.se/"
+  }
+]
