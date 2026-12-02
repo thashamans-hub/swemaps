@@ -555,6 +555,7 @@
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','traffic')">Lägg till i multivisning</button>
           <button class="cam-btn" data-fav-toggle="traffic:${id}" data-fav-name="${name}">☆ Favorit</button>
+          <a class="cam-btn" href="${escapeHtml(reportCamUrl({id:cam.Id,name:cam.Name,kind:'traffic',url:safePhoto,lat:parseWGS84(cam.Geometry?.WGS84)?.lat,lon:parseWGS84(cam.Geometry?.WGS84)?.lon,website:''}))}" target="_blank" rel="noopener">Rapportera fel</a>
         </div>
       </div>
     </div>`;
@@ -756,6 +757,30 @@ out center tags;`;
     return /\.(jpg|jpeg|png|gif|webp|bmp)(\?|#|$)/i.test(url || '');
   }
 
+  function reportCamUrl(cam) {
+    const title = `Trasig kamera: ${String(cam.name||cam.Name||cam.id||cam.Id||'okänd').slice(0,80)}`;
+    const body = [
+      `Kamera: ${cam.name||cam.Name||''}`,
+      `ID: ${cam.id||cam.Id||''}`,
+      `Typ: ${cam.kind||''}`,
+      `URL: ${cam.url||cam.PhotoUrl||''}`,
+      `Källa/webbplats: ${cam.website||''}`,
+      `Koordinat: ${cam.lat ?? ''}, ${cam.lon ?? ''}`,
+      '',
+      'Beskriv problemet:'
+    ].join('\n');
+    return `https://github.com/thashamans-hub/swemaps/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  }
+
+  function camStatusLabel(cam) {
+    if (cam.kind === 'traffic') return cam.Active === false ? 'Inaktiv' : 'Trafikkamera';
+    if (cam.kind === 'safety') return 'Trafiksäkerhetskamera';
+    const u = String(cam.url || '');
+    if (!u) return 'Ingen URL';
+    if (isImageUrl(u)) return 'Stillbild';
+    return 'Embed/ström';
+  }
+
   function webcamPopup(cam) {
     const name = escapeHtml(cam.name);
     const desc = escapeHtml(cam.description);
@@ -764,10 +789,14 @@ out center tags;`;
     const safeUrl = /^https?:\/\//i.test(rawUrl) ? rawUrl : '';
     const safeWebsite = (cam.website && /^https?:\/\//i.test(cam.website) && cam.website !== rawUrl) ? cam.website : '';
     const health = camHealthLabel(cam);
-    const meta = [op, health].filter(Boolean).join(' · ');
+    const h = state.health[camHealthId(cam)];
+    const checked = h?.checkedAt ? new Date(h.checkedAt * 1000).toLocaleString('sv-SE') : '';
+    const status = camStatusLabel(cam);
+    const meta = [op, status, health, checked ? `Kontrollerad: ${checked}` : ''].filter(Boolean).join(' · ');
     const sources = Array.isArray(cam.sources) ? cam.sources.filter(s => s && s.label) : [];
     const sourcesHtml = sources.length ? `<div class="meta">Källor: ${sources.map(s => escapeHtml(s.label)).filter((v,i,a)=>a.indexOf(v)===i).join(', ')}</div>` : '';
     const id = escapeHtml(String(cam.id || ''));
+    const reportUrl = escapeHtml(reportCamUrl(cam));
 
     let media = `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
     let mediaKind = 'image';
@@ -794,6 +823,7 @@ out center tags;`;
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','webcam')">Lägg till i multivisning</button>
           <button class="cam-btn" data-fav-toggle="webcam:${id}" data-fav-name="${name}">☆ Favorit</button>
+          <a class="cam-btn" href="${reportUrl}" target="_blank" rel="noopener">Rapportera fel</a>
         </div>
         ${safeWebsite ? `<div class="cam-actions"><a class="cam-link external" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">Webbplats</a></div>` : ''}
       </div>

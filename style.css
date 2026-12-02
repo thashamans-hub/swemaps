@@ -351,6 +351,7 @@ body {
 .cam-btn {
   appearance: none; border: 1px solid rgba(69,52,28,0.14); background: rgba(47,107,63,0.08);
   color: #2f6b3f; padding: 7px 10px; border-radius: 8px; font: inherit; font-size: 0.8rem; font-weight: 650; cursor: pointer;
+  text-decoration: none; display: inline-flex; align-items: center;
 }
 .cam-btn:hover { background: rgba(47,107,63,0.14); }
 .cam-btn.secondary { background: #fff; color: #475244; }
