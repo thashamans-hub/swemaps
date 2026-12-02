@@ -11,7 +11,8 @@
 </head>
 <body>
   <div id="app">
-    <aside class="sidebar">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+  <aside class="sidebar" id="sidebar">
       <div class="brand">
         <div class="brand-mark">SM</div>
         <div>
@@ -143,6 +144,10 @@
     </aside>
 
     <main class="map-wrap">
+      <div class="map-controls">
+        <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny">☰ Meny</button>
+        <button id="near-me" class="btn map-btn" type="button" aria-label="Nära mig">📍 Nära mig</button>
+      </div>
       <div id="map"></div>
       <button id="lan-banner" class="lan-banner" type="button">Visar bara Skåne – klicka för att visa alla län</button>
       <div class="map-overlay" id="map-overlay">

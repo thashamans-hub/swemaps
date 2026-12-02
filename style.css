@@ -284,15 +284,17 @@ body {
 .webcam-cluster.marker-cluster-small div, .webcam-cluster.marker-cluster-medium div, .webcam-cluster.marker-cluster-large div { background: rgba(31,122,140,0.86) !important; }
 
 @media (max-width: 900px) {
-  #app { grid-template-columns: 1fr; grid-template-rows: auto minmax(62vh, 1fr); }
+  #app { grid-template-columns: 1fr; grid-template-rows: 1fr; }
   .sidebar {
-    max-height: 46vh;
-    border-right: 0;
-    border-bottom: 1px solid var(--panel-border);
-    padding: 16px;
+    position: fixed; left: 0; top: 0; bottom: 0; width: min(92vw, 380px);
+    max-height: none; z-index: 1200; transform: translateX(-105%);
+    transition: transform .22s ease; box-shadow: 8px 0 30px rgba(0,0,0,0.18);
+    border-right: 1px solid var(--panel-border); border-bottom: 0; padding: 16px;
   }
-  .map-wrap, #map { min-height: 62vh; }
+  .sidebar.open { transform: translateX(0); }
+  .map-wrap, #map { min-height: 100vh; }
   .brand { margin-bottom: 14px; padding-bottom: 14px; }
+  .map-controls { display: flex; }
 }
 
 @media (max-width: 520px) {
@@ -443,3 +445,12 @@ body {
 .fav-item { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:6px 8px; border:1px solid rgba(69,52,28,0.1); border-radius:8px; background:#fff; }
 .fav-item button { border:0; background:none; color:#2f6b3f; cursor:pointer; font:inherit; font-weight:600; text-align:left; padding:0; }
 .fav-item .fav-remove { color:#9d3528; font-size:0.78rem; }
+
+.map-controls { position:absolute; top:12px; left:12px; z-index:800; display:flex; gap:8px; flex-wrap:wrap; }
+.map-btn { padding:10px 12px; font-size:0.9rem; min-height:44px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); background: rgba(255,252,246,0.96); }
+#menu-toggle { display:none; }
+@media (max-width: 900px) { #menu-toggle { display:inline-flex; } }
+.sidebar-backdrop { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.28); z-index:1100; }
+.sidebar-backdrop.open { display:block; }
+.cam-btn, .btn, .lan-pick { min-height: 40px; }
+@media (pointer: coarse) { .cam-btn, .btn, .lan-pick, .toggle-row { min-height: 44px; } .cam-btn { padding:10px 12px; } }

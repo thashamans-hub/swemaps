@@ -1103,7 +1103,7 @@ out center tags;`;
   function renderFavs() {
     if (!els.favList) return;
     if (!state.favorites.length) { els.favList.innerHTML='Inga favoriter ännu.'; return; }
-    els.favList.innerHTML = state.favorites.slice(0,30).map(f=>`<div class="fav-item"><button data-fav-open="${escapeHtml(f.key)}">${escapeHtml(f.name)}</button><button class="fav-remove" data-fav-remove="${escapeHtml(f.key)}">×</button></div>`).join('');
+    els.favList.innerHTML = state.favorites.slice(0,30).map(f=>`<div class="fav-item"><button data-fav-open="${escapeHtml(f.key)}">${escapeHtml(f.name)}</button><button class="fav-remove" data-fav-remove="${escapeHtml(f.key)}" aria-label="Ta bort favorit">×</button></div>`).join('');
   }
   function renderRecents() {
     if (!els.recentList) return;
@@ -1253,6 +1253,31 @@ out center tags;`;
       const card = btn.closest('.multi-card');
       fullscreenElement(card?.querySelector('.multi-card-media'));
     }
+  });
+
+  // --- Mobile drawer / near me ---
+  const sidebar = document.getElementById('sidebar');
+  const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+  const menuToggle = document.getElementById('menu-toggle');
+  function setDrawer(open) {
+    sidebar?.classList.toggle('open', !!open);
+    sidebarBackdrop?.classList.toggle('open', !!open);
+  }
+  menuToggle?.addEventListener('click', () => setDrawer(!sidebar?.classList.contains('open')));
+  sidebarBackdrop?.addEventListener('click', () => setDrawer(false));
+  map.on('click', () => { if (window.innerWidth <= 900) setDrawer(false); });
+
+  document.getElementById('near-me')?.addEventListener('click', () => {
+    if (!navigator.geolocation) { log('Geolokalisering stöds inte i din webbläsare.', 'error'); return; }
+    log('Hämtar din position...', 'info');
+    navigator.geolocation.getCurrentPosition((pos) => {
+      const { latitude, longitude } = pos.coords;
+      map.setView([latitude, longitude], 12);
+      L.circleMarker([latitude, longitude], { radius: 8, color: '#1f6feb', fillColor: '#4ea1ff', fillOpacity: 0.9 }).addTo(map).bindPopup('Du är här').openPopup();
+      log('Visar kameror nära din position.', 'ok');
+    }, (err) => {
+      log(`Kunde inte hämta position: ${err.message || err}`, 'error');
+    }, { enableHighAccuracy: true, timeout: 10000 });
   });
 
   // --- Init ---
