@@ -1046,7 +1046,7 @@ out center tags;`;
       await ensureLanData(ids);
       if (!state.webcams.length) {
         // fallback to legacy source files
-        const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json', './data/webcamtaxi-webcams.json', './data/webcamcollections-webcams.json', './data/opencctv-se-webcams.json', './data/worldcamio-webcams.json', './data/livecamsmap-webcams.json', './data/vaplan-webcams.json', './data/manual-webcams.json'];
+        const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json', './data/webcamtaxi-webcams.json', './data/webcamcollections-webcams.json', './data/opencctv-se-webcams.json', './data/worldcamio-webcams.json', './data/livecamsmap-webcams.json', './data/vaplan-webcams.json', './data/manual-webcams.json', './data/windy-se-webcams.json'];
         const all = [];
         for (const url of files) {
           try { const res = await fetch(url, { cache: 'no-store' }); if (!res.ok) continue; const data = await res.json(); const cams = Array.isArray(data) ? data : (data.cameras || []); if (Array.isArray(cams)) all.push(...cams); } catch (_) {}

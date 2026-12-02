@@ -7,7 +7,7 @@ SweMaps är en snabb, statisk kartapp för svenska kameror – byggd för att hi
 
 ## Funktioner
 
-- **Kamerakällor**: Trafikverket trafikkameror, Trafikverket trafiksäkerhetskameror (utan livebild), OSM-webbkameror (live Overpass), samt inbyggda källor: WorldCam, Webcamtaxi, WebcamCollections, OpenCCTV, WorldCam.io, LiveCamsMap, Vaplan, samt manuellt kuraterade kameror.
+- **Kamerakällor**: Trafikverket trafikkameror, Trafikverket trafiksäkerhetskameror (utan livebild), OSM-webbkameror (live Overpass), samt inbyggda källor: WorldCam, Webcamtaxi, WebcamCollections, OpenCCTV, WorldCam.io, LiveCamsMap, Vaplan, Windy (inbyggd SE-lista), samt manuellt kuraterade kameror.
 - **Län-chunks & prestanda**: data laddas per län/chunk, rendering filtreras på aktuell kartvy (bbox) för snabbare upplevelse.
 - **Skåne först**: snabb start med Skåne, välj län/alla län via top-panel.
 - **Epic UI**: glassmorphism, HUD med live-antal i vy, mörkt läge, basemap-väljare (Auto/Ljus/Mörk/Satellit), responsiv mobil-drawer.
