@@ -45,6 +45,9 @@
     search: document.getElementById('search'),
     onlyActive: document.getElementById('only-active'),
     hideBroken: document.getElementById('hide-broken'),
+    favList: document.getElementById('fav-list'),
+    recentList: document.getElementById('recent-list'),
+    clearFavs: document.getElementById('clear-favs'),
     lanList: document.getElementById('lan-list'),
     lanAll: document.getElementById('lan-all'),
     lanNone: document.getElementById('lan-none'),
@@ -69,6 +72,8 @@
     onlyActive: true,
     hideBroken: false,
     health: {},
+    favorites: [],
+    recents: [],
     multi: [],
     selectedLans: new Set(['skane']),
   };
@@ -545,6 +550,7 @@
           <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','traffic')">Lägg till i multivisning</button>
+          <button class="cam-btn" data-fav-toggle="traffic:${id}" data-fav-name="${name}">☆ Favorit</button>
         </div>
       </div>
     </div>`;
@@ -638,6 +644,7 @@
         <div class="popup-tools">
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','safety')">Lägg till i multivisning</button>
+          <button class="cam-btn" data-fav-toggle="safety:${id}" data-fav-name="${name}">☆ Favorit</button>
         </div>
       </div>
     </div>`;
@@ -782,6 +789,7 @@ out center tags;`;
           <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','webcam')">Lägg till i multivisning</button>
+          <button class="cam-btn" data-fav-toggle="webcam:${id}" data-fav-name="${name}">☆ Favorit</button>
         </div>
         ${safeWebsite ? `<div class="cam-actions"><a class="cam-link external" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">Webbplats</a></div>` : ''}
       </div>
@@ -988,6 +996,48 @@ out center tags;`;
     }
   }
 
+  // --- Favorites / recents ---
+  const FAV_KEY = 'swemaps.favs.v1';
+  const RECENT_KEY = 'swemaps.recent.v1';
+  function loadFavs() { try { state.favorites = JSON.parse(localStorage.getItem(FAV_KEY) || '[]') || []; } catch(_) { state.favorites=[]; } }
+  function saveFavs() { localStorage.setItem(FAV_KEY, JSON.stringify(state.favorites.slice(0,200))); }
+  function loadRecents() { try { state.recents = JSON.parse(localStorage.getItem(RECENT_KEY) || '[]') || []; } catch(_) { state.recents=[]; } }
+  function saveRecents() { localStorage.setItem(RECENT_KEY, JSON.stringify(state.recents.slice(0,20))); }
+  function favId(cam) { return `${cam.kind||'cam'}:${cam.id || cam.Id || cam.name}`; }
+  function isFav(cam) { const id=favId(cam); return state.favorites.some(f=>f.key===id); }
+  function toggleFav(cam) {
+    const key=favId(cam);
+    const i=state.favorites.findIndex(f=>f.key===key);
+    if (i>=0) state.favorites.splice(i,1);
+    else state.favorites.unshift({key, kind:cam.kind, id:String(cam.id||cam.Id||''), name:cam.name||cam.Name||'Kamera', lat:cam.lat??null, lon:cam.lon??null, url:cam.url||cam.PhotoUrl||''});
+    saveFavs(); renderFavs();
+  }
+  function addRecent(cam) {
+    const key=favId(cam);
+    state.recents = [{key, kind:cam.kind, id:String(cam.id||cam.Id||''), name:cam.name||cam.Name||'Kamera'}].concat(state.recents.filter(r=>r.key!==key)).slice(0,15);
+    saveRecents(); renderRecents();
+  }
+  function renderFavs() {
+    if (!els.favList) return;
+    if (!state.favorites.length) { els.favList.innerHTML='Inga favoriter ännu.'; return; }
+    els.favList.innerHTML = state.favorites.slice(0,30).map(f=>`<div class="fav-item"><button data-fav-open="${escapeHtml(f.key)}">${escapeHtml(f.name)}</button><button class="fav-remove" data-fav-remove="${escapeHtml(f.key)}">×</button></div>`).join('');
+  }
+  function renderRecents() {
+    if (!els.recentList) return;
+    if (!state.recents.length) { els.recentList.innerHTML='Inga visade kameror ännu.'; return; }
+    els.recentList.innerHTML = state.recents.slice(0,15).map(f=>`<div class="fav-item"><button data-fav-open="${escapeHtml(f.key)}">${escapeHtml(f.name)}</button></div>`).join('');
+  }
+  function focusCamByKey(key) {
+    const [kind,id] = String(key).split(':');
+    const all = [...state.traffic.map(c=>({kind:'traffic',id:String(c.Id),lat:parseWGS84(c.Geometry?.WGS84)?.lat,lon:parseWGS84(c.Geometry?.WGS84)?.lon,name:c.Name})),
+      ...state.safety.map(c=>({kind:'safety',id:String(c.Id),lat:parseWGS84(c.Geometry?.WGS84)?.lat,lon:parseWGS84(c.Geometry?.WGS84)?.lon,name:c.Name})),
+      ...state.webcams.map(c=>({kind:'webcam',id:String(c.id),lat:c.lat,lon:c.lon,name:c.name})),
+      ...state.windyWebcams.map(c=>({kind:'webcam',id:String(c.id),lat:c.lat,lon:c.lon,name:c.name}))];
+    const cam = all.find(c=>`${c.kind}:${c.id}`===key);
+    if (!cam || !Number.isFinite(cam.lat) || !Number.isFinite(cam.lon)) return;
+    map.setView([cam.lat, cam.lon], Math.max(map.getZoom(), 14));
+  }
+
   // --- View helpers ---
   function fitToVisible() {
     const layers = [];
@@ -1068,6 +1118,33 @@ out center tags;`;
   });
   els.lanBanner?.addEventListener('click', () => { state.selectedLans = new Set(['__all__']); rerenderAll(); fitToVisible(); });
 
+  // --- Favorites events ---
+  els.clearFavs?.addEventListener('click', () => { state.favorites=[]; saveFavs(); renderFavs(); });
+  document.addEventListener('click', (e) => {
+    const open = e.target.closest('[data-fav-open]');
+    if (open) { focusCamByKey(open.getAttribute('data-fav-open')); return; }
+    const rem = e.target.closest('[data-fav-remove]');
+    if (rem) { const k=rem.getAttribute('data-fav-remove'); state.favorites=state.favorites.filter(f=>f.key!==k); saveFavs(); renderFavs(); return; }
+    const tog = e.target.closest('[data-fav-toggle]');
+    if (tog) {
+      const key=tog.getAttribute('data-fav-toggle');
+      const name=tog.getAttribute('data-fav-name') || 'Kamera';
+      const kind=key.split(':')[0]; const id=key.split(':').slice(1).join(':');
+      toggleFav({kind,id,name});
+      tog.textContent = isFav({kind,id,name}) ? '★ Favorit' : '☆ Favorit';
+    }
+  });
+  map.on('popupopen', (e) => {
+    const el = e.popup?.getElement();
+    const tog = el?.querySelector('[data-fav-toggle]');
+    if (tog) {
+      const key=tog.getAttribute('data-fav-toggle'); const kind=key.split(':')[0]; const id=key.split(':').slice(1).join(':');
+      const name=tog.getAttribute('data-fav-name')||'Kamera';
+      addRecent({kind,id,name});
+      tog.textContent = isFav({kind,id,name}) ? '★ Favorit' : '☆ Favorit';
+    }
+  });
+
   // --- Multi-view events ---
   els.openMulti?.addEventListener('click', () => { els.multiView.classList.remove('hidden'); renderMulti(); });
   els.multiClose?.addEventListener('click', () => { els.multiView.classList.add('hidden'); closeFullscreen(); });
@@ -1101,6 +1178,7 @@ out center tags;`;
     if (saved) els.apiKey.value = saved;
     if (savedWindy && els.windyKey) els.windyKey.value = savedWindy;
 
+    loadFavs(); loadRecents(); renderFavs(); renderRecents();
     updateLayerVisibility();
 
     const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety(), loadHealth()];

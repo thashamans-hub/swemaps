@@ -437,3 +437,8 @@ body {
   transform: scale(1.02);
   transform-origin: center center;
 }
+
+.fav-list { display: flex; flex-direction: column; gap: 6px; max-height: 180px; overflow: auto; }
+.fav-item { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:6px 8px; border:1px solid rgba(69,52,28,0.1); border-radius:8px; background:#fff; }
+.fav-item button { border:0; background:none; color:#2f6b3f; cursor:pointer; font:inherit; font-weight:600; text-align:left; padding:0; }
+.fav-item .fav-remove { color:#9d3528; font-size:0.78rem; }
