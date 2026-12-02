@@ -336,20 +336,19 @@
   safetyCluster.addTo(map);
   webcamCluster.addTo(map);
 
-  function icon(color, stroke) {
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="28" height="40" viewBox="0 0 28 40"><path fill="${color}" stroke="${stroke}" stroke-width="1.5" d="M14 1C7.1 1 1.5 6.6 1.5 13.5c0 9.4 11.1 24 11.6 24.6a1.2 1.2 0 0 0 1.8 0c.5-.6 11.6-15.2 11.6-24.6C26.5 6.6 20.9 1 14 1z"/><circle cx="14" cy="13" r="5.2" fill="rgba(255,255,255,0.92)"/></svg>`;
-    return L.divIcon({
-      className: '',
-      html: svg,
-      iconSize: [28, 40],
-      iconAnchor: [14, 39],
-      popupAnchor: [0, -34]
-    });
+  function icon(color, stroke, glow) {
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="44" viewBox="0 0 32 44">
+      <defs><filter id="g${stroke.replace('#','')}" x="-50%" y="-20%" width="200%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="${glow}" flood-opacity="0.55"/></filter></defs>
+      <path filter="url(#g${stroke.replace('#','')})" fill="${color}" stroke="${stroke}" stroke-width="1.5" d="M16 2C8.8 2 3 7.8 3 15c0 9.8 11.5 24.8 12 25.4a1.3 1.3 0 0 0 2 0C17.5 39.8 29 24.8 29 15 29 7.8 23.2 2 16 2z"/>
+      <circle cx="16" cy="14.5" r="5.8" fill="rgba(255,255,255,0.95)"/>
+      <circle cx="16" cy="14.5" r="2.8" fill="${stroke}" opacity="0.9"/>
+    </svg>`;
+    return L.divIcon({ className: 'cam-marker', html: svg, iconSize: [32, 44], iconAnchor: [16, 42], popupAnchor: [0, -36] });
   }
 
-  const trafficIcon = icon('#d94f3d', '#9e3325');
-  const safetyIcon = icon('#d97706', '#92400e');
-  const webcamIcon = icon('#1f7a8c', '#145766');
+  const trafficIcon = icon('#ff5a4f', '#c63a31', '#ff5a4f');
+  const safetyIcon = icon('#ffb020', '#c07a00', '#ffb020');
+  const webcamIcon = icon('#2fd0c4', '#17968d', '#2fd0c4');
 
   // --- Multi-view / fullscreen / refresh ---
   function camKey(cam) {

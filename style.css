@@ -699,3 +699,24 @@ body.dark .map-btn:hover, body.dark .map-select:hover { background: rgba(94,227,
 .lan-banner { letter-spacing: 0.01em; }
 #app { position: relative; z-index: 1; }
 @media (prefers-reduced-motion: reduce) { .spinner { animation:none; border-top-color: rgba(53,178,107,0.45); } }
+
+/* Visual pass 2 */
+.cam-marker { filter: drop-shadow(0 6px 10px rgba(0,0,0,0.18)); transition: transform .15s ease, filter .15s ease; }
+.cam-marker:hover { transform: translateY(-2px) scale(1.04); filter: drop-shadow(0 10px 16px rgba(0,0,0,0.22)); z-index: 999 !important; }
+.panel h2 { display:flex; align-items:center; gap:8px; }
+.panel h2::before { content:""; width:10px; height:10px; border-radius:3px; background: linear-gradient(135deg, #5ee38f, #2fd0c4); box-shadow: 0 0 10px rgba(94,227,143,0.35); }
+.cam-popup .cam-img, .cam-popup .cam-embed-wrap { border-bottom: 1px solid rgba(53,178,107,0.10); }
+.cam-popup .cam-img { transition: transform .35s ease; }
+.cam-popup .cam-media:hover .cam-img { transform: scale(1.02); }
+.cam-popup .cam-kind { display:inline-flex; align-items:center; gap:6px; padding:4px 8px; border-radius:999px; background: rgba(53,178,107,0.08); }
+.cam-popup .cam-kind::before { content:""; width:6px; height:6px; border-radius:50%; background: currentColor; box-shadow: 0 0 8px currentColor; }
+.cam-btn { box-shadow: 0 1px 0 rgba(255,255,255,0.5) inset; }
+.cam-btn.primary, .btn.primary { position: relative; overflow: hidden; }
+.hud-pill { position: relative; }
+.hud-pill strong { font-size: 0.95rem; }
+.explorer-head h2 { display:flex; align-items:center; gap:8px; }
+.explorer-head h2::before { content:""; width:10px; height:10px; border-radius:3px; background: linear-gradient(135deg, #5ee38f, #2fd0c4); }
+.sidebar::after { content:""; position: sticky; bottom:0; display:block; height:40px; margin-top:-40px; pointer-events:none; background: linear-gradient(to bottom, rgba(242,248,243,0), rgba(242,248,243,0.95)); }
+body.dark .sidebar::after { background: linear-gradient(to bottom, rgba(8,16,13,0), rgba(8,16,13,0.95)); }
+.count { min-width: 40px; }
+@media (prefers-reduced-motion: reduce) { .cam-marker, .cam-popup .cam-img { transition:none !important; } }
