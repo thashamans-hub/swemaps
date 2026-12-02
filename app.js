@@ -365,19 +365,22 @@
 
   function refreshMediaElement(container) {
     if (!container) return;
+    if (container.getAttribute('data-src')) {
+      rebuildMedia(container);
+      return;
+    }
     const img = container.querySelector('img');
     if (img) {
-      const base = container.getAttribute('data-src') || img.getAttribute('data-src') || img.src;
+      const base = img.getAttribute('data-src') || img.currentSrc || img.src;
+      img.src = '';
       img.src = withFreshSrc(base);
       return;
     }
     const iframe = container.querySelector('iframe');
     if (iframe) {
-      const base = container.getAttribute('data-src') || iframe.getAttribute('data-src') || iframe.src;
+      const base = iframe.getAttribute('data-src') || iframe.src;
       iframe.src = withFreshSrc(base);
-      return;
     }
-    rebuildMedia(container);
   }
 
   function refreshMultiByKey(key) {
