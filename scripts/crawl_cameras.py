@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""Crawl free/public Sweden webcam sources and merge into data/*.json.
+Usage:
+  python scripts/crawl_cameras.py          # crawl and write
+  python scripts/crawl_cameras.py --dry-run
+"""
+from __future__ import annotations
+import argparse, json, os, re, ssl, time, urllib.parse, urllib.request, concurrent.futures
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+CTX = ssl._create_unverified_context()
+UA = {"User-Agent": "SweMapsCrawler/1.0 (+https://github.com/thashamans-hub/swemaps)"}
+
+def get_json(url, headers=None, timeout=30):
+    req = urllib.request.Request(url, headers={**UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+        return json.loads(r.read().decode("utf-8", "replace"))
+
+def get_text(url, timeout=30):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+        return r.read().decode("utf-8", "replace")
+
+def norm(s): return re.sub(r"[^a-z0-9]+", "", str(s or "").lower())
+
+def load_existing():
+    cams = []
+    for p in DATA.glob("*.json"):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+            if isinstance(d, list): cams.extend(d)
+            elif isinstance(d, dict):
+                for k in ("cameras","Camera","TrafficSafetyCamera"):
+                    if isinstance(d.get(k), list): cams.extend(d[k])
+        except Exception:
+            pass
+    return cams
+
+def dedupe_keys(cams):
+    seen = set()
+    for c in cams:
+        lat, lon = c.get("lat"), c.get("lon")
+        if lat is None or lon is None:
+            pos = c.get("Geometry",{}).get("WGS84")
+            m = re.search(r"POINT\s*\(([-\d.]+)\s+([-\d.]+)\)", str(pos or ""), re.I)
+            if m: lon, lat = float(m.group(1)), float(m.group(2))
+        try: lat, lon = float(lat), float(lon)
+        except Exception: continue
+        seen.add((round(lat,3), round(lon,3), norm(c.get("name") or c.get("Name"))[:30]))
+        seen.add((round(lat,4), round(lon,4)))
+        url = str(c.get("url") or c.get("PhotoUrl") or "").lower().strip()
+        if url: seen.add(("url", url))
+    return seen
+
+def in_se(lat, lon): return 55 <= lat <= 70 and 10 <= lon <= 25
+
+def add_cam(out, seen, cam):
+    lat, lon = cam.get("lat"), cam.get("lon")
+    try: lat, lon = float(lat), float(lon)
+    except Exception: return False
+    if not in_se(lat, lon): return False
+    name = str(cam.get("name") or "").strip()
+    k1 = (round(lat,3), round(lon,3), norm(name)[:30])
+    k2 = (round(lat,4), round(lon,4))
+    url = str(cam.get("url") or "").lower().strip()
+    if k1 in seen or k2 in seen: return False
+    if url and ("url", url) in seen: return False
+    seen.add(k1); seen.add(k2)
+    if url: seen.add(("url", url))
+    out.append(cam)
+    return True
+
+def crawl_worldcamio(seen):
+    print("[worldcam.io] crawling...")
+    queries = ["Sweden","Sverige","Stockholm","Göteborg","Malmö","Uppsala","Umeå","Kiruna","Örebro","Luleå"]
+    ids = set()
+    items = []
+    for q in queries:
+        cursor = None
+        while True:
+            url = f"https://worldcam.io/api/cameras?q={urllib.parse.quote(q)}&limit=100"
+            if cursor: url += "&cursor=" + urllib.parse.quote(str(cursor))
+            try:
+                d = get_json(url)
+            except Exception as e:
+                print("  err", q, e); break
+            batch = d.get("items", [])
+            for it in batch:
+                iid = it.get("id")
+                if iid in ids: continue
+                ids.add(iid)
+                coords = (it.get("location") or {}).get("coordinates") or []
+                if len(coords) < 2: continue
+                lon, lat = float(coords[0]), float(coords[1])
+                if not in_se(lat, lon): continue
+                cid = str(iid)
+                enc = urllib.parse.quote(cid, safe="")
+                items.append({
+                    "id": "wcio/" + cid.replace(" ","_"),
+                    "lat": lat, "lon": lon,
+                    "name": str(it.get("name") or cid),
+                    "url": f"https://worldcam.io/api/cameras/{enc}/preview",
+                    "description": "Källa: WorldCam.io",
+                    "operator": str(it.get("source") or ""),
+                    "website": f"https://worldcam.io/cameras/{enc}",
+                })
+            cursor = d.get("next_cursor")
+            if not cursor or not batch: break
+            time.sleep(0.1)
+    out = []
+    for c in items: add_cam(out, seen, c)
+    print(f"  found {len(items)} in SE, {len(out)} new")
+    return out
+
+def crawl_livecamsmap(seen):
+    print("[livecamsmap] crawling sitemap...")
+    try:
+        idx = get_text("https://livecamsmap.com/sitemap.xml")
+    except Exception as e:
+        print("  err", e); return []
+    sms = re.findall(r"<loc>(.*?webcams-\d+\.xml)</loc>", idx)
+    urls = []
+    for sm in sms:
+        try:
+            xml = get_text(sm)
+            urls.extend(re.findall(r"<loc>(https://livecamsmap\.com/webcam/sweden/[^<]+)</loc>", xml))
+        except Exception:
+            pass
+    print(f"  {len(urls)} sweden urls")
+
+    def fetch(u):
+        try:
+            html = get_text(u)
+            latm = re.search(r'"latitude"\s*:\s*"?([0-9.\-]+)"?', html)
+            lonm = re.search(r'"longitude"\s*:\s*"?([0-9.\-]+)"?', html)
+            if not latm or not lonm: return None
+            lat, lon = float(latm.group(1)), float(lonm.group(1))
+            if not in_se(lat, lon): return None
+            tm = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.I|re.S)
+            name = re.sub("<[^>]+>","",tm.group(1)).strip() if tm else u.rsplit("/",1)[-1]
+            og = re.search(r'og:image"\s+content="([^"]+)"', html)
+            return {"id":"lcm/"+u.rstrip("/").split("/")[-1], "lat":lat, "lon":lon, "name":name, "url":og.group(1) if og else "", "description":"Källa: LiveCamsMap", "operator":"", "website":u}
+        except Exception:
+            return None
+    out = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+        for r in ex.map(fetch, urls):
+            if r: add_cam(out, seen, r)
+    print(f"  {len(out)} new")
+    return out
+
+def crawl_opencctv(seen):
+    print("[opencctv] crawling...")
+    items = []
+    page = 1
+    while True:
+        try:
+            d = get_json(f"https://opencctv.org/api/cameras/list?country=SE&page={page}")
+        except Exception as e:
+            print("  err", e); break
+        cams = d.get("data") or d.get("cameras") or d.get("items") or []
+        if not cams: break
+        for c in cams:
+            lat, lon = c.get("lat"), c.get("lon")
+            try: lat, lon = float(lat), float(lon)
+            except Exception: continue
+            if not in_se(lat, lon): continue
+            if str(c.get("source","")).lower() == "trafikverket": continue
+            cid = str(c.get("id") or "")
+            url = str(c.get("url") or c.get("feed_url") or "")
+            website = str(c.get("website") or "")
+            if not cid or (not url and not website): continue
+            desc = str(c.get("desc") or c.get("description") or "")
+            if c.get("city") and str(c["city"]) not in desc:
+                desc = (desc + " " if desc else "") + f"Stad: {c['city']}"
+            desc = (desc.strip() + " Källa: OpenCCTV").strip()
+            items.append({"id":"oc/"+cid.replace(" ","_"), "lat":lat, "lon":lon, "name":str(c.get("name") or cid), "url":url, "description":desc, "operator":str(c.get("source") or ""), "website":website, "category":c.get("category") or ""})
+        if not d.get("next_page_url") and len(cams) < 50: break
+        page += 1
+        time.sleep(0.2)
+        if page > 80: break
+    out = []
+    for c in items: add_cam(out, seen, c)
+    print(f"  found {len(items)}, {len(out)} new")
+    return out
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+
+    existing = load_existing()
+    seen = dedupe_keys(existing)
+    print(f"Existing records: {len(existing)}, dedupe keys: {len(seen)}")
+
+    new_wcio = crawl_worldcamio(seen)
+    new_lcm = crawl_livecamsmap(seen)
+    new_oc = crawl_opencctv(seen)
+
+    summary = {"worldcamio": len(new_wcio), "livecamsmap": len(new_lcm), "opencctv": len(new_oc)}
+    print("New cameras:", summary)
+    if args.dry_run:
+        print("Dry run - no files written.")
+        return
+
+    def merge_file(name, new_items):
+        if not new_items: return
+        p = DATA / name
+        cur = []
+        if p.exists():
+            try:
+                d = json.loads(p.read_text(encoding="utf-8"))
+                if isinstance(d, list): cur = d
+            except Exception: pass
+        cur.extend(new_items)
+        p.write_text(json.dumps(cur, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"Wrote {p} (+{len(new_items)}, total {len(cur)})")
+
+    merge_file("worldcamio-webcams.json", new_wcio)
+    merge_file("livecamsmap-webcams.json", new_lcm)
+    merge_file("opencctv-se-webcams.json", new_oc)
+
+if __name__ == "__main__":
+    main()

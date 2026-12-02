@@ -59,6 +59,18 @@ Obs: GitHub Pages är statisk hosting och har ingen inbyggd proxy. OSM-webbkamer
 ### Alternativ C – Vercel
 Projektet innehåller även `api/trafikverket.mjs` för Vercel-kompatibel proxy. Importera repot/mappen i Vercel och deploya.
 
+## Hitta nya kameror (crawler)
+
+Kör den inbyggda crawlern för att leta nya gratiskameror och merga in dem i `data/`:
+
+```bash
+py scripts/crawl_cameras.py
+# eller testa utan att skriva filer:
+py scripts/crawl_cameras.py --dry-run
+```
+
+Crawlern hämtar från kända gratiskällor (t.ex. WorldCam.io, LiveCamsMap, OpenCCTV), dedupar mot befintliga JSON-filer och skriver bara nya kameror.
+
 ## Filer
 
 - `index.html` – appens gränssnitt
@@ -66,6 +78,7 @@ Projektet innehåller även `api/trafikverket.mjs` för Vercel-kompatibel proxy.
 - `app.js` – kartlogik, datainhämtning och filter
 - `server.py` – lokal statisk server + Trafikverket-proxy
 - `start.bat` – enkel start på Windows
+- `scripts/crawl_cameras.py` – crawler för att hitta nya gratiskameror
 - `netlify.toml` + `netlify/functions/trafikverket.mjs` – Netlify-proxy
 - `api/trafikverket.mjs` – Vercel-proxy
 - `README.md` – den här guiden
