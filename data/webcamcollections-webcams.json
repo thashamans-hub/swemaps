@@ -278,5 +278,765 @@
     "description": "Källa: WebcamCollections",
     "operator": "",
     "website": "https://webcamcollections.com/countries/sweden/ostersund"
+  },
+  {
+    "id": "wcc/arjeplog-view-over-lake-hornavan",
+    "lat": 66.24310506307405,
+    "lon": 17.52852461410866,
+    "name": "Arjeplog, sjön Hornavan",
+    "url": "https://webcamcollections.com/kamerabild/6550d3715fbecb2c989f2549/webbkamera-sweden-arjeplog-view-over-lake-hornavan.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/arjeplog/view-over-lake-hornavan"
+  },
+  {
+    "id": "wcc/bjursas-northern-chairlift-top-station",
+    "lat": 60.761356987082024,
+    "lon": 15.447180778934339,
+    "name": "Bjursås, Toppstation vid norra sittliften",
+    "url": "https://webcamcollections.com/kamerabild/6546519a3d9c3ff0d5ff9b8b/webbkamera-sweden-bjursas-northern-chairlift-top-station.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bjursas/northern-chairlift-top-station"
+  },
+  {
+    "id": "wcc/bjursas-southern-area",
+    "lat": 60.75767755507914,
+    "lon": 15.45978104495239,
+    "name": "Bjursås, Södra området",
+    "url": "https://webcamcollections.com/kamerabild/654653b83d9c3ff0d5ff9da1/webbkamera-sweden-bjursas-southern-area.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bjursas/southern-area"
+  },
+  {
+    "id": "wcc/bjursas-northern-chairlift",
+    "lat": 60.76081254109735,
+    "lon": 15.447894690203041,
+    "name": "Bjursås, Parken, norra sittliften",
+    "url": "https://webcamcollections.com/kamerabild/654653123d9c3ff0d5ff9c36/webbkamera-sweden-bjursas-northern-chairlift.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bjursas/northern-chairlift"
+  },
+  {
+    "id": "wcc/bjorkliden-hotell-fjallet",
+    "lat": 68.4067322997412,
+    "lon": 18.676031914957232,
+    "name": "Björkliden, Hotell Fjället",
+    "url": "https://webcamcollections.com/kamerabild/67c9cff05d8fc64276213dd2/webbkamera-sweden-bjorkliden-hotell-fjallet.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bjorkliden/hotell-fjallet"
+  },
+  {
+    "id": "wcc/oland-borgholm-borgholm-storgatan-osterut",
+    "lat": 56.87947151977594,
+    "lon": 16.65535462658419,
+    "name": "Öland, Borgholm, Storgatan österut",
+    "url": "https://webcamcollections.com/kamerabild/692741fad5465b2b742a2ed2/webbkamera-sweden-oland-borgholm-borgholm-storgatan-osterut.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/oland/borgholm/borgholm-storgatan-osterut"
+  },
+  {
+    "id": "wcc/oland-borgholm-borgholms-square",
+    "lat": 56.87881662128309,
+    "lon": 16.655731375459393,
+    "name": "Öland, Borgholms torg",
+    "url": "https://webcamcollections.com/kamerabild/6550f4265fbecb2c989f2c93/webbkamera-sweden-oland-borgholm-borgholms-square.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/oland/borgholm/borgholms-square"
+  },
+  {
+    "id": "wcc/oland-borgholm-borgholm-storgatan-vasterut",
+    "lat": 56.87947151977594,
+    "lon": 16.65535462658419,
+    "name": "Öland, Borgholm, Storgatan västerut",
+    "url": "https://webcamcollections.com/kamerabild/69274632d5465b2b742a8d67/webbkamera-sweden-oland-borgholm-borgholm-storgatan-vasterut.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/oland/borgholm/borgholm-storgatan-vasterut"
+  },
+  {
+    "id": "wcc/oland-borgholm-port-view-from-strand-hotel-2",
+    "lat": 56.87904387707167,
+    "lon": 16.64799628119015,
+    "name": "Öland, Borgholm, hamnen 2(2), vy från Strand Hotell,",
+    "url": "https://webcamcollections.com/kamerabild/6550f5535fbecb2c989f2e1d/webbkamera-sweden-oland-borgholm-port-view-from-strand-hotel-2.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/oland/borgholm/port-view-from-strand-hotel-2"
+  },
+  {
+    "id": "wcc/boras-accumulator-tank-top",
+    "lat": 57.7280532696596,
+    "lon": 12.92717092974699,
+    "name": "Borås, vy från Ackumulatortankens topp,",
+    "url": "https://webcamcollections.com/kamerabild/6550fa545fbecb2c989f345b/webbkamera-sweden-boras-accumulator-tank-top.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/boras/accumulator-tank-top"
+  },
+  {
+    "id": "wcc/boras-construction-accumulator-tank-2",
+    "lat": 57.72946819084051,
+    "lon": 12.928318915205365,
+    "name": "Borås, Ackumulatortanken, timelapse 2(4)",
+    "url": "https://webcamcollections.com/kamerabild/653d094e3d9c3ff0d5ff02d7/webbkamera-sweden-boras-construction-accumulator-tank-2.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/boras/construction-accumulator-tank-2"
+  },
+  {
+    "id": "wcc/boras-construction-accumulator-tank-4",
+    "lat": 57.72948406708079,
+    "lon": 12.930200121015293,
+    "name": "Borås, Ackumulatortanken, timelapse 4(4)",
+    "url": "https://webcamcollections.com/kamerabild/653d0aaf3d9c3ff0d5ff0469/webbkamera-sweden-boras-construction-accumulator-tank-4.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/boras/construction-accumulator-tank-4"
+  },
+  {
+    "id": "wcc/boras-construction-accumulator-tank-1",
+    "lat": 57.72869526299035,
+    "lon": 12.928997514086133,
+    "name": "Borås, Ackumulatortanken, timelapse 1(4)",
+    "url": "https://webcamcollections.com/kamerabild/653d089c3d9c3ff0d5ff01ac/webbkamera-sweden-boras-construction-accumulator-tank-1.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/boras/construction-accumulator-tank-1"
+  },
+  {
+    "id": "wcc/boras-construction-accumulator-tank-3",
+    "lat": 57.72891171219977,
+    "lon": 12.927166906433468,
+    "name": "Borås, Ackumulatortanken, timelapse 3(4)",
+    "url": "https://webcamcollections.com/kamerabild/653d0a103d9c3ff0d5ff0319/webbkamera-sweden-boras-construction-accumulator-tank-3.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/boras/construction-accumulator-tank-3"
+  },
+  {
+    "id": "wcc/branas-snow-square-amundsbacken",
+    "lat": 60.658742318673006,
+    "lon": 12.964089102909808,
+    "name": "Branäs, Gondoltorget och Amundsbacken",
+    "url": "https://webcamcollections.com/kamerabild/65465cc33d9c3ff0d5ffa3e6/webbkamera-sweden-branas-snow-square-amundsbacken.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/branas/snow-square-amundsbacken"
+  },
+  {
+    "id": "wcc/branas-bjornbacken-valley",
+    "lat": 60.65122209329116,
+    "lon": 12.937077537992247,
+    "name": "Branäs, Björnbackens dal",
+    "url": "https://webcamcollections.com/kamerabild/654661583d9c3ff0d5ffa9b2/webbkamera-sweden-branas-bjornbacken-valley.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/branas/bjornbacken-valley"
+  },
+  {
+    "id": "wcc/branas-lobacken",
+    "lat": 60.65105266028072,
+    "lon": 12.943673453528962,
+    "name": "Branäs, Soltorget",
+    "url": "https://webcamcollections.com/kamerabild/65465eaf3d9c3ff0d5ffa558/webbkamera-sweden-branas-lobacken.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/branas/lobacken"
+  },
+  {
+    "id": "wcc/branas-nintendo-land",
+    "lat": 60.652674489932316,
+    "lon": 12.943788201483422,
+    "name": "Branäs, Skogsbanan Nintendo Land",
+    "url": "https://webcamcollections.com/kamerabild/65465f953d9c3ff0d5ffa825/webbkamera-sweden-branas-nintendo-land.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/branas/nintendo-land"
+  },
+  {
+    "id": "wcc/branas-mattestorp-mattesdalen",
+    "lat": 60.651805032214654,
+    "lon": 12.968440003874559,
+    "name": "Branäs, Toppexpressen och Mattesdalen",
+    "url": "https://webcamcollections.com/kamerabild/65465de33d9c3ff0d5ffa533/webbkamera-sweden-branas-mattestorp-mattesdalen.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/branas/mattestorp-mattesdalen"
+  },
+  {
+    "id": "wcc/bydalen-hoglekardalen-drombacken",
+    "lat": 63.08477326397895,
+    "lon": 13.774276842144797,
+    "name": "Bydalsfjällen, Höglekardalen mot Drombacken",
+    "url": "https://webcamcollections.com/kamerabild/654665553d9c3ff0d5ffaefb/webbkamera-sweden-bydalen-hoglekardalen-drombacken.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bydalen/hoglekardalen-drombacken"
+  },
+  {
+    "id": "wcc/bydalen-bydalsfjallen-2",
+    "lat": 63.102289380128866,
+    "lon": 13.799736370114156,
+    "name": "Bydalsfjällen 2",
+    "url": "https://webcamcollections.com/kamerabild/6746fc5f890666fe5abf76d7/webbkamera-sweden-bydalen-bydalsfjallen-2.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bydalen/bydalsfjallen-2"
+  },
+  {
+    "id": "wcc/bydalen-bydalsfjallen",
+    "lat": 63.102289380128866,
+    "lon": 13.799736370114157,
+    "name": "Bydalsfjällen 1",
+    "url": "https://webcamcollections.com/kamerabild/654663c83d9c3ff0d5ffac6d/webbkamera-sweden-bydalen-bydalsfjallen.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bydalen/bydalsfjallen"
+  },
+  {
+    "id": "wcc/bydalen-bydalsfjallen-hoglekardalen",
+    "lat": 63.07904186372394,
+    "lon": 13.753548730877707,
+    "name": "Bydalsfjällen, Höglekardalen mot Hovdeshögen",
+    "url": "https://webcamcollections.com/kamerabild/654664673d9c3ff0d5ffadb6/webbkamera-sweden-bydalen-bydalsfjallen-hoglekardalen.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bydalen/bydalsfjallen-hoglekardalen"
+  },
+  {
+    "id": "wcc/bastad-hamngatan-hotel-skansen",
+    "lat": 56.434526792438895,
+    "lon": 12.839038439275585,
+    "name": "Båstad, Hamngatan, Hotel Skansen",
+    "url": "https://webcamcollections.com/kamerabild/682079c8d5a6ac37d17dc79d/webbkamera-sweden-bastad-hamngatan-hotel-skansen.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bastad/hamngatan-hotel-skansen"
+  },
+  {
+    "id": "wcc/bastad-hovs-hallar",
+    "lat": 56.46784022650846,
+    "lon": 12.708122190697345,
+    "name": "Båstad, Hovs Hallar",
+    "url": "https://webcamcollections.com/kamerabild/68208240d5a6ac37d17dca28/webbkamera-sweden-bastad-hovs-hallar.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/bastad/hovs-hallar"
+  },
+  {
+    "id": "wcc/falkenberg-falkenberg",
+    "lat": 56.88964147531082,
+    "lon": 12.49033017198608,
+    "name": "Falkenberg, Skrea Strand",
+    "url": "https://webcamcollections.com/kamerabild/655a80f583d7e46070f99384/webbkamera-sweden-falkenberg-falkenberg.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/falkenberg/falkenberg"
+  },
+  {
+    "id": "wcc/falkenberg-falkenberg-strandbad",
+    "lat": 56.88876494460273,
+    "lon": 12.494665681365742,
+    "name": "Falkenberg, Falkenberg Strandbad",
+    "url": "https://webcamcollections.com/kamerabild/681f7aa1d5a6ac37d17d8c52/webbkamera-sweden-falkenberg-falkenberg-strandbad.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/falkenberg/falkenberg-strandbad"
+  },
+  {
+    "id": "wcc/falsterbo-falsterbokanalen-boat-club",
+    "lat": 55.410502063993256,
+    "lon": 12.93284338035658,
+    "name": "Falsterbo, Falsterbokanalens Båtklubb",
+    "url": "https://webcamcollections.com/kamerabild/655a828a83d7e46070f994a5/webbkamera-sweden-falsterbo-falsterbokanalen-boat-club.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/falsterbo/falsterbokanalen-boat-club"
+  },
+  {
+    "id": "wcc/falsterbo-falsterbo-gk",
+    "lat": 55.38269591760507,
+    "lon": 12.821753993640588,
+    "name": "Falsterbo Golfklubb",
+    "url": "https://webcamcollections.com/kamerabild/653d229d3d9c3ff0d5ff25eb/webbkamera-sweden-falsterbo-falsterbo-gk.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/falsterbo/falsterbo-gk"
+  },
+  {
+    "id": "wcc/funasfjallen-ramundberget",
+    "lat": 62.70125824983504,
+    "lon": 12.38908052444458,
+    "name": "Funäsfjällen, Ramundberget",
+    "url": "https://webcamcollections.com/kamerabild/654679513d9c3ff0d5ffb9bd/webbkamera-sweden-funasfjallen-ramundberget.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/funasfjallen/ramundberget"
+  },
+  {
+    "id": "wcc/funasfjallen-fjallkallan",
+    "lat": 62.54100690681821,
+    "lon": 12.448851542327866,
+    "name": "Funäsfjällen, byn Fjällkällan",
+    "url": "https://webcamcollections.com/kamerabild/654667c73d9c3ff0d5ffb1d3/webbkamera-sweden-funasfjallen-fjallkallan.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/funasfjallen/fjallkallan"
+  },
+  {
+    "id": "wcc/funasfjallen-fjallsatern",
+    "lat": 62.54664639253136,
+    "lon": 12.334662062638277,
+    "name": "Funäsfjällen, Byn Fjällsätern, Tänndalen",
+    "url": "https://webcamcollections.com/kamerabild/67484c17890666fe5abfcd83/webbkamera-sweden-funasfjallen-fjallsatern.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/funasfjallen/fjallsatern"
+  },
+  {
+    "id": "wcc/gotland-farosund-ferry",
+    "lat": 57.86570077931379,
+    "lon": 19.058125019073486,
+    "name": "Gotland, Fårösund, vy mot färjeläget, färjan till Fårö",
+    "url": "https://webcamcollections.com/kamerabild/656b2d14dfc597c7534d321c/webbkamera-sweden-gotland-farosund-ferry.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/farosund-ferry"
+  },
+  {
+    "id": "wcc/gotland-farosund-harbour",
+    "lat": 57.86570077931379,
+    "lon": 19.058125019073486,
+    "name": "Gotland, Fårösund, vy mot fiskehamnen / gästhamnen,",
+    "url": "https://webcamcollections.com/kamerabild/656b2ee2dfc597c7534d3499/webbkamera-sweden-gotland-farosund-harbour.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/farosund-harbour"
+  },
+  {
+    "id": "wcc/gotland-tofta-beach",
+    "lat": 57.48633100693201,
+    "lon": 18.128071060130512,
+    "name": "Gotland, Tofta strand, vy från Tofta Beach House",
+    "url": "https://webcamcollections.com/kamerabild/656b253bdfc597c7534d2386/webbkamera-sweden-gotland-tofta-beach.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/tofta-beach"
+  },
+  {
+    "id": "wcc/gotland-ronehamn-harbour",
+    "lat": 57.17239495826589,
+    "lon": 18.488413725979452,
+    "name": "Gotland, Ronehamn, fiskehamnen / gästhamnen",
+    "url": "https://webcamcollections.com/kamerabild/656b2afedfc597c7534d2d47/webbkamera-sweden-gotland-ronehamn-harbour.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/ronehamn-harbour"
+  },
+  {
+    "id": "wcc/gotland-herrvik-harbour",
+    "lat": 57.421447267140046,
+    "lon": 18.915745373063707,
+    "name": "Gotland, Herrvik, vy mot fiskehamnen / gästhamnen",
+    "url": "https://webcamcollections.com/kamerabild/656b2643dfc597c7534d24f2/webbkamera-sweden-gotland-herrvik-harbour.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/herrvik-harbour"
+  },
+  {
+    "id": "wcc/gotland-vandburg",
+    "lat": 56.94330910303753,
+    "lon": 18.30902900441153,
+    "name": "Gotland, Vändburg, vy mot fiskehamnen / gästhamnen",
+    "url": "https://webcamcollections.com/kamerabild/6751db27af883d5e06eec9de/webbkamera-sweden-gotland-vandburg.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/vandburg"
+  },
+  {
+    "id": "wcc/gotland-botvaldevik",
+    "lat": 57.58539257127015,
+    "lon": 18.801756152558017,
+    "name": "Gotland, Botvaldevik",
+    "url": "https://webcamcollections.com/kamerabild/6751e84faf883d5e06eed55a/webbkamera-sweden-gotland-botvaldevik.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/botvaldevik"
+  },
+  {
+    "id": "wcc/gotland-slite-hamn",
+    "lat": 57.70747573347946,
+    "lon": 18.80791278547261,
+    "name": "Gotland, Slite, vy mot gästhamnen",
+    "url": "https://webcamcollections.com/kamerabild/6751e891af883d5e06eed56b/webbkamera-sweden-gotland-slite-hamn.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/slite-hamn"
+  },
+  {
+    "id": "wcc/gotland-klintehamn-3",
+    "lat": 57.388209249240916,
+    "lon": 18.190767200525016,
+    "name": "Gotland, Klintehamn gästhamn",
+    "url": "https://webcamcollections.com/kamerabild/6751d1efaf883d5e06eec4b3/webbkamera-sweden-gotland-klintehamn-3.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/klintehamn-3"
+  },
+  {
+    "id": "wcc/gotland-klintehamn-1",
+    "lat": 57.38879541926305,
+    "lon": 18.186039807387715,
+    "name": "Gotland, Klintehamn, vy österut",
+    "url": "https://webcamcollections.com/kamerabild/656b34f9dfc597c7534d3854/webbkamera-sweden-gotland-klintehamn-1.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/klintehamn-1"
+  },
+  {
+    "id": "wcc/gotland-klintehamn-2",
+    "lat": 57.38879541926305,
+    "lon": 18.186039807387715,
+    "name": "Gotland, Klintehamn, vy västerut",
+    "url": "https://webcamcollections.com/kamerabild/656b35dfdfc597c7534d3b77/webbkamera-sweden-gotland-klintehamn-2.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gotland/klintehamn-2"
+  },
+  {
+    "id": "wcc/gallivare-dundret-dalstation",
+    "lat": 67.10634895267084,
+    "lon": 20.639591094790106,
+    "name": "Gällivare, Dundret, dalstation",
+    "url": "https://webcamcollections.com/kamerabild/682b468cd5a6ac37d1803413/webbkamera-sweden-gallivare-dundret-dalstation.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gallivare/dundret-dalstation"
+  },
+  {
+    "id": "wcc/gallivare-dundret-toppstationen",
+    "lat": 67.10202604724118,
+    "lon": 20.614387145743095,
+    "name": "Gällivare, Dundret, toppstationen",
+    "url": "https://webcamcollections.com/kamerabild/682b4c31d5a6ac37d18034ac/webbkamera-sweden-gallivare-dundret-toppstationen.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gallivare/dundret-toppstationen"
+  },
+  {
+    "id": "wcc/gothenburg-goteborg-nya-alvstaden-kv-platinan-vasakronan",
+    "lat": 57.71349705455347,
+    "lon": 11.967419545824383,
+    "name": "Göteborg, Centralenområdet och Lilla Bommen, nybyggnation, nya kontor, Kaj 16",
+    "url": "https://webcamcollections.com/kamerabild/6522bbbe772e467afaa4dce8/webbkamera-sweden-gothenburg-goteborg-nya-alvstaden-kv-platinan-vasakronan.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gothenburg/goteborg-nya-alvstaden-kv-platinan-vasakronan"
+  },
+  {
+    "id": "wcc/gothenburg-goteborg-ny-halvo-and-kontor-global-business-gate-goteborg-nya-alvstaden",
+    "lat": 57.7010563207522,
+    "lon": 11.953350704049193,
+    "name": "Göteborg, Masthuggskajen, nybyggnation, ny halvö, nya kontor",
+    "url": "https://webcamcollections.com/kamerabild/6522ba0d772e467afaa4db66/webbkamera-sweden-gothenburg-goteborg-ny-halvo-and-kontor-global-business-gate-goteborg-nya-alvstaden.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gothenburg/goteborg-ny-halvo-and-kontor-global-business-gate-goteborg-nya-alvstaden"
+  },
+  {
+    "id": "wcc/gothenburg-masthuggskajen-bygge-nya-bostader-nya-kontor-elof-hansson-fastigheter",
+    "lat": 57.69938839238711,
+    "lon": 11.944848474289643,
+    "name": "Göteborg, Masthuggskajen, nybyggnation, nya bostäder, nya kontor",
+    "url": "https://webcamcollections.com/kamerabild/682dac91d5a6ac37d18106e3/webbkamera-sweden-gothenburg-masthuggskajen-bygge-nya-bostader-nya-kontor-elof-hansson-fastigheter.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gothenburg/masthuggskajen-bygge-nya-bostader-nya-kontor-elof-hansson-fastigheter"
+  },
+  {
+    "id": "wcc/gothenburg-alafors-alebacken",
+    "lat": 57.93001692616821,
+    "lon": 12.087643157008378,
+    "name": "Göteborg, Alafors, Alebacken",
+    "url": "https://webcamcollections.com/kamerabild/65464f233d9c3ff0d5ff9873/webbkamera-sweden-gothenburg-alafors-alebacken.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gothenburg/alafors-alebacken"
+  },
+  {
+    "id": "wcc/gothenburg-liseberg",
+    "lat": 57.69756039775113,
+    "lon": 11.98945353679766,
+    "name": "Göteborg, Liseberg",
+    "url": "https://webcamcollections.com/kamerabild/681f8243d5a6ac37d17d9ab0/webbkamera-sweden-gothenburg-liseberg.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/gothenburg/liseberg"
+  },
+  {
+    "id": "wcc/hassela-badhusbacken",
+    "lat": 62.07698341871602,
+    "lon": 16.727146166161045,
+    "name": "Hassela, Badhusbacken",
+    "url": "https://webcamcollections.com/kamerabild/6547a8b23450419b2cdfc354/webbkamera-sweden-hassela-badhusbacken.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hassela/badhusbacken"
+  },
+  {
+    "id": "wcc/hassela-andrebacken",
+    "lat": 62.07677280859811,
+    "lon": 16.73139230100963,
+    "name": "Hassela, Andrébacken",
+    "url": "https://webcamcollections.com/kamerabild/6547a70a3450419b2cdfc0e9/webbkamera-sweden-hassela-andrebacken.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hassela/andrebacken"
+  },
+  {
+    "id": "wcc/hassela-hassela-nordost",
+    "lat": 62.0637592357569,
+    "lon": 16.729764092948056,
+    "name": "Hassela, toppen nordöst",
+    "url": "https://webcamcollections.com/kamerabild/682b5b58d5a6ac37d1804a4f/webbkamera-sweden-hassela-hassela-nordost.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hassela/hassela-nordost"
+  },
+  {
+    "id": "wcc/hassela-mountain-top",
+    "lat": 62.06375657314677,
+    "lon": 16.729764092948056,
+    "name": "Hassela, toppen nordväst",
+    "url": "https://webcamcollections.com/kamerabild/6547accd3450419b2cdfc4a6/webbkamera-sweden-hassela-mountain-top.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hassela/mountain-top"
+  },
+  {
+    "id": "wcc/hemavan-view-from-wardshuset",
+    "lat": 65.82925997183762,
+    "lon": 15.069289115506773,
+    "name": "Hemavan, vy från Wärdshuset Hemavan",
+    "url": "https://webcamcollections.com/kamerabild/6547b13f3450419b2cdfcc9d/webbkamera-sweden-hemavan-view-from-wardshuset.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hemavan/view-from-wardshuset"
+  },
+  {
+    "id": "wcc/hemavan-gondols-vally-station",
+    "lat": 65.82795308548364,
+    "lon": 15.069465637207031,
+    "name": "Hemavan, Gondolens dalstation",
+    "url": "https://webcamcollections.com/kamerabild/6547ae1b3450419b2cdfc615/webbkamera-sweden-hemavan-gondols-vally-station.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hemavan/gondols-vally-station"
+  },
+  {
+    "id": "wcc/hemavan-bjork-top-restaurant-and-bar",
+    "lat": 65.83336496566679,
+    "lon": 15.087661743164062,
+    "name": "Hemavan, vy mot Björk - Topprestaurang & Fjällbar",
+    "url": "https://webcamcollections.com/kamerabild/6547af853450419b2cdfc9cb/webbkamera-sweden-hemavan-bjork-top-restaurant-and-bar.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hemavan/bjork-top-restaurant-and-bar"
+  },
+  {
+    "id": "wcc/hemavan-kungsliften-and-kungstoppen",
+    "lat": 65.82891364726655,
+    "lon": 15.070921069711467,
+    "name": "Hemavan, vy mot Kungsliften och Kungstoppen",
+    "url": "https://webcamcollections.com/kamerabild/6547b0823450419b2cdfcb43/webbkamera-sweden-hemavan-kungsliften-and-kungstoppen.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hemavan/kungsliften-and-kungstoppen"
+  },
+  {
+    "id": "wcc/hunnebostrand-harbour",
+    "lat": 58.43944350836326,
+    "lon": 11.292890629746188,
+    "name": "Hunnebostrand, vy mot hamnen",
+    "url": "https://webcamcollections.com/kamerabild/656b4737dfc597c7534d5a5e/webbkamera-sweden-hunnebostrand-harbour.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hunnebostrand/harbour"
+  },
+  {
+    "id": "wcc/hunnebostrand-vaderofjord",
+    "lat": 58.44508895861699,
+    "lon": 11.298499774494504,
+    "name": "Hunnebostrand, vy mot Väderöfjord",
+    "url": "https://webcamcollections.com/kamerabild/656b4804dfc597c7534d5bc2/webbkamera-sweden-hunnebostrand-vaderofjord.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/hunnebostrand/vaderofjord"
+  },
+  {
+    "id": "wcc/isaberg-valley",
+    "lat": 57.4336725231094,
+    "lon": 13.61789675634462,
+    "name": "Isaberg, dalen",
+    "url": "https://webcamcollections.com/kamerabild/6547cb603450419b2cdfe8ef/webbkamera-sweden-isaberg-valley.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/isaberg/valley"
+  },
+  {
+    "id": "wcc/isaberg-mountain-top",
+    "lat": 57.43168208361798,
+    "lon": 13.610846302570936,
+    "name": "Isaberg, toppen",
+    "url": "https://webcamcollections.com/kamerabild/6547ccc53450419b2cdfedd4/webbkamera-sweden-isaberg-mountain-top.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/isaberg/mountain-top"
+  },
+  {
+    "id": "wcc/isaberg-familjebacken",
+    "lat": 57.43457195267086,
+    "lon": 13.614096317334088,
+    "name": "Isaberg, familjebacken",
+    "url": "https://webcamcollections.com/kamerabild/6547c9ad3450419b2cdfe404/webbkamera-sweden-isaberg-familjebacken.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/isaberg/familjebacken"
+  },
+  {
+    "id": "wcc/jarvso-jarvsobacken-barnomradet",
+    "lat": 61.72401322479556,
+    "lon": 16.148700767180976,
+    "name": "Järvsöbacken, barnområdet",
+    "url": "https://webcamcollections.com/kamerabild/69275939b2cbe4a8538bf84b/webbkamera-sweden-jarvso-jarvsobacken-barnomradet.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/jarvso/jarvsobacken-barnomradet"
+  },
+  {
+    "id": "wcc/jarvso-jarvsobacken-top",
+    "lat": 61.716785328064745,
+    "lon": 16.142093263882387,
+    "name": "Järvsöbacken, toppen",
+    "url": "https://webcamcollections.com/kamerabild/69276c34b2cbe4a8538d31e0/webbkamera-sweden-jarvso-jarvsobacken-top.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/jarvso/jarvsobacken-top"
+  },
+  {
+    "id": "wcc/jarvso-jarvsobacken-north",
+    "lat": 61.72401322479556,
+    "lon": 16.148700767180976,
+    "name": "Järvsöbacken, norr",
+    "url": "https://webcamcollections.com/kamerabild/69276fa1b2cbe4a8538d77ec/webbkamera-sweden-jarvso-jarvsobacken-north.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/jarvso/jarvsobacken-north"
+  },
+  {
+    "id": "wcc/jarvso-jarvsobacken-south",
+    "lat": 61.71314567053461,
+    "lon": 16.15868333441977,
+    "name": "Järvsöbacken, söder",
+    "url": "https://webcamcollections.com/kamerabild/692771abd5465b2b742dcee0/webbkamera-sweden-jarvso-jarvsobacken-south.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/jarvso/jarvsobacken-south"
+  },
+  {
+    "id": "wcc/kalmar-varvsholmen",
+    "lat": 56.664151641754195,
+    "lon": 16.370369007934578,
+    "name": "Kalmar, Ölandsbron, Varvsholmen",
+    "url": "https://webcamcollections.com/kamerabild/656b4f8adfc597c7534d6094/webbkamera-sweden-kalmar-varvsholmen.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/kalmar/varvsholmen"
+  },
+  {
+    "id": "wcc/kalmar-varvsholmen-2",
+    "lat": 56.66433216956978,
+    "lon": 16.37067518370241,
+    "name": "Kalmar, vy mot Varvsholmen, Kalmarsund och Ölandsbron",
+    "url": "https://webcamcollections.com/kamerabild/656b513edfc597c7534d623b/webbkamera-sweden-kalmar-varvsholmen-2.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/kalmar/varvsholmen-2"
+  },
+  {
+    "id": "wcc/karlskrona-grand-square-fredriks-church",
+    "lat": 56.16124716212563,
+    "lon": 15.585505268416364,
+    "name": "Karlskrona, Stortorget",
+    "url": "https://webcamcollections.com/kamerabild/656b585ddfc597c7534d7157/webbkamera-sweden-karlskrona-grand-square-fredriks-church.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/karlskrona/grand-square-fredriks-church"
+  },
+  {
+    "id": "wcc/karlskrona-water-tower",
+    "lat": 56.17421715512967,
+    "lon": 15.600723242327867,
+    "name": "Karlskrona, vy från vattentornet",
+    "url": "https://webcamcollections.com/kamerabild/656b5746dfc597c7534d6fcd/webbkamera-sweden-karlskrona-water-tower.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/karlskrona/water-tower"
+  },
+  {
+    "id": "wcc/kungsberget-kungs8-an",
+    "lat": 60.758814743639924,
+    "lon": 16.498725066333783,
+    "name": "Kungsberget, Kungs8:an",
+    "url": "https://webcamcollections.com/kamerabild/6547d2983450419b2cdff437/webbkamera-sweden-kungsberget-kungs8-an.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/kungsberget/kungs8-an"
+  },
+  {
+    "id": "wcc/kungsberget-kungsberget-skidskolebacken",
+    "lat": 60.75891956138394,
+    "lon": 16.494294057019847,
+    "name": "Kungsberget, Skidskolebacken",
+    "url": "https://webcamcollections.com/kamerabild/67beb7705d8fc6427620c072/webbkamera-sweden-kungsberget-kungsberget-skidskolebacken.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/kungsberget/kungsberget-skidskolebacken"
+  },
+  {
+    "id": "wcc/kungsberget-bjornbuseland",
+    "lat": 60.76048654621739,
+    "lon": 16.49812425151228,
+    "name": "Kungsberget, Björnbuseland",
+    "url": "https://webcamcollections.com/kamerabild/6547d3fb3450419b2cdff6db/webbkamera-sweden-kungsberget-bjornbuseland.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/kungsberget/bjornbuseland"
+  },
+  {
+    "id": "wcc/kungsberget-ski-school-slope",
+    "lat": 60.75479996536115,
+    "lon": 16.492416510701393,
+    "name": "Kungsberget, Skidskolebacken topp",
+    "url": "https://webcamcollections.com/kamerabild/6547d3753450419b2cdff586/webbkamera-sweden-kungsberget-ski-school-slope.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/kungsberget/ski-school-slope"
+  },
+  {
+    "id": "wcc/kungsberget-solstinget",
+    "lat": 60.748194928759794,
+    "lon": 16.499272236950716,
+    "name": "Kungsberget, Solstinget",
+    "url": "https://webcamcollections.com/kamerabild/67bebc065d8fc6427620c1f5/webbkamera-sweden-kungsberget-solstinget.jpg",
+    "description": "Källa: WebcamCollections",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/kungsberget/solstinget"
   }
 ]
