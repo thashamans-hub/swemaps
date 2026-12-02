@@ -45,6 +45,8 @@
     search: document.getElementById('search'),
     onlyActive: document.getElementById('only-active'),
     hideBroken: document.getElementById('hide-broken'),
+    onlyImage: document.getElementById('only-image'),
+    sourceFilter: document.getElementById('source-filter'),
     favList: document.getElementById('fav-list'),
     recentList: document.getElementById('recent-list'),
     clearFavs: document.getElementById('clear-favs'),
@@ -71,6 +73,8 @@
     search: '',
     onlyActive: true,
     hideBroken: false,
+    onlyImage: false,
+    sourceFilter: '',
     health: {},
     favorites: [],
     recents: [],
@@ -796,6 +800,22 @@ out center tags;`;
     </div>`;
   }
 
+  function camSources(cam) {
+    if (Array.isArray(cam.sources) && cam.sources.length) return cam.sources.map(s => String(s.label || '').trim()).filter(Boolean);
+    const fallback = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i, '').trim();
+    return fallback ? [fallback] : [];
+  }
+  function populateSourceFilter() {
+    if (!els.sourceFilter) return;
+    const current = els.sourceFilter.value || state.sourceFilter || '';
+    const vals = new Set();
+    for (const cam of [...state.webcams, ...state.windyWebcams]) for (const s of camSources(cam)) vals.add(s);
+    const opts = ['<option value="">Alla källor</option>'].concat([...vals].sort((a,b)=>a.localeCompare(b,'sv')).map(v => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`));
+    els.sourceFilter.innerHTML = opts.join('');
+    if (current && vals.has(current)) { els.sourceFilter.value = current; state.sourceFilter = current; }
+    else { els.sourceFilter.value = ''; state.sourceFilter = ''; }
+  }
+
   function renderWebcams() {
     webcamCluster.clearLayers();
     const q = normalizeText(state.search);
@@ -803,7 +823,12 @@ out center tags;`;
     for (const cam of [...state.webcams, ...state.windyWebcams]) {
       if (!lanSelected(cam)) continue;
       if (state.hideBroken && camIsBroken(cam)) continue;
-      const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id, ...(Array.isArray(cam.sources)?cam.sources.map(s=>s.label):[])].filter(Boolean).join(' '));
+      if (state.onlyImage && !isImageUrl(String(cam.url || ''))) continue;
+      if (state.sourceFilter) {
+        const srcs = camSources(cam);
+        if (!srcs.includes(state.sourceFilter)) continue;
+      }
+      const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id, ...camSources(cam)].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
       marker.bindPopup(() => webcamPopup(cam), { maxWidth: 560, minWidth: 320 });
@@ -857,6 +882,7 @@ out center tags;`;
       merged.push(item);
     }
     state.webcams = merged;
+    populateSourceFilter();
     const shown = renderWebcams();
     renderLanButtons();
     log(`Laddade ${merged.length} inbyggda webbkameror (${shown} visas).`, 'ok');
@@ -868,10 +894,36 @@ out center tags;`;
     try {
       const cams = await fetchWebcams();
       if (Array.isArray(cams) && cams.length > 0) {
-        state.webcams = cams;
+        // merge with existing static cams
+        const normName = (v) => normalizeText(v).replace(/[^a-z0-9]+/g, ' ').trim();
+        const byKey = new Map();
+        const merged = [];
+        for (const c of [...state.webcams, ...cams]) {
+          const lat = Number(c.lat), lon = Number(c.lon);
+          if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+          const name = String(c.name||'').trim();
+          const url = String(c.url||'').trim();
+          const key = `${lat.toFixed(4)},${lon.toFixed(4)}|${normName(name).slice(0,40)}`;
+          const urlKey = url.toLowerCase();
+          let srcLabel = String(c.description||c.operator||c.source||'').replace(/^Källa:\s*/i,'').trim();
+          if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || 'Okänd'; } catch(_) { srcLabel='Okänd'; } }
+          if (!srcLabel) srcLabel = 'Okänd';
+          const existing = byKey.get(key) || merged.find(m => urlKey && String(m.url||'').toLowerCase() === urlKey);
+          if (existing) {
+            existing.sources = existing.sources || [];
+            const src = { label: srcLabel, url, website: c.website||'' };
+            if (!existing.sources.some(s => s.label===src.label && s.url===src.url)) existing.sources.push(src);
+            if (!existing.url && url) existing.url = url;
+            continue;
+          }
+          const item = { ...c, lat, lon, name, url, sources: Array.isArray(c.sources)&&c.sources.length ? c.sources : [{label:srcLabel,url,website:c.website||''}] };
+          byKey.set(key, item); merged.push(item);
+        }
+        state.webcams = merged;
+        populateSourceFilter();
         const shown = renderWebcams();
         renderLanButtons();
-        log(`Hämtade ${cams.length} webbkameror från OpenStreetMap live (${shown} visas).`, 'ok');
+        log(`Hämtade ${cams.length} webbkameror från OpenStreetMap live (${merged.length} totalt, ${shown} visas).`, 'ok');
       } else if (state.webcams.length === 0) {
         renderWebcams();
         log('Inga webbkameror hämtades från Overpass.', 'error');
@@ -951,13 +1003,14 @@ out center tags;`;
   async function loadWindyWebcams() {
     const key = els.windyKey?.value.trim();
     if (!key) {
-      if (state.windyWebcams.length) { state.windyWebcams = []; renderWebcams(); renderLanButtons(); }
+      if (state.windyWebcams.length) { state.windyWebcams = []; populateSourceFilter(); renderWebcams(); renderLanButtons(); }
       return;
     }
     log('Hämtar webbkameror från Windy...');
     try {
       const cams = await fetchWindyWebcams(key);
       state.windyWebcams = cams;
+      populateSourceFilter();
       const shown = renderWebcams();
       renderLanButtons();
       log(`Hämtade ${cams.length} webbkameror från Windy (${shown} visas med aktuellt filter).`, cams.length ? 'ok' : 'error');
@@ -1093,6 +1146,8 @@ out center tags;`;
   els.toggleWebcam.addEventListener('change', () => { updateLayerVisibility(); renderWebcams(); });
   els.onlyActive.addEventListener('change', () => { state.onlyActive = els.onlyActive.checked; renderTraffic(); });
   els.hideBroken?.addEventListener('change', () => { state.hideBroken = !!els.hideBroken.checked; rerenderAll(); });
+  els.onlyImage?.addEventListener('change', () => { state.onlyImage = !!els.onlyImage.checked; renderWebcams(); renderLanButtons(); });
+  els.sourceFilter?.addEventListener('change', () => { state.sourceFilter = els.sourceFilter.value || ''; renderWebcams(); renderLanButtons(); });
 
   els.search.addEventListener('input', debounce((e) => {
     state.search = e.target.value || '';
