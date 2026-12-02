@@ -99,6 +99,11 @@
     explorerMeta: document.getElementById('explorer-meta'),
     explorerSort: document.getElementById('explorer-sort'),
     basemapSelect: document.getElementById('basemap-select'),
+    livePulse: document.getElementById('live-pulse'),
+    livePulseInterval: document.getElementById('live-pulse-interval'),
+    livePulseStatus: document.getElementById('live-pulse-status'),
+    notifyPerm: document.getElementById('notify-perm'),
+    refreshVisible: document.getElementById('refresh-visible'),
   };
 
   const state = {
@@ -121,6 +126,10 @@
     selectedLans: new Set(['skane']),
     loadedLanChunks: new Set(),
     mapStyle: localStorage.getItem('swemaps.mapStyle') || 'auto',
+    livePulse: false,
+    livePulseMs: Number(localStorage.getItem('swemaps.livePulseMs') || 30000),
+    livePulseTimer: null,
+    livePulseLast: 0,
   };
 
   // --- Utilities ---
@@ -556,6 +565,7 @@
   });
 
   window.SweMaps = {
+    debugFocus(lat,lon,kind,id){ focusCamPos(lat,lon,kind,id); },
     addToMultiById(id, kind) {
       let cam = null;
       if (kind === 'traffic') {
@@ -586,8 +596,16 @@
     },
     async copyCoords(lat, lon) {
       const txt = `${lat}, ${lon}`;
-      try { await navigator.clipboard.writeText(txt); log('Koordinater kopierade.', 'ok'); }
+      try { await navigator.clipboard.writeText(txt); log('Koordinater kopierade.', 'ok'); showToast('Koordinater kopierade.'); }
       catch (_) { prompt('Kopiera koordinater:', txt); }
+    },
+    async copyCamLink(kind, id) {
+      try {
+        const u = new URL(location.href);
+        u.searchParams.set('cam', `${kind}:${id}`);
+        await navigator.clipboard.writeText(u.toString());
+        log('Kameralänk kopierad.', 'ok'); showToast('Kameralänk kopierad.');
+      } catch (_) { showToast('Kunde inte kopiera länk.'); }
     }
   };
 
@@ -686,6 +704,7 @@
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','traffic')">Lägg till i multivisning</button>
           <button class="cam-btn" data-fav-toggle="traffic:${id}" data-fav-name="${name}">☆ Favorit</button>
           ${coordsBtn}
+          <button class="cam-btn" onclick="SweMaps.copyCamLink('traffic','${id}')">Kopiera länk</button>
           <a class="cam-btn" href="${escapeHtml(reportCamUrl({id:cam.Id,name:cam.Name,kind:'traffic',url:safePhoto,lat:pos?.lat,lon:pos?.lon,website:''}))}" target="_blank" rel="noopener">Rapportera fel</a>
         </div>
       </div>
@@ -736,6 +755,7 @@
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','safety')">Lägg till i multivisning</button>
           <button class="cam-btn" data-fav-toggle="safety:${id}" data-fav-name="${name}">☆ Favorit</button>
           ${coordsBtn}
+          <button class="cam-btn" onclick="SweMaps.copyCamLink('safety','${id}')">Kopiera länk</button>
           <a class="cam-btn" href="${escapeHtml(reportCamUrl({id:cam.Id,name:cam.Name,kind:'safety',url:'',lat:pos?.lat,lon:pos?.lon,website:''}))}" target="_blank" rel="noopener">Rapportera fel</a>
         </div>
       </div>
@@ -978,6 +998,7 @@ out center tags;`;
           <button class="cam-btn" data-fav-toggle="webcam:${id}" data-fav-name="${name}">☆ Favorit</button>
           <button class="cam-btn" onclick="SweMaps.copyCoords(${Number(cam.lat)},${Number(cam.lon)})">Kopiera koordinat</button>
           <a class="cam-btn" href="https://www.google.com/maps?q=${encodeURIComponent(cam.lat+','+cam.lon)}" target="_blank" rel="noopener">Google Maps</a>
+          <button class="cam-btn" onclick="SweMaps.copyCamLink('webcam','${id}')">Kopiera länk</button>
           <a class="cam-btn" href="${reportUrl}" target="_blank" rel="noopener">Rapportera fel</a>
         </div>
         ${safeWebsite ? `<div class="cam-actions"><a class="cam-link external" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">Webbplats</a></div>` : ''}
@@ -1386,8 +1407,9 @@ out center tags;`;
     }).join('') || '<div class="muted small" style="padding:8px">Inga kameror i aktuell vy.</div>';
   }
   function focusCamPos(lat, lon, kind, id) {
-    map.setView([lat, lon], Math.max(map.getZoom(), 14), { animate: true });
+    try { map.setView([lat, lon], Math.max(map.getZoom(), 14), { animate: false }); } catch(e) { log('Kunde inte fokusera karta: '+e.message,'error'); }
     setTimeout(() => {
+      rerenderAll();
       const cluster = kind === 'traffic' ? trafficCluster : kind === 'safety' ? safetyCluster : webcamCluster;
       let best = null, bestD = Infinity;
       for (const l of cluster.getLayers()) {
@@ -1396,7 +1418,7 @@ out center tags;`;
         if (d < bestD) { bestD=d; best=l; }
       }
       if (best) cluster.zoomToShowLayer(best, () => best.openPopup());
-    }, 350);
+    }, 450);
   }
 
   function fitToVisible() {
@@ -1501,6 +1523,63 @@ out center tags;`;
     localStorage.setItem('swemaps.mapStyle', state.mapStyle);
     applyBaseLayer();
   });
+
+  // Live Pulse
+  function updateLivePulseStatus(msg) {
+    if (!els.livePulseStatus) return;
+    const panel = els.livePulse?.closest('.panel');
+    if (panel) panel.classList.toggle('live-active', !!state.livePulse);
+    if (msg) { els.livePulseStatus.textContent = msg; return; }
+    if (!state.livePulse) { els.livePulseStatus.textContent = 'Av'; return; }
+    const s = Math.round(state.livePulseMs/1000);
+    const ago = state.livePulseLast ? Math.max(0, Math.round((Date.now()-state.livePulseLast)/1000)) : null;
+    els.livePulseStatus.textContent = `På · var ${s}s` + (ago!=null ? ` · senast ${ago}s sedan` : '');
+  }
+  function refreshVisibleCameraImages() {
+    const imgs = document.querySelectorAll('.leaflet-popup-content .cam-img, #multi-grid .cam-img, .cam-media img.cam-img');
+    let n = 0;
+    imgs.forEach(img => {
+      const src = img.getAttribute('src') || '';
+      if (!/^https?:\/\//i.test(src)) return;
+      img.src = withFreshSrc(src);
+      n++;
+    });
+    state.livePulseLast = Date.now();
+    updateLivePulseStatus();
+    if (n) showToast(`Uppdaterade ${n} kamerabild${n===1?'':'er'}.`);
+    return n;
+  }
+  function stopLivePulse() {
+    state.livePulse = false;
+    if (state.livePulseTimer) { clearInterval(state.livePulseTimer); state.livePulseTimer = null; }
+    if (els.livePulse) els.livePulse.checked = false;
+    updateLivePulseStatus();
+  }
+  function startLivePulse() {
+    state.livePulse = true;
+    if (els.livePulse) els.livePulse.checked = true;
+    if (state.livePulseTimer) clearInterval(state.livePulseTimer);
+    state.livePulseTimer = setInterval(() => {
+      if (document.visibilityState !== 'visible') return;
+      refreshVisibleCameraImages();
+    }, state.livePulseMs);
+    updateLivePulseStatus();
+  }
+  els.livePulse?.addEventListener('change', () => {
+    if (els.livePulse.checked) startLivePulse(); else stopLivePulse();
+  });
+  els.livePulseInterval?.addEventListener('change', () => {
+    state.livePulseMs = Number(els.livePulseInterval.value || 30000);
+    localStorage.setItem('swemaps.livePulseMs', String(state.livePulseMs));
+    if (state.livePulse) startLivePulse(); else updateLivePulseStatus();
+  });
+  els.refreshVisible?.addEventListener('click', () => { refreshVisibleCameraImages(); });
+  els.notifyPerm?.addEventListener('click', async () => {
+    if (!('Notification' in window)) { showToast('Notiser stöds inte i denna webbläsare.'); return; }
+    const perm = await Notification.requestPermission();
+    showToast(perm === 'granted' ? 'Notiser aktiverade.' : 'Notisbehörighet nekades eller avvisades.');
+  });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && state.livePulse) updateLivePulseStatus(); });
   function openShortcuts(open) {
     if (!els.shortcutsModal) return;
     els.shortcutsModal.classList.toggle('hidden', !open);
@@ -1752,6 +1831,7 @@ out center tags;`;
       if (p.get('broken') === '1') { state.hideBroken = true; if (els.hideBroken) els.hideBroken.checked = true; }
       const src = p.get('src'); if (src) { state.sourceFilter = src; }
       const cat = p.get('cat'); if (cat) { state.categoryFilter = cat; if (els.categoryFilter) els.categoryFilter.value = cat; }
+      const cam = p.get('cam'); if (cam) state.focusCam = cam;
     } catch (_) {}
   }
   let _plinkTimer = null;
@@ -1789,6 +1869,8 @@ out center tags;`;
     loadFavs(); loadRecents(); renderFavs(); renderRecents();
     updateLayerVisibility();
     if (els.basemapSelect) els.basemapSelect.value = state.mapStyle || 'auto';
+    if (els.livePulseInterval) els.livePulseInterval.value = String(state.livePulseMs || 30000);
+    updateLivePulseStatus();
 
     const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety(), loadHealth()];
     if (saved) tasks.push(loadTraffic());
@@ -1801,8 +1883,25 @@ out center tags;`;
     rerenderAll();
     if (state._initView) map.setView([state._initView.lat, state._initView.lon], state._initView.z);
     if (state.sourceFilter && els.sourceFilter) { els.sourceFilter.value = state.sourceFilter; renderWebcams(); renderLanButtons(); }
-    setOverlay(false);
+        setOverlay(false);
     writePermalink();
+    if (state.focusCam) {
+      const [kind, ...rest] = String(state.focusCam).split(':');
+      const id = rest.join(':');
+      let target = null;
+      if (kind === 'traffic') target = state.traffic.find(c => String(c.Id) === id);
+      else if (kind === 'safety') target = state.safety.find(c => String(c.Id) === id);
+      else if (kind === 'webcam') target = state.webcams.find(c => String(c.id) === id) || state.windyWebcams.find(c => String(c.id) === id);
+      if (target) {
+        const pos = kind === 'webcam' ? {lat: target.lat, lon: target.lon} : parseWGS84(target.Geometry?.WGS84);
+        if (pos) {
+          log(`Fokuserar kamera: ${id}`, 'info');
+          setTimeout(() => focusCamPos(pos.lat, pos.lon, kind, id), 600);
+        } else log(`Kameralänk hittades men saknar position: ${id}`, 'error');
+      } else {
+        log(`Kameralänk hittades inte: ${state.focusCam}`, 'error');
+      }
+    }
     log('Klar. Skåne visas först - klicka på län för att ladda fler kameror.', 'ok');
   }
 

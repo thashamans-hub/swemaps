@@ -172,6 +172,29 @@
         <div id="recent-list" class="fav-list muted small">Inga visade kameror ännu.</div>
       </section>
 
+            <section class="panel">
+        <h2>Live Pulse</h2>
+        <p class="muted">Auto-uppdatera synliga bildkameror och håll koll i realtid.</p>
+        <label class="toggle-row compact">
+          <input type="checkbox" id="live-pulse">
+          <span>Live Pulse (auto-refresh)</span>
+        </label>
+        <label class="field" style="margin-top:8px">
+          <span>Intervall</span>
+          <select id="live-pulse-interval">
+            <option value="15000">15 s</option>
+            <option value="30000" selected>30 s</option>
+            <option value="60000">60 s</option>
+            <option value="120000">2 min</option>
+          </select>
+        </label>
+        <div class="row">
+          <button id="notify-perm" class="btn" type="button">Aktivera notiser</button>
+          <button id="refresh-visible" class="btn" type="button">Uppdatera vy</button>
+        </div>
+        <p class="muted small" id="live-pulse-status">Av</p>
+      </section>
+
       <section class="panel">
         <h2>Multivisning</h2>
         <p class="muted">Lägg till kameror från kartan för att se flera samtidigt.</p>
@@ -300,6 +323,6 @@
   <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
 </script>
-  <script src="app.js?v=mega-12"></script>
+  <script src="app.js?v=mega-17"></script>
 </body>
 </html>
