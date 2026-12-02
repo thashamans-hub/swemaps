@@ -420,3 +420,20 @@ body {
   height: 100vh !important;
   border: 0 !important;
 }
+
+.fs-enhance {
+  position: fixed; right: 16px; bottom: 16px; z-index: 10000;
+  border: 1px solid rgba(255,255,255,0.25); background: rgba(20,20,20,0.72); color: #fff;
+  padding: 10px 14px; border-radius: 10px; font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+  backdrop-filter: blur(6px);
+}
+.fs-enhance:hover { background: rgba(40,40,40,0.85); }
+.fs-enhance.hidden { display: none; }
+.cam-media:fullscreen .cam-img.enhanced,
+.cam-img:fullscreen.enhanced,
+.multi-card-media:fullscreen img.enhanced {
+  filter: contrast(1.08) saturate(1.12) brightness(1.02) url(#cam-sharpen) !important;
+  image-rendering: auto;
+  transform: scale(1.02);
+  transform-origin: center center;
+}

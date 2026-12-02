@@ -399,6 +399,25 @@
     if (exit && (document.fullscreenElement || document.webkitFullscreenElement)) exit.call(document);
   }
 
+  function updateFsEnhance() {
+    const btn = document.getElementById('fs-enhance');
+    if (!btn) return;
+    const fs = document.fullscreenElement || document.webkitFullscreenElement;
+    const img = fs?.matches?.('img') ? fs : fs?.querySelector?.('img');
+    btn.classList.toggle('hidden', !img);
+    btn.textContent = img?.classList.contains('enhanced') ? 'Normal bild' : 'Förbättra bild';
+  }
+
+  document.addEventListener('fullscreenchange', updateFsEnhance);
+  document.addEventListener('webkitfullscreenchange', updateFsEnhance);
+  document.getElementById('fs-enhance')?.addEventListener('click', () => {
+    const fs = document.fullscreenElement || document.webkitFullscreenElement;
+    const img = fs?.matches?.('img') ? fs : fs?.querySelector?.('img');
+    if (!img) return;
+    img.classList.toggle('enhanced');
+    updateFsEnhance();
+  });
+
   window.SweMaps = {
     addToMultiById(id, kind) {
       let cam = null;
