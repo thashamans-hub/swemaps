@@ -693,6 +693,16 @@
           const seen = new Set(state.safety.map(c => String(c.Id || '')));
           for (const c of d.safety) { const k=String(c.Id||''); if (k && seen.has(k)) continue; if (k) seen.add(k); state.safety.push(c); }
         }
+        if (Array.isArray(d.webcams)) {
+          const seen = new Set(state.webcams.map(c => String(c.url||'').toLowerCase()+'|'+Number(c.lat).toFixed(4)+','+Number(c.lon).toFixed(4)));
+          for (const c of d.webcams) {
+            const lat=Number(c.lat), lon=Number(c.lon);
+            if (!Number.isFinite(lat)||!Number.isFinite(lon)) continue;
+            const k = String(c.url||'').toLowerCase()+'|'+lat.toFixed(4)+','+lon.toFixed(4);
+            if (seen.has(k)) continue; seen.add(k);
+            state.webcams.push(normalizeWebcam(c));
+          }
+        }
         state.loadedLanChunks.add(id);
       } catch (_) {}
     }));
@@ -942,53 +952,47 @@ out center tags;`;
   }
 
   async function loadStaticWebcams() {
-    const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json', './data/webcamtaxi-webcams.json', './data/webcamcollections-webcams.json', './data/opencctv-se-webcams.json', './data/worldcamio-webcams.json', './data/livecamsmap-webcams.json', './data/vaplan-webcams.json'];
-    const all = [];
-    for (const url of files) {
-      try {
-        const res = await fetch(url, { cache: 'no-store' });
-        if (!res.ok) continue;
-        const data = await res.json();
-        const cams = Array.isArray(data) ? data : (data.cameras || []);
-        if (Array.isArray(cams)) all.push(...cams);
-      } catch (_) { /* ignore */ }
-    }
-    if (!all.length) return false;
-    // dedupe + merge sources
-    const byKey = new Map();
-    const merged = [];
-    const normName = (v) => normalizeText(v).replace(/[^a-z0-9]+/g, ' ').trim();
-    for (const cam of all) {
-      const lat = Number(cam.lat);
-      const lon = Number(cam.lon);
-      if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
-      const name = String(cam.name || '').trim();
-      const url = String(cam.url || '').trim();
-      const key = `${lat.toFixed(4)},${lon.toFixed(4)}|${normName(name).slice(0,40)}`;
-      const urlKey = url.toLowerCase();
-      let srcLabel = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i,'').trim();
-      if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || 'Okänd'; } catch (_) { srcLabel = 'Okänd'; } }
-      if (!srcLabel) srcLabel = 'Okänd';
-      const existing = byKey.get(key) || merged.find(m => urlKey && String(m.url||'').toLowerCase() === urlKey);
-      if (existing) {
-        existing.sources = existing.sources || [];
-        const src = { label: srcLabel, url: url || '', website: cam.website || '' };
-        if (!existing.sources.some(s => s.label === src.label && s.url === src.url)) existing.sources.push(src);
-        if (!existing.url && url) existing.url = url;
-        if (!existing.website && cam.website) existing.website = cam.website;
-        if ((String(existing.name||'').length < name.length) && name) existing.name = name;
-        continue;
+    try {
+      const ids = state.selectedLans.has('all') ? ['all'] : [...state.selectedLans];
+      await ensureLanData(ids);
+      if (!state.webcams.length) {
+        // fallback to legacy source files
+        const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json', './data/webcamtaxi-webcams.json', './data/webcamcollections-webcams.json', './data/opencctv-se-webcams.json', './data/worldcamio-webcams.json', './data/livecamsmap-webcams.json', './data/vaplan-webcams.json'];
+        const all = [];
+        for (const url of files) {
+          try { const res = await fetch(url, { cache: 'no-store' }); if (!res.ok) continue; const data = await res.json(); const cams = Array.isArray(data) ? data : (data.cameras || []); if (Array.isArray(cams)) all.push(...cams); } catch (_) {}
+        }
+        const byKey = new Map(); const merged = [];
+        const normName = (v) => normalizeText(v).replace(/[^a-z0-9]+/g, ' ').trim();
+        for (const cam of all) {
+          const lat = Number(cam.lat), lon = Number(cam.lon);
+          if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+          const name = String(cam.name || '').trim();
+          const url = String(cam.url || '').trim();
+          const key = `${lat.toFixed(4)},${lon.toFixed(4)}|${normName(name).slice(0,40)}`;
+          const urlKey = url.toLowerCase();
+          let srcLabel = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i, '').trim();
+          if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || 'Okänd'; } catch (_) { srcLabel = 'Okänd'; } }
+          if (!srcLabel) srcLabel = 'Okänd';
+          const existing = byKey.get(key) || merged.find(m => urlKey && String(m.url||'').toLowerCase() === urlKey);
+          if (existing) {
+            existing.sources = existing.sources || [];
+            const src = { label: srcLabel, url, website: cam.website || '' };
+            if (!existing.sources.some(s => s.label === src.label && s.url === src.url)) existing.sources.push(src);
+            if (!existing.url && url) existing.url = url;
+            continue;
+          }
+          const item = { ...cam, lat, lon, name, url, sources: [{ label: srcLabel, url, website: cam.website || '' }] };
+          byKey.set(key, item); merged.push(item);
+        }
+        state.webcams = merged.map(normalizeWebcam);
       }
-      const item = { ...cam, lat, lon, name, url, sources: [{ label: srcLabel, url, website: cam.website || '' }] };
-      byKey.set(key, item);
-      merged.push(item);
-    }
-    state.webcams = merged.map(normalizeWebcam);
-    populateSourceFilter();
-    const shown = renderWebcams();
-    renderLanButtons();
-    log(`Laddade ${merged.length} inbyggda webbkameror (${shown} visas).`, 'ok');
-    return true;
+      populateSourceFilter();
+      const shown = renderWebcams();
+      renderLanButtons();
+      log(`Laddade ${state.webcams.length} inbyggda webbkameror (${shown} visas).`, state.webcams.length ? 'ok' : 'error');
+      return state.webcams.length > 0;
+    } catch (_) { return false; }
   }
 
   async function loadWebcams() {
