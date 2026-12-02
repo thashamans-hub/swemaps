@@ -7,6 +7,7 @@
 
   const STORAGE_KEY = 'swemaps.trafikverket.key';
   const STORAGE_KEY_WINDY = 'swemaps.windy.key';
+  const STORAGE_KEY_PROXY = 'swemaps.img.proxy';
   const TRAFIKVERKET_DIRECT_URL = 'https://api.trafikinfo.trafikverket.se/v2/data.json';
   const TRAFIKVERKET_PROXY_URL = '/api/trafikverket';
   const STATIC_TRAFFIC_URL = './data/trafikverket-cameras.json';
@@ -40,6 +41,7 @@
     saveKey: document.getElementById('save-key'),
     clearKey: document.getElementById('clear-key'),
     windyKey: document.getElementById('windy-key'),
+    imgProxy: document.getElementById('img-proxy'),
     saveWindyKey: document.getElementById('save-windy-key'),
     clearWindyKey: document.getElementById('clear-windy-key'),
     search: document.getElementById('search'),
@@ -354,14 +356,20 @@
     renderMulti();
   }
 
+  function applyImgProxy(url) {
+    const p = (els.imgProxy?.value || localStorage.getItem(STORAGE_KEY_PROXY) || '').trim();
+    if (!p || !/^https?:\/\//i.test(url || '')) return url;
+    if (url.startsWith(p)) return url;
+    return p + encodeURIComponent(url);
+  }
   function withFreshSrc(url) {
     if (!/^https?:\/\//i.test(url || '')) return url;
     try {
       const u = new URL(url);
       u.searchParams.set('_cb', Date.now().toString());
-      return u.toString();
+      return applyImgProxy(u.toString());
     } catch (_) {
-      return withCacheBust(url);
+      return applyImgProxy(withCacheBust(url));
     }
   }
 
@@ -1225,6 +1233,11 @@ out center tags;`;
     else localStorage.removeItem(STORAGE_KEY_WINDY);
     await loadWindyWebcams();
   });
+  els.imgProxy?.addEventListener('change', () => {
+    const v = els.imgProxy.value.trim();
+    if (v) localStorage.setItem(STORAGE_KEY_PROXY, v); else localStorage.removeItem(STORAGE_KEY_PROXY);
+    rerenderAll();
+  });
 
   els.clearWindyKey?.addEventListener('click', () => {
     if (els.windyKey) els.windyKey.value = '';
@@ -1392,8 +1405,10 @@ out center tags;`;
     setOverlay(true, 'Laddar kameror...');
     const saved = localStorage.getItem(STORAGE_KEY);
     const savedWindy = localStorage.getItem(STORAGE_KEY_WINDY);
+    const savedProxy = localStorage.getItem(STORAGE_KEY_PROXY);
     if (saved) els.apiKey.value = saved;
     if (savedWindy && els.windyKey) els.windyKey.value = savedWindy;
+    if (savedProxy && els.imgProxy) els.imgProxy.value = savedProxy;
 
     readPermalink();
     loadFavs(); loadRecents(); renderFavs(); renderRecents();
