@@ -623,7 +623,6 @@
   }
 
   async function ensureLanData(lanIds) {
-    window.__dbgState = state;
     const ids = (Array.isArray(lanIds) ? lanIds : [lanIds]);
     const want = (ids.includes('all') || ids.includes('__all__')) ? [...LANS.map(l=>l.id), 'other'] : [...ids];
     const toLoad = want.filter(id => !state.loadedLanChunks.has(id));
@@ -632,7 +631,7 @@
       try {
         const chunkId = id.replace(/_/g, '-');
         const res = await fetch(`./data/lan/${chunkId}.json`, { cache: 'no-store' });
-        if (!res.ok) { console.warn('chunk not ok', chunkId, res.status); return; }
+        if (!res.ok) return;
         const d = await res.json();
         if (Array.isArray(d.traffic)) {
           const seen = new Set(state.traffic.map(c => String(c.Id || '')));
