@@ -43,7 +43,7 @@
     "id": "wcio/opencctv:webcamtaxi-sweden-skane-trelleborg-cam",
     "lat": 60.12565,
     "lon": 18.66325,
-    "name": "Trelleborg City Park, Sweden",
+    "name": "Östhammarområdet - webbkamera",
     "url": "https://worldcam.io/api/cameras/opencctv%3Awebcamtaxi-sweden-skane-trelleborg-cam/preview",
     "description": "Källa: WorldCam.io",
     "operator": "opencctv",

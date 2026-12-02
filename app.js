@@ -72,6 +72,19 @@
     multiRefreshAll: document.getElementById('multi-refresh-all'),
     multiFullscreen: document.getElementById('multi-fullscreen'),
     multiClose: document.getElementById('multi-close'),
+    globalSearch: document.getElementById('global-search'),
+    searchMeta: document.getElementById('search-meta'),
+    randomCam: document.getElementById('random-cam'),
+    shortcutsBtn: document.getElementById('shortcuts-btn'),
+    shortcutsModal: document.getElementById('shortcuts-modal'),
+    shortcutsClose: document.getElementById('shortcuts-close'),
+    resetFilters: document.getElementById('reset-filters'),
+    hudTraffic: document.getElementById('hud-traffic'),
+    hudSafety: document.getElementById('hud-safety'),
+    hudWebcam: document.getElementById('hud-webcam'),
+    hudTotal: document.getElementById('hud-total'),
+    toast: document.getElementById('toast'),
+    imgViewer: document.getElementById('img-viewer'),
   };
 
   const state = {
@@ -93,6 +106,7 @@
     multi: [],
     selectedLans: new Set(['skane']),
     loadedLanChunks: new Set(),
+    mapStyle: localStorage.getItem('swemaps.mapStyle') || 'auto',
   };
 
   // --- Utilities ---
@@ -106,6 +120,17 @@
     entry.appendChild(t);
     entry.appendChild(document.createTextNode(message));
     els.status.prepend(entry);
+  }
+
+  let toastTimer = null;
+  function showToast(msg, ms = 2200) {
+    const t = els.toast;
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.remove('hidden');
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { t.classList.remove('show'); }, ms);
   }
 
   function setOverlay(show, text) {
@@ -241,11 +266,27 @@
   }
 
   // --- Map ---
-  const map = L.map('map', { preferCanvas: true }).setView([62.95, 16.5], 5);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  const map = L.map('map', { preferCanvas: true, zoomControl: true }).setView([62.95, 16.5], 5);
+  const lightTiles = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-bidragsgivare'
-  }).addTo(map);
+  });
+  const darkTiles = L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    maxZoom: 20,
+    subdomains: 'abcd',
+    attribution: '&copy; OpenStreetMap &copy; CARTO'
+  });
+  let activeBaseLayer = null;
+  function applyBaseLayer() {
+    const wantDark = state.dark;
+    const next = wantDark ? darkTiles : lightTiles;
+    if (activeBaseLayer === next) return;
+    if (activeBaseLayer) map.removeLayer(activeBaseLayer);
+    next.addTo(map);
+    next.bringToBack();
+    activeBaseLayer = next;
+    document.body.classList.toggle('use-tile-filter', false);
+  }
 
   function makeCluster(className) {
     return L.markerClusterGroup({
@@ -1232,6 +1273,70 @@ out center tags;`;
   }
 
   // --- View helpers ---
+  function getVisibleCameras() {
+    const q = normalizeText(state.search);
+    const out = [];
+    const push = (cam, kind) => {
+      const pos = kind === 'webcam' ? {lat: cam.lat, lon: cam.lon} : parseWGS84(cam.Geometry?.WGS84);
+      if (!pos) return;
+      if (!lanSelected(cam)) return;
+      if (state.hideBroken && camIsBroken(cam)) return;
+      if (!inView(pos.lat, pos.lon)) return;
+      if (state.onlyFavs && !isFav({kind, id: cam.id || cam.Id, name: cam.name || cam.Name})) return;
+      if (kind === 'traffic') {
+        if (cam.Deleted) return;
+        if (state.onlyActive && !cam.Active) return;
+        const hay = normalizeText([cam.Name, cam.Description, cam.Location, cam.Id].filter(Boolean).join(' '));
+        if (q && !hay.includes(q)) return;
+      } else if (kind === 'safety') {
+        if (cam.Deleted) return;
+        const hay = normalizeText([cam.Name, cam.Id].filter(Boolean).join(' '));
+        if (q && !hay.includes(q)) return;
+      } else {
+        if (state.onlyImage && !isImageUrl(String(cam.url || ''))) return;
+        if (state.sourceFilter && !camSources(cam).includes(state.sourceFilter)) return;
+        if (state.categoryFilter && camCategory(cam) !== state.categoryFilter) return;
+        const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id, ...camSources(cam)].filter(Boolean).join(' '));
+        if (q && !hay.includes(q)) return;
+      }
+      out.push({kind, cam, pos});
+    };
+    for (const c of state.traffic) push(c,'traffic');
+    for (const c of state.safety) push(c,'safety');
+    for (const c of [...state.webcams, ...state.windyWebcams]) push(c,'webcam');
+    return out;
+  }
+  function randomVisibleCamera() {
+    const cams = getVisibleCameras();
+    if (!cams.length) { showToast('Inga kameror i vy att slumpa.'); log('Inga kameror i vy att slumpa.', 'info'); return; }
+    const pick = cams[Math.floor(Math.random() * cams.length)];
+    map.setView([pick.pos.lat, pick.pos.lon], Math.max(map.getZoom(), 13), { animate: true });
+    setTimeout(() => {
+      // find and open marker popup
+      const layers = pick.kind === 'traffic' ? trafficCluster.getLayers() : pick.kind === 'safety' ? safetyCluster.getLayers() : webcamCluster.getLayers();
+      let best = null, bestD = Infinity;
+      for (const l of layers) {
+        const ll = l.getLatLng?.(); if (!ll) continue;
+        const d = Math.abs(ll.lat - pick.pos.lat) + Math.abs(ll.lng - pick.pos.lon);
+        if (d < bestD) { bestD = d; best = l; }
+      }
+      if (best) { (pick.kind === 'traffic' ? trafficCluster : pick.kind === 'safety' ? safetyCluster : webcamCluster).zoomToShowLayer(best, () => best.openPopup()); }
+    }, 350);
+    showToast('Slumpade en kamera i vy.');
+  }
+  function resetFilters() {
+    state.search = ''; state.onlyImage = false; state.onlyFavs = false; state.hideBroken = false; state.sourceFilter = ''; state.categoryFilter = '';
+    if (els.search) els.search.value = '';
+    if (els.globalSearch) els.globalSearch.value = '';
+    if (els.onlyImage) els.onlyImage.checked = false;
+    if (els.onlyFavs) els.onlyFavs.checked = false;
+    if (els.hideBroken) els.hideBroken.checked = false;
+    if (els.sourceFilter) els.sourceFilter.value = '';
+    if (els.categoryFilter) els.categoryFilter.value = '';
+    rerenderAll();
+    showToast('Filter återställda.');
+  }
+
   function fitToVisible() {
     const layers = [];
     if (els.toggleTraffic.checked) trafficCluster.eachLayer(l => layers.push(l));
@@ -1293,7 +1398,8 @@ out center tags;`;
   els.hideBroken?.addEventListener('change', () => { state.hideBroken = !!els.hideBroken.checked; rerenderAll(); });
   els.onlyImage?.addEventListener('change', () => { state.onlyImage = !!els.onlyImage.checked; renderWebcams(); renderLanButtons(); });
   els.onlyFavs?.addEventListener('change', () => { state.onlyFavs = !!els.onlyFavs.checked; rerenderAll(); });
-  els.sourceFilter?.addEventListener('change', () => { state.sourceFilter = els.sourceFilter.value || ''; renderWebcams(); renderLanButtons(); });
+  els.sourceFilter?.addEventListener('change', () => { state.sourceFilter = els.sourceFilter.value || ''; renderWebcams(); renderLanButtons(); updateHud(Number(els.countTraffic.textContent||0), Number(els.countSafety.textContent||0), Number(els.countWebcam.textContent||0)); updateSearchMeta(Number(els.countTraffic.textContent||0)+Number(els.countSafety.textContent||0)+Number(els.countWebcam.textContent||0)); schedulePermalink(); });
+  els.categoryFilter?.addEventListener('change', () => { state.categoryFilter = els.categoryFilter.value || ''; renderWebcams(); renderLanButtons(); updateHud(Number(els.countTraffic.textContent||0), Number(els.countSafety.textContent||0), Number(els.countWebcam.textContent||0)); updateSearchMeta(Number(els.countTraffic.textContent||0)+Number(els.countSafety.textContent||0)+Number(els.countWebcam.textContent||0)); schedulePermalink(); });
 
   // Theme
   function applyTheme(dark) {
@@ -1301,15 +1407,51 @@ out center tags;`;
     document.body.classList.toggle('dark', state.dark);
     if (els.themeToggle) els.themeToggle.textContent = state.dark ? 'Ljust läge' : 'Mörkt läge';
     localStorage.setItem('swemaps.theme', state.dark ? 'dark' : 'light');
+    try { applyBaseLayer(); } catch(_) {}
   }
   applyTheme(localStorage.getItem('swemaps.theme') === 'dark');
   els.themeToggle?.addEventListener('click', () => applyTheme(!state.dark));
+
+  // New UI handlers
+  els.randomCam?.addEventListener('click', randomVisibleCamera);
+  els.resetFilters?.addEventListener('click', resetFilters);
+  function openShortcuts(open) {
+    if (!els.shortcutsModal) return;
+    els.shortcutsModal.classList.toggle('hidden', !open);
+    els.shortcutsModal.setAttribute('aria-hidden', open ? 'false' : 'true');
+  }
+  els.shortcutsBtn?.addEventListener('click', () => openShortcuts(true));
+  els.shortcutsClose?.addEventListener('click', () => openShortcuts(false));
+  els.shortcutsModal?.addEventListener('click', (e) => { if (e.target === els.shortcutsModal) openShortcuts(false); });
+
+  document.addEventListener('keydown', (e) => {
+    const tag = (e.target?.tagName || '').toLowerCase();
+    const typing = tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable;
+    const sidebarEl = document.getElementById('sidebar');
+    const backdropEl = document.getElementById('sidebar-backdrop');
+    const drawerOpen = !!sidebarEl?.classList.contains('open');
+    const setDrawerSafe = (open) => { sidebarEl?.classList.toggle('open', !!open); backdropEl?.classList.toggle('open', !!open); };
+    if (e.key === 'Escape') {
+      if (els.shortcutsModal && !els.shortcutsModal.classList.contains('hidden')) { openShortcuts(false); return; }
+      const iv = document.getElementById('img-viewer'); if (iv && !iv.classList.contains('hidden')) { closeImageViewer(); return; }
+      if (els.multiView && !els.multiView.classList.contains('hidden')) { els.multiView.classList.add('hidden'); closeFullscreen(); return; }
+      if (drawerOpen) { setDrawerSafe(false); return; }
+    }
+    if (typing) return;
+    const k = e.key.toLowerCase();
+    if (k === '/') { e.preventDefault(); (els.globalSearch || els.search)?.focus(); }
+    else if (k === 't') { applyTheme(!state.dark); showToast(state.dark ? 'Mörkt läge på' : 'Ljust läge på'); }
+    else if (k === 's') { e.preventDefault(); els.shareLink?.click(); }
+    else if (k === 'r') { randomVisibleCamera(); }
+    else if (k === 'f') { if (window.innerWidth <= 900) setDrawerSafe(!drawerOpen); else (els.globalSearch||els.search)?.focus(); }
+    else if (k === '?') { openShortcuts(els.shortcutsModal?.classList.contains('hidden')); }
+  });
 
   // Share
   els.shareLink?.addEventListener('click', async () => {
     writePermalink();
     const url = location.href;
-    try { await navigator.clipboard.writeText(url); log('Länk kopierad till urklipp.', 'ok'); }
+    try { await navigator.clipboard.writeText(url); log('Länk kopierad till urklipp.', 'ok'); showToast('Länk kopierad!'); }
     catch (_) { prompt('Kopiera länken:', url); }
   });
 
@@ -1332,15 +1474,47 @@ out center tags;`;
     if (!els.statsPanel?.classList.contains('hidden')) renderStats();
   });
 
-  els.search.addEventListener('input', debounce((e) => {
-    state.search = e.target.value || '';
-    renderTraffic();
-    renderSafety();
-    renderWebcams();
-  }, 200));
+  function setSearch(val) {
+    state.search = val || '';
+    if (els.search && els.search.value !== state.search) els.search.value = state.search;
+    if (els.globalSearch && els.globalSearch.value !== state.search) els.globalSearch.value = state.search;
+    renderTraffic(); renderSafety(); renderWebcams();
+    const t = Number(els.countTraffic.textContent||0), sc = Number(els.countSafety.textContent||0), w = Number(els.countWebcam.textContent||0);
+    updateHud(t,sc,w); updateSearchMeta(t+sc+w); schedulePermalink();
+  }
+  els.search.addEventListener('input', debounce((e) => setSearch(e.target.value || ''), 200));
+  els.globalSearch?.addEventListener('input', debounce((e) => setSearch(e.target.value || ''), 200));
 
   // --- County events ---
-  function rerenderAll() { renderLanButtons(); renderTraffic(); renderSafety(); renderWebcams(); schedulePermalink(); if (els.statsPanel && !els.statsPanel.classList.contains('hidden')) renderStats(); }
+  function updateHud(tCount, sCount, wCount) {
+    const t = tCount ?? 0, s = sCount ?? 0, w = wCount ?? 0;
+    if (els.hudTraffic) els.hudTraffic.textContent = String(t);
+    if (els.hudSafety) els.hudSafety.textContent = String(s);
+    if (els.hudWebcam) els.hudWebcam.textContent = String(w);
+    if (els.hudTotal) els.hudTotal.textContent = String(t + s + w);
+  }
+  function updateSearchMeta(totalShown) {
+    if (!els.searchMeta) return;
+    const q = (state.search || '').trim();
+    const parts = [];
+    parts.push(`<strong>${totalShown}</strong> kameror i vy`);
+    if (q) parts.push(`för "<strong>${escapeHtml(q)}</strong>"`);
+    if (state.hideBroken) parts.push('trasiga dolda');
+    if (state.onlyImage) parts.push('bara bild');
+    if (state.onlyFavs) parts.push('favoriter');
+    els.searchMeta.innerHTML = parts.join(' · ');
+  }
+  function rerenderAll() {
+    renderLanButtons();
+    const t = renderTraffic();
+    const s = renderSafety();
+    const w = renderWebcams();
+    const total = (t||0)+(s||0)+(w||0);
+    updateHud(t,s,w);
+    updateSearchMeta(total);
+    schedulePermalink();
+    if (els.statsPanel && !els.statsPanel.classList.contains('hidden')) renderStats();
+  }
   async function selectLansAndLoad(next) {
     state.selectedLans = next;
     const ids = next.has('__all__') ? ['all'] : [...next];
@@ -1449,7 +1623,7 @@ out center tags;`;
         if (lan === 'all') state.selectedLans = new Set(['all']);
         else state.selectedLans = new Set(lan.split(',').map(s=>s.trim()).filter(Boolean));
       }
-      const q = p.get('q'); if (q) { state.search = q; if (els.search) els.search.value = q; }
+      const q = p.get('q'); if (q) { state.search = q; if (els.search) els.search.value = q; if (els.globalSearch) els.globalSearch.value = q; }
       if (p.get('img') === '1') { state.onlyImage = true; if (els.onlyImage) els.onlyImage.checked = true; }
       if (p.get('favs') === '1') { state.onlyFavs = true; if (els.onlyFavs) els.onlyFavs.checked = true; }
       if (p.get('broken') === '1') { state.hideBroken = true; if (els.hideBroken) els.hideBroken.checked = true; }

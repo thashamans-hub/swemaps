@@ -93,11 +93,33 @@ def main():
             lid = mapping.get(no)
         buckets[lid or "other"]["safety"].append(c)
 
+    seen_w = set()
+    seen_r4 = {}
     for c in webcams:
         try:
             lat = float(c.get("lat")); lon = float(c.get("lon"))
         except Exception:
             continue
+        name = str(c.get("name") or "").lower().strip()
+        url = str(c.get("url") or "").lower().strip()
+        cid = str(c.get("id") or "").lower()
+        norm = re.sub(r'[^a-z0-9]+','',name)[:40]
+        r4 = (round(lat,4), round(lon,4))
+        key1 = (r4[0], r4[1], norm)
+        key2 = ("url", url) if url else None
+        if key1 in seen_w: continue
+        if key2 and key2 in seen_w: continue
+        # catch near-identical dupes (same r4, overlapping windy/source ids or names)
+        prev = seen_r4.get(r4)
+        if prev:
+            prev_name, prev_id, prev_url = prev
+            same_windy = ('1498769200' in cid and '1498769200' in prev_id) or ('1498769200' in url and '1498769200' in prev_url)
+            name_overlap = len(set(norm[:20].split()) & set(prev_name[:20].split())) >= 2 if False else (norm[:15] == prev_name[:15] and norm[:15] != '')
+            if same_windy or name_overlap:
+                continue
+        seen_w.add(key1)
+        if key2: seen_w.add(key2)
+        seen_r4[r4] = (norm, cid, url)
         buckets[lan_for(lat, lon)]["webcams"].append(c)
 
     for lid, b in buckets.items():

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#2f6b3f">
+  <meta name="theme-color" content="#0b1210">
   <meta name="description" content="Karta över svenska trafik- och webbkameror.">
   <link rel="manifest" href="./manifest.webmanifest">
   <title>SweMaps – Sveriges kameror</title>
@@ -25,9 +25,18 @@
         </div>
       </div>
       <div class="toolbar-row">
-        <button id="share-link" class="btn" type="button">Dela</button>
-        <button id="theme-toggle" class="btn" type="button">Mörkt läge</button>
+        <button id="share-link" class="btn" type="button" title="Kopiera länk (S)">Dela</button>
+        <button id="theme-toggle" class="btn" type="button" title="Byt tema (T)">Mörkt läge</button>
         <button id="stats-toggle" class="btn" type="button">Statistik</button>
+        <button id="random-cam" class="btn" type="button" title="Slumpa kamera (R)">Slumpa</button>
+        <button id="shortcuts-btn" class="btn" type="button" title="Kortkommandon (?)">?</button>
+      </div>
+      <div class="search-wrap panel-compact">
+        <label class="field" style="margin:0">
+          <span>Sök kamera/plats</span>
+          <input type="search" id="global-search" placeholder="Sök namn, väg, plats..." autocomplete="off">
+        </label>
+        <div id="search-meta" class="muted small" style="margin-top:6px"></div>
       </div>
 
             <section class="panel">
@@ -136,6 +145,9 @@
             <option value="other">Övrigt</option>
           </select>
         </label>
+              <div class="row" style="margin-top:4px">
+          <button id="reset-filters" class="btn" type="button">Återställ filter</button>
+        </div>
       </section>
 
       <section class="panel hidden" id="stats-panel">
@@ -191,6 +203,12 @@
         </div>
       </div>
 
+      <div class="map-hud" id="map-hud">
+        <div class="hud-pill"><span class="hud-dot traffic"></span><strong id="hud-traffic">0</strong><span>trafik</span></div>
+        <div class="hud-pill"><span class="hud-dot safety"></span><strong id="hud-safety">0</strong><span>säkerhet</span></div>
+        <div class="hud-pill"><span class="hud-dot webcam"></span><strong id="hud-webcam">0</strong><span>webb</span></div>
+        <div class="hud-pill hud-total"><strong id="hud-total">0</strong><span>i vy</span></div>
+      </div>
       <section id="multi-view" class="multi-view hidden" aria-label="Multivisning">
         <div class="multi-head">
           <div>
@@ -222,11 +240,26 @@
     <div id="img-viewer-stage" class="img-viewer-stage"><img id="img-viewer-img" alt="" /></div>
     <div id="img-viewer-meta" class="img-viewer-meta"></div>
   </div>
+  <div id="shortcuts-modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head"><h2>Kortkommandon</h2><button id="shortcuts-close" class="btn" type="button">Stäng</button></div>
+      <div class="modal-body">
+        <div class="shortcut-row"><kbd>/</kbd><span>Fokusera sök</span></div>
+        <div class="shortcut-row"><kbd>T</kbd><span>Byt mörkt/ljust läge</span></div>
+        <div class="shortcut-row"><kbd>S</kbd><span>Kopiera delbar länk</span></div>
+        <div class="shortcut-row"><kbd>R</kbd><span>Slumpa kamera i vy</span></div>
+        <div class="shortcut-row"><kbd>F</kbd><span>Visa/dölj filterpanel (mobil: meny)</span></div>
+        <div class="shortcut-row"><kbd>?</kbd><span>Visa denna hjälp</span></div>
+        <div class="shortcut-row"><kbd>Esc</kbd><span>Stäng dialoger/multivisning</span></div>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden" aria-live="polite"></div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
 </script>
-  <script src="app.js?v=mega-3"></script>
+  <script src="app.js?v=mega-4"></script>
 </body>
 </html>
