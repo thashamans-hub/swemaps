@@ -305,8 +305,9 @@
       const key = escapeHtml(camKey(cam));
       const name = escapeHtml(cam.name || 'Kamera');
       const meta = escapeHtml([cam.kindLabel, cam.location].filter(Boolean).join(' · '));
+      const mKind = (cam.kind === 'traffic' || isImageUrl(cam.url || '')) ? 'image' : 'iframe';
       return `<article class="multi-card" data-key="${key}">
-        <div class="multi-card-media">${mediaHtml(cam, false)}</div>
+        <div class="multi-card-media" data-src="${escapeHtml(cam.url || '')}" data-kind="${mKind}" data-title="${name}">${mediaHtml(cam, false)}</div>
         <div class="multi-card-body">
           <h3 class="multi-card-title">${name}</h3>
           <div class="multi-card-meta">${meta}</div>
@@ -338,17 +339,45 @@
     renderMulti();
   }
 
+  function withFreshSrc(url) {
+    if (!/^https?:\/\//i.test(url || '')) return url;
+    try {
+      const u = new URL(url);
+      u.searchParams.set('_cb', Date.now().toString());
+      return u.toString();
+    } catch (_) {
+      return withCacheBust(url);
+    }
+  }
+
+  function rebuildMedia(container) {
+    const src = container?.getAttribute('data-src') || '';
+    const kind = container?.getAttribute('data-kind') || 'image';
+    const title = container?.getAttribute('data-title') || 'Kamera';
+    if (!src) return false;
+    if (kind === 'iframe') {
+      container.innerHTML = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(withFreshSrc(src))}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${escapeHtml(title)}"></iframe></div>`;
+      return true;
+    }
+    container.innerHTML = `<img class="cam-img cam-img-large" src="${escapeHtml(withFreshSrc(src))}" alt="${escapeHtml(title)}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+    return true;
+  }
+
   function refreshMediaElement(container) {
     if (!container) return;
     const img = container.querySelector('img');
     if (img) {
-      img.src = withCacheBust(img.src);
+      const base = container.getAttribute('data-src') || img.getAttribute('data-src') || img.src;
+      img.src = withFreshSrc(base);
       return;
     }
     const iframe = container.querySelector('iframe');
     if (iframe) {
-      iframe.src = withCacheBust(iframe.src);
+      const base = container.getAttribute('data-src') || iframe.getAttribute('data-src') || iframe.src;
+      iframe.src = withFreshSrc(base);
+      return;
     }
+    rebuildMedia(container);
   }
 
   function refreshMultiByKey(key) {
@@ -384,7 +413,9 @@
     },
     refreshPopupImage(btn) {
       const popup = btn.closest('.leaflet-popup-content');
-      if (popup) refreshMediaElement(popup);
+      if (!popup) return;
+      const target = popup.querySelector('[data-src]') || popup;
+      refreshMediaElement(target);
     },
     popupFullscreen(btn) {
       const popup = btn.closest('.leaflet-popup-content');
@@ -469,9 +500,10 @@
     const img = safePhoto
       ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Bild kunde inte laddas</div>'">`
       : `<div class="no-img">Ingen bild tillgänglig</div>`;
+    const mediaWrap = `<div class="cam-media" data-src="${escapeHtml(safePhoto)}" data-kind="image" data-title="${name}">${img}</div>`;
     const id = escapeHtml(String(cam.Id || ''));
     return `<div class="cam-popup cam-popup-large">
-      ${img}
+      ${mediaWrap}
       <div class="cam-body">
         <div class="cam-kind traffic">Trafikkamera</div>
         <h3>${name}</h3>
@@ -690,16 +722,19 @@ out center tags;`;
     const id = escapeHtml(String(cam.id || ''));
 
     let media = `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
+    let mediaKind = 'image';
     if (safeUrl) {
-      if (isImageUrl(safeUrl)) {
+      if (isImageUrl(safeUrl) || cam.kind === 'traffic') {
+        mediaKind = 'image';
         media = `<img class="cam-img cam-img-large" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
       } else {
+        mediaKind = 'iframe';
         media = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
       }
     }
 
     return `<div class="cam-popup cam-popup-large">
-      ${media}
+      <div class="cam-media" data-src="${escapeHtml(safeUrl)}" data-kind="${mediaKind}" data-title="${name}">${media}</div>
       <div class="cam-body">
         <div class="cam-kind webcam">Webbkamera</div>
         <h3>${name}</h3>
