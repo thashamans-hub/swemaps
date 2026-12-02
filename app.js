@@ -728,7 +728,7 @@ out center tags;`;
   }
 
   async function loadStaticWebcams() {
-    const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json', './data/webcamtaxi-webcams.json', './data/webcamcollections-webcams.json', './data/opencctv-se-webcams.json'];
+    const files = [STATIC_WEBCAM_URL, './data/worldcam-webcams.json', './data/webcamtaxi-webcams.json', './data/webcamcollections-webcams.json', './data/opencctv-se-webcams.json', './data/worldcamio-webcams.json'];
     const all = [];
     for (const url of files) {
       try {
