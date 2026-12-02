@@ -454,3 +454,9 @@ body {
 .sidebar-backdrop.open { display:block; }
 .cam-btn, .btn, .lan-pick { min-height: 40px; }
 @media (pointer: coarse) { .cam-btn, .btn, .lan-pick, .toggle-row { min-height: 44px; } .cam-btn { padding:10px 12px; } }
+
+/* Accessibility */
+:focus-visible { outline: 3px solid #2f6b3f; outline-offset: 2px; }
+.btn:focus-visible, .cam-btn:focus-visible, .lan-pick:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #2f6b3f; outline-offset: 2px; }
+.skip-link { position:absolute; left:-999px; top:auto; width:1px; height:1px; overflow:hidden; }
+.skip-link:focus { left:12px; top:12px; width:auto; height:auto; padding:10px 12px; background:#fff; z-index:2000; border-radius:8px; }
