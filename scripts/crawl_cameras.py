@@ -186,10 +186,88 @@ def crawl_opencctv(seen):
     print(f"  found {len(items)}, {len(out)} new")
     return out
 
+def discover_sources():
+    """Best-effort search for new Sweden webcam sources. Prints candidates for review."""
+    print("[discover] Searching public sources for Sweden webcam candidates...")
+    queries = [
+        "Sweden public webcams JSON API",
+        "svenska webbkameror öppet API lista",
+        "Sweden live traffic webcams geojson",
+        "webcam directory Sweden coordinates dataset",
+    ]
+    found = set()
+
+    # DuckDuckGo HTML (no key, best-effort)
+    for q in queries:
+        try:
+            url = "https://html.duckduckgo.com/html/?q=" + urllib.parse.quote(q)
+            html = get_text(url)
+            for m in re.findall(r'href="([^"]+)"', html):
+                if m.startswith("//duckduckgo.com/l/?uddg="):
+                    m = urllib.parse.unquote(m.split("uddg=",1)[1].split("&",1)[0])
+                if not m.startswith("http"): continue
+                if any(x in m.lower() for x in ["webcam","kamera","camera","trafikverket","opendata","geojson"]):
+                    if "google." in m or "youtube." in m or "facebook." in m: continue
+                    found.add(m.split("#")[0])
+        except Exception as e:
+            print("  ddg err", e)
+        time.sleep(0.5)
+
+    # Reddit JSON (public, best-effort)
+    for q in ["sweden webcams list", "swedish traffic cameras api"]:
+        try:
+            url = "https://www.reddit.com/search.json?q=" + urllib.parse.quote(q) + "&limit=20"
+            d = get_json(url, headers={"Accept":"application/json"})
+            for child in (d.get("data",{}).get("children") or []):
+                data = child.get("data",{})
+                u = data.get("url_overridden_by_dest") or data.get("url") or ""
+                text = (data.get("selftext") or "") + " " + (data.get("title") or "")
+                for m in re.findall(r'https?://[^\s\)\]]+', text + " " + u):
+                    m = m.rstrip(".,;:!?\"')")
+                    if any(x in m.lower() for x in ["webcam","camera","geojson","opendata"]):
+                        found.add(m)
+        except Exception as e:
+            print("  reddit err", e)
+        time.sleep(0.5)
+
+    # GitHub repo search (public API, rate-limited unauthenticated)
+    for q in ["sweden webcams", "swedish traffic cameras"]:
+        try:
+            url = "https://api.github.com/search/repositories?q=" + urllib.parse.quote(q) + "&per_page=10"
+            d = get_json(url, headers={"Accept":"application/vnd.github+json"})
+            for item in d.get("items", []) or []:
+                if item.get("html_url"): found.add(item["html_url"])
+                if item.get("homepage"): found.add(item["homepage"])
+        except Exception as e:
+            print("  github err", e)
+        time.sleep(0.5)
+
+    # Known Swedish sources worth probing
+    probes = [
+        "https://www.skistar.com/sv/vara-skidorter/are/vader-och-backar/webbkameror-i-are/",
+        "https://www.vaplan.com/",
+        "https://www.trafiken.nu/",
+    ]
+    for u in probes: found.add(u)
+
+    candidates = sorted(found)
+    print(f"[discover] {len(candidates)} candidate URLs:")
+    for u in candidates[:120]:
+        print(" ", u)
+    out = ROOT / "data" / "discovered-sources.json"
+    out.write_text(json.dumps({"generatedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "candidates": candidates}, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[discover] Wrote {out}")
+    return candidates
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--discover", action="store_true", help="Search Google/DDG, GitHub, Reddit and known sources for new camera source candidates")
     args = ap.parse_args()
+
+    if args.discover:
+        discover_sources()
+        return
 
     existing = load_existing()
     seen = dedupe_keys(existing)

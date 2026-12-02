@@ -67,9 +67,11 @@ Kör den inbyggda crawlern för att leta nya gratiskameror och merga in dem i `d
 py scripts/crawl_cameras.py
 # eller testa utan att skriva filer:
 py scripts/crawl_cameras.py --dry-run
+# sök efter nya källor (DuckDuckGo/Google-liknande sök, GitHub, Reddit m.fl.)
+py scripts/crawl_cameras.py --discover
 ```
 
-Crawlern hämtar från kända gratiskällor (t.ex. WorldCam.io, LiveCamsMap, OpenCCTV), dedupar mot befintliga JSON-filer och skriver bara nya kameror.
+Crawlern hämtar från kända gratiskällor (t.ex. WorldCam.io, LiveCamsMap, OpenCCTV), dedupar mot befintliga JSON-filer och skriver bara nya kameror. `--discover` gör en best-effort-sökning efter nya kandidat-källor och sparar dem i `data/discovered-sources.json` för granskning.
 
 ## Filer
 
