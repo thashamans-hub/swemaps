@@ -39,6 +39,9 @@
     clearKey: document.getElementById('clear-key'),
     search: document.getElementById('search'),
     onlyActive: document.getElementById('only-active'),
+    lanList: document.getElementById('lan-list'),
+    lanAll: document.getElementById('lan-all'),
+    lanNone: document.getElementById('lan-none'),
     openMulti: document.getElementById('open-multi'),
     clearMulti: document.getElementById('clear-multi'),
     multiCount: document.getElementById('multi-count'),
@@ -57,6 +60,7 @@
     search: '',
     onlyActive: true,
     multi: [],
+    selectedLans: new Set(['skane']),
   };
 
   // --- Utilities ---
@@ -106,6 +110,97 @@
   function debounce(fn, ms) {
     let t;
     return (...args) => { clearTimeout(t); t = setTimeout(() => fn(...args), ms); };
+  }
+
+  // --- Counties (län) ---
+  const LANS = [
+    { id:'skane', name:'Skåne', poly:[[56.55,12.45],[56.50,14.60],[55.95,14.55],[55.33,13.35],[55.38,12.65],[55.70,12.45]] },
+    { id:'blekinge', name:'Blekinge', poly:[[56.50,14.40],[56.45,15.85],[56.05,16.00],[56.00,14.75],[56.15,14.45]] },
+    { id:'kronoberg', name:'Kronoberg', poly:[[57.25,13.30],[57.20,15.40],[56.45,15.85],[56.50,14.40],[56.70,13.70]] },
+    { id:'kalmar', name:'Kalmar', poly:[[58.15,15.35],[57.95,17.20],[56.60,16.75],[56.45,15.85],[57.20,15.40],[57.35,15.35]] },
+    { id:'gotland', name:'Gotland', poly:[[58.00,18.00],[57.85,19.40],[56.90,19.30],[56.90,18.10],[57.50,18.00]] },
+    { id:'halland', name:'Halland', poly:[[57.60,11.85],[57.55,13.35],[56.70,13.70],[56.50,12.45],[56.95,12.20]] },
+    { id:'jonkoping', name:'Jönköping', poly:[[58.20,13.00],[58.15,15.35],[57.35,15.35],[57.20,13.30],[57.55,13.35],[57.70,13.00]] },
+    { id:'vastra_gotaland', name:'Västra Götaland', poly:[[59.40,10.80],[59.35,14.70],[58.20,14.80],[58.15,15.35],[58.20,13.00],[57.70,13.00],[57.55,13.35],[57.60,11.85],[58.00,11.10],[58.90,11.10]] },
+    { id:'ostergotland', name:'Östergötland', poly:[[59.05,14.70],[58.95,16.90],[58.15,17.20],[58.15,15.35],[58.20,14.80],[58.70,14.60]] },
+    { id:'sodermanland', name:'Södermanland', poly:[[59.55,15.70],[59.45,17.70],[58.65,17.90],[58.95,16.90],[59.05,14.70],[59.35,14.70]] },
+    { id:'stockholm', name:'Stockholm', poly:[[60.30,17.20],[60.10,19.10],[59.20,19.00],[58.65,17.90],[59.45,17.70],[59.55,15.70],[59.85,17.30]] },
+    { id:'uppsala', name:'Uppsala', poly:[[60.70,16.70],[60.55,18.60],[60.10,19.10],[60.30,17.20],[59.85,17.30],[59.95,16.70]] },
+    { id:'vastmanland', name:'Västmanland', poly:[[60.30,15.40],[60.10,17.30],[59.85,17.30],[59.55,15.70],[59.70,15.40]] },
+    { id:'orebro', name:'Örebro', poly:[[60.30,14.20],[60.30,15.40],[59.70,15.40],[59.55,15.70],[59.35,14.70],[59.20,14.30],[59.60,14.20]] },
+    { id:'varmland', name:'Värmland', poly:[[61.10,11.60],[61.05,14.50],[60.30,14.20],[59.60,14.20],[59.20,14.30],[59.35,14.70],[59.40,10.80],[60.10,11.70]] },
+    { id:'dalarna', name:'Dalarna', poly:[[62.30,12.10],[62.20,16.70],[60.70,16.70],[59.95,16.70],[60.10,17.30],[60.30,15.40],[60.30,14.20],[61.05,14.50],[61.10,11.60]] },
+    { id:'gavleborg', name:'Gävleborg', poly:[[62.40,15.40],[62.20,17.70],[60.55,18.60],[60.70,16.70],[62.20,16.70],[62.20,15.40]] },
+    { id:'vasternorrland', name:'Västernorrland', poly:[[64.00,14.80],[63.80,19.30],[62.20,19.10],[62.20,17.70],[62.40,15.40],[63.20,15.00]] },
+    { id:'jamtland', name:'Jämtland', poly:[[65.15,11.90],[64.90,17.00],[64.00,14.80],[63.20,15.00],[62.40,15.40],[62.20,15.40],[62.30,12.10],[63.50,12.00]] },
+    { id:'vasterbotten', name:'Västerbotten', poly:[[66.35,14.30],[66.10,21.60],[64.20,21.80],[63.80,19.30],[64.00,14.80],[64.90,17.00],[65.15,15.00]] },
+    { id:'norrbotten', name:'Norrbotten', poly:[[69.10,17.80],[68.50,24.20],[65.70,24.20],[65.60,21.50],[66.10,21.60],[66.35,14.30],[67.90,16.00]] },
+  ];
+
+  function pointInPoly(lat, lon, poly) {
+    let inside = false;
+    for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      const yi = poly[i][0], xi = poly[i][1], yj = poly[j][0], xj = poly[j][1];
+      const intersect = ((yi > lat) !== (yj > lat)) && (lon < (xj - xi) * (lat - yi) / ((yj - yi) || 1e-12) + xi);
+      if (intersect) inside = !inside;
+    }
+    return inside;
+  }
+
+  function countyForLatLon(lat, lon) {
+    for (const lan of LANS) {
+      if (pointInPoly(lat, lon, lan.poly)) return lan.id;
+    }
+    // fallback nearest bbox center
+    let best = 'okant', bestD = Infinity;
+    for (const lan of LANS) {
+      const cLat = lan.poly.reduce((s,p)=>s+p[0],0)/lan.poly.length;
+      const cLon = lan.poly.reduce((s,p)=>s+p[1],0)/lan.poly.length;
+      const d = (lat-cLat)*(lat-cLat) + (lon-cLon)*(lon-cLon);
+      if (d < bestD) { bestD = d; best = lan.id; }
+    }
+    return best;
+  }
+
+  function camLan(cam) {
+    if (cam._lan) return cam._lan;
+    const lat = cam.lat ?? parseWGS84(cam.Geometry?.WGS84)?.lat;
+    const lon = cam.lon ?? parseWGS84(cam.Geometry?.WGS84)?.lon;
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return 'okant';
+    cam._lan = countyForLatLon(lat, lon);
+    return cam._lan;
+  }
+
+  function camLatLon(cam) {
+    if (Number.isFinite(cam.lat) && Number.isFinite(cam.lon)) return {lat: cam.lat, lon: cam.lon};
+    return parseWGS84(cam.Geometry?.WGS84);
+  }
+
+  function lanSelected(cam) {
+    if (state.selectedLans.size === 0) return false;
+    if (state.selectedLans.has('__all__')) return true;
+    return state.selectedLans.has(camLan(cam));
+  }
+
+  function updateLanCounts() {
+    const counts = {};
+    for (const l of LANS) counts[l.id] = 0;
+    counts.okant = 0;
+    const countCam = (cam) => { const id = camLan(cam); counts[id] = (counts[id]||0)+1; };
+    state.traffic.forEach(countCam);
+    state.safety.forEach(countCam);
+    state.webcams.forEach(countCam);
+    return counts;
+  }
+
+  function renderLanButtons() {
+    if (!els.lanList) return;
+    const counts = updateLanCounts();
+    els.lanList.innerHTML = LANS.map(l => {
+      const active = state.selectedLans.has('__all__') || state.selectedLans.has(l.id);
+      const c = counts[l.id] || 0;
+      return `<button class="lan-btn ${active ? 'active' : ''}" data-lan="${l.id}">${escapeHtml(l.name)}<span class="lan-count">${c}</span></button>`;
+    }).join('');
   }
 
   // --- Map ---
@@ -388,6 +483,7 @@
       if (state.onlyActive && !cam.Active) continue;
       const pos = parseWGS84(cam.Geometry?.WGS84);
       if (!pos) continue;
+      if (!lanSelected(cam)) continue;
       const hay = normalizeText([cam.Name, cam.Description, cam.Location, cam.Id].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: trafficIcon, title: cam.Name || cam.Id || 'Trafikkamera' });
@@ -408,6 +504,7 @@
       if (!Array.isArray(cams) || cams.length === 0) return false;
       state.traffic = cams;
       const shown = renderTraffic();
+      renderLanButtons();
       log(`Laddade ${cams.length} inbyggda trafikkameror (${shown} visas med aktuellt filter).`, 'ok');
       if (shown > 0) fitToVisible();
       return true;
@@ -433,6 +530,7 @@
       const cams = await fetchTrafficCameras(key);
       state.traffic = cams;
       const shown = renderTraffic();
+      renderLanButtons();
       log(`Hämtade ${cams.length} trafikkameror från Trafikverket (${shown} visas med aktuellt filter).`, 'ok');
       if (shown > 0) fitToVisible();
     } catch (err) {
@@ -476,6 +574,7 @@
       if (cam.Deleted) continue;
       const pos = parseWGS84(cam.Geometry?.WGS84);
       if (!pos) continue;
+      if (!lanSelected(cam)) continue;
       const hay = normalizeText([cam.Name, cam.Id, ...(Array.isArray(cam.CountyNo) ? cam.CountyNo : [])].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: safetyIcon, title: cam.Name || cam.Id || 'Trafiksäkerhetskamera' });
@@ -496,6 +595,7 @@
       if (!Array.isArray(cams) || cams.length === 0) return false;
       state.safety = cams;
       const shown = renderSafety();
+      renderLanButtons();
       log(`Laddade ${cams.length} trafiksäkerhetskameror (${shown} visas).`, 'ok');
       return true;
     } catch (_) {
@@ -608,6 +708,7 @@ out center tags;`;
     const q = normalizeText(state.search);
     let shown = 0;
     for (const cam of state.webcams) {
+      if (!lanSelected(cam)) continue;
       const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
@@ -646,6 +747,7 @@ out center tags;`;
     }
     state.webcams = merged;
     const shown = renderWebcams();
+    renderLanButtons();
     log(`Laddade ${merged.length} inbyggda webbkameror (${shown} visas).`, 'ok');
     return true;
   }
@@ -657,6 +759,7 @@ out center tags;`;
       if (Array.isArray(cams) && cams.length > 0) {
         state.webcams = cams;
         const shown = renderWebcams();
+        renderLanButtons();
         log(`Hämtade ${cams.length} webbkameror från OpenStreetMap live (${shown} visas).`, 'ok');
       } else if (state.webcams.length === 0) {
         renderWebcams();
@@ -719,6 +822,22 @@ out center tags;`;
     renderWebcams();
   }, 200));
 
+  // --- County events ---
+  function rerenderAll() { renderLanButtons(); renderTraffic(); renderSafety(); renderWebcams(); }
+  els.lanAll?.addEventListener('click', () => { state.selectedLans = new Set(['__all__']); rerenderAll(); fitToVisible(); });
+  els.lanNone?.addEventListener('click', () => { state.selectedLans = new Set(['skane']); rerenderAll(); fitToVisible(); });
+  els.lanList?.addEventListener('click', (e) => {
+    const btn = e.target.closest('.lan-btn');
+    if (!btn) return;
+    const lan = btn.getAttribute('data-lan');
+    if (state.selectedLans.has('__all__')) state.selectedLans = new Set(LANS.map(l => l.id));
+    if (state.selectedLans.has(lan)) state.selectedLans.delete(lan);
+    else state.selectedLans.add(lan);
+    if (state.selectedLans.size === 0) state.selectedLans = new Set(['skane']);
+    if (state.selectedLans.size === LANS.length) state.selectedLans = new Set(['__all__']);
+    rerenderAll();
+  });
+
   // --- Multi-view events ---
   els.openMulti?.addEventListener('click', () => { els.multiView.classList.remove('hidden'); renderMulti(); });
   els.multiClose?.addEventListener('click', () => { els.multiView.classList.add('hidden'); closeFullscreen(); });
@@ -759,8 +878,9 @@ out center tags;`;
     }
 
     await Promise.allSettled(tasks);
+    renderLanButtons();
     setOverlay(false);
-    log('Klar. Använd lagren, sökfältet och kartan för att utforska kameror.', 'ok');
+    log('Klar. Skåne visas först - klicka på län för att ladda fler kameror.', 'ok');
   }
 
   init();
