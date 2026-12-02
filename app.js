@@ -754,6 +754,8 @@ out center tags;`;
     const safeWebsite = (cam.website && /^https?:\/\//i.test(cam.website) && cam.website !== rawUrl) ? cam.website : '';
     const health = camHealthLabel(cam);
     const meta = [op, health].filter(Boolean).join(' · ');
+    const sources = Array.isArray(cam.sources) ? cam.sources.filter(s => s && s.label) : [];
+    const sourcesHtml = sources.length ? `<div class="meta">Källor: ${sources.map(s => escapeHtml(s.label)).filter((v,i,a)=>a.indexOf(v)===i).join(', ')}</div>` : '';
     const id = escapeHtml(String(cam.id || ''));
 
     let media = `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
@@ -775,6 +777,7 @@ out center tags;`;
         <h3>${name}</h3>
         ${desc ? `<p>${desc}</p>` : ''}
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
+        ${sourcesHtml}
         <div class="popup-tools">
           <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
@@ -792,7 +795,7 @@ out center tags;`;
     for (const cam of [...state.webcams, ...state.windyWebcams]) {
       if (!lanSelected(cam)) continue;
       if (state.hideBroken && camIsBroken(cam)) continue;
-      const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id].filter(Boolean).join(' '));
+      const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id, ...(Array.isArray(cam.sources)?cam.sources.map(s=>s.label):[])].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
       marker.bindPopup(() => webcamPopup(cam), { maxWidth: 560, minWidth: 320 });
@@ -816,17 +819,34 @@ out center tags;`;
       } catch (_) { /* ignore */ }
     }
     if (!all.length) return false;
-    // dedupe
-    const seen = new Set();
+    // dedupe + merge sources
+    const byKey = new Map();
     const merged = [];
+    const normName = (v) => normalizeText(v).replace(/[^a-z0-9]+/g, ' ').trim();
     for (const cam of all) {
       const lat = Number(cam.lat);
       const lon = Number(cam.lon);
       if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
-      const key = `${lat.toFixed(5)},${lon.toFixed(5)}|${String(cam.url||'').toLowerCase()}|${String(cam.name||'').toLowerCase()}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      merged.push(cam);
+      const name = String(cam.name || '').trim();
+      const url = String(cam.url || '').trim();
+      const key = `${lat.toFixed(4)},${lon.toFixed(4)}|${normName(name).slice(0,40)}`;
+      const urlKey = url.toLowerCase();
+      let srcLabel = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i,'').trim();
+      if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || 'Okänd'; } catch (_) { srcLabel = 'Okänd'; } }
+      if (!srcLabel) srcLabel = 'Okänd';
+      const existing = byKey.get(key) || merged.find(m => urlKey && String(m.url||'').toLowerCase() === urlKey);
+      if (existing) {
+        existing.sources = existing.sources || [];
+        const src = { label: srcLabel, url: url || '', website: cam.website || '' };
+        if (!existing.sources.some(s => s.label === src.label && s.url === src.url)) existing.sources.push(src);
+        if (!existing.url && url) existing.url = url;
+        if (!existing.website && cam.website) existing.website = cam.website;
+        if ((String(existing.name||'').length < name.length) && name) existing.name = name;
+        continue;
+      }
+      const item = { ...cam, lat, lon, name, url, sources: [{ label: srcLabel, url, website: cam.website || '' }] };
+      byKey.set(key, item);
+      merged.push(item);
     }
     state.webcams = merged;
     const shown = renderWebcams();
