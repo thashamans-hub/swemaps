@@ -49,9 +49,10 @@
 
       <section class="panel">
         <h2>Kräver API-nyckel (valfritt)</h2>
-        <p class="muted">Den här delen används bara om du vill hämta live-data direkt från Trafikverkets API. Gratis kameror ovan fungerar utan nyckel.</p>
+        <p class="muted">Gratis kameror fungerar utan nyckel. Lägg in nycklar bara om du vill hämta extra live-data.</p>
+
         <label class="field">
-          <span>Trafikverket API-nyckel (kräver API-nyckel)</span>
+          <span>Trafikverket API-nyckel</span>
           <input type="password" id="api-key" placeholder="Klistra in din nyckel" autocomplete="off">
         </label>
         <div class="row">
@@ -59,6 +60,18 @@
           <button id="clear-key" class="btn">Rensa</button>
         </div>
         <p class="muted small">Hämta nyckel: <a href="https://developer.trafikinfo.trafikverket.se/" target="_blank" rel="noopener">developer.trafikinfo.trafikverket.se</a></p>
+
+        <hr style="border:none;border-top:1px solid rgba(69,52,28,0.1);margin:12px 0">
+
+        <label class="field">
+          <span>Windy Webcams API-nyckel</span>
+          <input type="password" id="windy-key" placeholder="Klistra in din Windy-nyckel" autocomplete="off">
+        </label>
+        <div class="row">
+          <button id="save-windy-key" class="btn primary">Spara & hämta</button>
+          <button id="clear-windy-key" class="btn">Rensa</button>
+        </div>
+        <p class="muted small">Hämta nyckel: <a href="https://api.windy.com/webcams" target="_blank" rel="noopener">api.windy.com/webcams</a></p>
       </section>
 
       <section class="panel">

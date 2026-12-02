@@ -6,12 +6,14 @@
   'use strict';
 
   const STORAGE_KEY = 'swemaps.trafikverket.key';
+  const STORAGE_KEY_WINDY = 'swemaps.windy.key';
   const TRAFIKVERKET_DIRECT_URL = 'https://api.trafikinfo.trafikverket.se/v2/data.json';
   const TRAFIKVERKET_PROXY_URL = '/api/trafikverket';
   const STATIC_TRAFFIC_URL = './data/trafikverket-cameras.json';
   const STATIC_SAFETY_URL = './data/trafikverket-safety-cameras.json';
   const STATIC_WEBCAM_URL = './data/osm-webcams.json';
   const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
+  const WINDY_WEBCAMS_URL = 'https://api.windy.com/webcams/api/v3/webcams';
 
   function getTrafikverketUrls() {
     const urls = [];
@@ -37,6 +39,9 @@
     apiKey: document.getElementById('api-key'),
     saveKey: document.getElementById('save-key'),
     clearKey: document.getElementById('clear-key'),
+    windyKey: document.getElementById('windy-key'),
+    saveWindyKey: document.getElementById('save-windy-key'),
+    clearWindyKey: document.getElementById('clear-windy-key'),
     search: document.getElementById('search'),
     onlyActive: document.getElementById('only-active'),
     lanList: document.getElementById('lan-list'),
@@ -57,6 +62,7 @@
     traffic: [],
     safety: [],
     webcams: [],
+    windyWebcams: [],
     search: '',
     onlyActive: true,
     multi: [],
@@ -190,6 +196,7 @@
     state.traffic.forEach(countCam);
     state.safety.forEach(countCam);
     state.webcams.forEach(countCam);
+    state.windyWebcams.forEach(countCam);
     return counts;
   }
 
@@ -365,7 +372,7 @@
         const c = state.safety.find(x => String(x.Id) === String(id));
         if (c) cam = { id: c.Id, kind:'safety', kindLabel:'Trafiksäkerhetskamera', name: c.Name || c.Id, url: '', location: '', lat: null, lon: null };
       } else if (kind === 'webcam') {
-        const c = state.webcams.find(x => String(x.id) === String(id));
+        const c = state.webcams.find(x => String(x.id) === String(id)) || state.windyWebcams.find(x => String(x.id) === String(id));
         if (c) cam = { id: c.id, kind:'webcam', kindLabel:'Webbkamera', name: c.name, url: c.url || '', location: c.operator || '', lat: c.lat, lon: c.lon };
       }
       if (cam) addToMulti(cam);
@@ -707,7 +714,7 @@ out center tags;`;
     webcamCluster.clearLayers();
     const q = normalizeText(state.search);
     let shown = 0;
-    for (const cam of state.webcams) {
+    for (const cam of [...state.webcams, ...state.windyWebcams]) {
       if (!lanSelected(cam)) continue;
       const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id].filter(Boolean).join(' '));
       if (q && !hay.includes(q)) continue;
@@ -776,6 +783,90 @@ out center tags;`;
     }
   }
 
+  // --- Windy webcams (optional API key) ---
+  function normalizeWindyCam(w) {
+    const loc = w.location || w;
+    const lat = Number(loc.latitude ?? loc.lat);
+    const lon = Number(loc.longitude ?? loc.lon);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return null;
+    const id = w.webcamId ?? w.id ?? `${lat},${lon}`;
+    const title = w.title || w.name || `Windy webcam ${id}`;
+    const images = w.images || {};
+    const cur = images.current || images.daylight || {};
+    const preview = cur.preview || cur.thumbnail || cur.icon || w.thumbnail || w.preview || '';
+    const player = w.player || {};
+    const live = player.live || player.day?.embed || player.day || '';
+    const detail = w.urls?.detail || w.url?.detail || w.detail || '';
+    const url = (typeof live === 'string' ? live : live?.embed || live?.link || '') || preview || detail || '';
+    const city = loc.city || loc.region || '';
+    return {
+      id: `windy/${id}`,
+      lat, lon,
+      name: String(title),
+      url: String(url || ''),
+      description: [city, 'Källa: Windy'].filter(Boolean).join(' · '),
+      operator: 'Windy',
+      website: String(detail || ''),
+      source: 'windy'
+    };
+  }
+
+  async function fetchWindyWebcams(apiKey) {
+    const cams = [];
+    let offset = 0;
+    const limit = 50;
+    let total = Infinity;
+    while (offset < total && offset < 1000) {
+      const u = `${WINDY_WEBCAMS_URL}?lang=en&limit=${limit}&offset=${offset}&countries=SE`;
+      const res = await fetch(u, { headers: { 'x-windy-api-key': apiKey, 'Accept': 'application/json' } });
+      if (!res.ok) {
+        const text = await res.text().catch(()=>'');
+        throw new Error(`Windy HTTP ${res.status}: ${text.slice(0,160)}`);
+      }
+      const data = await res.json();
+      const list = Array.isArray(data.webcams) ? data.webcams : Array.isArray(data.result?.webcams) ? data.result.webcams : Array.isArray(data) ? data : [];
+      total = Number(data.total ?? data.result?.total ?? list.length);
+      for (const w of list) {
+        const cam = normalizeWindyCam(w);
+        if (cam) cams.push(cam);
+      }
+      if (!list.length) break;
+      offset += list.length;
+      if (list.length < limit) break;
+    }
+    // dedupe
+    const seen = new Set();
+    return cams.filter(c => {
+      const k = `${c.lat.toFixed(5)},${c.lon.toFixed(5)}|${c.name.toLowerCase()}`;
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+  }
+
+  async function loadWindyWebcams() {
+    const key = els.windyKey?.value.trim();
+    if (!key) {
+      if (state.windyWebcams.length) { state.windyWebcams = []; renderWebcams(); renderLanButtons(); }
+      return;
+    }
+    log('Hämtar webbkameror från Windy...');
+    try {
+      const cams = await fetchWindyWebcams(key);
+      state.windyWebcams = cams;
+      const shown = renderWebcams();
+      renderLanButtons();
+      log(`Hämtade ${cams.length} webbkameror från Windy (${shown} visas med aktuellt filter).`, cams.length ? 'ok' : 'error');
+      if (shown > 0) fitToVisible();
+    } catch (err) {
+      console.error(err);
+      state.windyWebcams = [];
+      renderWebcams();
+      renderLanButtons();
+      log(`Kunde inte hämta Windy-webbkameror: ${err.message || err}`, 'error');
+    }
+  }
+
   // --- View helpers ---
   function fitToVisible() {
     const layers = [];
@@ -808,6 +899,22 @@ out center tags;`;
     state.traffic = [];
     renderTraffic();
     log('Trafikverket-nyckel rensad.', 'info');
+  });
+
+  els.saveWindyKey?.addEventListener('click', async () => {
+    const key = els.windyKey.value.trim();
+    if (key) localStorage.setItem(STORAGE_KEY_WINDY, key);
+    else localStorage.removeItem(STORAGE_KEY_WINDY);
+    await loadWindyWebcams();
+  });
+
+  els.clearWindyKey?.addEventListener('click', () => {
+    if (els.windyKey) els.windyKey.value = '';
+    localStorage.removeItem(STORAGE_KEY_WINDY);
+    state.windyWebcams = [];
+    renderWebcams();
+    renderLanButtons();
+    log('Windy-nyckel rensad.', 'info');
   });
 
   els.toggleTraffic.addEventListener('change', () => { updateLayerVisibility(); renderTraffic(); });
@@ -867,13 +974,16 @@ out center tags;`;
   async function init() {
     setOverlay(true, 'Laddar kameror...');
     const saved = localStorage.getItem(STORAGE_KEY);
+    const savedWindy = localStorage.getItem(STORAGE_KEY_WINDY);
     if (saved) els.apiKey.value = saved;
+    if (savedWindy && els.windyKey) els.windyKey.value = savedWindy;
 
     updateLayerVisibility();
 
     const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety()];
     if (saved) tasks.push(loadTraffic());
-    else {
+    if (savedWindy) tasks.push(loadWindyWebcams());
+    if (!saved) {
       log('Ingen Trafikverket-nyckel sparad. Visar inbyggda kameror om de finns, annars lägg in en gratis nyckel för live-data.', 'info');
     }
 
