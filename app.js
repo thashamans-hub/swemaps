@@ -107,6 +107,7 @@
     livePulseStatus: document.getElementById('live-pulse-status'),
     notifyPerm: document.getElementById('notify-perm'),
     refreshVisible: document.getElementById('refresh-visible'),
+    watchFavs: document.getElementById('watch-favs'),
   };
 
   const state = {
@@ -136,6 +137,7 @@
     lang: localStorage.getItem('swemaps.lang') || 'sv',
     userPos: null,
     radiusKm: Number(localStorage.getItem('swemaps.radiusKm') || 0),
+    watchFavs: localStorage.getItem('swemaps.watchFavs') === '1',
   };
 
 
@@ -158,7 +160,7 @@
       'fav.title':'Favorites','fav.export':'Export','fav.import':'Import','fav.clear':'Clear','fav.none':'No favorites yet. Open a camera and click "☆ Favorite".',
       'recent.title':'Recently viewed','recent.clear':'Clear','recent.none':'No viewed cameras yet.',
       'live.title':'Live Pulse','live.desc':'Auto-refresh visible camera images and monitor in real time.','live.toggle':'Live Pulse (auto-refresh)',
-      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off',
+      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)',
       'multi.title':'Multi view','multi.desc':'Add cameras from the map to watch several at once.','multi.open':'Open multi view','multi.none':'0 cameras selected',
       'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km'
     }
@@ -1323,6 +1325,19 @@ out center tags;`;
     if (!h) return '';
     return h.ok ? 'Svarar' : 'Svarar ej';
   }
+  function checkFavoriteAlerts() {
+    if (!state.watchFavs) return;
+    let count = 0;
+    for (const f of state.favorites) {
+      const id = f.id || (f.key||'').split(':').slice(1).join(':');
+      const h = state.health[id];
+      if (h && h.ok === false) count++;
+    }
+    if (count > 0) {
+      showToast(`${count} bevakad(e) kamera(or) svarar inte.`, 4000);
+      if ('Notification' in window && Notification.permission==='granted') { try{ new Notification('SweMaps',{body:`${count} bevakad(e) kamera(or) svarar inte.`}); }catch(_){ } }
+    }
+  }
   async function loadHealth() {
     try {
       const res = await fetch('./data/health.json', { cache: 'no-store' });
@@ -1331,6 +1346,7 @@ out center tags;`;
       state.health = (d && d.cams && typeof d.cams === 'object') ? d.cams : {};
       const ok = Object.values(state.health).filter(x => x && x.ok).length;
       log(`Laddade hälsodata för ${Object.keys(state.health).length} kameror (${ok} svarar).`, 'ok');
+      checkFavoriteAlerts();
       return true;
     } catch (_) {
       return false;
@@ -1675,6 +1691,12 @@ out center tags;`;
     const perm = await Notification.requestPermission();
     showToast(perm === 'granted' ? 'Notiser aktiverade.' : 'Notisbehörighet nekades eller avvisades.');
   });
+  els.watchFavs?.addEventListener('change', () => {
+    state.watchFavs = !!els.watchFavs.checked;
+    localStorage.setItem('swemaps.watchFavs', state.watchFavs ? '1':'0');
+    if (state.watchFavs) checkFavoriteAlerts();
+  });
+  if (els.watchFavs) els.watchFavs.checked = !!state.watchFavs;
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && state.livePulse) updateLivePulseStatus(); });
   function openShortcuts(open) {
     if (!els.shortcutsModal) return;

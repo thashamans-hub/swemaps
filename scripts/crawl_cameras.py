@@ -187,13 +187,16 @@ def crawl_opencctv(seen):
     return out
 
 def discover_sources():
-    """Best-effort search for new Sweden webcam sources. Prints candidates for review."""
+    """Best-effort search for new Sweden webcam sources. Writes review queue."""
     print("[discover] Searching public sources for Sweden webcam candidates...")
     queries = [
         "Sweden public webcams JSON API",
         "svenska webbkameror öppet API lista",
         "Sweden live traffic webcams geojson",
         "webcam directory Sweden coordinates dataset",
+        "kommun webbkameror sverige live",
+        "hamn webbkameror sverige",
+        "skidort webbkamera sverige",
     ]
     found = set()
 
@@ -202,19 +205,20 @@ def discover_sources():
         try:
             url = "https://html.duckduckgo.com/html/?q=" + urllib.parse.quote(q)
             html = get_text(url)
-            for m in re.findall(r'href="([^"]+)"', html):
-                if m.startswith("//duckduckgo.com/l/?uddg="):
-                    m = urllib.parse.unquote(m.split("uddg=",1)[1].split("&",1)[0])
-                if not m.startswith("http"): continue
-                if any(x in m.lower() for x in ["webcam","kamera","camera","trafikverket","opendata","geojson"]):
-                    if "google." in m or "youtube." in m or "facebook." in m: continue
-                    found.add(m.split("#")[0])
+            for m2 in re.findall(r'href="([^"]+)"', html):
+                if m2.startswith("//duckduckgo.com/l/?uddg="):
+                    m2 = urllib.parse.unquote(m2.split("uddg=",1)[1].split("&",1)[0])
+                if not m2.startswith("http"): continue
+                low = m2.lower()
+                if any(x in low for x in ["webcam","kamera","camera","trafikverket","opendata","geojson","livecam"]):
+                    if any(x in low for x in ["google.","youtube.","facebook.","instagram.","tiktok."]): continue
+                    found.add(m2.split("#")[0])
         except Exception as e:
             print("  ddg err", e)
-        time.sleep(0.5)
+        time.sleep(0.4)
 
-    # Reddit JSON (public, best-effort)
-    for q in ["sweden webcams list", "swedish traffic cameras api"]:
+    # Reddit JSON
+    for q in ["sweden webcams list", "swedish traffic cameras api", "webbkamera sverige lista"]:
         try:
             url = "https://www.reddit.com/search.json?q=" + urllib.parse.quote(q) + "&limit=20"
             d = get_json(url, headers={"Accept":"application/json"})
@@ -222,16 +226,16 @@ def discover_sources():
                 data = child.get("data",{})
                 u = data.get("url_overridden_by_dest") or data.get("url") or ""
                 text = (data.get("selftext") or "") + " " + (data.get("title") or "")
-                for m in re.findall(r'https?://[^\s\)\]]+', text + " " + u):
-                    m = m.rstrip(".,;:!?\"')")
-                    if any(x in m.lower() for x in ["webcam","camera","geojson","opendata"]):
-                        found.add(m)
+                for m2 in re.findall(r'https?://[^\s\)\]]+', text + " " + u):
+                    m2 = m2.rstrip(".,;:!?\"')")
+                    if any(x in m2.lower() for x in ["webcam","camera","geojson","opendata"]):
+                        found.add(m2)
         except Exception as e:
             print("  reddit err", e)
-        time.sleep(0.5)
+        time.sleep(0.4)
 
-    # GitHub repo search (public API, rate-limited unauthenticated)
-    for q in ["sweden webcams", "swedish traffic cameras"]:
+    # GitHub repo search
+    for q in ["sweden webcams", "swedish traffic cameras", "webcam sweden geojson"]:
         try:
             url = "https://api.github.com/search/repositories?q=" + urllib.parse.quote(q) + "&per_page=10"
             d = get_json(url, headers={"Accept":"application/vnd.github+json"})
@@ -240,24 +244,43 @@ def discover_sources():
                 if item.get("homepage"): found.add(item["homepage"])
         except Exception as e:
             print("  github err", e)
-        time.sleep(0.5)
+        time.sleep(0.4)
 
-    # Known Swedish sources worth probing
     probes = [
         "https://www.skistar.com/sv/vara-skidorter/are/vader-och-backar/webbkameror-i-are/",
         "https://www.vaplan.com/",
         "https://www.trafiken.nu/",
+        "https://visitsweden.com/",
+        "https://www.webbkameror.se/",
     ]
     for u in probes: found.add(u)
 
-    candidates = sorted(found)
-    print(f"[discover] {len(candidates)} candidate URLs:")
-    for u in candidates[:120]:
-        print(" ", u)
-    out = ROOT / "data" / "discovered-sources.json"
-    out.write_text(json.dumps({"generatedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "candidates": candidates}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[discover] Wrote {out}")
-    return candidates
+    out_path = ROOT / "data" / "discovered-sources.json"
+    prev = {}
+    if out_path.exists():
+        try: prev = json.loads(out_path.read_text(encoding="utf-8"))
+        except Exception: pass
+    prev_items = prev.get("items") or []
+    prev_by_url = {it.get("url"): it for it in prev_items if isinstance(it, dict) and it.get("url")}
+    # also accept old candidates list
+    for u in prev.get("candidates") or []:
+        if isinstance(u, str) and u not in prev_by_url:
+            prev_by_url[u] = {"url": u, "status":"review", "notes":"legacy"}
+
+    items = []
+    for u in sorted(found):
+        old = prev_by_url.get(u, {})
+        items.append({
+            "url": u,
+            "status": old.get("status","review"),
+            "notes": old.get("notes",""),
+            "firstSeenAt": old.get("firstSeenAt", time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())),
+            "lastSeenAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        })
+    out = {"generatedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "count": len(items), "items": items}
+    out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[discover] Wrote {out_path} ({len(items)} candidates)")
+    return items
 
 def main():
     ap = argparse.ArgumentParser()

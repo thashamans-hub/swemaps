@@ -200,6 +200,10 @@
             <option value="120000">2 min</option>
           </select>
         </label>
+        <label class="toggle-row compact">
+          <input type="checkbox" id="watch-favs">
+          <span data-i18n="live.watchFavs" data-i18n-sv="Bevaka favoriter (notis vid problem)">Bevaka favoriter (notis vid problem)</span>
+        </label>
         <div class="row">
           <button id="notify-perm" class="btn" type="button" data-i18n="live.notify" data-i18n-sv="Aktivera notiser">Aktivera notiser</button>
           <button id="refresh-visible" class="btn" type="button" data-i18n="live.refresh" data-i18n-sv="Uppdatera vy">Uppdatera vy</button>
@@ -335,6 +339,6 @@
   <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
 </script>
-  <script src="app.js?v=mega-18"></script>
+  <script src="app.js?v=mega-19"></script>
 </body>
 </html>

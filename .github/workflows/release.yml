@@ -1,0 +1,22 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build zip
+        run: |
+          mkdir -p dist
+          zip -r dist/Swemaps.zip . -x ".git/*" "node_modules/*" "playwright-report/*" "test-results/*" "dist/*"
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Swemaps-zip
+          path: dist/Swemaps.zip

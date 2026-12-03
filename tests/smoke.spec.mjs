@@ -7,6 +7,9 @@ test('SweMaps loads and key UI works', async ({ page }) => {
   await expect(page.locator('#hud-total')).toBeVisible({ timeout: 20000 });
   await expect(page.locator('#live-pulse')).toBeVisible();
   await expect(page.locator('#global-search')).toBeVisible();
+  await expect(page.locator('#near-me')).toBeVisible();
+  await expect(page.locator('#radius-filter')).toBeVisible();
+  await expect(page.locator('#lang-toggle')).toBeVisible();
 
   // Theme toggle
   await page.locator('#theme-toggle').click();
@@ -19,5 +22,14 @@ test('SweMaps loads and key UI works', async ({ page }) => {
 
   // Live pulse toggle
   await page.locator('#live-pulse').check();
-  await expect(page.locator('#live-pulse-status')).toContainText(/På/);
+  await expect(page.locator('#live-pulse-status')).toContainText(/På|On/);
+
+  // Language toggle
+  await page.locator('#lang-toggle').click();
+  await expect(page.locator('#lang-toggle')).toContainText(/SV|EN/);
+});
+
+test('Permalink keeps radius param', async ({ page }) => {
+  await page.goto('/?v=test&r=25');
+  await expect(page.locator('#radius-filter')).toHaveValue('25');
 });

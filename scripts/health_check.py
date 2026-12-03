@@ -80,7 +80,8 @@ def check_one(cam):
     else:
         fail_count += 1
         last_ok = prev.get("lastOkAt")
-    return cam["id"], {"ok": ok, "status": status, "ms": ms, "checkedAt": int(time.time()), "lastOkAt": last_ok, "failCount": fail_count, "contentType": ct[:80], "err": err}
+    stability = "stable" if ok and fail_count == 0 else ("down" if fail_count >= 3 else ("unstable" if not ok else "stable"))
+    return cam["id"], {"ok": ok, "status": status, "ms": ms, "checkedAt": int(time.time()), "lastOkAt": last_ok, "failCount": fail_count, "stability": stability, "contentType": ct[:80], "err": err}
 
 def main():
     ap = argparse.ArgumentParser()
