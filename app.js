@@ -1927,6 +1927,7 @@ out center tags;`;
       if (p.get('broken') === '1') { state.hideBroken = true; if (els.hideBroken) els.hideBroken.checked = true; }
       const src = p.get('src'); if (src) { state.sourceFilter = src; }
       const cat = p.get('cat'); if (cat) { state.categoryFilter = cat; if (els.categoryFilter) els.categoryFilter.value = cat; }
+      const r = Number(p.get('r')); if (Number.isFinite(r) && r > 0) { state.radiusKm = r; if (els.radiusFilter) els.radiusFilter.value = String(r); }
       const cam = p.get('cam'); if (cam) state.focusCam = cam;
     } catch (_) {}
   }
@@ -1945,6 +1946,7 @@ out center tags;`;
       if (state.hideBroken) p.set('broken', '1');
       if (state.sourceFilter) p.set('src', state.sourceFilter);
       if (state.categoryFilter) p.set('cat', state.categoryFilter);
+      if (state.radiusKm > 0) p.set('r', String(state.radiusKm));
       const url = `${location.pathname}?${p.toString()}`;
       history.replaceState(null, '', url);
     } catch (_) {}
