@@ -79,6 +79,9 @@
     randomCam: document.getElementById('random-cam'),
     shortcutsBtn: document.getElementById('shortcuts-btn'),
     shortcutsModal: document.getElementById('shortcuts-modal'),
+    langToggle: document.getElementById('lang-toggle'),
+    nearMe: document.getElementById('near-me'),
+    radiusFilter: document.getElementById('radius-filter'),
     shortcutsClose: document.getElementById('shortcuts-close'),
     resetFilters: document.getElementById('reset-filters'),
     hudTraffic: document.getElementById('hud-traffic'),
@@ -130,8 +133,63 @@
     livePulseMs: Number(localStorage.getItem('swemaps.livePulseMs') || 30000),
     livePulseTimer: null,
     livePulseLast: 0,
+    lang: localStorage.getItem('swemaps.lang') || 'sv',
+    userPos: null,
+    radiusKm: Number(localStorage.getItem('swemaps.radiusKm') || 0),
   };
 
+
+  // --- i18n (SV/EN) ---
+  const I18N = {
+    en: {
+      'brand.tag':'Sweden\'s cameras on the map','toolbar.share':'Share','toolbar.theme.dark':'Dark mode','toolbar.theme.light':'Light mode',
+      'toolbar.stats':'Stats','toolbar.random':'Random','toolbar.shortcuts':'?','toolbar.lang':'SV',
+      'search.label':'Search camera/place','search.placeholder':'Search name, road, place...',
+      'lan.title':'Counties','lan.desc':'<strong>Skåne is shown first</strong> for faster startup. Click one or more counties, or choose "All counties".',
+      'lan.all':'Show all counties','lan.none':'Only Skåne',
+      'cams.title':'Free cameras (image/live)','cams.traffic':'Traffic cameras (Trafikverket, built-in)','cams.webcam':'Public webcams (OSM/WorldCam)',
+      'safety.title':'No live image (optional)','safety.desc':'Speed camera locations - no live images in source.','safety.toggle':'Traffic safety cameras',
+      'api.title':'Requires API key (optional)','api.desc':'Free cameras work without keys. Add keys only for extra live data.',
+      'api.tv':'Trafikverket API key','api.saveFetch':'Save & fetch','api.clear':'Clear',
+      'api.windy':'Windy Webcams API key','api.getKey':'Get key:','filter.title':'Filters','filter.search':'Search name/place',
+      'filter.active':'Show only active traffic cameras','filter.proxy':'Image proxy prefix (optional)','filter.broken':'Hide cameras that do not respond (health check)',
+      'filter.image':'Only cameras with image URL','filter.favs':'Only favorites','filter.source':'Source','filter.allSources':'All sources',
+      'filter.category':'Category','filter.allCats':'All categories','filter.reset':'Reset filters',
+      'fav.title':'Favorites','fav.export':'Export','fav.import':'Import','fav.clear':'Clear','fav.none':'No favorites yet. Open a camera and click "☆ Favorite".',
+      'recent.title':'Recently viewed','recent.clear':'Clear','recent.none':'No viewed cameras yet.',
+      'live.title':'Live Pulse','live.desc':'Auto-refresh visible camera images and monitor in real time.','live.toggle':'Live Pulse (auto-refresh)',
+      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off',
+      'multi.title':'Multi view','multi.desc':'Add cameras from the map to watch several at once.','multi.open':'Open multi view','multi.none':'0 cameras selected',
+      'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km'
+    }
+  };
+  function t(key, fallback='') {
+    const lang = state.lang || 'sv';
+    if (lang === 'sv') return fallback;
+    return (I18N[lang] && I18N[lang][key]) || fallback;
+  }
+  function applyLang() {
+    const lang = state.lang || 'sv';
+    document.documentElement.lang = lang;
+    const dict = I18N[lang] || {};
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      const v = lang === 'sv' ? el.getAttribute('data-i18n-sv') : dict[k];
+      if (v != null) el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const k = el.getAttribute('data-i18n-placeholder');
+      const v = lang === 'sv' ? el.getAttribute('data-i18n-sv-placeholder') : dict[k];
+      if (v != null) el.setAttribute('placeholder', v);
+    });
+    document.querySelectorAll('[data-i18n-title]').forEach(el => {
+      const k = el.getAttribute('data-i18n-title');
+      const v = lang === 'sv' ? el.getAttribute('data-i18n-sv-title') : dict[k];
+      if (v != null) el.setAttribute('title', v);
+    });
+    if (els.langToggle) els.langToggle.textContent = lang === 'sv' ? 'EN' : 'SV';
+    if (els.themeToggle) els.themeToggle.textContent = state.dark ? t('toolbar.theme.light','Ljust läge') : t('toolbar.theme.dark','Mörkt läge');
+  }
   // --- Utilities ---
   function log(message, type = 'info') {
     const entry = document.createElement('div');
@@ -721,6 +779,7 @@
       const pos = parseWGS84(cam.Geometry?.WGS84);
       if (!pos) continue;
       if (!lanSelected(cam)) continue;
+      if (!withinRadius(pos.lat, pos.lon)) continue;
       if (state.hideBroken && camIsBroken(cam)) continue;
       if (!inView(pos.lat, pos.lon)) continue;
       if (state.onlyFavs && !isFav({kind:'traffic', id:cam.Id, name:cam.Name})) continue;
@@ -771,6 +830,7 @@
       const pos = parseWGS84(cam.Geometry?.WGS84);
       if (!pos) continue;
       if (!lanSelected(cam)) continue;
+      if (!withinRadius(pos.lat, pos.lon)) continue;
       if (state.hideBroken && camIsBroken(cam)) continue;
       if (!inView(pos.lat, pos.lon)) continue;
       if (state.onlyFavs && !isFav({kind:'safety', id:cam.Id, name:cam.Name})) continue;
@@ -1246,6 +1306,18 @@ out center tags;`;
     const h = state.health[camHealthId(cam)];
     return !!(h && h.ok === false);
   }
+  function distKm(aLat,aLon,bLat,bLon) {
+    const R=6371, toRad=x=>x*Math.PI/180;
+    const dLat=toRad(bLat-aLat), dLon=toRad(bLon-aLon);
+    const s1=Math.sin(dLat/2), s2=Math.sin(dLon/2);
+    const a=s1*s1+Math.cos(toRad(aLat))*Math.cos(toRad(bLat))*s2*s2;
+    return 2*R*Math.asin(Math.min(1,Math.sqrt(a)));
+  }
+  function withinRadius(lat, lon) {
+    if (!state.radiusKm || state.radiusKm <= 0 || !state.userPos) return true;
+    if (lat == null || lon == null) return false;
+    return distKm(state.userPos.lat, state.userPos.lon, lat, lon) <= state.radiusKm;
+  }
   function camHealthLabel(cam) {
     const h = state.health[camHealthId(cam)];
     if (!h) return '';
@@ -1484,17 +1556,41 @@ out center tags;`;
   els.onlyFavs?.addEventListener('change', () => { state.onlyFavs = !!els.onlyFavs.checked; rerenderAll(); });
   els.sourceFilter?.addEventListener('change', () => { state.sourceFilter = els.sourceFilter.value || ''; renderWebcams(); renderLanButtons(); updateHud(Number(els.countTraffic.textContent||0), Number(els.countSafety.textContent||0), Number(els.countWebcam.textContent||0)); updateSearchMeta(Number(els.countTraffic.textContent||0)+Number(els.countSafety.textContent||0)+Number(els.countWebcam.textContent||0)); schedulePermalink(); });
   els.categoryFilter?.addEventListener('change', () => { state.categoryFilter = els.categoryFilter.value || ''; renderWebcams(); renderLanButtons(); updateHud(Number(els.countTraffic.textContent||0), Number(els.countSafety.textContent||0), Number(els.countWebcam.textContent||0)); updateSearchMeta(Number(els.countTraffic.textContent||0)+Number(els.countSafety.textContent||0)+Number(els.countWebcam.textContent||0)); schedulePermalink(); });
+  els.radiusFilter?.addEventListener('change', () => {
+    state.radiusKm = Number(els.radiusFilter.value || 0);
+    localStorage.setItem('swemaps.radiusKm', String(state.radiusKm));
+    if (state.radiusKm > 0 && !state.userPos) { els.nearMe?.click(); return; }
+    rerenderAll();
+  });
+  els.nearMe?.addEventListener('click', () => {
+    if (!navigator.geolocation) { showToast(t('near.unsupported','Geolokalisering st\u00f6ds inte.')); return; }
+    showToast(t('near.locating','H\u00e4mtar din position...'));
+    navigator.geolocation.getCurrentPosition((pos) => {
+      state.userPos = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+      if (!state.radiusKm || state.radiusKm <= 0) { state.radiusKm = 25; if (els.radiusFilter) els.radiusFilter.value = '25'; localStorage.setItem('swemaps.radiusKm','25'); }
+      rerenderAll();
+      try { map.setView([state.userPos.lat, state.userPos.lon], 11, { animate: true }); } catch(_) {}
+      showToast(t('near.ok','Visar kameror n\u00e4ra dig.'));
+    }, () => showToast(t('near.fail','Kunde inte h\u00e4mta position.')), { enableHighAccuracy: true, timeout: 10000 });
+  });
+  if (els.radiusFilter) els.radiusFilter.value = String(state.radiusKm || 0);
 
   // Theme
   function applyTheme(dark) {
     state.dark = !!dark;
     document.body.classList.toggle('dark', state.dark);
-    if (els.themeToggle) els.themeToggle.textContent = state.dark ? 'Ljust läge' : 'Mörkt läge';
+    if (els.themeToggle) els.themeToggle.textContent = state.dark ? t('toolbar.theme.light','Ljust läge') : t('toolbar.theme.dark','Mörkt läge');
     localStorage.setItem('swemaps.theme', state.dark ? 'dark' : 'light');
     try { applyBaseLayer(); } catch(_) {}
   }
   applyTheme(localStorage.getItem('swemaps.theme') === 'dark');
   els.themeToggle?.addEventListener('click', () => applyTheme(!state.dark));
+  els.langToggle?.addEventListener('click', () => {
+    state.lang = state.lang === 'sv' ? 'en' : 'sv';
+    localStorage.setItem('swemaps.lang', state.lang);
+    applyLang();
+  });
+  applyLang();
 
   // New UI handlers
   els.randomCam?.addEventListener('click', randomVisibleCamera);

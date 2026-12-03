@@ -25,53 +25,54 @@
         </div>
       </div>
       <div class="toolbar-row">
-        <button id="share-link" class="btn" type="button" title="Kopiera länk (S)">Dela</button>
+        <button id="share-link" class="btn" type="button" title="Kopiera länk (S)" data-i18n="toolbar.share" data-i18n-sv="Dela">Dela</button>
         <button id="theme-toggle" class="btn" type="button" title="Byt tema (T)">Mörkt läge</button>
-        <button id="stats-toggle" class="btn" type="button">Statistik</button>
-        <button id="random-cam" class="btn" type="button" title="Slumpa kamera (R)">Slumpa</button>
+        <button id="stats-toggle" class="btn" type="button" data-i18n="toolbar.stats" data-i18n-sv="Statistik">Statistik</button>
+        <button id="random-cam" class="btn" type="button" title="Slumpa kamera (R)" data-i18n="toolbar.random" data-i18n-sv="Slumpa">Slumpa</button>
         <button id="shortcuts-btn" class="btn" type="button" title="Kortkommandon (?)">?</button>
+        <button id="lang-toggle" class="btn" type="button" title="Switch language">EN</button>
       </div>
       <div class="search-wrap panel-compact">
         <label class="field" style="margin:0">
-          <span>Sök kamera/plats</span>
-          <input type="search" id="global-search" placeholder="Sök namn, väg, plats..." autocomplete="off">
+          <span data-i18n="search.label" data-i18n-sv="Sök kamera/plats">Sök kamera/plats</span>
+          <input type="search" id="global-search" placeholder="Sök namn, väg, plats..." data-i18n-placeholder="search.placeholder" data-i18n-sv-placeholder="Sök namn, väg, plats..." autocomplete="off">
         </label>
         <div id="search-meta" class="muted small" style="margin-top:6px"></div>
       </div>
 
             <section class="panel">
-        <h2>Län</h2>
+        <h2 data-i18n="lan.title" data-i18n-sv="Län">Län</h2>
         <p class="muted"><strong>Skåne visas först</strong> för snabbare start. Klicka på ett eller flera län, eller välj “Alla län” för att se alla kameror.</p>
         <div class="row" style="margin-bottom:8px">
-          <button id="lan-all" class="btn primary">Visa alla län</button>
-          <button id="lan-none" class="btn">Bara Skåne</button>
+          <button id="lan-all" class="btn primary" data-i18n="lan.all" data-i18n-sv="Visa alla län">Visa alla län</button>
+          <button id="lan-none" class="btn" data-i18n="lan.none" data-i18n-sv="Bara Skåne">Bara Skåne</button>
         </div>
         <div id="lan-list" class="lan-list"></div>
       </section>
 
       <section class="panel">
-        <h2>Gratis kameror (med bild/live)</h2>
+        <h2 data-i18n="cams.title" data-i18n-sv="Gratis kameror (med bild/live)">Gratis kameror (med bild/live)</h2>
         <label class="toggle-row">
           <input type="checkbox" id="toggle-traffic" checked>
           <span class="swatch swatch-traffic"></span>
-          <span>Trafikkameror (Trafikverket, inbyggda)</span>
+          <span data-i18n="cams.traffic" data-i18n-sv="Trafikkameror (Trafikverket, inbyggda)">Trafikkameror (Trafikverket, inbyggda)</span>
           <span class="count" id="count-traffic">0</span>
         </label>
         <label class="toggle-row">
           <input type="checkbox" id="toggle-webcam" checked>
           <span class="swatch swatch-webcam"></span>
-          <span>Publika webbkameror (OSM/WorldCam)</span>
+          <span data-i18n="cams.webcam" data-i18n-sv="Publika webbkameror (OSM/WorldCam)">Publika webbkameror (OSM/WorldCam)</span>
           <span class="count" id="count-webcam">0</span>
         </label>
       </section>
 
       <section class="panel">
-        <h2>Utan livebild (valfritt)</h2>
+        <h2 data-i18n="safety.title" data-i18n-sv="Utan livebild (valfritt)">Utan livebild (valfritt)</h2>
         <p class="muted">Fartkameraplatser - inga livebilder finns i källan.</p>
         <label class="toggle-row">
           <input type="checkbox" id="toggle-safety">
           <span class="swatch swatch-safety"></span>
-          <span>Trafiksäkerhetskameror</span>
+          <span data-i18n="safety.toggle" data-i18n-sv="Trafiksäkerhetskameror">Trafiksäkerhetskameror</span>
           <span class="count" id="count-safety">0</span>
         </label>
       </section>
@@ -104,7 +105,7 @@
       </section>
 
       <section class="panel">
-        <h2>Filter</h2>
+        <h2 data-i18n="filter.title" data-i18n-sv="Filter">Filter</h2>
         <label class="field">
           <span>Sök namn/plats</span>
           <input type="search" id="search" placeholder="t.ex. Stockholm, E4, Göteborg">
@@ -133,6 +134,17 @@
           <span>Källa</span>
           <select id="source-filter"><option value="">Alla källor</option></select>
         </label>
+        <div class="row" style="margin-top:8px">
+          <button id="near-me" class="btn" type="button" data-i18n="near.btn" data-i18n-sv="Nära mig">Nära mig</button>
+          <select id="radius-filter" class="btn" style="flex:1;min-width:120px">
+            <option value="0">Ingen radie</option>
+            <option value="5">5 km</option>
+            <option value="10">10 km</option>
+            <option value="25">25 km</option>
+            <option value="50">50 km</option>
+            <option value="100">100 km</option>
+          </select>
+        </div>
         <label class="field">
           <span>Kategori</span>
           <select id="category-filter">
@@ -156,7 +168,7 @@
       </section>
 
       <section class="panel">
-        <h2>Favoriter</h2>
+        <h2 data-i18n="fav.title" data-i18n-sv="Favoriter">Favoriter</h2>
         <p class="muted">Spara kameror du vill hitta snabbt.</p>
         <div id="fav-list" class="fav-list muted small">Inga favoriter ännu.</div>
         <div class="row" style="margin-top:8px;flex-wrap:wrap">
@@ -168,16 +180,16 @@
       </section>
 
       <section class="panel">
-        <h2>Senast visade</h2>
+        <h2 data-i18n="recent.title" data-i18n-sv="Senast visade">Senast visade</h2>
         <div id="recent-list" class="fav-list muted small">Inga visade kameror ännu.</div>
       </section>
 
             <section class="panel">
-        <h2>Live Pulse</h2>
+        <h2 data-i18n="live.title" data-i18n-sv="Live Pulse">Live Pulse</h2>
         <p class="muted">Auto-uppdatera synliga bildkameror och håll koll i realtid.</p>
         <label class="toggle-row compact">
           <input type="checkbox" id="live-pulse">
-          <span>Live Pulse (auto-refresh)</span>
+          <span data-i18n="live.toggle" data-i18n-sv="Live Pulse (auto-refresh)">Live Pulse (auto-refresh)</span>
         </label>
         <label class="field" style="margin-top:8px">
           <span>Intervall</span>
@@ -189,14 +201,14 @@
           </select>
         </label>
         <div class="row">
-          <button id="notify-perm" class="btn" type="button">Aktivera notiser</button>
-          <button id="refresh-visible" class="btn" type="button">Uppdatera vy</button>
+          <button id="notify-perm" class="btn" type="button" data-i18n="live.notify" data-i18n-sv="Aktivera notiser">Aktivera notiser</button>
+          <button id="refresh-visible" class="btn" type="button" data-i18n="live.refresh" data-i18n-sv="Uppdatera vy">Uppdatera vy</button>
         </div>
         <p class="muted small" id="live-pulse-status">Av</p>
       </section>
 
       <section class="panel">
-        <h2>Multivisning</h2>
+        <h2 data-i18n="multi.title" data-i18n-sv="Multivisning">Multivisning</h2>
         <p class="muted">Lägg till kameror från kartan för att se flera samtidigt.</p>
         <div class="row">
           <button id="open-multi" class="btn primary">Öppna multivisning</button>
@@ -206,7 +218,7 @@
       </section>
 
       <section class="panel status-panel">
-        <h2>Status</h2>
+        <h2 data-i18n="status.title" data-i18n-sv="Status">Status</h2>
         <div id="status" class="status-log" aria-live="polite"></div>
       </section>
 
@@ -323,6 +335,6 @@
   <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
 </script>
-  <script src="app.js?v=mega-17"></script>
+  <script src="app.js?v=mega-18"></script>
 </body>
 </html>

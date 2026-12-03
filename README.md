@@ -10,8 +10,8 @@ SweMaps är en snabb, statisk kartapp för svenska kameror – byggd för att hi
 - **Kamerakällor**: Trafikverket trafikkameror, Trafikverket trafiksäkerhetskameror (utan livebild), OSM-webbkameror (live Overpass), samt inbyggda källor: WorldCam, Webcamtaxi, WebcamCollections, OpenCCTV, WorldCam.io, LiveCamsMap, Vaplan, Windy (inbyggd SE-lista), samt manuellt kuraterade kameror.
 - **Län-chunks & prestanda**: data laddas per län/chunk, rendering filtreras på aktuell kartvy (bbox) för snabbare upplevelse.
 - **Skåne först**: snabb start med Skåne, välj län/alla län via top-panel.
-- **Epic UI**: glassmorphism, HUD med live-antal i vy, mörkt läge, basemap-väljare (Auto/Ljus/Mörk/Satellit), responsiv mobil-drawer.
-- **Sök & filter**: global sök, sök i filterpanel, bara aktiva trafikkameror, dölj trasiga (hälsokoll), bara bild-URL, bara favoriter, källa, kategori, återställ filter.
+- **Epic UI**: glassmorphism, HUD med live-antal i vy, mörkt läge, basemap-väljare (Auto/Ljus/Mörk/Satellit), responsiv mobil-drawer, SV/EN-språkväxlare.
+- **Sök & filter**: global sök, sök i filterpanel, bara aktiva trafikkameror, dölj trasiga (hälsokoll), bara bild-URL, bara favoriter, källa, kategori, Nära mig-radie, återställ filter.
 - **Favoriter & senast visade**: sparas lokalt i webbläsaren, med export/import (JSON).
 - **Kameravisning**: popup i karta, uppdatera bild, helskärm/bildvisare med zoom/pan/tidsstämpel, lägg till i multivisning, kopiera koordinat/kameralänk, Google Maps, rapportera fel.
 - **Live Pulse**: auto-uppdatera synliga kamerabilder med valbart intervall, manuell uppdatering av vy och valfri webbläsarnotis.
@@ -40,6 +40,14 @@ py server.py
 Öppna sedan `http://127.0.0.1:8000/`.
 
 > Direktöppning av `index.html` kan ge CORS-problem för vissa live-API:er. Lokal server rekommenderas.
+
+## Tester
+
+```bash
+npm install
+npx playwright install chromium
+npm run test:e2e
+```
 
 ## Scripts
 
