@@ -82,6 +82,8 @@
     langToggle: document.getElementById('lang-toggle'),
     nearMe: document.getElementById('near-me'),
     radiusFilter: document.getElementById('radius-filter'),
+    whatsNewModal: document.getElementById('whatsnew-modal'),
+    whatsNewClose: document.getElementById('whatsnew-close'),
     shortcutsClose: document.getElementById('shortcuts-close'),
     resetFilters: document.getElementById('reset-filters'),
     hudTraffic: document.getElementById('hud-traffic'),
@@ -1323,6 +1325,8 @@ out center tags;`;
   function camHealthLabel(cam) {
     const h = state.health[camHealthId(cam)];
     if (!h) return '';
+    if (h.stability === 'down') return 'Nere';
+    if (h.stability === 'unstable') return 'Instabil';
     return h.ok ? 'Svarar' : 'Svarar ej';
   }
   function checkFavoriteAlerts() {
@@ -1334,8 +1338,8 @@ out center tags;`;
       if (h && h.ok === false) count++;
     }
     if (count > 0) {
-      showToast(`${count} bevakad(e) kamera(or) svarar inte.`, 4000);
-      if ('Notification' in window && Notification.permission==='granted') { try{ new Notification('SweMaps',{body:`${count} bevakad(e) kamera(or) svarar inte.`}); }catch(_){ } }
+      showToast(`${count} bevakad(e) favorit(er) har problem.`, 4500);
+      if ('Notification' in window && Notification.permission==='granted') { try{ new Notification('SweMaps',{body:`${count} bevakad(e) favorit(er) har problem.`}); }catch(_){ } }
     }
   }
   async function loadHealth() {
@@ -1484,7 +1488,9 @@ out center tags;`;
     if (els.explorerMeta) els.explorerMeta.textContent = `${cams.length} kameror i vy${cams.length>top.length ? ` (visar ${top.length})` : ''}`;
     els.explorerList.innerHTML = top.map(c => {
       const h = state.health[camHealthId(c.cam)];
-      const badge = h ? (h.ok ? '<span class="explorer-badge">OK</span>' : '<span class="explorer-badge bad">Fel</span>') : '';
+      const stab = h ? (h.stability || (h.ok ? 'stable':'down')) : '';
+      const label = stab === 'down' ? 'Nere' : stab === 'unstable' ? 'Instabil' : 'OK';
+      const badge = h ? `<span class="explorer-badge${h.ok && stab!=='unstable' ? '' : ' bad'}">${label}</span>` : '';
       const meta = c.kind === 'traffic' ? 'Trafikkamera' : c.kind === 'safety' ? 'Trafiksäkerhet' : 'Webbkamera';
       const dist = c.d < 1000 ? `${Math.round(c.d)} m` : `${(c.d/1000).toFixed(1)} km`;
       return `<button type="button" class="explorer-item" data-kind="${c.kind}" data-lat="${c.pos.lat}" data-lon="${c.pos.lon}" data-id="${escapeHtml(String(c.cam.id||c.cam.Id||''))}">
@@ -1605,6 +1611,15 @@ out center tags;`;
     state.lang = state.lang === 'sv' ? 'en' : 'sv';
     localStorage.setItem('swemaps.lang', state.lang);
     applyLang();
+  const APP_VERSION = '2026.12.03-mega';
+  const wnKey = 'swemaps.whatsnew.' + APP_VERSION;
+  if (!localStorage.getItem(wnKey) && els.whatsNewModal) {
+    els.whatsNewModal.classList.remove('hidden');
+    els.whatsNewModal.setAttribute('aria-hidden','false');
+    const closeWN = () => { els.whatsNewModal.classList.add('hidden'); els.whatsNewModal.setAttribute('aria-hidden','true'); localStorage.setItem(wnKey,'1'); };
+    els.whatsNewClose?.addEventListener('click', closeWN, { once: true });
+    els.whatsNewModal.addEventListener('click', (e) => { if (e.target === els.whatsNewModal) closeWN(); }, { once: true });
+  }
   });
   applyLang();
 
@@ -1750,6 +1765,7 @@ out center tags;`;
     const drawerOpen = !!sidebarEl?.classList.contains('open');
     const setDrawerSafe = (open) => { sidebarEl?.classList.toggle('open', !!open); backdropEl?.classList.toggle('open', !!open); };
     if (e.key === 'Escape') {
+      if (els.whatsNewModal && !els.whatsNewModal.classList.contains('hidden')) { els.whatsNewModal.classList.add('hidden'); els.whatsNewModal.setAttribute('aria-hidden','true'); localStorage.setItem('swemaps.whatsnew.2026.12.03-mega','1'); return; }
       if (els.onboardingModal && !els.onboardingModal.classList.contains('hidden')) { localStorage.setItem('swemaps.onboarded','1'); els.onboardingModal.classList.add('hidden'); return; }
       if (els.shortcutsModal && !els.shortcutsModal.classList.contains('hidden')) { openShortcuts(false); return; }
       const iv = document.getElementById('img-viewer'); if (iv && !iv.classList.contains('hidden')) { closeImageViewer(); return; }

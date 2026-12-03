@@ -339,6 +339,20 @@
   <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
 </script>
-  <script src="app.js?v=mega-19"></script>
+
+  <div id="whatsnew-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Vad är nytt">
+    <div class="modal-card">
+      <div class="modal-head"><h2>Vad är nytt</h2><button id="whatsnew-close" class="btn" aria-label="Stäng">✕</button></div>
+      <div style="padding:14px 16px;font-size:0.9rem;line-height:1.5">
+        <ul style="margin:0;padding-left:18px">
+          <li>SV/EN språkväxlare</li>
+          <li>Nära mig + radiefilter (sparas i länk)</li>
+          <li>Live Pulse + bevaka favoriter</li>
+          <li>Bättre hälsobadges, prestanda och CI/E2E</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <script src="app.js?v=mega-20"></script>
 </body>
 </html>
