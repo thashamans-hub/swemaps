@@ -27,6 +27,14 @@ test('SweMaps loads and key UI works', async ({ page }) => {
   // Language toggle
   await page.locator('#lang-toggle').click();
   await expect(page.locator('#lang-toggle')).toContainText(/SV|EN/);
+
+  // Stats
+  await page.locator('#stats-toggle').click();
+  await expect(page.locator('#stats-panel')).toBeVisible();
+
+  // Watch favorites toggle exists
+  await expect(page.locator('#watch-favs')).toBeVisible();
+  await expect(page.locator('#clear-broken-favs')).toBeVisible();
 });
 
 test('Permalink keeps radius param', async ({ page }) => {

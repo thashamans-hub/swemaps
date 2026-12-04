@@ -55,6 +55,8 @@
     categoryFilter: document.getElementById('category-filter'),
     favList: document.getElementById('fav-list'),
     favAlerts: document.getElementById('fav-alerts'),
+    clearBrokenFavs: document.getElementById('clear-broken-favs'),
+    appVersion: document.getElementById('app-version'),
     shareLink: document.getElementById('share-link'),
     themeToggle: document.getElementById('theme-toggle'),
     statsToggle: document.getElementById('stats-toggle'),
@@ -163,7 +165,7 @@
       'fav.title':'Favorites','fav.export':'Export','fav.import':'Import','fav.clear':'Clear','fav.none':'No favorites yet. Open a camera and click "☆ Favorite".',
       'recent.title':'Recently viewed','recent.clear':'Clear','recent.none':'No viewed cameras yet.',
       'live.title':'Live Pulse','live.desc':'Auto-refresh visible camera images and monitor in real time.','live.toggle':'Live Pulse (auto-refresh)',
-      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.','popup.fullscreen':'Fullscreen','popup.active':'Active','popup.inactive':'Inactive','popup.direction':'Direction','popup.noImage':'No image available','popup.updated':'Update',
+      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.','fav.clearBroken':'Clear broken','msg.noBrokenFavs':'No broken favorites.','msg.removedBrokenFavs':'Removed broken favorites.','popup.fullscreen':'Fullscreen','popup.active':'Active','popup.inactive':'Inactive','popup.direction':'Direction','popup.noImage':'No image available','popup.updated':'Update',
       'multi.title':'Multi view','multi.desc':'Add cameras from the map to watch several at once.','multi.open':'Open multi view','multi.none':'0 cameras selected',
       'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km'
     }
@@ -1616,7 +1618,8 @@ out center tags;`;
     state.lang = state.lang === 'sv' ? 'en' : 'sv';
     localStorage.setItem('swemaps.lang', state.lang);
     applyLang();
-  const APP_VERSION = '2026.12.03-mega';
+  const APP_VERSION = '2026.12.04-mega';
+  if (els.appVersion) els.appVersion.textContent = `Version ${APP_VERSION}`;
   const wnKey = 'swemaps.whatsnew.' + APP_VERSION;
   if (!localStorage.getItem(wnKey) && els.whatsNewModal) {
     els.whatsNewModal.classList.remove('hidden');
@@ -1770,7 +1773,7 @@ out center tags;`;
     const drawerOpen = !!sidebarEl?.classList.contains('open');
     const setDrawerSafe = (open) => { sidebarEl?.classList.toggle('open', !!open); backdropEl?.classList.toggle('open', !!open); };
     if (e.key === 'Escape') {
-      if (els.whatsNewModal && !els.whatsNewModal.classList.contains('hidden')) { els.whatsNewModal.classList.add('hidden'); els.whatsNewModal.setAttribute('aria-hidden','true'); localStorage.setItem('swemaps.whatsnew.2026.12.03-mega','1'); return; }
+      if (els.whatsNewModal && !els.whatsNewModal.classList.contains('hidden')) { els.whatsNewModal.classList.add('hidden'); els.whatsNewModal.setAttribute('aria-hidden','true'); localStorage.setItem('swemaps.whatsnew.'+APP_VERSION,'1'); return; }
       if (els.onboardingModal && !els.onboardingModal.classList.contains('hidden')) { localStorage.setItem('swemaps.onboarded','1'); els.onboardingModal.classList.add('hidden'); return; }
       if (els.shortcutsModal && !els.shortcutsModal.classList.contains('hidden')) { openShortcuts(false); return; }
       const iv = document.getElementById('img-viewer'); if (iv && !iv.classList.contains('hidden')) { closeImageViewer(); return; }
@@ -1878,7 +1881,18 @@ out center tags;`;
   els.lanBanner?.addEventListener('click', async () => { await selectLansAndLoad(new Set(['__all__'])); fitToVisible(); });
 
   // --- Favorites events ---
-  els.clearFavs?.addEventListener('click', () => { state.favorites=[]; saveFavs(); renderFavs(); });
+  els.clearFavs?.addEventListener('click', () => { state.favorites=[]; saveFavs(); renderFavs(); checkFavoriteAlerts(); });
+  els.clearBrokenFavs?.addEventListener('click', () => {
+    const before = state.favorites.length;
+    state.favorites = state.favorites.filter(f => {
+      const id = f.id || (f.key||'').split(':').slice(1).join(':');
+      const h = state.health[id];
+      return !(h && h.ok === false);
+    });
+    const removed = before - state.favorites.length;
+    saveFavs(); renderFavs(); checkFavoriteAlerts();
+    showToast(removed ? `Tog bort ${removed} trasig(a) favorit(er).` : 'Inga trasiga favoriter.');
+  });
   document.addEventListener('click', (e) => {
     const open = e.target.closest('[data-fav-open]');
     if (open) { focusCamByKey(open.getAttribute('data-fav-open')); return; }

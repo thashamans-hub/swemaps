@@ -20,6 +20,8 @@ jobs:
         run: python scripts/crawl_cameras.py
       - name: Rebuild lan chunks
         run: python scripts/split_by_lan.py
+      - name: Validate data
+        run: python scripts/validate_data.py
       - name: Commit discovered data
         run: |
           git config user.name "github-actions[bot]"

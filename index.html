@@ -225,6 +225,7 @@
       <section class="panel status-panel">
         <h2 data-i18n="status.title" data-i18n-sv="Status">Status</h2>
         <div id="status" class="status-log" aria-live="polite"></div>
+        <div id="app-version" class="muted small" style="margin-top:8px;opacity:.8"></div>
       </section>
 
       <footer class="sidebar-footer">
@@ -338,7 +339,22 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script>
-if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(()=>{}); }); }
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').then(reg => {
+      reg.addEventListener('updatefound', () => {
+        const nw = reg.installing;
+        if (!nw) return;
+        nw.addEventListener('statechange', () => {
+          if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+            const t = document.getElementById('toast');
+            if (t) { t.textContent = 'Ny version tillgänglig – ladda om sidan.'; t.classList.remove('hidden'); t.classList.add('show'); }
+          }
+        });
+      });
+    }).catch(()=>{});
+  });
+}
 </script>
 
   <div id="whatsnew-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Vad är nytt">
@@ -354,6 +370,6 @@ if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navi
       </div>
     </div>
   </div>
-  <script src="app.js?v=mega-22"></script>
+  <script src="app.js?v=mega-23"></script>
 </body>
 </html>
