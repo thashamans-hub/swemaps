@@ -54,6 +54,7 @@
     sourceFilter: document.getElementById('source-filter'),
     categoryFilter: document.getElementById('category-filter'),
     favList: document.getElementById('fav-list'),
+    favAlerts: document.getElementById('fav-alerts'),
     shareLink: document.getElementById('share-link'),
     themeToggle: document.getElementById('theme-toggle'),
     statsToggle: document.getElementById('stats-toggle'),
@@ -158,11 +159,11 @@
       'api.windy':'Windy Webcams API key','api.getKey':'Get key:','filter.title':'Filters','filter.search':'Search name/place',
       'filter.active':'Show only active traffic cameras','filter.proxy':'Image proxy prefix (optional)','filter.broken':'Hide cameras that do not respond (health check)',
       'filter.image':'Only cameras with image URL','filter.favs':'Only favorites','filter.source':'Source','filter.allSources':'All sources',
-      'filter.category':'Category','filter.allCats':'All categories','filter.reset':'Reset filters',
+      'filter.category':'Category','filter.allCats':'All categories','filter.reset':'Reset filters','multi.clear':'Clear',
       'fav.title':'Favorites','fav.export':'Export','fav.import':'Import','fav.clear':'Clear','fav.none':'No favorites yet. Open a camera and click "☆ Favorite".',
       'recent.title':'Recently viewed','recent.clear':'Clear','recent.none':'No viewed cameras yet.',
       'live.title':'Live Pulse','live.desc':'Auto-refresh visible camera images and monitor in real time.','live.toggle':'Live Pulse (auto-refresh)',
-      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.',
+      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.','popup.fullscreen':'Fullscreen','popup.active':'Active','popup.inactive':'Inactive','popup.direction':'Direction','popup.noImage':'No image available','popup.updated':'Update',
       'multi.title':'Multi view','multi.desc':'Add cameras from the map to watch several at once.','multi.open':'Open multi view','multi.none':'0 cameras selected',
       'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km'
     }
@@ -468,8 +469,8 @@
           <h3 class="multi-card-title">${name}</h3>
           <div class="multi-card-meta">${meta}</div>
           <div class="multi-card-actions">
-            <button class="btn small" data-action="refresh" data-key="${key}">Uppdatera</button>
-            <button class="btn small" data-action="fullscreen" data-key="${key}">Helskärm</button>
+            <button class="btn small" data-action="refresh" data-key="${key}">${t('popup.updated','Uppdatera')}</button>
+            <button class="btn small" data-action="fullscreen" data-key="${key}">${t('popup.fullscreen','Helskärm')}</button>
             <button class="btn small danger" data-action="remove" data-key="${key}">Ta bort</button>
           </div>
         </div>
@@ -737,9 +738,9 @@
   function trafficPopup(cam) {
     const name = escapeHtml(cam.Name || cam.Id || 'Trafikkamera');
     const desc = escapeHtml(cam.Description || '');
-    const dir = cam.Direction != null ? `Riktning: ${escapeHtml(cam.Direction)}°` : '';
+    const dir = cam.Direction != null ? `${t('popup.direction','Riktning')}: ${escapeHtml(cam.Direction)}°` : '';
     const loc = escapeHtml(cam.Location || '');
-    const active = cam.Active ? 'Aktiv' : 'Inaktiv';
+    const active = cam.Active ? t('popup.active','Aktiv') : t('popup.inactive','Inaktiv');
     const time = cam.PhotoTime ? new Date(cam.PhotoTime).toLocaleString('sv-SE') : '';
     const photo = cam.PhotoUrl ? String(cam.PhotoUrl) : '';
     const safePhoto = photo.startsWith('http://') || photo.startsWith('https://') ? photo : '';
@@ -756,13 +757,13 @@
     return `<div class="cam-popup cam-popup-large">
       ${mediaWrap}
       <div class="cam-body">
-        <div class="cam-kind traffic">Trafikkamera</div>
+        <div class="cam-kind traffic">${t('cams.traffic','Trafikkamera')}</div>
         <h3>${name}</h3>
         ${desc ? `<p>${desc}</p>` : ''}
         ${metaParts.length ? `<div class="meta">${escapeHtml(metaParts.join(' · '))}</div>` : ''}
         <div class="popup-tools">
-          <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
-          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
+          <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">${t('popup.updated','Uppdatera')}</button>
+          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">${t('popup.fullscreen','Helskärm')}</button>
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','traffic')">${t('popup.multi','Lägg till i multivisning')}</button>
           <button class="cam-btn" data-fav-toggle="traffic:${id}" data-fav-name="${name}">${t('popup.fav','☆ Favorit')}</button>
           ${coordsBtn}
@@ -814,7 +815,7 @@
         <h3>${name}</h3>
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
         <div class="popup-tools">
-          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
+          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">${t('popup.fullscreen','Helskärm')}</button>
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','safety')">${t('popup.multi','Lägg till i multivisning')}</button>
           <button class="cam-btn" data-fav-toggle="safety:${id}" data-fav-name="${name}">${t('popup.fav','☆ Favorit')}</button>
           ${coordsBtn}
@@ -1056,8 +1057,8 @@ out center tags;`;
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
         ${sourcesHtml}
         <div class="popup-tools">
-          <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
-          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
+          <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">${t('popup.updated','Uppdatera')}</button>
+          <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">${t('popup.fullscreen','Helskärm')}</button>
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','webcam')">${t('popup.multi','Lägg till i multivisning')}</button>
           <button class="cam-btn" data-fav-toggle="webcam:${id}" data-fav-name="${name}">${t('popup.fav','☆ Favorit')}</button>
           <button class="cam-btn" onclick="SweMaps.copyCoords(${Number(cam.lat)},${Number(cam.lon)})">${t('popup.copyCoord','Kopiera koordinat')}</button>
@@ -1330,17 +1331,21 @@ out center tags;`;
     return h.ok ? 'Svarar' : 'Svarar ej';
   }
   function checkFavoriteAlerts() {
-    if (!state.watchFavs) return;
-    let count = 0;
+    const broken = [];
     for (const f of state.favorites) {
       const id = f.id || (f.key||'').split(':').slice(1).join(':');
       const h = state.health[id];
-      if (h && h.ok === false) count++;
+      if (h && h.ok === false) broken.push({...f, _id:id});
     }
-    if (count > 0) {
-      showToast(`${count} bevakad(e) favorit(er) har problem.`, 4500);
-      if ('Notification' in window && Notification.permission==='granted') { try{ new Notification('SweMaps',{body:`${count} bevakad(e) favorit(er) har problem.`}); }catch(_){ } }
+    if (els.favAlerts) {
+      if (!broken.length) { els.favAlerts.innerHTML = ''; }
+      else {
+        els.favAlerts.innerHTML = `<div style="padding:8px 10px;border-radius:10px;background:rgba(255,90,79,0.08);border:1px solid rgba(255,90,79,0.15);color:#b33a31"><strong>${broken.length}</strong> bevakad favorit har problem.</div>`;
+      }
     }
+    if (!state.watchFavs || !broken.length) return;
+    showToast(`${broken.length} bevakad(e) favorit(er) har problem.`, 4500);
+    if ('Notification' in window && Notification.permission==='granted') { try{ new Notification('SweMaps',{body:`${broken.length} bevakad(e) favorit(er) har problem.`}); }catch(_){ } }
   }
   async function loadHealth() {
     try {
@@ -1797,11 +1802,12 @@ out center tags;`;
     const total = state.traffic.length + state.safety.length + allWeb.length;
     const favs = state.favorites.length;
     const okCount = Object.values(state.health || {}).filter(v => v && v.ok).length;
-    const broken = Object.values(state.health || {}).filter(v => v && v.ok === false).length;
+    const down = Object.values(state.health || {}).filter(v => v && v.ok === false).length;
+    const unstable = Object.values(state.health || {}).filter(v => v && v.ok && v.stability === 'unstable').length;
     const byLan = state.selectedLans.has('__all__') ? 'Alla' : [...state.selectedLans].length;
     els.statsContent.innerHTML = [
       ['Totalt', total], ['Trafik', state.traffic.length], ['Säkerhet', state.safety.length], ['Webb', allWeb.length],
-      ['Favoriter', favs], ['Svarar', okCount], ['Svarar ej', broken], ['Valda län', byLan]
+      ['Favoriter', favs], ['Svarar', okCount], ['Instabil', unstable], ['Nere', down], ['Valda län', byLan]
     ].map(([k,v]) => `<div class="stat-card"><strong>${escapeHtml(String(v))}</strong><span>${escapeHtml(k)}</span></div>`).join('');
   }
   els.statsToggle?.addEventListener('click', () => {

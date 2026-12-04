@@ -82,24 +82,24 @@
         <p class="muted">Gratis kameror fungerar utan nyckel. Lägg in nycklar bara om du vill hämta extra live-data.</p>
 
         <label class="field">
-          <span>Trafikverket API-nyckel</span>
+          <span data-i18n="api.tv" data-i18n-sv="Trafikverket API-nyckel">Trafikverket API-nyckel</span>
           <input type="password" id="api-key" placeholder="Klistra in din nyckel" autocomplete="off">
         </label>
         <div class="row">
           <button id="save-key" class="btn primary">Spara & hämta</button>
-          <button id="clear-key" class="btn">Rensa</button>
+          <button id="clear-key" class="btn" data-i18n="api.clear" data-i18n-sv="Rensa">Rensa</button>
         </div>
         <p class="muted small">Hämta nyckel: <a href="https://developer.trafikinfo.trafikverket.se/" target="_blank" rel="noopener">developer.trafikinfo.trafikverket.se</a></p>
 
         <hr style="border:none;border-top:1px solid rgba(69,52,28,0.1);margin:12px 0">
 
         <label class="field">
-          <span>Windy Webcams API-nyckel</span>
+          <span data-i18n="api.windy" data-i18n-sv="Windy Webcams API-nyckel">Windy Webcams API-nyckel</span>
           <input type="password" id="windy-key" placeholder="Klistra in din Windy-nyckel" autocomplete="off">
         </label>
         <div class="row">
           <button id="save-windy-key" class="btn primary">Spara & hämta</button>
-          <button id="clear-windy-key" class="btn">Rensa</button>
+          <button id="clear-windy-key" class="btn" data-i18n="api.clear" data-i18n-sv="Rensa">Rensa</button>
         </div>
         <p class="muted small">Hämta nyckel: <a href="https://api.windy.com/webcams" target="_blank" rel="noopener">api.windy.com/webcams</a></p>
       </section>
@@ -107,31 +107,31 @@
       <section class="panel">
         <h2 data-i18n="filter.title" data-i18n-sv="Filter">Filter</h2>
         <label class="field">
-          <span>Sök namn/plats</span>
+          <span data-i18n="filter.search" data-i18n-sv="Sök namn/plats">Sök namn/plats</span>
           <input type="search" id="search" placeholder="t.ex. Stockholm, E4, Göteborg">
         </label>
         <label class="toggle-row compact">
           <input type="checkbox" id="only-active" checked>
-          <span>Visa bara aktiva trafikkameror</span>
+          <span data-i18n="filter.active" data-i18n-sv="Visa bara aktiva trafikkameror">Visa bara aktiva trafikkameror</span>
         </label>
         <label class="field">
-          <span>Bildproxy-prefix (valfri)</span>
+          <span data-i18n="filter.proxy" data-i18n-sv="Bildproxy-prefix (valfri)">Bildproxy-prefix (valfri)</span>
           <input id="img-proxy" type="text" autocomplete="off" placeholder="t.ex. https://wsrv.nl/?url=">
         </label>
         <label class="toggle-row compact">
           <input type="checkbox" id="hide-broken">
-          <span>Dölj kameror som inte svarar (hälsokoll)</span>
+          <span data-i18n="filter.broken" data-i18n-sv="Dölj kameror som inte svarar (hälsokoll)">Dölj kameror som inte svarar (hälsokoll)</span>
         </label>
         <label class="toggle-row compact">
           <input type="checkbox" id="only-image">
-          <span>Bara kameror med bild-URL</span>
+          <span data-i18n="filter.image" data-i18n-sv="Bara kameror med bild-URL">Bara kameror med bild-URL</span>
         </label>
         <label class="toggle-row compact">
           <input type="checkbox" id="only-favs">
-          <span>Bara favoriter</span>
+          <span data-i18n="filter.favs" data-i18n-sv="Bara favoriter">Bara favoriter</span>
         </label>
         <label class="field">
-          <span>Källa</span>
+          <span data-i18n="filter.source" data-i18n-sv="Källa">Källa</span>
           <select id="source-filter"><option value="">Alla källor</option></select>
         </label>
         <div class="row" style="margin-top:8px">
@@ -146,7 +146,7 @@
           </select>
         </div>
         <label class="field">
-          <span>Kategori</span>
+          <span data-i18n="filter.category" data-i18n-sv="Kategori">Kategori</span>
           <select id="category-filter">
             <option value="">Alla kategorier</option>
             <option value="road">Väg/trafik</option>
@@ -170,6 +170,7 @@
       <section class="panel">
         <h2 data-i18n="fav.title" data-i18n-sv="Favoriter">Favoriter</h2>
         <p class="muted">Spara kameror du vill hitta snabbt.</p>
+        <div id="fav-alerts" class="muted small" style="margin-bottom:8px"></div>
         <div id="fav-list" class="fav-list muted small">Inga favoriter ännu.</div>
         <div class="row" style="margin-top:8px;flex-wrap:wrap">
           <button id="export-favs" class="btn" type="button">Exportera</button>
@@ -192,7 +193,7 @@
           <span data-i18n="live.toggle" data-i18n-sv="Live Pulse (auto-refresh)">Live Pulse (auto-refresh)</span>
         </label>
         <label class="field" style="margin-top:8px">
-          <span>Intervall</span>
+          <span data-i18n="live.interval" data-i18n-sv="Intervall">Intervall</span>
           <select id="live-pulse-interval">
             <option value="15000">15 s</option>
             <option value="30000" selected>30 s</option>
@@ -215,8 +216,8 @@
         <h2 data-i18n="multi.title" data-i18n-sv="Multivisning">Multivisning</h2>
         <p class="muted">Lägg till kameror från kartan för att se flera samtidigt.</p>
         <div class="row">
-          <button id="open-multi" class="btn primary">Öppna multivisning</button>
-          <button id="clear-multi" class="btn">Rensa</button>
+          <button id="open-multi" class="btn primary" data-i18n="multi.open" data-i18n-sv="Öppna multivisning">Öppna multivisning</button>
+          <button id="clear-multi" class="btn" data-i18n="multi.clear" data-i18n-sv="Rensa">Rensa</button>
         </div>
         <p class="muted small" id="multi-count">0 kameror valda</p>
       </section>
@@ -353,6 +354,6 @@ if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navi
       </div>
     </div>
   </div>
-  <script src="app.js?v=mega-21"></script>
+  <script src="app.js?v=mega-22"></script>
 </body>
 </html>

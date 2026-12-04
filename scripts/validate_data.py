@@ -111,6 +111,9 @@ def main():
     OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({"qualityScore": score, **stats}, ensure_ascii=False))
     print(f"Wrote {OUT} issues={len(issues)}")
+    critical = stats["badCoords"] + sum(1 for i in issues if i.get("type")=="json_error")
+    if critical > 0:
+        raise SystemExit(f"Critical data issues: {critical}")
 
 if __name__ == "__main__":
     main()
