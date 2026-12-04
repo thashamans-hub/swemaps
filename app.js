@@ -162,7 +162,7 @@
       'fav.title':'Favorites','fav.export':'Export','fav.import':'Import','fav.clear':'Clear','fav.none':'No favorites yet. Open a camera and click "☆ Favorite".',
       'recent.title':'Recently viewed','recent.clear':'Clear','recent.none':'No viewed cameras yet.',
       'live.title':'Live Pulse','live.desc':'Auto-refresh visible camera images and monitor in real time.','live.toggle':'Live Pulse (auto-refresh)',
-      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)',
+      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.',
       'multi.title':'Multi view','multi.desc':'Add cameras from the map to watch several at once.','multi.open':'Open multi view','multi.none':'0 cameras selected',
       'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km'
     }
@@ -658,7 +658,7 @@
     },
     async copyCoords(lat, lon) {
       const txt = `${lat}, ${lon}`;
-      try { await navigator.clipboard.writeText(txt); log('Koordinater kopierade.', 'ok'); showToast('Koordinater kopierade.'); }
+      try { await navigator.clipboard.writeText(txt); log(t('msg.copiedCoords','Koordinater kopierade.'), 'ok'); showToast(t('msg.copiedCoords','Koordinater kopierade.')); }
       catch (_) { prompt('Kopiera koordinater:', txt); }
     },
     async copyCamLink(kind, id) {
@@ -666,8 +666,8 @@
         const u = new URL(location.href);
         u.searchParams.set('cam', `${kind}:${id}`);
         await navigator.clipboard.writeText(u.toString());
-        log('Kameralänk kopierad.', 'ok'); showToast('Kameralänk kopierad.');
-      } catch (_) { showToast('Kunde inte kopiera länk.'); }
+        log(t('msg.copiedLink','Kameralänk kopierad.'), 'ok'); showToast(t('msg.copiedLink','Kameralänk kopierad.'));
+      } catch (_) { showToast(t('msg.copyFail','Kunde inte kopiera länk.')); }
     }
   };
 
@@ -752,7 +752,7 @@
     const id = escapeHtml(String(cam.Id || ''));
     const pos = parseWGS84(cam.Geometry?.WGS84);
     const gmaps = pos ? `https://www.google.com/maps?q=${encodeURIComponent(pos.lat+','+pos.lon)}` : '';
-    const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">Kopiera koordinat</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">Google Maps</a>` : '';
+    const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">${t('popup.copyCoord','Kopiera koordinat')}</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a>` : '';
     return `<div class="cam-popup cam-popup-large">
       ${mediaWrap}
       <div class="cam-body">
@@ -763,11 +763,11 @@
         <div class="popup-tools">
           <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
-          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','traffic')">Lägg till i multivisning</button>
-          <button class="cam-btn" data-fav-toggle="traffic:${id}" data-fav-name="${name}">☆ Favorit</button>
+          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','traffic')">${t('popup.multi','Lägg till i multivisning')}</button>
+          <button class="cam-btn" data-fav-toggle="traffic:${id}" data-fav-name="${name}">${t('popup.fav','☆ Favorit')}</button>
           ${coordsBtn}
-          <button class="cam-btn" onclick="SweMaps.copyCamLink('traffic','${id}')">Kopiera länk</button>
-          <a class="cam-btn" href="${escapeHtml(reportCamUrl({id:cam.Id,name:cam.Name,kind:'traffic',url:safePhoto,lat:pos?.lat,lon:pos?.lon,website:''}))}" target="_blank" rel="noopener">Rapportera fel</a>
+          <button class="cam-btn" onclick="SweMaps.copyCamLink('traffic','${id}')">${t('popup.copyLink','Kopiera länk')}</button>
+          <a class="cam-btn" href="${escapeHtml(reportCamUrl({id:cam.Id,name:cam.Name,kind:'traffic',url:safePhoto,lat:pos?.lat,lon:pos?.lon,website:''}))}" target="_blank" rel="noopener">${t('popup.report','Rapportera fel')}</a>
         </div>
       </div>
     </div>`;
@@ -806,7 +806,7 @@
     const id = escapeHtml(String(cam.Id || ''));
     const pos = parseWGS84(cam.Geometry?.WGS84);
     const gmaps = pos ? `https://www.google.com/maps?q=${encodeURIComponent(pos.lat+','+pos.lon)}` : '';
-    const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">Kopiera koordinat</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">Google Maps</a>` : '';
+    const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">${t('popup.copyCoord','Kopiera koordinat')}</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a>` : '';
     return `<div class="cam-popup cam-popup-large">
       <div class="no-img">Ingen livebild tillgänglig (hastighetskamera)</div>
       <div class="cam-body">
@@ -815,11 +815,11 @@
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
         <div class="popup-tools">
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
-          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','safety')">Lägg till i multivisning</button>
-          <button class="cam-btn" data-fav-toggle="safety:${id}" data-fav-name="${name}">☆ Favorit</button>
+          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','safety')">${t('popup.multi','Lägg till i multivisning')}</button>
+          <button class="cam-btn" data-fav-toggle="safety:${id}" data-fav-name="${name}">${t('popup.fav','☆ Favorit')}</button>
           ${coordsBtn}
-          <button class="cam-btn" onclick="SweMaps.copyCamLink('safety','${id}')">Kopiera länk</button>
-          <a class="cam-btn" href="${escapeHtml(reportCamUrl({id:cam.Id,name:cam.Name,kind:'safety',url:'',lat:pos?.lat,lon:pos?.lon,website:''}))}" target="_blank" rel="noopener">Rapportera fel</a>
+          <button class="cam-btn" onclick="SweMaps.copyCamLink('safety','${id}')">${t('popup.copyLink','Kopiera länk')}</button>
+          <a class="cam-btn" href="${escapeHtml(reportCamUrl({id:cam.Id,name:cam.Name,kind:'safety',url:'',lat:pos?.lat,lon:pos?.lon,website:''}))}" target="_blank" rel="noopener">${t('popup.report','Rapportera fel')}</a>
         </div>
       </div>
     </div>`;
@@ -1058,14 +1058,14 @@ out center tags;`;
         <div class="popup-tools">
           <button class="cam-btn" onclick="SweMaps.refreshPopupImage(this)">Uppdatera</button>
           <button class="cam-btn" onclick="SweMaps.popupFullscreen(this)">Helskärm</button>
-          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','webcam')">Lägg till i multivisning</button>
-          <button class="cam-btn" data-fav-toggle="webcam:${id}" data-fav-name="${name}">☆ Favorit</button>
-          <button class="cam-btn" onclick="SweMaps.copyCoords(${Number(cam.lat)},${Number(cam.lon)})">Kopiera koordinat</button>
-          <a class="cam-btn" href="https://www.google.com/maps?q=${encodeURIComponent(cam.lat+','+cam.lon)}" target="_blank" rel="noopener">Google Maps</a>
-          <button class="cam-btn" onclick="SweMaps.copyCamLink('webcam','${id}')">Kopiera länk</button>
-          <a class="cam-btn" href="${reportUrl}" target="_blank" rel="noopener">Rapportera fel</a>
+          <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','webcam')">${t('popup.multi','Lägg till i multivisning')}</button>
+          <button class="cam-btn" data-fav-toggle="webcam:${id}" data-fav-name="${name}">${t('popup.fav','☆ Favorit')}</button>
+          <button class="cam-btn" onclick="SweMaps.copyCoords(${Number(cam.lat)},${Number(cam.lon)})">${t('popup.copyCoord','Kopiera koordinat')}</button>
+          <a class="cam-btn" href="https://www.google.com/maps?q=${encodeURIComponent(cam.lat+','+cam.lon)}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a>
+          <button class="cam-btn" onclick="SweMaps.copyCamLink('webcam','${id}')">${t('popup.copyLink','Kopiera länk')}</button>
+          <a class="cam-btn" href="${reportUrl}" target="_blank" rel="noopener">${t('popup.report','Rapportera fel')}</a>
         </div>
-        ${safeWebsite ? `<div class="cam-actions"><a class="cam-link external" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">Webbplats</a></div>` : ''}
+        ${safeWebsite ? `<div class="cam-actions"><a class="cam-link external" href="${escapeHtml(safeWebsite)}" target="_blank" rel="noopener">${t('popup.website','Webbplats')}</a></div>` : ''}
       </div>
     </div>`;
   }
@@ -1673,7 +1673,7 @@ out center tags;`;
     });
     state.livePulseLast = Date.now();
     updateLivePulseStatus();
-    if (n) showToast(`Uppdaterade ${n} kamerabild${n===1?'':'er'}.`);
+    if (n) showToast(t('msg.refreshed',`Uppdaterade ${n} kamerabilder.`));
     return n;
   }
   function stopLivePulse() {
