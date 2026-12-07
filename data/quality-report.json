@@ -1,16 +1,3994 @@
 {
-  "generatedAt": 1796228389,
+  "generatedAt": 1796658243,
+  "qualityScore": 75.5,
   "stats": {
-    "files": 10,
-    "webcams": 1498,
+    "files": 12,
+    "webcams": 2294,
     "traffic": 1593,
     "safety": 2826,
     "badCoords": 0,
     "missingName": 0,
     "missingUrl": 0,
     "duplicateIds": 0,
-    "duplicateCoords": 194
+    "duplicateCoords": 297,
+    "suspiciousDupes": 2695
   },
-  "issues": [],
-  "issueCount": 0
+  "issues": [
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/4346086247",
+      "url": "http://trondheimhavn.no/turistskipskaia-webkamera.aspx",
+      "other": "osm/node/4346086237"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/4347148911",
+      "url": "http://trondheimhavn.no/ila-webkamera.aspx",
+      "other": "osm/node/4347148910"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/11099604586",
+      "url": "yes",
+      "other": "osm/node/9458192160"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/11099648010",
+      "url": "yes",
+      "other": "osm/node/9458192160"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/11099663809",
+      "url": "yes",
+      "other": "osm/node/9458192160"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/12412776180",
+      "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638150.jpg?type=ful",
+      "other": "oc/osm-12412776180"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/12412776181",
+      "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638149.jpg?type=ful",
+      "other": "oc/osm-12412776181"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/13256040435",
+      "url": "https://tarktee.ee/",
+      "other": "osm/node/13256040434"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/13328333295",
+      "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638196.jpg?type=ful",
+      "other": "oc/osm-13328333295"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/13328333296",
+      "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638194.jpg?type=ful",
+      "other": "oc/osm-13328333296"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/13328333297",
+      "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638195.jpg?type=ful",
+      "other": "oc/osm-13328333297"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/13484634300",
+      "url": "https://www.vegvesen.no/trafikk/vaerveikamera/0729012?lng=10.20783&lat=59.51106&zoom=16",
+      "other": "osm/node/1417674075"
+    },
+    {
+      "file": "osm-webcams.json",
+      "type": "duplicate_url",
+      "id": "osm/node/13850571431",
+      "url": "http://194.103.218.16/axis-cgi/mjpg/video.cgi",
+      "other": "oc/osm-13850571431"
+    },
+    {
+      "file": "webcamcollections-webcams.json",
+      "type": "duplicate_url",
+      "id": "wcc/varberg-kasa-strand",
+      "url": "https://www.youtube.com/embed/p49CeURYHUM",
+      "other": "oc/openwebcamdb-varberg-kasa-beach-coastal-panorama"
+    },
+    {
+      "file": "webcamcollections-webcams.json",
+      "type": "duplicate_url",
+      "id": "wcc/varberg-varbergs-torg",
+      "url": "https://www.youtube.com/embed/BMTxMn6IYBQ",
+      "other": "oc/openwebcamdb-varberg-town-square-vibes"
+    },
+    {
+      "file": "webcamcollections-webcams.json",
+      "type": "duplicate_url",
+      "id": "wcc/varberg-apelviken",
+      "url": "https://www.youtube.com/embed/7TVhopVz3Gg",
+      "other": "oc/camstreamer-513495148-medview-stormhuset-apelviken-varberg"
+    },
+    {
+      "file": "webcamcollections-webcams.json",
+      "type": "duplicate_url",
+      "id": "wcc/varberg-brunnsparken",
+      "url": "https://www.youtube.com/embed/IEDF51akADs",
+      "other": "oc/openwebcamdb-varberg-brunnsparken-park-vista"
+    },
+    {
+      "file": "webcamcollections-webcams.json",
+      "type": "duplicate_url",
+      "id": "wcc/varberg-varbergs-fastning",
+      "url": "https://www.youtube.com/embed/fp39XWPMqag",
+      "other": "oc/openwebcamdb-varberg-fortress-coastal-panorama"
+    },
+    {
+      "file": "webcamtaxi-webcams.json",
+      "type": "duplicate_url",
+      "id": "webcamtaxi/gothenburg-liseberg-cam",
+      "url": "https://www.youtube.com/embed/AqkYfZl4vkA",
+      "other": "oc/openwebcamdb-gothenburg-liseberg-amusement-park"
+    },
+    {
+      "file": "webcamtaxi-webcams.json",
+      "type": "duplicate_url",
+      "id": "webcamtaxi/arvidsjaur-cam",
+      "url": "https://www.youtube.com/embed/Dnw_l8f9rUc",
+      "other": "oc/openwebcamdb-arvidsjaur-lapland-townscape"
+    },
+    {
+      "file": "webcamtaxi-webcams.json",
+      "type": "duplicate_url",
+      "id": "webcamtaxi/falkenberg-skrea-strand-beach",
+      "url": "https://www.youtube.com/embed/V8-bty0pe88",
+      "other": "oc/camstreamer-12014-live-camera-skrea-strand"
+    },
+    {
+      "file": "webcamtaxi-webcams.json",
+      "type": "duplicate_url",
+      "id": "webcamtaxi/varberg-brunnsparken",
+      "url": "https://www.youtube.com/embed/IEDF51akADs",
+      "other": "oc/openwebcamdb-varberg-brunnsparken-park-vista"
+    },
+    {
+      "file": "webcamtaxi-webcams.json",
+      "type": "duplicate_url",
+      "id": "webcamtaxi/varberg-square",
+      "url": "https://www.youtube.com/embed/BMTxMn6IYBQ",
+      "other": "oc/openwebcamdb-varberg-town-square-vibes"
+    },
+    {
+      "file": "webcamtaxi-webcams.json",
+      "type": "duplicate_url",
+      "id": "webcamtaxi/falkenberg-beach",
+      "url": "https://www.youtube.com/embed/BGYTM6E5ls8",
+      "other": "oc/openwebcamdb-falkenberg-strandbad-seashore"
+    },
+    {
+      "file": "webcamtaxi-webcams.json",
+      "type": "duplicate_url",
+      "id": "webcamtaxi/riddarfjarden",
+      "url": "https://www.youtube.com/embed/agY6ZaM1G_o",
+      "other": "oc/camstreamer-503018648-medview-dn-skrapan-stockholm"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 82,
+      "a": "lcm/pajala-east-soltorget-live-1216891584",
+      "b": "worldcam/19073",
+      "nameA": "Pajala › East: Soltorget (Live)",
+      "nameB": "Pajala - Soltorget"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stockholm-west-tegelbacken-s-1562271770",
+      "b": "SE_STA_CAMERA_0_368000118",
+      "nameA": "Stockholm › West: Tegelbacken S",
+      "nameB": "Tegelbacken S"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "lcm/stockholm-west-tegelbacken-s-1562271770",
+      "b": "wcio/windy:1562271770",
+      "nameA": "Stockholm › West: Tegelbacken S",
+      "nameB": "Stockholm › West: Centralbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 74,
+      "a": "wcc/stockholm-sergels-torg",
+      "b": "worldcam/5222",
+      "nameA": "Stockholm, Sergels torg",
+      "nameB": "Stockholm - Sergels torg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 22,
+      "a": "wcc/stockholm-hotorget-nobel-price-arrival-and-departure",
+      "b": "wcc/stockholm-hotorget-a-day-in-september",
+      "nameA": "Stockholm, Hötorget, timelaps, Nobelprisutdelning",
+      "nameB": "Stockholm, Hötorget, timelapse, en dag i september 2009"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 83,
+      "a": "lcm/vaxjo-va-xjo-linne-gallerian-1346260812",
+      "b": "worldcam/4087",
+      "nameA": "Vaxjo: Växjö Linnégallerian",
+      "nameB": "Växjö - Stortorget"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 45,
+      "a": "lcm/vaxjo-va-xjo-linne-gallerian-1346260812",
+      "b": "wcio/windy:1216908149",
+      "nameA": "Vaxjo: Växjö Linnégallerian",
+      "nameB": "Vaxjo: Vaexjoe - Växjö"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 9,
+      "a": "lcm/vaxjo-va-xjo-linne-gallerian-1346260812",
+      "b": "wcio/windy:1346260812",
+      "nameA": "Vaxjo: Växjö Linnégallerian",
+      "nameB": "Vaxjo › North-west: Klostergatans lekplats - Storgatan 18 Fa"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 73,
+      "a": "worldcam/4087",
+      "b": "wcio/windy:1216908149",
+      "nameA": "Växjö - Stortorget",
+      "nameB": "Vaxjo: Vaexjoe - Växjö"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 91,
+      "a": "worldcam/4087",
+      "b": "wcio/windy:1346260812",
+      "nameA": "Växjö - Stortorget",
+      "nameB": "Vaxjo › North-west: Klostergatans lekplats - Storgatan 18 Fa"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 44,
+      "a": "wcio/windy:1216908149",
+      "b": "wcio/windy:1346260812",
+      "nameA": "Vaxjo: Vaexjoe - Växjö",
+      "nameB": "Vaxjo › North-west: Klostergatans lekplats - Storgatan 18 Fa"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 56,
+      "a": "lcm/lilla-beddinge-bedinge-golfklubb-2-1265220414",
+      "b": "wcc/beddingestrand-bedinge-gk",
+      "nameA": "Lilla Beddinge: Bedinge Golfklubb 2",
+      "nameB": "Beddingestrand, Bedinge Golfklubb - Sverige"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 70,
+      "a": "lcm/njurunda-district-nolbybacken-nolby-sundsvall-1325447819",
+      "b": "windy/1758011587",
+      "nameA": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
+      "nameB": "Njurunda District"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 39,
+      "a": "lcm/njurunda-district-nolbybacken-nolby-sundsvall-1325447819",
+      "b": "windy/1757619686",
+      "nameA": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
+      "nameB": "Njurunda District: Nolbybacken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 23,
+      "a": "lcm/njurunda-district-nolbybacken-nolby-sundsvall-1325447819",
+      "b": "wcio/windy:1325447819",
+      "nameA": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
+      "nameB": "Njurunda District › West: Nolbybacken, Nolby, Sundsvall"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 39,
+      "a": "lcm/njurunda-district-nolbybacken-nolby-sundsvall-1325447819",
+      "b": "wcio/windy:1757619686",
+      "nameA": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
+      "nameB": "Njurunda District › South-west: Nolbybacken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 70,
+      "a": "lcm/njurunda-district-nolbybacken-nolby-sundsvall-1325447819",
+      "b": "wcio/windy:1758011587",
+      "nameA": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
+      "nameB": "Njurunda District"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 34,
+      "a": "windy/1758011587",
+      "b": "windy/1757619686",
+      "nameA": "Njurunda District",
+      "nameB": "Njurunda District: Nolbybacken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 61,
+      "a": "windy/1758011587",
+      "b": "wcio/windy:1325447819",
+      "nameA": "Njurunda District",
+      "nameB": "Njurunda District › West: Nolbybacken, Nolby, Sundsvall"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 34,
+      "a": "windy/1758011587",
+      "b": "wcio/windy:1757619686",
+      "nameA": "Njurunda District",
+      "nameB": "Njurunda District › South-west: Nolbybacken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1758011587",
+      "b": "wcio/windy:1758011587",
+      "nameA": "Njurunda District",
+      "nameB": "Njurunda District"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 26,
+      "a": "windy/1757619686",
+      "b": "wcio/windy:1325447819",
+      "nameA": "Njurunda District: Nolbybacken",
+      "nameB": "Njurunda District › West: Nolbybacken, Nolby, Sundsvall"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1757619686",
+      "b": "wcio/windy:1757619686",
+      "nameA": "Njurunda District: Nolbybacken",
+      "nameB": "Njurunda District › South-west: Nolbybacken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 34,
+      "a": "windy/1757619686",
+      "b": "wcio/windy:1758011587",
+      "nameA": "Njurunda District: Nolbybacken",
+      "nameB": "Njurunda District"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 26,
+      "a": "wcio/windy:1325447819",
+      "b": "wcio/windy:1757619686",
+      "nameA": "Njurunda District › West: Nolbybacken, Nolby, Sundsvall",
+      "nameB": "Njurunda District › South-west: Nolbybacken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 61,
+      "a": "wcio/windy:1325447819",
+      "b": "wcio/windy:1758011587",
+      "nameA": "Njurunda District › West: Nolbybacken, Nolby, Sundsvall",
+      "nameB": "Njurunda District"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 34,
+      "a": "wcio/windy:1757619686",
+      "b": "wcio/windy:1758011587",
+      "nameA": "Njurunda District › South-west: Nolbybacken",
+      "nameB": "Njurunda District"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/ekero-sommarstad-south-west-tappstro-msbron-1469459149",
+      "b": "SE_STA_CAMERA_Orion_451",
+      "nameA": "Ekero sommarstad › South-west: Tappströmsbron",
+      "nameB": "Tappströmsbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 54,
+      "a": "lcm/ekero-sommarstad-south-west-tappstro-msbron-1469459149",
+      "b": "wcio/windy:1469459149",
+      "nameA": "Ekero sommarstad › South-west: Tappströmsbron",
+      "nameB": "Ekero sommarstad › South: Tappströmsbron - Ekerövägen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 54,
+      "a": "SE_STA_CAMERA_Orion_451",
+      "b": "wcio/windy:1469459149",
+      "nameA": "Tappströmsbron",
+      "nameB": "Ekero sommarstad › South: Tappströmsbron - Ekerövägen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/laxvik-north-west-pa-arp-norrut-1530562873",
+      "b": "SE_STA_CAMERA_0_1075001072",
+      "nameA": "Laxvik › North-west: Påarp norrut",
+      "nameB": "Påarp norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "lcm/laxvik-north-west-pa-arp-norrut-1530562873",
+      "b": "wcio/windy:1530562873",
+      "nameA": "Laxvik › North-west: Påarp norrut",
+      "nameB": "Laxvik › North: Påarp - Larssons Våtmark"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "SE_STA_CAMERA_0_1075001072",
+      "b": "wcio/windy:1530562873",
+      "nameA": "Påarp norrut",
+      "nameB": "Laxvik › North: Påarp - Larssons Våtmark"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/lund-north-east-hja-rup-nordo-st-1469457869",
+      "b": "SE_STA_CAMERA_Orion_2500024",
+      "nameA": "Lund › North-east: Hjärup nordöst",
+      "nameB": "Hjärup nordöst"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/lund-north-east-hja-rup-nordo-st-1469457869",
+      "b": "SE_STA_CAMERA_Orion_2500025",
+      "nameA": "Lund › North-east: Hjärup nordöst",
+      "nameB": "Hjärup sydväst"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/lund-north-east-hja-rup-nordo-st-1469457869",
+      "b": "windy/1469457872",
+      "nameA": "Lund › North-east: Hjärup nordöst",
+      "nameB": "Lund: Hjärup sydväst"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_2500024",
+      "b": "SE_STA_CAMERA_Orion_2500025",
+      "nameA": "Hjärup nordöst",
+      "nameB": "Hjärup sydväst"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_2500024",
+      "b": "windy/1469457872",
+      "nameA": "Hjärup nordöst",
+      "nameB": "Lund: Hjärup sydväst"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_2500025",
+      "b": "windy/1469457872",
+      "nameA": "Hjärup sydväst",
+      "nameB": "Lund: Hjärup sydväst"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 9,
+      "a": "lcm/lundby-north-west-ivarsbergsmotet-norrut-1469458993",
+      "b": "lcm/eriksberg-north-west-ivarsbergsmotet-mobil-1750882820",
+      "nameA": "Lundby › North-west: Ivarsbergsmotet norrut",
+      "nameB": "Eriksberg › North-west: Ivarsbergsmotet Mobil"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/lundby-north-west-ivarsbergsmotet-norrut-1469458993",
+      "b": "SE_STA_CAMERA_Orion_4500089",
+      "nameA": "Lundby › North-west: Ivarsbergsmotet norrut",
+      "nameB": "Ivarsbergsmotet norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001298",
+      "b": "wcio/windy:1663964459",
+      "nameA": "Uddevallabron Norra",
+      "nameB": "Sunningen › South-east: Uddevallabron Norra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/norra-hisingen-north-west-ba-ckebolsmotet-norrut-1469458867",
+      "b": "SE_STA_CAMERA_Orion_4500038",
+      "nameA": "Norra Hisingen › North-west: Bäckebolsmotet norrut",
+      "nameB": "Bäckebolsmotet norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/norra-hisingen-north-west-ba-ckebolsmotet-norrut-1469458867",
+      "b": "SE_STA_CAMERA_Orion_4500039",
+      "nameA": "Norra Hisingen › North-west: Bäckebolsmotet norrut",
+      "nameB": "Bäckebolsmotet söderut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_4500038",
+      "b": "SE_STA_CAMERA_Orion_4500039",
+      "nameA": "Bäckebolsmotet norrut",
+      "nameB": "Bäckebolsmotet söderut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/salem-north-east-tpl-1469458731",
+      "b": "SE_STA_CAMERA_Orion_434",
+      "nameA": "Salem › North-east: Tpl",
+      "nameB": "Tpl Salem"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_500",
+      "b": "windy/1469459220",
+      "nameA": "Salem södra",
+      "nameB": "Salem: södra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_500",
+      "b": "wcio/windy:1469459220",
+      "nameA": "Salem södra",
+      "nameB": "Salem › North-east: södra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1469459220",
+      "b": "wcio/windy:1469459220",
+      "nameA": "Salem: södra",
+      "nameB": "Salem › North-east: södra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/morby-south-tpl-centrum-norra-1664050801",
+      "b": "SE_STA_CAMERA_0_50438873",
+      "nameA": "Morby › South: Tpl - Centrum Norra",
+      "nameB": "Tpl Mörby Centrum Norra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_50438867",
+      "b": "wcio/windy:1663964525",
+      "nameA": "Mörbyberget",
+      "nameB": "Morby › South-east: Mörbyberget"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_50438871",
+      "b": "wcio/windy:1663964543",
+      "nameA": "Tpl Mörby Centrum",
+      "nameB": "Morby › South: Tpl - Centrum"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_50438869",
+      "b": "wcio/windy:1663964537",
+      "nameA": "Tpl Mörby Centrum Södra",
+      "nameB": "Morby › South-east: Tpl - Centrum Södra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/tureberg-south-west-tpl-ha-ggvik-so-dra-1731615613",
+      "b": "SE_STA_CAMERA_0_50450501",
+      "nameA": "Tureberg › South-west: Tpl Häggvik Södra",
+      "nameB": "Tpl Häggvik Södra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_50450499",
+      "b": "wcio/windy:1732738824",
+      "nameA": "Tpl Häggvik Ramp mot NoL",
+      "nameB": "Tureberg › South-west: Tpl Häggvik Ramp mot NoL"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_50438326",
+      "b": "SE_STA_CAMERA_0_50438325",
+      "nameA": "Trafikplats Häggvik Södra N",
+      "nameB": "Trafikplats Häggvik Södra S"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_50450495",
+      "b": "wcio/windy:1731529232",
+      "nameA": "Töjnan Norra",
+      "nameB": "Tureberg › South-east: Töjnan Norra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001934",
+      "b": "wcio/windy:1664050945",
+      "nameA": "Gullbergstunneln Bom Påfart Kämpegatan",
+      "nameB": "Stampen › South-west: Gullbergstunneln Bom Påfart Kämpegatan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 41,
+      "a": "SE_STA_CAMERA_0_1075001049",
+      "b": "SE_STA_CAMERA_0_1075001167",
+      "nameA": "Götatunneln Lilla bommen västerut",
+      "nameB": "Götatunneln Mynning Lillabommen västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001049",
+      "b": "wcio/windy:1521019953",
+      "nameA": "Götatunneln Lilla bommen västerut",
+      "nameB": "Gothenburg › South-west: Norra Sjöfarten - Götatunneln"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 41,
+      "a": "SE_STA_CAMERA_0_1075001049",
+      "b": "wcio/windy:1621974008",
+      "nameA": "Götatunneln Lilla bommen västerut",
+      "nameB": "Stampen › South-west: Götatunneln Mynning Lillabommen väster"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "SE_STA_CAMERA_0_1075001167",
+      "b": "SE_STA_CAMERA_0_1075001933",
+      "nameA": "Götatunneln Mynning Lillabommen västerut",
+      "nameB": "Gullbergstunneln Västra Mynning"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 40,
+      "a": "SE_STA_CAMERA_0_1075001167",
+      "b": "wcio/windy:1521019953",
+      "nameA": "Götatunneln Mynning Lillabommen västerut",
+      "nameB": "Gothenburg › South-west: Norra Sjöfarten - Götatunneln"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001167",
+      "b": "wcio/windy:1621974008",
+      "nameA": "Götatunneln Mynning Lillabommen västerut",
+      "nameB": "Stampen › South-west: Götatunneln Mynning Lillabommen väster"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "SE_STA_CAMERA_0_1075001167",
+      "b": "wcio/windy:1663964830",
+      "nameA": "Götatunneln Mynning Lillabommen västerut",
+      "nameB": "Stampen › North-east: Gullbergstunneln Västra Mynning"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "SE_STA_CAMERA_0_1075001933",
+      "b": "wcio/windy:1621974008",
+      "nameA": "Gullbergstunneln Västra Mynning",
+      "nameB": "Stampen › South-west: Götatunneln Mynning Lillabommen väster"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001933",
+      "b": "wcio/windy:1663964830",
+      "nameA": "Gullbergstunneln Västra Mynning",
+      "nameB": "Stampen › North-east: Gullbergstunneln Västra Mynning"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-42",
+      "b": "vaplan/goteborg-43",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-42",
+      "b": "vaplan/goteborg-44",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-42",
+      "b": "vaplan/goteborg-45",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-42",
+      "b": "vaplan/goteborg-46",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-43",
+      "b": "vaplan/goteborg-44",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-43",
+      "b": "vaplan/goteborg-45",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-43",
+      "b": "vaplan/goteborg-46",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-44",
+      "b": "vaplan/goteborg-45",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-44",
+      "b": "vaplan/goteborg-46",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/goteborg-45",
+      "b": "vaplan/goteborg-46",
+      "nameA": "Goteborg - Vaplan",
+      "nameB": "Goteborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 40,
+      "a": "wcio/windy:1521019953",
+      "b": "wcio/windy:1621974008",
+      "nameA": "Gothenburg › South-west: Norra Sjöfarten - Götatunneln",
+      "nameB": "Stampen › South-west: Götatunneln Mynning Lillabommen väster"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "wcio/windy:1621974008",
+      "b": "wcio/windy:1663964830",
+      "nameA": "Stampen › South-west: Götatunneln Mynning Lillabommen väster",
+      "nameB": "Stampen › North-east: Gullbergstunneln Västra Mynning"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stockholm-north-east-sveaplan-roslagstull-1469458292",
+      "b": "SE_STA_CAMERA_Orion_313",
+      "nameA": "Stockholm › North-east: Sveaplan/Roslagstull",
+      "nameB": "Sveaplan/Roslagstull"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 27,
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "SE_STA_CAMERA_Orion_318",
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Hornsg-Långholmsg. mot Liljeholmsbadet"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 42,
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "SE_STA_CAMERA_Orion_319",
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Hornsg.-Långholmsg. mot Slussen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "SE_STA_CAMERA_Orion_320",
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Hornsg.-Långholmsg. mot Västerbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "SE_STA_CAMERA_Orion_321",
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Hornsg.-Långholmsg. mot Liljeholmsbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 27,
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "wcio/windy:1350078025",
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 43,
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "wcio/windy:1350078042",
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 15,
+      "a": "SE_STA_CAMERA_Orion_318",
+      "b": "SE_STA_CAMERA_Orion_319",
+      "nameA": "Hornsg-Långholmsg. mot Liljeholmsbadet",
+      "nameB": "Hornsg.-Långholmsg. mot Slussen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 27,
+      "a": "SE_STA_CAMERA_Orion_318",
+      "b": "SE_STA_CAMERA_Orion_320",
+      "nameA": "Hornsg-Långholmsg. mot Liljeholmsbadet",
+      "nameB": "Hornsg.-Långholmsg. mot Västerbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 27,
+      "a": "SE_STA_CAMERA_Orion_318",
+      "b": "SE_STA_CAMERA_Orion_321",
+      "nameA": "Hornsg-Långholmsg. mot Liljeholmsbadet",
+      "nameB": "Hornsg.-Långholmsg. mot Liljeholmsbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_318",
+      "b": "wcio/windy:1350078025",
+      "nameA": "Hornsg-Långholmsg. mot Liljeholmsbadet",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 15,
+      "a": "SE_STA_CAMERA_Orion_318",
+      "b": "wcio/windy:1350078042",
+      "nameA": "Hornsg-Långholmsg. mot Liljeholmsbadet",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 42,
+      "a": "SE_STA_CAMERA_Orion_319",
+      "b": "SE_STA_CAMERA_Orion_320",
+      "nameA": "Hornsg.-Långholmsg. mot Slussen",
+      "nameB": "Hornsg.-Långholmsg. mot Västerbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 42,
+      "a": "SE_STA_CAMERA_Orion_319",
+      "b": "SE_STA_CAMERA_Orion_321",
+      "nameA": "Hornsg.-Långholmsg. mot Slussen",
+      "nameB": "Hornsg.-Långholmsg. mot Liljeholmsbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 15,
+      "a": "SE_STA_CAMERA_Orion_319",
+      "b": "wcio/windy:1350078025",
+      "nameA": "Hornsg.-Långholmsg. mot Slussen",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_319",
+      "b": "wcio/windy:1350078042",
+      "nameA": "Hornsg.-Långholmsg. mot Slussen",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_320",
+      "b": "SE_STA_CAMERA_Orion_321",
+      "nameA": "Hornsg.-Långholmsg. mot Västerbron",
+      "nameB": "Hornsg.-Långholmsg. mot Liljeholmsbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 27,
+      "a": "SE_STA_CAMERA_Orion_320",
+      "b": "wcio/windy:1350078025",
+      "nameA": "Hornsg.-Långholmsg. mot Västerbron",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 43,
+      "a": "SE_STA_CAMERA_Orion_320",
+      "b": "wcio/windy:1350078042",
+      "nameA": "Hornsg.-Långholmsg. mot Västerbron",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 27,
+      "a": "SE_STA_CAMERA_Orion_321",
+      "b": "wcio/windy:1350078025",
+      "nameA": "Hornsg.-Långholmsg. mot Liljeholmsbron",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 43,
+      "a": "SE_STA_CAMERA_Orion_321",
+      "b": "wcio/windy:1350078042",
+      "nameA": "Hornsg.-Långholmsg. mot Liljeholmsbron",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 15,
+      "a": "wcio/windy:1350078025",
+      "b": "wcio/windy:1350078042",
+      "nameA": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stockholm-north-west-sveava-gen-norrut-1350078021",
+      "b": "SE_STA_CAMERA_Orion_308",
+      "nameA": "Stockholm › North-west: Sveavägen norrut",
+      "nameB": "Sveavägen norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stockholm-north-west-sveava-gen-norrut-1350078021",
+      "b": "SE_STA_CAMERA_Orion_310",
+      "nameA": "Stockholm › North-west: Sveavägen norrut",
+      "nameB": "Sveavägen söderut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stockholm-north-west-sveava-gen-norrut-1350078021",
+      "b": "SE_STA_CAMERA_Orion_311",
+      "nameA": "Stockholm › North-west: Sveavägen norrut",
+      "nameB": "Odengatan/Sveavägen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_308",
+      "b": "SE_STA_CAMERA_Orion_310",
+      "nameA": "Sveavägen norrut",
+      "nameB": "Sveavägen söderut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_308",
+      "b": "SE_STA_CAMERA_Orion_311",
+      "nameA": "Sveavägen norrut",
+      "nameB": "Odengatan/Sveavägen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_310",
+      "b": "SE_STA_CAMERA_Orion_311",
+      "nameA": "Sveavägen söderut",
+      "nameB": "Odengatan/Sveavägen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 45,
+      "a": "lcm/calichi-at-picture-point-live-hd-360o-ptz-webcam-yt-iiUmX8XxB1k",
+      "b": "lcm/live-gatlinburg-webcam-smoky-mountain-views-from-gatlinburg-landing-yt--AiULMU7sAE",
+      "nameA": "Calichi at Picture Point live HD 360º PTZ Webcam",
+      "nameB": "Live Gatlinburg Webcam | Smoky Mountain Views from Gatlinbur"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_347",
+      "b": "windy/1469458358",
+      "nameA": "Tpl Kvarnholmen",
+      "nameB": "Boo: Tpl Kvarnholmen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_347",
+      "b": "wcio/windy:1469458358",
+      "nameA": "Tpl Kvarnholmen",
+      "nameB": "Boo › South-west: Tpl Kvarnholmen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1469458358",
+      "b": "wcio/windy:1469458358",
+      "nameA": "Boo: Tpl Kvarnholmen",
+      "nameB": "Boo › South-west: Tpl Kvarnholmen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stockholm-north-east-odengatan-sveava-gen-mot-valhallava-gen-1350078054",
+      "b": "SE_STA_CAMERA_Orion_307",
+      "nameA": "Stockholm › North-east: Odengatan-Sveavägen mot Valhallaväge",
+      "nameB": "Odengatan-Sveavägen mot Valhallavägen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-52",
+      "b": "vaplan/halmstad-53",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-52",
+      "b": "vaplan/halmstad-54",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-52",
+      "b": "vaplan/halmstad-55",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-52",
+      "b": "vaplan/halmstad-56",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-53",
+      "b": "vaplan/halmstad-54",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-53",
+      "b": "vaplan/halmstad-55",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-53",
+      "b": "vaplan/halmstad-56",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-54",
+      "b": "vaplan/halmstad-55",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-54",
+      "b": "vaplan/halmstad-56",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/halmstad-55",
+      "b": "vaplan/halmstad-56",
+      "nameA": "Halmstad - Vaplan",
+      "nameB": "Halmstad - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-100",
+      "b": "vaplan/malmo-101",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-100",
+      "b": "vaplan/malmo-102",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-100",
+      "b": "vaplan/malmo-103",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-100",
+      "b": "vaplan/malmo-104",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-101",
+      "b": "vaplan/malmo-102",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-101",
+      "b": "vaplan/malmo-103",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-101",
+      "b": "vaplan/malmo-104",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-102",
+      "b": "vaplan/malmo-103",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-102",
+      "b": "vaplan/malmo-104",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/malmo-103",
+      "b": "vaplan/malmo-104",
+      "nameA": "Malmo - Vaplan",
+      "nameB": "Malmo - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "wcc/malmo-ferris-wheel-deconstruction-stortorget",
+      "b": "wcc/malmo-ferris-wheel-construction-stortorget",
+      "nameA": "Malmö, Stortorget, timelapse, nedmontering av ett Pariserhju",
+      "nameB": "Malmö, Stortorget, timelapse, uppmontering av ett Pariserhju"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/vastra-goteborg-north-east-gnista-ngstunneln-norrut-1521019936",
+      "b": "SE_STA_CAMERA_0_1075001054",
+      "nameA": "Vastra Goteborg › North-east: Gnistängstunneln norrut",
+      "nameB": "Gnistängstunneln norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001978",
+      "b": "SE_STA_CAMERA_0_1075001979",
+      "nameA": "Hagenmotet Södra norrut",
+      "nameB": "Hagenmotet Södra söderut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001978",
+      "b": "wcio/windy:1630354808",
+      "nameA": "Hagenmotet Södra norrut",
+      "nameB": "Fiskeback › North-west: Hagenmotet Södra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001979",
+      "b": "wcio/windy:1630354808",
+      "nameA": "Hagenmotet Södra söderut",
+      "nameB": "Fiskeback › North-west: Hagenmotet Södra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 112,
+      "a": "lcm/porjus-1349785807",
+      "b": "SE_STA_CAMERA_VViS_2528_K1",
+      "nameA": "Porjus",
+      "nameB": "Porjus"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/sannelund-south-east-ho-kerumsmotet-1743020412",
+      "b": "SE_STA_CAMERA_0_1075002139",
+      "nameA": "Sannelund › South-east: Hökerumsmotet",
+      "nameB": "Hökerumsmotet"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stora-bra-ta-east-mo-lnlycke-o-stra-1793919834",
+      "b": "SE_STA_CAMERA_0_1075004088",
+      "nameA": "Stora Bråta › East: Mölnlycke Östra",
+      "nameB": "Mölnlycke Östra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stora-bra-ta-east-mo-lnlycke-o-stra-1793919834",
+      "b": "SE_STA_CAMERA_0_1075004089",
+      "nameA": "Stora Bråta › East: Mölnlycke Östra",
+      "nameB": "Mölnlycke Östra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075004088",
+      "b": "SE_STA_CAMERA_0_1075004089",
+      "nameA": "Mölnlycke Östra",
+      "nameB": "Mölnlycke Östra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_515",
+      "b": "wcio/windy:1469459260",
+      "nameA": "Tpl Hjulsta östra",
+      "nameB": "Spanga-Tensta stadsdelsomrade › East: Tpl Hjulsta östra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1498769200",
+      "b": "wcio/windy:1498769200",
+      "nameA": "Uppsala slott - Uppsala universitet",
+      "nameB": "Uppsala › South-west: Uppsala University - Uppsala slott"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1793912303",
+      "b": "wcio/windy:1793912303",
+      "nameA": "Löddeköpinge",
+      "nameB": "Löddeköpinge › South-east"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 78,
+      "a": "oc/windy-1793901539",
+      "b": "worldcam/40153",
+      "nameA": "Alvesta › East: Hanaslövbacken",
+      "nameB": "Alvesta - Hanaslöv ski area"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 62,
+      "a": "oc/annaboda-north",
+      "b": "oc/annaboda-south",
+      "nameA": "Annaboda - Betalspåret Norr",
+      "nameB": "Annaboda - Betalspåret Söder"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/webcamtaxi-sweden-halland-apelviken-varberg",
+      "b": "webcamtaxi/apelviken-varberg",
+      "nameA": "Apelviken, Varberg",
+      "nameB": "Apelviken, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 39,
+      "a": "oc/ytc-destination-apelviken-solviken",
+      "b": "oc/camstreamer-708385140-webbkamera-apelviken-varberg",
+      "nameA": "Solviken bay, Apelviken, Varberg",
+      "nameB": "Webbkamera: Apelviken, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-63",
+      "b": "vaplan/hemavan-tarnaby-64",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-63",
+      "b": "vaplan/hemavan-tarnaby-65",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-63",
+      "b": "vaplan/hemavan-tarnaby-66",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-63",
+      "b": "vaplan/hemavan-tarnaby-67",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-64",
+      "b": "vaplan/hemavan-tarnaby-65",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-64",
+      "b": "vaplan/hemavan-tarnaby-66",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-64",
+      "b": "vaplan/hemavan-tarnaby-67",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-65",
+      "b": "vaplan/hemavan-tarnaby-66",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-65",
+      "b": "vaplan/hemavan-tarnaby-67",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/hemavan-tarnaby-66",
+      "b": "vaplan/hemavan-tarnaby-67",
+      "nameA": "Hemavan Tarnaby - Vaplan",
+      "nameB": "Hemavan Tarnaby - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 19,
+      "a": "oc/windy-1216884324",
+      "b": "worldcam/7600",
+      "nameA": "Bleket: Mossholmens Marina",
+      "nameB": "Bleket - Mossholmens Marina"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 62,
+      "a": "oc/branas-nintendo",
+      "b": "oc/branas-soltorget",
+      "nameA": "Branäs - Nintendo Land",
+      "nameB": "Branäs - Soltorget"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 23,
+      "a": "oc/windy-1462285242",
+      "b": "wcio/windy:1462285242",
+      "nameA": "Bruksvallarna: Fjällkällan - Funäsfjällen",
+      "nameB": "Bruksvallarna › North-east: Fjällkällan - Funäsfjällen"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 104,
+      "a": "wcc/falkenberg-falkenberg",
+      "b": "worldcam/33994",
+      "nameA": "Falkenberg, Skrea Strand",
+      "nameB": "Falkenberg - Skrea Beach"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 110,
+      "a": "oc/windy-1423920738",
+      "b": "oc/windy-1423920599",
+      "nameA": "Fyrudden, Östergötland",
+      "nameB": "Fyrudden, Östergötland"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "wcc/valdemarsvik-fyrudden-2",
+      "b": "wcc/valdemarsvik-fyrudden-1",
+      "nameA": "Valdemarsvik, Fyrudden 2(2), Gryts skärgård",
+      "nameB": "Valdemarsvik, Fyrudden 1(2), Gryts skärgård"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 101,
+      "a": "oc/ytc-gekas-ullared-kostatus",
+      "b": "worldcam/20729",
+      "nameA": "Gekås Ullared, entrance queue view",
+      "nameB": "Ullared - Gekås Ullared"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/openwebcamdb-ullared-gekas-store-entrance-buzz",
+      "b": "webcamtaxi/gekas-ullared-cam",
+      "nameA": "Ullared Gekås Store Entrance Buzz",
+      "nameB": "Gekås Ullared Cam"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 109,
+      "a": "oc/openwebcamdb-ullared-gekas-store-entrance-buzz",
+      "b": "worldcam/20729",
+      "nameA": "Ullared Gekås Store Entrance Buzz",
+      "nameB": "Ullared - Gekås Ullared"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 109,
+      "a": "webcamtaxi/gekas-ullared-cam",
+      "b": "worldcam/20729",
+      "nameA": "Gekås Ullared Cam",
+      "nameB": "Ullared - Gekås Ullared"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/openwebcamdb-gothenburg-liseberg-amusement-park",
+      "b": "webcamtaxi/gothenburg-liseberg-cam",
+      "nameA": "Gothenburg Liseberg Amusement Park",
+      "nameB": "Liseberg Park, Gothenburg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_4500014",
+      "b": "SE_STA_CAMERA_Orion_4500013",
+      "nameA": "Gårdamotet Söderut",
+      "nameB": "Gårdamotet Norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_4500014",
+      "b": "wcio/windy:1469458797",
+      "nameA": "Gårdamotet Söderut",
+      "nameB": "Orgryte-Harlanda › North-east: Gårdamotet Norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_4500013",
+      "b": "wcio/windy:1469458797",
+      "nameA": "Gårdamotet Norrut",
+      "nameB": "Orgryte-Harlanda › North-east: Gårdamotet Norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 37,
+      "a": "oc/windy-1417123632",
+      "b": "worldcam/13067",
+      "nameA": "Grevbo: Romme Alpin",
+      "nameB": "Borlänge - Romme Alpin"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 43,
+      "a": "oc/camstreamer-169549171-haverdals-golfklubb-live",
+      "b": "worldcam/26138",
+      "nameA": "Haverdals Golfklubb Live",
+      "nameB": "Haverdal - Haverdals Golfklubb"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550672",
+      "b": "oc/windy-1669550690",
+      "nameA": "Highway U 671, Västerås North",
+      "nameB": "Highway U 671, Västerås Northeast"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550672",
+      "b": "oc/windy-1669550762",
+      "nameA": "Highway U 671, Västerås North",
+      "nameB": "Highway U 671, Västerås Northwest"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550672",
+      "b": "oc/windy-1669550735",
+      "nameA": "Highway U 671, Västerås North",
+      "nameB": "Highway U 671, Västerås Southeast"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550672",
+      "b": "oc/windy-1669550749",
+      "nameA": "Highway U 671, Västerås North",
+      "nameB": "Highway U 671, Västerås Southwest"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550690",
+      "b": "oc/windy-1669550762",
+      "nameA": "Highway U 671, Västerås Northeast",
+      "nameB": "Highway U 671, Västerås Northwest"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550690",
+      "b": "oc/windy-1669550735",
+      "nameA": "Highway U 671, Västerås Northeast",
+      "nameB": "Highway U 671, Västerås Southeast"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550690",
+      "b": "oc/windy-1669550749",
+      "nameA": "Highway U 671, Västerås Northeast",
+      "nameB": "Highway U 671, Västerås Southwest"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550762",
+      "b": "oc/windy-1669550735",
+      "nameA": "Highway U 671, Västerås Northwest",
+      "nameB": "Highway U 671, Västerås Southeast"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550762",
+      "b": "oc/windy-1669550749",
+      "nameA": "Highway U 671, Västerås Northwest",
+      "nameB": "Highway U 671, Västerås Southwest"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1669550735",
+      "b": "oc/windy-1669550749",
+      "nameA": "Highway U 671, Västerås Southeast",
+      "nameB": "Highway U 671, Västerås Southwest"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 74,
+      "a": "oc/windy-1559677318",
+      "b": "wcc/roro",
+      "nameA": "Hyppeln: Rörö - Västra Götalands län, Sverige",
+      "nameB": "Rörö, gästhamn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 12,
+      "a": "25004090",
+      "b": "25004080",
+      "nameA": "Geofysiska",
+      "nameB": "Geofysiska"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-79",
+      "b": "vaplan/kalmar-80",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-79",
+      "b": "vaplan/kalmar-81",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-79",
+      "b": "vaplan/kalmar-82",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-79",
+      "b": "vaplan/kalmar-83",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-80",
+      "b": "vaplan/kalmar-81",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-80",
+      "b": "vaplan/kalmar-82",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-80",
+      "b": "vaplan/kalmar-83",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-81",
+      "b": "vaplan/kalmar-82",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-81",
+      "b": "vaplan/kalmar-83",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/kalmar-82",
+      "b": "vaplan/kalmar-83",
+      "nameA": "Kalmar - Vaplan",
+      "nameB": "Kalmar - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 27,
+      "a": "wcc/kalmar-varvsholmen",
+      "b": "wcc/kalmar-varvsholmen-2",
+      "nameA": "Kalmar, Ölandsbron, Varvsholmen",
+      "nameB": "Kalmar, vy mot Varvsholmen, Kalmarsund och Ölandsbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 104,
+      "a": "wcc/karingon-karingon-1",
+      "b": "wcc/karingon-karingon-2",
+      "nameA": "Käringön, vy mot hamnen och Lotsutkiken 1(2)",
+      "nameB": "Käringön, vy mot hamnen och Lotsutkiken 2(2)"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 41,
+      "a": "worldcam/19251",
+      "b": "wcio/windy:1498423028",
+      "nameA": "Käringön - Harbour",
+      "nameB": "Karingon › North: Käringön Hamn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "oc/osm-12412776181",
+      "b": "oc/osm-12412776180",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "oc/osm-12412776181",
+      "b": "osm/node/12412776180",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/osm-12412776181",
+      "b": "osm/node/12412776181",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 5,
+      "a": "oc/osm-12412776181",
+      "b": "SE_STA_CAMERA_0_1610623278",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 5,
+      "a": "oc/osm-12412776181",
+      "b": "SE_STA_CAMERA_0_1610623279",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 5,
+      "a": "oc/osm-12412776181",
+      "b": "windy/1711398026",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Stromshall: Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 5,
+      "a": "oc/osm-12412776181",
+      "b": "windy/1711398006",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Stromshall: Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/osm-12412776180",
+      "b": "osm/node/12412776180",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "oc/osm-12412776180",
+      "b": "osm/node/12412776181",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "oc/osm-12412776180",
+      "b": "SE_STA_CAMERA_0_1610623278",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "oc/osm-12412776180",
+      "b": "SE_STA_CAMERA_0_1610623279",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "oc/osm-12412776180",
+      "b": "windy/1711398026",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "oc/osm-12412776180",
+      "b": "windy/1711398006",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "osm/node/12412776180",
+      "b": "osm/node/12412776181",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "osm/node/12412776180",
+      "b": "SE_STA_CAMERA_0_1610623278",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "osm/node/12412776180",
+      "b": "SE_STA_CAMERA_0_1610623279",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "osm/node/12412776180",
+      "b": "windy/1711398026",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "osm/node/12412776180",
+      "b": "windy/1711398006",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 5,
+      "a": "osm/node/12412776181",
+      "b": "SE_STA_CAMERA_0_1610623278",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 5,
+      "a": "osm/node/12412776181",
+      "b": "SE_STA_CAMERA_0_1610623279",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 5,
+      "a": "osm/node/12412776181",
+      "b": "windy/1711398026",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Stromshall: Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 5,
+      "a": "osm/node/12412776181",
+      "b": "windy/1711398006",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Stromshall: Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623278",
+      "b": "SE_STA_CAMERA_0_1610623279",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623278",
+      "b": "windy/1711398026",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Stromshall: Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623278",
+      "b": "windy/1711398006",
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Stromshall: Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623279",
+      "b": "windy/1711398026",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623279",
+      "b": "windy/1711398006",
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1711398026",
+      "b": "windy/1711398006",
+      "nameA": "Stromshall: Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "oc/osm-13328333297",
+      "b": "oc/osm-13328333296",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "oc/osm-13328333297",
+      "b": "oc/osm-13328333295",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "oc/osm-13328333297",
+      "b": "osm/node/13328333295",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "oc/osm-13328333297",
+      "b": "osm/node/13328333296",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/osm-13328333297",
+      "b": "osm/node/13328333297",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333297",
+      "b": "SE_STA_CAMERA_0_1610623287",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333297",
+      "b": "SE_STA_CAMERA_0_1610623288",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333297",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333297",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333297",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333297",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333297",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "oc/osm-13328333296",
+      "b": "oc/osm-13328333295",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "oc/osm-13328333296",
+      "b": "osm/node/13328333295",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/osm-13328333296",
+      "b": "osm/node/13328333296",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "oc/osm-13328333296",
+      "b": "osm/node/13328333297",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333296",
+      "b": "SE_STA_CAMERA_0_1610623287",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333296",
+      "b": "SE_STA_CAMERA_0_1610623288",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "oc/osm-13328333296",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "oc/osm-13328333296",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "oc/osm-13328333296",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "oc/osm-13328333296",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "oc/osm-13328333296",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/osm-13328333295",
+      "b": "osm/node/13328333295",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "oc/osm-13328333295",
+      "b": "osm/node/13328333296",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "oc/osm-13328333295",
+      "b": "osm/node/13328333297",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/osm-13328333295",
+      "b": "SE_STA_CAMERA_0_1610623287",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/osm-13328333295",
+      "b": "SE_STA_CAMERA_0_1610623288",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/osm-13328333295",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/osm-13328333295",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/osm-13328333295",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/osm-13328333295",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/osm-13328333295",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "osm/node/13328333295",
+      "b": "osm/node/13328333296",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/13328333295",
+      "b": "osm/node/13328333297",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "osm/node/13328333295",
+      "b": "SE_STA_CAMERA_0_1610623287",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "osm/node/13328333295",
+      "b": "SE_STA_CAMERA_0_1610623288",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "osm/node/13328333295",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "osm/node/13328333295",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "osm/node/13328333295",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "osm/node/13328333295",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "osm/node/13328333295",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/13328333296",
+      "b": "osm/node/13328333297",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333296",
+      "b": "SE_STA_CAMERA_0_1610623287",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333296",
+      "b": "SE_STA_CAMERA_0_1610623288",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333296",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "osm/node/13328333296",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "osm/node/13328333296",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "osm/node/13328333296",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "osm/node/13328333296",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333297",
+      "b": "SE_STA_CAMERA_0_1610623287",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333297",
+      "b": "SE_STA_CAMERA_0_1610623288",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333297",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333297",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333297",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333297",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 7,
+      "a": "osm/node/13328333297",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623287",
+      "b": "SE_STA_CAMERA_0_1610623288",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623287",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623287",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623287",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623287",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623287",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623288",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623288",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623288",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623288",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623288",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623286",
+      "b": "windy/1734121204",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623286",
+      "b": "windy/1745439605",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623286",
+      "b": "windy/1734121212",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1610623286",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1734121204",
+      "b": "windy/1745439605",
+      "nameA": "Vedeby: Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra västerut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1734121204",
+      "b": "windy/1734121212",
+      "nameA": "Vedeby: Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1734121204",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Vedeby: Karlskrona Östra norrut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1745439605",
+      "b": "windy/1734121212",
+      "nameA": "Vedeby: Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra österut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1745439605",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Vedeby: Karlskrona Östra västerut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1734121212",
+      "b": "wcio/windy:1734121204",
+      "nameA": "Vedeby: Karlskrona Östra österut",
+      "nameB": "Vedeby › North-east: Karlskrona Östra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "oc/windy-1592919855",
+      "b": "windy/1793910250",
+      "nameA": "Karlslunds Marina, Jordbro",
+      "nameB": "Lövliden: Virentia Båtvård och Underhåll - Karlslunds marina"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "windy/1793910250",
+      "b": "windy/1793910249",
+      "nameA": "Lövliden: Virentia Båtvård och Underhåll - Karlslunds marina",
+      "nameB": "Lövliden: Virentia Båtvård och Underhåll"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 49,
+      "a": "oc/windy-1309860469",
+      "b": "wcc/frykstabacken",
+      "nameA": "Kil: Frykstabacken",
+      "nameB": "Kil, Frykstabacken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 61,
+      "a": "oc/klappen-barnomradet",
+      "b": "oc/klappen-tranantorget",
+      "nameA": "Kläppen - Barnområdet",
+      "nameB": "Kläppen - Tranantorget"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1217371094",
+      "b": "oc/windy-1255694524",
+      "nameA": "Korpikyla: Tie 21 Ylitornio - Kilpisjärvelle",
+      "nameB": "Korpikyla: Tie 21 Ylitornio - Tornioon"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 12,
+      "a": "oc/windy-1217371094",
+      "b": "oc/windy-1434025306",
+      "nameA": "Korpikyla: Tie 21 Ylitornio - Kilpisjärvelle",
+      "nameB": "Korpikyla: Tie21 Ylitornio - Tienpinta"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 12,
+      "a": "oc/windy-1255694524",
+      "b": "oc/windy-1434025306",
+      "nameA": "Korpikyla: Tie 21 Ylitornio - Tornioon",
+      "nameB": "Korpikyla: Tie21 Ylitornio - Tienpinta"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/openwebcamdb-kristianstad-stora-torg-square",
+      "b": "webcamtaxi/kristianstad-stora-torg-cam",
+      "nameA": "Kristianstad Stora Torg Square",
+      "nameB": "Stora Torg Square, Kristianstad"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 35,
+      "a": "oc/windy-1793908008",
+      "b": "worldcam/40686",
+      "nameA": "Kungalv › North-east: Ale Disc Golf Center",
+      "nameB": "Ale - Nol - Ale Disc Golf Center"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 77,
+      "a": "oc/kungsberget-skidskolan",
+      "b": "oc/kungsberget-skidskolan-norra",
+      "nameA": "Kungsberget - Ski School Hill",
+      "nameB": "Kungsberget - Ski School North"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1793898926",
+      "b": "worldcam/37638",
+      "nameA": "Leksand › East: Västanviksbadets Camping Leksand",
+      "nameB": "Leksand - Västanviksbadets Camping Leksand"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 95,
+      "a": "oc/windy-1745920527",
+      "b": "wcc/leksand-granberget-granberget-toppstationen",
+      "nameA": "Leksand: Granberget skidspår",
+      "nameB": "Leksand, Granberget, toppstationen - Sverige"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 56,
+      "a": "oc/windy-1628143637",
+      "b": "oc/windy-1516458396",
+      "nameA": "Limhamn Harbor, Malmö",
+      "nameB": "Limhamn Harbour, Malmö"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 41,
+      "a": "oc/windy-1628143637",
+      "b": "oc/windy-1664228305",
+      "nameA": "Limhamn Harbor, Malmö",
+      "nameB": "Limhamns Small Boat Harbor, Malmö"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 15,
+      "a": "oc/camstreamer-27857184-live-bjoerkliden-hotel-fjaellet-lapland",
+      "b": "wcc/bjorkliden-hotell-fjallet",
+      "nameA": "Live Björkliden Hotel Fjället Lapland Resorts",
+      "nameB": "Björkliden, Hotell Fjället"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/airportwebcams-ludvika-airport-2",
+      "b": "oc/airportwebcams-ludvika-airport-3",
+      "nameA": "Ludvika Airport (#2)",
+      "nameB": "Ludvika Airport (#3)"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/airportwebcams-ludvika-airport-2",
+      "b": "oc/airportwebcams-ludvika-airport-4",
+      "nameA": "Ludvika Airport (#2)",
+      "nameB": "Ludvika Airport (#4)"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/airportwebcams-ludvika-airport-3",
+      "b": "oc/airportwebcams-ludvika-airport-4",
+      "nameA": "Ludvika Airport (#3)",
+      "nameB": "Ludvika Airport (#4)"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_2500019",
+      "b": "SE_STA_CAMERA_PacificSouth_2500047",
+      "nameA": "Lund Norra Söder",
+      "nameB": "Lund norra norrut"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/webcamtaxi-sweden-halland-lajets-camping-traslovslage",
+      "b": "oc/webcamtaxi-sweden-halland-laejets-camping-varberg",
+      "nameA": "Läjets Camping, Träslövsläge",
+      "nameB": "Läjets Camping, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/webcamtaxi-sweden-halland-lajets-camping-traslovslage",
+      "b": "webcamtaxi/laejets-camping-varberg",
+      "nameA": "Läjets Camping, Träslövsläge",
+      "nameB": "Läjets Camping, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/webcamtaxi-sweden-halland-lajets-camping-traslovslage",
+      "b": "webcamtaxi/lajets-camping-traslovslage",
+      "nameA": "Läjets Camping, Träslövsläge",
+      "nameB": "Läjets Camping, Träslövsläge"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/webcamtaxi-sweden-halland-laejets-camping-varberg",
+      "b": "webcamtaxi/laejets-camping-varberg",
+      "nameA": "Läjets Camping, Varberg",
+      "nameB": "Läjets Camping, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/webcamtaxi-sweden-halland-laejets-camping-varberg",
+      "b": "webcamtaxi/lajets-camping-traslovslage",
+      "nameA": "Läjets Camping, Varberg",
+      "nameB": "Läjets Camping, Träslövsläge"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "webcamtaxi/laejets-camping-varberg",
+      "b": "webcamtaxi/lajets-camping-traslovslage",
+      "nameA": "Läjets Camping, Varberg",
+      "nameB": "Läjets Camping, Träslövsläge"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 23,
+      "a": "oc/camstreamer-766678350-medview-hofgards-golfklubb",
+      "b": "oc/camstreamer-766700740-webbkamera-hofgards-golfklubb",
+      "nameA": "MEDview - Hofgårds Golfklubb",
+      "nameB": "Webbkamera - Hofgårds Golfklubb"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 72,
+      "a": "oc/camstreamer-766678350-medview-hofgards-golfklubb",
+      "b": "worldcam/41685",
+      "nameA": "MEDview - Hofgårds Golfklubb",
+      "nameB": "Varberg - Rolfstorp - Hofgårds Golf Course"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 60,
+      "a": "oc/camstreamer-766700740-webbkamera-hofgards-golfklubb",
+      "b": "worldcam/41685",
+      "nameA": "Webbkamera - Hofgårds Golfklubb",
+      "nameB": "Varberg - Rolfstorp - Hofgårds Golf Course"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/camstreamer-513495148-medview-stormhuset-apelviken-varberg",
+      "b": "oc/camstreamer-695264008-stormhuset-apelviken-varberg-sweden",
+      "nameA": "MEDview: Stormhuset - Apelviken, Varberg",
+      "nameB": "Stormhuset, Apelviken, Varberg Sweden"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/camstreamer-513495148-medview-stormhuset-apelviken-varberg",
+      "b": "wcc/varberg-apelviken",
+      "nameA": "MEDview: Stormhuset - Apelviken, Varberg",
+      "nameB": "Varberg, Apelviken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 6,
+      "a": "oc/camstreamer-695264008-stormhuset-apelviken-varberg-sweden",
+      "b": "wcc/varberg-apelviken",
+      "nameA": "Stormhuset, Apelviken, Varberg Sweden",
+      "nameB": "Varberg, Apelviken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/windy-1628739095",
+      "b": "oc/windy-1628739097",
+      "nameA": "Overtornea: Tie 21 - Kattilakoski - Kilpisjärvelle",
+      "nameB": "Overtornea: Tie 21 - Kattilakoski - Tornioon"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/webcamtaxi-sweden-halland-poolviken-cam",
+      "b": "webcamtaxi/poolviken-cam",
+      "nameA": "Poolviken Cam, Varberg",
+      "nameB": "Poolviken Cam, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 46,
+      "a": "oc/windy-1309692963",
+      "b": "worldcam/35574",
+      "nameA": "Porjus Northern Lights",
+      "nameB": "Porjus - Northern Lights"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 28,
+      "a": "oc/camstreamer-40093061-rengsfallet-valsjoebyn-live",
+      "b": "wcc/rengsfallet-by-valsjobyn",
+      "nameA": "Rengsfallet, Valsjöbyn – Live",
+      "nameB": "Valsjöbyn, Rengsfallet"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "wcc/stockholm-sigtuna-sigtuna-stadsangar-bonava",
+      "b": "wcc/stockholm-sigtuna-sigtuna-stadsangar-bonava-2",
+      "nameA": "Stockholm, Sigtuna, nybyggnation, ny stadsdel 1(3) - Sverige",
+      "nameB": "Stockholm, Sigtuna, nybyggnation, ny stadsdel 2(3) - Sverige"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "wcc/stockholm-sigtuna-sigtuna-stadsangar-bonava",
+      "b": "wcc/stockholm-sigtuna-sigtuna-stadsangar-bonava-3",
+      "nameA": "Stockholm, Sigtuna, nybyggnation, ny stadsdel 1(3) - Sverige",
+      "nameB": "Stockholm, Sigtuna, nybyggnation, ny stadsdel 3(3) - Sverige"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "wcc/stockholm-sigtuna-sigtuna-stadsangar-bonava-2",
+      "b": "wcc/stockholm-sigtuna-sigtuna-stadsangar-bonava-3",
+      "nameA": "Stockholm, Sigtuna, nybyggnation, ny stadsdel 2(3) - Sverige",
+      "nameB": "Stockholm, Sigtuna, nybyggnation, ny stadsdel 3(3) - Sverige"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/webcamtaxi-sweden-stockholm-county-city-livecam",
+      "b": "webcamtaxi/city-livecam",
+      "nameA": "Stockholm city Live, Sweden",
+      "nameB": "Stockholm City Live, Sweden"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_Orion_298",
+      "b": "wcio/windy:1350078058",
+      "nameA": "Betalstation Klarastrandsleden",
+      "nameB": "Norrmalms stadsdelsomrade › South-east: Betalstation Klarast"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_601",
+      "b": "wcio/windy:1483561704",
+      "nameA": "Tpl Karlberg",
+      "nameB": "Norrmalms stadsdelsomrade › South-west: Tpl Karlberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 9,
+      "a": "oc/camstreamer-960488448-store-mosse-nationalpark-live",
+      "b": "wcc/hillerstorp-storemosse-nationalpark",
+      "nameA": "Store Mosse nationalpark - Live",
+      "nameB": "Hillerstorp, Store Mosse Nationalpark"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 9,
+      "a": "oc/camstreamer-960488448-store-mosse-nationalpark-live",
+      "b": "wcc/hillerstorp-store-mosse-nationalpark-livestreaming",
+      "nameA": "Store Mosse nationalpark - Live",
+      "nameB": "Hillerstorp, Store Mosse Nationalpark, utfodring av havsörn "
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "wcc/hillerstorp-storemosse-nationalpark",
+      "b": "wcc/hillerstorp-store-mosse-nationalpark-livestreaming",
+      "nameA": "Hillerstorp, Store Mosse Nationalpark",
+      "nameB": "Hillerstorp, Store Mosse Nationalpark, utfodring av havsörn "
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 67,
+      "a": "oc/stoten-familjebacken",
+      "b": "oc/stoten-skidtorget",
+      "nameA": "Stöten - Family Hill Top",
+      "nameB": "Stöten - Skidtorget"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 70,
+      "a": "oc/stoten-panorama",
+      "b": "oc/stoten-skidtorget",
+      "nameA": "Stöten - Panorama",
+      "nameB": "Stöten - Skidtorget"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 42,
+      "a": "oc/windy-1349989207",
+      "b": "oc/windy-1349989206",
+      "nameA": "Transtrand: Klappen",
+      "nameB": "Transtrand: Klappen 3"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 96,
+      "a": "wcc/salen-klappen-klappen-child-area",
+      "b": "wcc/salen-klappen-klappen-tranantorget",
+      "nameA": "Sälen, Kläppen, barnområdet - Sverige",
+      "nameB": "Sälen, Kläppen, Tranantorget - Sverige"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/trelleborg-158",
+      "b": "vaplan/trelleborg-159",
+      "nameA": "Trelleborg - Vaplan",
+      "nameB": "Trelleborg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 21,
+      "a": "oc/webcamera24-sweden-tullbron-falkenberg",
+      "b": "worldcam/37508",
+      "nameA": "Tullbron, Falkenberg",
+      "nameB": "Falkenberg - Tullbron"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/falkenberg-36",
+      "b": "vaplan/falkenberg-37",
+      "nameA": "Falkenberg - Vaplan",
+      "nameB": "Falkenberg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/falkenberg-36",
+      "b": "vaplan/falkenberg-38",
+      "nameA": "Falkenberg - Vaplan",
+      "nameB": "Falkenberg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "vaplan/falkenberg-37",
+      "b": "vaplan/falkenberg-38",
+      "nameA": "Falkenberg - Vaplan",
+      "nameB": "Falkenberg - Vaplan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 58,
+      "a": "oc/windy-1428922890",
+      "b": "wcio/windy:1428922890",
+      "nameA": "Ulebergshamn West",
+      "nameB": "Ulebergshamn › West: Hamnemagasinet - Vindeklätten"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/openwebcamdb-varberg-brunnsparken-park-vista",
+      "b": "webcamtaxi/varberg-brunnsparken",
+      "nameA": "Varberg Brunnsparken Park Vista",
+      "nameB": "Brunnsparken Cam, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/openwebcamdb-varberg-fortress-coastal-panorama",
+      "b": "webcamtaxi/varberg-fortress",
+      "nameA": "Varberg Fortress Coastal Panorama",
+      "nameB": "Varberg Fortress"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/openwebcamdb-varberg-town-square-vibes",
+      "b": "webcamtaxi/varberg-square",
+      "nameA": "Varberg Town Square Vibes",
+      "nameB": "Varberg Square Cam, Sweden"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 43,
+      "a": "wcc/varberg-varbergs-torg",
+      "b": "wcc/varberg-varbergs-fastning",
+      "nameA": "Varberg, Varbergs torg",
+      "nameB": "Varberg, Varbergs fästning"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 117,
+      "a": "oc/openwebcamdb-varberg-kasa-beach-coastal-panorama",
+      "b": "wcc/varberg-kasa-strand",
+      "nameA": "Varberg Kåsa Beach Coastal Panorama",
+      "nameB": "Varberg, Kåsa Strand"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "oc/openwebcamdb-varberg-kasa-beach-coastal-panorama",
+      "b": "webcamtaxi/varberg-kasa-beach-cam",
+      "nameA": "Varberg Kåsa Beach Coastal Panorama",
+      "nameB": "Kåsa Beach Cam, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 117,
+      "a": "wcc/varberg-kasa-strand",
+      "b": "webcamtaxi/varberg-kasa-beach-cam",
+      "nameA": "Varberg, Kåsa Strand",
+      "nameB": "Kåsa Beach Cam, Varberg"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 60,
+      "a": "oc/windy-1594637162",
+      "b": "wcc/vastervik-lysingsbadet",
+      "nameA": "Västervik Resort, Kalmar",
+      "nameB": "Västervik, Västervik Resort, Lysingsbadet"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 11,
+      "a": "oc/windy-1440564477",
+      "b": "wcio/windy:1440564978",
+      "nameA": "Ystad Salt Bay, Skåne",
+      "nameB": "Ystad: Skåne län, Sverige"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 28,
+      "a": "worldcam/20634",
+      "b": "wcio/windy:1440564477",
+      "nameA": "Ystad - Beach",
+      "nameB": "Stora Herrestad › South-east: Ystad Beach"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 2,
+      "a": "osm/node/1417674075",
+      "b": "osm/node/13484634300",
+      "nameA": "Grelland",
+      "nameB": "Grelland"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/4346086233",
+      "b": "osm/node/4346086236",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/4346086233",
+      "b": "osm/node/4346086237",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/4346086233",
+      "b": "osm/node/4347148910",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/4346086233",
+      "b": "osm/node/4347148911",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/4346086236",
+      "b": "osm/node/4346086237",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/4346086236",
+      "b": "osm/node/4347148910",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/4346086236",
+      "b": "osm/node/4347148911",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/4346086237",
+      "b": "osm/node/4347148910",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/4346086237",
+      "b": "osm/node/4347148911",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/4347148910",
+      "b": "osm/node/4347148911",
+      "nameA": "Trondheim Havn",
+      "nameB": "Trondheim Havn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 31,
+      "a": "osm/node/5178759488",
+      "b": "osm/node/5178867048",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/6997134490",
+      "b": "osm/node/6997134491",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 109,
+      "a": "osm/node/8374973719",
+      "b": "osm/node/13012041831",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/8285110010",
+      "b": "osm/node/8285110011",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 15,
+      "a": "osm/node/8285110010",
+      "b": "osm/node/8285110013",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 15,
+      "a": "osm/node/8285110011",
+      "b": "osm/node/8285110013",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8944843510",
+      "b": "osm/node/8944866559",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8944843510",
+      "b": "osm/node/8983872383",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8944866559",
+      "b": "osm/node/8983872383",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 26,
+      "a": "osm/node/9026781961",
+      "b": "osm/node/9026781975",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/12751905064",
+      "b": "osm/node/12751905080",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 43,
+      "a": "osm/node/8316802322",
+      "b": "osm/node/13427463445",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 13,
+      "a": "osm/node/8960636573",
+      "b": "osm/node/8960636582",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/8960636573",
+      "b": "osm/node/8960636592",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 13,
+      "a": "osm/node/8960636582",
+      "b": "osm/node/8960636592",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/9705777362",
+      "b": "osm/node/12751905077",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 3,
+      "a": "osm/node/12161786136",
+      "b": "osm/node/12751905035",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 12,
+      "a": "osm/node/8339014994",
+      "b": "osm/node/8339014995",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 32,
+      "a": "osm/node/9043801201",
+      "b": "osm/node/9573145792",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 30,
+      "a": "osm/node/13424572893",
+      "b": "osm/node/13424572894",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 99,
+      "a": "osm/node/8389995579",
+      "b": "osm/node/12161786152",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 69,
+      "a": "osm/node/8409361782",
+      "b": "osm/node/8409361784",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 78,
+      "a": "osm/node/8409361782",
+      "b": "osm/node/8409361785",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 65,
+      "a": "osm/node/8409361782",
+      "b": "osm/node/8409361787",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 13,
+      "a": "osm/node/8409361784",
+      "b": "osm/node/8409361785",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 50,
+      "a": "osm/node/8409361784",
+      "b": "osm/node/8409361787",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 63,
+      "a": "osm/node/8409361785",
+      "b": "osm/node/8409361787",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/9934341329",
+      "b": "osm/node/9934341332",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 85,
+      "a": "osm/node/9934341329",
+      "b": "osm/node/13330678634",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 85,
+      "a": "osm/node/9934341332",
+      "b": "osm/node/13330678634",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 37,
+      "a": "osm/node/9937721922",
+      "b": "osm/node/12747535125",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8977616846",
+      "b": "osm/node/9041090231",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 33,
+      "a": "osm/node/8977616846",
+      "b": "osm/node/9609195445",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 77,
+      "a": "osm/node/8977616846",
+      "b": "osm/node/13373891684",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 71,
+      "a": "osm/node/8977616846",
+      "b": "osm/node/13373891687",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 72,
+      "a": "osm/node/8977616846",
+      "b": "osm/node/13373891688",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 32,
+      "a": "osm/node/9041090231",
+      "b": "osm/node/9609195445",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 77,
+      "a": "osm/node/9041090231",
+      "b": "osm/node/13373891684",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 71,
+      "a": "osm/node/9041090231",
+      "b": "osm/node/13373891687",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 72,
+      "a": "osm/node/9041090231",
+      "b": "osm/node/13373891688",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 47,
+      "a": "osm/node/9609195445",
+      "b": "osm/node/13373891684",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 40,
+      "a": "osm/node/9609195445",
+      "b": "osm/node/13373891687",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 41,
+      "a": "osm/node/9609195445",
+      "b": "osm/node/13373891688",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 9,
+      "a": "osm/node/13373891684",
+      "b": "osm/node/13373891687",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 8,
+      "a": "osm/node/13373891684",
+      "b": "osm/node/13373891688",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/13373891687",
+      "b": "osm/node/13373891688",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8511429113",
+      "b": "osm/node/8511429114",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 25,
+      "a": "osm/node/8511429116",
+      "b": "osm/node/8511439817",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8511429116",
+      "b": "osm/node/8511439818",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 25,
+      "a": "osm/node/8511439817",
+      "b": "osm/node/8511439818",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/8983872378",
+      "b": "osm/node/8983872386",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 1,
+      "a": "osm/node/8792958972",
+      "b": "osm/node/8792958973",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8931143878",
+      "b": "osm/node/8931143905",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8931143878",
+      "b": "osm/node/9740023644",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8931143905",
+      "b": "osm/node/9740023644",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 90,
+      "a": "osm/node/8944866567",
+      "b": "osm/node/12770517978",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 78,
+      "a": "osm/node/8983922484",
+      "b": "osm/node/9043898519",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 77,
+      "a": "osm/node/8983922484",
+      "b": "osm/node/9043898530",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/9043898519",
+      "b": "osm/node/9043898530",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 100,
+      "a": "osm/node/9043898519",
+      "b": "osm/node/12770517978",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 99,
+      "a": "osm/node/9043898530",
+      "b": "osm/node/12770517978",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 53,
+      "a": "osm/node/8946801385",
+      "b": "osm/node/13176643270",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/9212499975",
+      "b": "osm/node/9877087884",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 9,
+      "a": "osm/node/13426356498",
+      "b": "osm/node/13426356499",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/8960730399",
+      "b": "osm/node/8960730410",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 32,
+      "a": "osm/node/9001728501",
+      "b": "osm/node/9001728502",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/9006852270",
+      "b": "osm/node/9006852298",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/9006852270",
+      "b": "osm/node/12955175447",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/9006852298",
+      "b": "osm/node/12955175447",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 71,
+      "a": "osm/node/13123715809",
+      "b": "osm/node/13427463442",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 31,
+      "a": "osm/node/9006925954",
+      "b": "osm/node/9006926015",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 53,
+      "a": "osm/node/9670471413",
+      "b": "osm/node/13424416213",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 34,
+      "a": "osm/node/11775366778",
+      "b": "osm/node/11775366779",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 48,
+      "a": "osm/node/12590061541",
+      "b": "osm/node/13171560937",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 36,
+      "a": "osm/node/13123715813",
+      "b": "osm/node/13426363918",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 114,
+      "a": "osm/node/13158306584",
+      "b": "osm/node/13158306587",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 62,
+      "a": "osm/node/13158306588",
+      "b": "osm/node/13386887560",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/13193520848",
+      "b": "osm/node/13193520849",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 46,
+      "a": "osm/node/13193520848",
+      "b": "osm/node/13427202405",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 45,
+      "a": "osm/node/13193520849",
+      "b": "osm/node/13427202405",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 91,
+      "a": "osm/node/13427202404",
+      "b": "osm/node/13427202405",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 19,
+      "a": "osm/node/9026571700",
+      "b": "osm/node/9026571703",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 19,
+      "a": "osm/node/9026571700",
+      "b": "osm/node/9026617628",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "osm/node/9026571703",
+      "b": "osm/node/9026617628",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 68,
+      "a": "osm/node/9573145793",
+      "b": "osm/node/13427463453",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 116,
+      "a": "osm/node/9749833820",
+      "b": "osm/node/9983775774",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 115,
+      "a": "osm/node/9749833820",
+      "b": "osm/node/13110651761",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 115,
+      "a": "osm/node/9749833820",
+      "b": "osm/node/13110651762",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 42,
+      "a": "osm/node/9983775773",
+      "b": "osm/node/9983775774",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 68,
+      "a": "osm/node/9983775773",
+      "b": "osm/node/13110651759",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 43,
+      "a": "osm/node/9983775773",
+      "b": "osm/node/13110651761",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 43,
+      "a": "osm/node/9983775773",
+      "b": "osm/node/13110651762",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 85,
+      "a": "osm/node/9983775773",
+      "b": "osm/node/13326010838",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 74,
+      "a": "osm/node/9983775774",
+      "b": "osm/node/13110651759",
+      "nameA": "Webbkamera",
+      "nameB": "Webbkamera"
+    }
+  ],
+  "issueCount": 500
 }

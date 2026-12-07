@@ -598,5 +598,25 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/abisko-1793919717"
+  },
+  {
+    "id": "lcm/jarva-stadsdelsomrade-north-east-akallatunneln-so-dra-mynning-1793920396",
+    "lat": 59.4044,
+    "lon": 17.88879,
+    "name": "Jarva stadsdelsomrade › North-east: Akallatunneln Södra Mynning",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793920396/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/jarva-stadsdelsomrade-north-east-akallatunneln-so-dra-mynning-1793920396"
+  },
+  {
+    "id": "lcm/jarva-stadsdelsomrade-south-west-tpl-akalla-1793920401",
+    "lat": 59.42017,
+    "lon": 17.9093,
+    "name": "Jarva stadsdelsomrade › South-west: Tpl Akalla",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793920401/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/jarva-stadsdelsomrade-south-west-tpl-akalla-1793920401"
   }
 ]
