@@ -1,5 +1,10 @@
 # Changelog
 
+## vNext (2026-12-04)
+- Friluftsliv-lager: 9699 stugor & vindskydd från OSM i hela Sverige (laddas på begäran, eget kluster/ikon/popup).
+- Google Street View-länk i kamera- och stugpopups.
+- Prestanda: memoizer (WGS84, söksträng, källor, kategori), en bounds-beräkning per render, Set-baserade favoriter/län-räkning, HTTP-cache för län-chunks.
+
 ## vNext (2026-12-03)
 - SV/EN språkväxlare (i18n-infrastruktur + data-i18n för huvud-UI).
 - Nära mig + radiefilter, sparas i permalänk.

@@ -31,7 +31,7 @@ def main():
     items_for_dupe = []
 
     for p in sorted(DATA.glob("*.json")):
-        if p.name in ("health.json","discovered-sources.json","quality-report.json","camera.schema.json"):
+        if p.name in ("health.json","discovered-sources.json","quality-report.json","camera.schema.json","osm-huts.json"):
             continue
         d = load(p)
         stats["files"] += 1

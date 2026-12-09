@@ -24,7 +24,7 @@ def is_image_like(url: str) -> bool:
 def load_cams():
     cams = []
     for p in DATA.glob("*.json"):
-        if p.name == "health.json" or p.name == "discovered-sources.json":
+        if p.name in ("health.json", "discovered-sources.json", "quality-report.json", "camera.schema.json", "osm-huts.json"):
             continue
         try:
             d = json.loads(p.read_text(encoding="utf-8"))

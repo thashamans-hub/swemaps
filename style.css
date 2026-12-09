@@ -891,3 +891,14 @@ body.dark ::-webkit-scrollbar-thumb { background: rgba(94,227,143,0.18); border:
 @media (prefers-reduced-motion: reduce) {
   .panel.live-active h2::before, .panel.live-active #live-pulse-status::before { animation: none !important; }
 }
+
+
+/* Outdoors: huts & shelters */
+.hut-marker { filter: drop-shadow(0 4px 8px rgba(0,0,0,0.25)); transition: transform .15s ease, filter .15s ease; }
+.hut-marker:hover { transform: translateY(-2px) scale(1.08); filter: drop-shadow(0 8px 14px rgba(0,0,0,0.3)); z-index: 999 !important; }
+.swatch-huts { background: linear-gradient(135deg, #a1887f, #5d4037); }
+.hud-dot.huts { background: #a1887f; box-shadow: 0 0 8px rgba(161,136,127,0.6); }
+.cam-popup .cam-kind.hut { display:inline-flex; align-items:center; gap:6px; padding:4px 8px; border-radius:999px; background: rgba(93,64,55,0.10); color:#5d4037; }
+body.dark .cam-popup .cam-kind.hut { background: rgba(215,184,168,0.12); color:#d7b8a8; }
+.hut-cluster.marker-cluster-small div, .hut-cluster.marker-cluster-medium div, .hut-cluster.marker-cluster-large div { background: linear-gradient(135deg, #a1887f, #5d4037) !important; }
+@media (prefers-reduced-motion: reduce) { .hut-marker { transition:none !important; } }

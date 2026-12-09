@@ -62,7 +62,7 @@ def main():
 
     webcams = []
     for p in DATA.glob("*.json"):
-        if p.name in ("health.json", "discovered-sources.json", "trafikverket-cameras.json", "trafikverket-safety-cameras.json"):
+        if p.name in ("health.json", "discovered-sources.json", "quality-report.json", "camera.schema.json", "osm-huts.json", "trafikverket-cameras.json", "trafikverket-safety-cameras.json"):
             continue
         d = load_json(p)
         if isinstance(d, list):

@@ -17,6 +17,7 @@
   const STATIC_WEBCAM_URL = './data/osm-webcams.json';
   const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
   const WINDY_WEBCAMS_URL = 'https://api.windy.com/webcams/api/v3/webcams';
+const HUTS_URL = './data/osm-huts.json';
 
   function getTrafikverketUrls() {
     const urls = [];
@@ -113,6 +114,11 @@
     notifyPerm: document.getElementById('notify-perm'),
     refreshVisible: document.getElementById('refresh-visible'),
     watchFavs: document.getElementById('watch-favs'),
+    toggleHuts: document.getElementById('toggle-huts'),
+    countHuts: document.getElementById('count-huts'),
+    hutsStatus: document.getElementById('huts-status'),
+    hudHuts: document.getElementById('hud-huts'),
+    hudHutsPill: document.getElementById('hud-huts-pill'),
   };
 
   const state = {
@@ -143,6 +149,10 @@
     userPos: null,
     radiusKm: Number(localStorage.getItem('swemaps.radiusKm') || 0),
     watchFavs: localStorage.getItem('swemaps.watchFavs') === '1',
+    huts: [],
+    hutsOn: localStorage.getItem('swemaps.huts') === '1',
+    hutsLoaded: false,
+    hutsLoading: false,
   };
 
 
@@ -167,7 +177,7 @@
       'live.title':'Live Pulse','live.desc':'Auto-refresh visible camera images and monitor in real time.','live.toggle':'Live Pulse (auto-refresh)',
       'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.','fav.clearBroken':'Clear broken','msg.noBrokenFavs':'No broken favorites.','msg.removedBrokenFavs':'Removed broken favorites.','popup.fullscreen':'Fullscreen','popup.active':'Active','popup.inactive':'Inactive','popup.direction':'Direction','popup.noImage':'No image available','popup.updated':'Update',
       'multi.title':'Multi view','multi.desc':'Add cameras from the map to watch several at once.','multi.open':'Open multi view','multi.none':'0 cameras selected',
-      'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km'
+      'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km','huts.title':'Outdoors (OSM)','huts.desc':'Cabins & wind shelters across Sweden. Loads only when you enable the layer.','huts.toggle':'Cabins & wind shelters'
     }
   };
   function t(key, fallback='') {
@@ -413,6 +423,7 @@
   const trafficCluster = makeCluster('traffic-cluster');
   const safetyCluster = makeCluster('safety-cluster');
   const webcamCluster = makeCluster('webcam-cluster');
+  const hutCluster = makeCluster('hut-cluster');
   trafficCluster.addTo(map);
   safetyCluster.addTo(map);
   webcamCluster.addTo(map);
@@ -430,6 +441,12 @@
   const trafficIcon = icon('#ff5a4f', '#c63a31', '#ff5a4f');
   const safetyIcon = icon('#ffb020', '#c07a00', '#ffb020');
   const webcamIcon = icon('#2fd0c4', '#17968d', '#2fd0c4');
+  const hutIcon = L.divIcon({
+    className: 'hut-marker',
+    html: `<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"><path fill="#a1887f" stroke="#4e342e" stroke-width="1.3" stroke-linejoin="round" d="M12 2.5 1.8 10.7h2.4v9.8h6.2v-6.1h3.2v6.1h6.2v-9.8h2.4z"/><path fill="#4e342e" d="M10.4 14.4h3.2v6.1h-3.2z"/></svg>`,
+    iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -10]
+  });
+  function streetViewUrl(lat, lon) { return `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lon}`; }
 
   // --- Multi-view / fullscreen / refresh ---
   function camKey(cam) {
@@ -762,7 +779,7 @@
     const id = escapeHtml(String(cam.Id || ''));
     const pos = parseWGS84(cam.Geometry?.WGS84);
     const gmaps = pos ? `https://www.google.com/maps?q=${encodeURIComponent(pos.lat+','+pos.lon)}` : '';
-    const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">${t('popup.copyCoord','Kopiera koordinat')}</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a>` : '';
+    const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">${t('popup.copyCoord','Kopiera koordinat')}</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a><a class="cam-btn" href="${streetViewUrl(pos.lat,pos.lon)}" target="_blank" rel="noopener">Street View</a>` : '';
     return `<div class="cam-popup cam-popup-large">
       ${mediaWrap}
       <div class="cam-body">
@@ -817,7 +834,7 @@
     const id = escapeHtml(String(cam.Id || ''));
     const pos = parseWGS84(cam.Geometry?.WGS84);
     const gmaps = pos ? `https://www.google.com/maps?q=${encodeURIComponent(pos.lat+','+pos.lon)}` : '';
-    const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">${t('popup.copyCoord','Kopiera koordinat')}</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a>` : '';
+    const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">${t('popup.copyCoord','Kopiera koordinat')}</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a><a class="cam-btn" href="${streetViewUrl(pos.lat,pos.lon)}" target="_blank" rel="noopener">Street View</a>` : '';
     return `<div class="cam-popup cam-popup-large">
       <div class="no-img">Ingen livebild tillgänglig (hastighetskamera)</div>
       <div class="cam-body">
@@ -1073,7 +1090,7 @@ out center tags;`;
           <button class="cam-btn" onclick="SweMaps.addToMultiById('${id}','webcam')">${t('popup.multi','Lägg till i multivisning')}</button>
           <button class="cam-btn" data-fav-toggle="webcam:${id}" data-fav-name="${name}">${t('popup.fav','☆ Favorit')}</button>
           <button class="cam-btn" onclick="SweMaps.copyCoords(${Number(cam.lat)},${Number(cam.lon)})">${t('popup.copyCoord','Kopiera koordinat')}</button>
-          <a class="cam-btn" href="https://www.google.com/maps?q=${encodeURIComponent(cam.lat+','+cam.lon)}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a>
+          <a class="cam-btn" href="https://www.google.com/maps?q=${encodeURIComponent(cam.lat+','+cam.lon)}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a><a class="cam-btn" href="${streetViewUrl(Number(cam.lat),Number(cam.lon))}" target="_blank" rel="noopener">Street View</a>
           <button class="cam-btn" onclick="SweMaps.copyCamLink('webcam','${id}')">${t('popup.copyLink','Kopiera länk')}</button>
           <a class="cam-btn" href="${reportUrl}" target="_blank" rel="noopener">${t('popup.report','Rapportera fel')}</a>
         </div>
@@ -1178,6 +1195,121 @@ out center tags;`;
     els.countWebcam.textContent = String(shown);
     return shown;
   }
+
+  // --- Outdoors: huts & shelters (OSM, whole Sweden) ---
+  function hutPopup(h) {
+    const name = escapeHtml(h.name || h.type || 'Vindskydd');
+    const typeLabel = escapeHtml(h.type || 'Skydd');
+    const desc = h.description ? `<p>${escapeHtml(h.description)}</p>` : '';
+    const op = h.operator ? `<div class="meta">${escapeHtml(h.operator)}</div>` : '';
+    const fee = h.fee === 'yes' ? '<div class="meta" style="color:#b45309">Kan kräva avgift</div>' : (h.fee === 'no' ? '<div class="meta">Avgiftsfri</div>' : '');
+    const site = h.website && /^https?:/i.test(h.website) ? `<a class="cam-btn" href="${escapeHtml(h.website)}" target="_blank" rel="noopener">Webbplats</a>` : '';
+    const osm = h.osmUrl ? `<a class="cam-btn" href="${escapeHtml(h.osmUrl)}" target="_blank" rel="noopener">OpenStreetMap</a>` : '';
+    return `<div class="cam-popup hut-popup">
+      <div class="cam-body">
+        <div class="cam-kind hut">${typeLabel}</div>
+        <h3>${name}</h3>
+        ${desc}${op}${fee}
+        <div class="meta">${Number(h.lat).toFixed(5)}, ${Number(h.lon).toFixed(5)}</div>
+        <div class="popup-tools">
+          <a class="cam-btn" href="${streetViewUrl(Number(h.lat), Number(h.lon))}" target="_blank" rel="noopener">Street View</a>
+          <a class="cam-btn" href="https://www.google.com/maps?q=${encodeURIComponent(h.lat+','+h.lon)}" target="_blank" rel="noopener">Google Maps</a>
+          <button class="cam-btn" onclick="SweMaps.copyCoords(${Number(h.lat)},${Number(h.lon)})">Kopiera koordinat</button>
+          ${site}${osm}
+        </div>
+      </div>
+    </div>`;
+  }
+  function updateHutsStatus(msg) {
+    if (els.hutsStatus) els.hutsStatus.textContent = msg;
+  }
+  async function loadHuts() {
+    if (state.hutsLoaded || state.hutsLoading) return state.hutsLoaded;
+    state.hutsLoading = true;
+    updateHutsStatus('Laddar...');
+    try {
+      const res = await fetch(HUTS_URL);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const d = await res.json();
+      state.huts = Array.isArray(d) ? d : [];
+      state.hutsLoaded = true;
+      log(`Laddade ${state.huts.length} stugor/vindskydd (OSM).`, 'ok');
+      updateHutsStatus(`${state.huts.length} i databasen`);
+      return true;
+    } catch (e) {
+      log('Kunde inte ladda stugor/vindskydd: ' + e.message, 'error');
+      updateHutsStatus('Kunde inte laddas');
+      return false;
+    } finally { state.hutsLoading = false; }
+  }
+  let _hutBuildKey = '';
+  function hutMatches(h, q) {
+    if (!withinRadius(h.lat, h.lon)) return false;
+    if (q) {
+      const hay = normalizeText([h.name, h.type, h.description, h.operator].filter(Boolean).join(' '));
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+  function updateHutCount() {
+    viewBoundsBegin();
+    const q = normalizeText(state.search);
+    let shown = 0;
+    for (const h of state.huts) if (inViewCached(h.lat, h.lon) && hutMatches(h, q)) shown++;
+    if (els.countHuts) els.countHuts.textContent = String(shown);
+    if (els.hudHuts) els.hudHuts.textContent = String(shown);
+    return shown;
+  }
+  function renderHuts() {
+    if (!state.hutsOn) {
+      hutCluster.clearLayers(); _hutBuildKey = '';
+      if (els.countHuts) els.countHuts.textContent = '0';
+      if (els.hudHuts) els.hudHuts.textContent = '0';
+      return 0;
+    }
+    const q = normalizeText(state.search);
+    const key = `${q}|${state.radiusKm}|${state.userPos ? state.userPos.lat.toFixed(3)+','+state.userPos.lon.toFixed(3) : ''}`;
+    if (key !== _hutBuildKey) {
+      hutCluster.clearLayers();
+      const markers = [];
+      for (const h of state.huts) {
+        if (!hutMatches(h, q)) continue;
+        const marker = L.marker([h.lat, h.lon], { icon: hutIcon, title: h.name || h.type || 'Vindskydd' });
+        marker.bindPopup(() => hutPopup(h), { maxWidth: 420, minWidth: 240 });
+        markers.push(marker);
+      }
+      hutCluster.addLayers(markers);
+      _hutBuildKey = key;
+    }
+    return updateHutCount();
+  }
+
+  async function setHutsEnabled(on) {
+    state.hutsOn = !!on;
+    localStorage.setItem('swemaps.huts', state.hutsOn ? '1' : '0');
+    if (els.toggleHuts) els.toggleHuts.checked = state.hutsOn;
+    els.hudHutsPill?.classList.toggle('hidden', !state.hutsOn);
+    if (state.hutsOn) {
+      await loadHuts();
+      hutCluster.addTo(map);
+      renderHuts();
+      if (!state.hutsLoaded) updateHutsStatus('Kunde inte laddas');
+    } else {
+      try { map.removeLayer(hutCluster); } catch (_) {}
+      if (els.countHuts) els.countHuts.textContent = '0';
+      if (els.hudHuts) els.hudHuts.textContent = '0';
+      updateHutsStatus('Av');
+    }
+    schedulePermalink();
+  }
+  els.toggleHuts?.addEventListener('change', () => setHutsEnabled(!!els.toggleHuts.checked));
+  let _hutZoom = null;
+  map.on('zoomend', () => {
+    const z = map.getZoom();
+    const crossed = _hutZoom !== null && Math.abs(z - _hutZoom) >= 1;
+    _hutZoom = z;
+    if (crossed && state.hutsOn && state.hutsLoaded) { _hutBuildKey = ''; setTimeout(renderHuts, 80); }
+  });
 
   async function loadStaticWebcams() {
     try {
@@ -1903,6 +2035,7 @@ out center tags;`;
   }
   function rerenderAll() {
     renderLanButtons();
+    if (state.hutsOn && state.hutsLoaded) renderHuts();
     const t = renderTraffic();
     const s = renderSafety();
     const w = renderWebcams();
@@ -2039,6 +2172,7 @@ out center tags;`;
       const src = p.get('src'); if (src) { state.sourceFilter = src; }
       const cat = p.get('cat'); if (cat) { state.categoryFilter = cat; if (els.categoryFilter) els.categoryFilter.value = cat; }
       const r = Number(p.get('r')); if (Number.isFinite(r) && r > 0) { state.radiusKm = r; if (els.radiusFilter) els.radiusFilter.value = String(r); }
+      if (p.get('huts') === '1') state.hutsOn = true;
       const cam = p.get('cam'); if (cam) state.focusCam = cam;
     } catch (_) {}
   }
@@ -2058,6 +2192,7 @@ out center tags;`;
       if (state.sourceFilter) p.set('src', state.sourceFilter);
       if (state.categoryFilter) p.set('cat', state.categoryFilter);
       if (state.radiusKm > 0) p.set('r', String(state.radiusKm));
+      if (state.hutsOn) p.set('huts', '1');
       const url = `${location.pathname}?${p.toString()}`;
       history.replaceState(null, '', url);
     } catch (_) {}
@@ -2080,6 +2215,8 @@ out center tags;`;
     if (els.basemapSelect) els.basemapSelect.value = state.mapStyle || 'auto';
     if (els.livePulseInterval) els.livePulseInterval.value = String(state.livePulseMs || 30000);
     updateLivePulseStatus();
+    if (els.toggleHuts) els.toggleHuts.checked = !!state.hutsOn;
+    if (state.hutsOn) { els.hudHutsPill?.classList.remove('hidden'); loadHuts().then(renderHuts); hutCluster.addTo(map); }
 
     const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety(), loadHealth()];
     if (saved) tasks.push(loadTraffic());

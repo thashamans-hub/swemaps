@@ -28,6 +28,8 @@ def norm(s): return re.sub(r"[^a-z0-9]+", "", str(s or "").lower())
 def load_existing():
     cams = []
     for p in DATA.glob("*.json"):
+        if p.name in ("health.json", "discovered-sources.json", "quality-report.json", "camera.schema.json", "osm-huts.json"):
+            continue
         try:
             d = json.loads(p.read_text(encoding="utf-8"))
             if isinstance(d, list): cams.extend(d)

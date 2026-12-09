@@ -71,6 +71,18 @@
       </section>
 
       <section class="panel">
+        <h2 data-i18n="huts.title" data-i18n-sv="Friluftsliv (OSM)">Friluftsliv (OSM)</h2>
+        <p class="muted" data-i18n="huts.desc" data-i18n-sv="Stugor &amp; vindskydd i hela Sverige. Laddas först när du slår på lagret.">Stugor &amp; vindskydd i hela Sverige. Laddas först när du slår på lagret.</p>
+        <label class="toggle-row">
+          <input type="checkbox" id="toggle-huts">
+          <span class="swatch swatch-huts"></span>
+          <span data-i18n="huts.toggle" data-i18n-sv="Stugor &amp; vindskydd">Stugor &amp; vindskydd</span>
+          <span class="count" id="count-huts">0</span>
+        </label>
+        <p class="muted small" id="huts-status">Av</p>
+      </section>
+
+      <section class="panel">
         <h2 data-i18n="safety.title" data-i18n-sv="Utan livebild (valfritt)">Utan livebild (valfritt)</h2>
         <p class="muted">Fartkameraplatser - inga livebilder finns i källan.</p>
         <label class="toggle-row">
@@ -279,6 +291,7 @@
         <div class="hud-pill"><span class="hud-dot traffic"></span><strong id="hud-traffic">0</strong><span>trafik</span></div>
         <div class="hud-pill"><span class="hud-dot safety"></span><strong id="hud-safety">0</strong><span>säkerhet</span></div>
         <div class="hud-pill"><span class="hud-dot webcam"></span><strong id="hud-webcam">0</strong><span>webb</span></div>
+        <div class="hud-pill hud-huts hidden" id="hud-huts-pill"><span class="hud-dot huts"></span><strong id="hud-huts">0</strong><span>stugor</span></div>
         <div class="hud-pill hud-total"><strong id="hud-total">0</strong><span>i vy</span></div>
       </div>
       <section id="multi-view" class="multi-view hidden" aria-label="Multivisning">
@@ -374,6 +387,6 @@ if ('serviceWorker' in navigator) {
       </div>
     </div>
   </div>
-  <script src="app.js?v=mega-24"></script>
+  <script src="app.js?v=mega-25"></script>
 </body>
 </html>
