@@ -235,17 +235,18 @@
       .replace(/'/g, '&#39;');
   }
 
+  const _wgsMemo = new Map();
   function parseWGS84(wgs84) {
     if (!wgs84 || typeof wgs84 !== 'string') return null;
+    if (_wgsMemo.has(wgs84)) return _wgsMemo.get(wgs84);
     const m = wgs84.match(/POINT\s*\(\s*([-\d.]+)\s+([-\d.]+)\s*\)/i);
-    if (!m) return null;
+    if (!m) { _wgsMemo.set(wgs84, null); return null; }
     const lon = Number(m[1]);
     const lat = Number(m[2]);
-    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return null;
-    if (lat < 55 || lat > 70 || lon < 10 || lon > 25) {
-      // Still allow but it's outside typical Sweden bbox; keep it.
-    }
-    return { lat, lon };
+    const out = (Number.isFinite(lat) && Number.isFinite(lon)) ? { lat, lon } : null;
+    if (_wgsMemo.size > 5000) _wgsMemo.clear();
+    _wgsMemo.set(wgs84, out);
+    return out;
   }
 
   function normalizeText(v) {
@@ -327,7 +328,11 @@
     return state.selectedLans.has(camLan(cam));
   }
 
+  let _lanCountsKey = '';
+  let _lanCounts = null;
   function updateLanCounts() {
+    const key = `${state.traffic.length}|${state.safety.length}|${state.webcams.length}|${state.windyWebcams.length}`;
+    if (key === _lanCountsKey && _lanCounts) return _lanCounts;
     const counts = {};
     for (const l of LANS) counts[l.id] = 0;
     counts.okant = 0;
@@ -336,6 +341,8 @@
     state.safety.forEach(countCam);
     state.webcams.forEach(countCam);
     state.windyWebcams.forEach(countCam);
+    _lanCountsKey = key;
+    _lanCounts = counts;
     return counts;
   }
 
@@ -442,9 +449,9 @@
     if (!safeUrl) return `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
     if (cam.kind === 'traffic' || isImageUrl(safeUrl)) {
       const cls = large ? 'cam-img cam-img-large' : 'cam-img';
-      return `<img class="${cls}" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+      return `<img class="${cls}" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
     }
-    return `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
+    return `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
   }
 
   function updateMultiMeta() {
@@ -521,10 +528,10 @@
     const title = container?.getAttribute('data-title') || 'Kamera';
     if (!src) return false;
     if (kind === 'iframe') {
-      container.innerHTML = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(withFreshSrc(src))}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${escapeHtml(title)}"></iframe></div>`;
+      container.innerHTML = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(withFreshSrc(src))}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${escapeHtml(title)}"></iframe></div>`;
       return true;
     }
-    container.innerHTML = `<img class="cam-img cam-img-large" src="${escapeHtml(withFreshSrc(src))}" alt="${escapeHtml(title)}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+    container.innerHTML = `<img class="cam-img cam-img-large" src="${escapeHtml(withFreshSrc(src))}" alt="${escapeHtml(title)}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
     return true;
   }
 
@@ -749,7 +756,7 @@
     const health = camHealthLabel(cam);
     const metaParts = [active, loc, dir, time, health].filter(Boolean);
     const img = safePhoto
-      ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Bild kunde inte laddas</div>'">`
+      ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>Bild kunde inte laddas</div>'">`
       : `<div class="no-img">Ingen bild tillgänglig</div>`;
     const mediaWrap = `<div class="cam-media" data-src="${escapeHtml(safePhoto)}" data-kind="image" data-title="${name}">${img}</div>`;
     const id = escapeHtml(String(cam.Id || ''));
@@ -778,6 +785,7 @@
 
   function renderTraffic() {
     trafficCluster.clearLayers();
+    viewBoundsBegin();
     const q = normalizeText(state.search);
     let shown = 0;
     for (const cam of state.traffic) {
@@ -788,9 +796,9 @@
       if (!lanSelected(cam)) continue;
       if (!withinRadius(pos.lat, pos.lon)) continue;
       if (state.hideBroken && camIsBroken(cam)) continue;
-      if (!inView(pos.lat, pos.lon)) continue;
+      if (!inViewCached(pos.lat, pos.lon)) continue;
       if (state.onlyFavs && !isFav({kind:'traffic', id:cam.Id, name:cam.Name})) continue;
-      const hay = normalizeText([cam.Name, cam.Description, cam.Location, cam.Id].filter(Boolean).join(' '));
+      const hay = camHay(cam);
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: trafficIcon, title: cam.Name || cam.Id || 'Trafikkamera' });
       marker.bindPopup(() => trafficPopup(cam), { maxWidth: 560, minWidth: 320 });
@@ -830,6 +838,7 @@
 
   function renderSafety() {
     safetyCluster.clearLayers();
+    viewBoundsBegin();
     const q = normalizeText(state.search);
     let shown = 0;
     for (const cam of state.safety) {
@@ -839,9 +848,9 @@
       if (!lanSelected(cam)) continue;
       if (!withinRadius(pos.lat, pos.lon)) continue;
       if (state.hideBroken && camIsBroken(cam)) continue;
-      if (!inView(pos.lat, pos.lon)) continue;
+      if (!inViewCached(pos.lat, pos.lon)) continue;
       if (state.onlyFavs && !isFav({kind:'safety', id:cam.Id, name:cam.Name})) continue;
-      const hay = normalizeText([cam.Name, cam.Id, ...(Array.isArray(cam.CountyNo) ? cam.CountyNo : [])].filter(Boolean).join(' '));
+      const hay = camHay(cam, Array.isArray(cam.CountyNo) ? cam.CountyNo.join(' ') : '');
       if (q && !hay.includes(q)) continue;
       const marker = L.marker([pos.lat, pos.lon], { icon: safetyIcon, title: cam.Name || cam.Id || 'Trafiksäkerhetskamera' });
       marker.bindPopup(() => safetyPopup(cam), { maxWidth: 560, minWidth: 320 });
@@ -857,27 +866,27 @@
     const want = (ids.includes('all') || ids.includes('__all__')) ? [...LANS.map(l=>l.id), 'other'] : [...ids];
     const toLoad = want.filter(id => !state.loadedLanChunks.has(id));
     if (!toLoad.length) return;
+    const seenTraffic = new Set(state.traffic.map(c => String(c.Id || '')));
+    const seenSafety = new Set(state.safety.map(c => String(c.Id || '')));
+    const seenWebcam = new Set(state.webcams.map(c => String(c.url||'').toLowerCase()+'|'+Number(c.lat).toFixed(4)+','+Number(c.lon).toFixed(4)));
     await Promise.all(toLoad.map(async (id) => {
       try {
         const chunkId = id.replace(/_/g, '-');
-        const res = await fetch(`./data/lan/${chunkId}.json`, { cache: 'no-store' });
+        const res = await fetch(`./data/lan/${chunkId}.json`);
         if (!res.ok) return;
         const d = await res.json();
         if (Array.isArray(d.traffic)) {
-          const seen = new Set(state.traffic.map(c => String(c.Id || '')));
-          for (const c of d.traffic) { const k=String(c.Id||''); if (k && seen.has(k)) continue; if (k) seen.add(k); state.traffic.push(c); }
+          for (const c of d.traffic) { const k=String(c.Id||''); if (k && seenTraffic.has(k)) continue; if (k) seenTraffic.add(k); state.traffic.push(c); }
         }
         if (Array.isArray(d.safety)) {
-          const seen = new Set(state.safety.map(c => String(c.Id || '')));
-          for (const c of d.safety) { const k=String(c.Id||''); if (k && seen.has(k)) continue; if (k) seen.add(k); state.safety.push(c); }
+          for (const c of d.safety) { const k=String(c.Id||''); if (k && seenSafety.has(k)) continue; if (k) seenSafety.add(k); state.safety.push(c); }
         }
         if (Array.isArray(d.webcams)) {
-          const seen = new Set(state.webcams.map(c => String(c.url||'').toLowerCase()+'|'+Number(c.lat).toFixed(4)+','+Number(c.lon).toFixed(4)));
           for (const c of d.webcams) {
             const lat=Number(c.lat), lon=Number(c.lon);
             if (!Number.isFinite(lat)||!Number.isFinite(lon)) continue;
             const k = String(c.url||'').toLowerCase()+'|'+lat.toFixed(4)+','+lon.toFixed(4);
-            if (seen.has(k)) continue; seen.add(k);
+            if (seenWebcam.has(k)) continue; seenWebcam.add(k);
             state.webcams.push(normalizeWebcam(c));
           }
         }
@@ -1043,10 +1052,10 @@ out center tags;`;
     if (safeUrl) {
       if (isImageUrl(safeUrl) || cam.kind === 'traffic') {
         mediaKind = 'image';
-        media = `<img class="cam-img cam-img-large" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+        media = `<img class="cam-img cam-img-large" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
       } else {
         mediaKind = 'iframe';
-        media = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
+        media = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
       }
     }
 
@@ -1074,36 +1083,78 @@ out center tags;`;
   }
 
   function camSources(cam) {
-    if (Array.isArray(cam.sources) && cam.sources.length) return cam.sources.map(s => String(s.label || '').trim()).filter(Boolean);
-    const fallback = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i, '').trim();
-    return fallback ? [fallback] : [];
+    let v = _sourcesCache.get(cam);
+    if (v) return v;
+    if (Array.isArray(cam.sources) && cam.sources.length) v = cam.sources.map(s => String(s.label || '').trim()).filter(Boolean);
+    else {
+      const fallback = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i, '').trim();
+      v = fallback ? [fallback] : [];
+    }
+    _sourcesCache.set(cam, v);
+    return v;
   }
   function camCategory(cam) {
+    const hit = _categoryCache.get(cam);
+    if (hit) return hit;
     const h = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.website, ...(camSources(cam)||[])].join(' '));
-    if (/(trafik|vag|road|e\d+|motorway|tunnel|bro\b)/.test(h)) return 'road';
-    if (/(hamn|marina|port|bat|farja|fjord)/.test(h)) return 'harbor';
-    if (/(skid|slalom|lift|fjall|backe|pist|snow)/.test(h)) return 'ski';
-    if (/(torg|centrum|stad|city|square)/.test(h)) return 'city';
-    if (/(natur|vader|weather|fjall|hav|kust|strand|skog|alv)/.test(h)) return 'nature';
-    return 'other';
+    let out = 'other';
+    if (/(trafik|vag|road|e\d+|motorway|tunnel|bro\b)/.test(h)) out = 'road';
+    else if (/(hamn|marina|port|bat|farja|fjord)/.test(h)) out = 'harbor';
+    else if (/(skid|slalom|lift|fjall|backe|pist|snow)/.test(h)) out = 'ski';
+    else if (/(torg|centrum|stad|city|square)/.test(h)) out = 'city';
+    else if (/(natur|vader|weather|fjall|hav|kust|strand|skog|alv)/.test(h)) out = 'nature';
+    _categoryCache.set(cam, out);
+    return out;
   }
+  let _srcOptionsKey = '';
   function populateSourceFilter() {
     if (!els.sourceFilter) return;
     const current = els.sourceFilter.value || state.sourceFilter || '';
-    const vals = new Set();
-    for (const cam of [...state.webcams, ...state.windyWebcams]) for (const s of camSources(cam)) vals.add(s);
-    const opts = ['<option value="">Alla källor</option>'].concat([...vals].sort((a,b)=>a.localeCompare(b,'sv')).map(v => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`));
-    els.sourceFilter.innerHTML = opts.join('');
-    if (current && vals.has(current)) { els.sourceFilter.value = current; state.sourceFilter = current; }
+    const all = [...state.webcams, ...state.windyWebcams];
+    const key = `${all.length}|${all[0]?.id || ''}|${all[all.length-1]?.id || ''}`;
+    if (key !== _srcOptionsKey) {
+      const vals = new Set();
+      for (const cam of all) for (const src of camSources(cam)) vals.add(src);
+      els.sourceFilter.innerHTML = ['<option value="">Alla källor</option>'].concat([...vals].sort((a,b)=>a.localeCompare(b,'sv')).map(v => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`)).join('');
+      _srcOptionsKey = key;
+    }
+    if (current && [...els.sourceFilter.options].some(o => o.value === current)) { els.sourceFilter.value = current; state.sourceFilter = current; }
     else { els.sourceFilter.value = ''; state.sourceFilter = ''; }
   }
 
   function inView(lat, lon, pad = 0.25) {
     try { return map.getBounds().pad(pad).contains([lat, lon]); } catch (_) { return true; }
   }
+  // Per-render viewport bounds (avoids recomputing map bounds for every camera).
+  let _viewBounds = null;
+  let _viewBoundsKey = '';
+  function viewBoundsBegin() {
+    try {
+      const c = map.getCenter(), z = map.getZoom(), sz = map.getSize();
+      const key = `${c.lat.toFixed(5)},${c.lng.toFixed(5)},${z},${sz.x}x${sz.y}`;
+      if (_viewBounds && key === _viewBoundsKey) return;
+      _viewBounds = map.getBounds().pad(0.25);
+      _viewBoundsKey = key;
+    } catch (_) { _viewBounds = null; }
+  }
+  function inViewCached(lat, lon) { return _viewBounds ? _viewBounds.contains([lat, lon]) : true; }
+  // Memo caches for pure per-camera computations.
+  const _hayCache = new WeakMap();
+  const _sourcesCache = new WeakMap();
+  const _categoryCache = new WeakMap();
+  const _wgsCache = new Map();
+  function camHay(cam, extra) {
+    let v = _hayCache.get(cam);
+    if (v == null) {
+      v = normalizeText([cam.Name, cam.name, cam.Description, cam.description, cam.Location, cam.location, cam.operator, cam.url, cam.website, cam.Id, cam.id].filter(Boolean).join(' '));
+      _hayCache.set(cam, v);
+    }
+    return extra ? v + ' ' + extra : v;
+  }
 
   function renderWebcams() {
     webcamCluster.clearLayers();
+    viewBoundsBegin();
     const q = normalizeText(state.search);
     let shown = 0;
     for (const cam of [...state.webcams, ...state.windyWebcams]) {
@@ -1116,9 +1167,9 @@ out center tags;`;
       }
       if (state.categoryFilter && camCategory(cam) !== state.categoryFilter) continue;
       if (state.onlyFavs && !isFav(cam)) continue;
-      const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id, ...camSources(cam)].filter(Boolean).join(' '));
+      const hay = camHay(cam, camSources(cam).join(' '));
       if (q && !hay.includes(q)) continue;
-      if (!inView(cam.lat, cam.lon)) continue;
+      if (!inViewCached(cam.lat, cam.lon)) continue;
       const marker = L.marker([cam.lat, cam.lon], { icon: webcamIcon, title: cam.name });
       marker.bindPopup(() => webcamPopup(cam), { maxWidth: 560, minWidth: 320 });
       webcamCluster.addLayer(marker);
@@ -1139,7 +1190,7 @@ out center tags;`;
         for (const url of files) {
           try { const res = await fetch(url, { cache: 'no-store' }); if (!res.ok) continue; const data = await res.json(); const cams = Array.isArray(data) ? data : (data.cameras || []); if (Array.isArray(cams)) all.push(...cams); } catch (_) {}
         }
-        const byKey = new Map(); const merged = [];
+        const byKey = new Map(); const byUrl = new Map(); const merged = [];
         const normName = (v) => normalizeText(v).replace(/[^a-z0-9]+/g, ' ').trim();
         for (const cam of all) {
           const lat = Number(cam.lat), lon = Number(cam.lon);
@@ -1151,16 +1202,16 @@ out center tags;`;
           let srcLabel = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i, '').trim();
           if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || 'Okänd'; } catch (_) { srcLabel = 'Okänd'; } }
           if (!srcLabel) srcLabel = 'Okänd';
-          const existing = byKey.get(key) || merged.find(m => urlKey && String(m.url||'').toLowerCase() === urlKey);
+          const existing = byKey.get(key) || (urlKey ? byUrl.get(urlKey) : undefined);
           if (existing) {
             existing.sources = existing.sources || [];
             const src = { label: srcLabel, url, website: cam.website || '' };
             if (!existing.sources.some(s => s.label === src.label && s.url === src.url)) existing.sources.push(src);
-            if (!existing.url && url) existing.url = url;
+            if (!existing.url && url) { existing.url = url; byUrl.set(urlKey, existing); }
             continue;
           }
           const item = { ...cam, lat, lon, name, url, sources: [{ label: srcLabel, url, website: cam.website || '' }] };
-          byKey.set(key, item); merged.push(item);
+          byKey.set(key, item); if (urlKey) byUrl.set(urlKey, item); merged.push(item);
         }
         state.webcams = merged.map(normalizeWebcam);
       }
@@ -1367,12 +1418,14 @@ out center tags;`;
   // --- Favorites / recents ---
   const FAV_KEY = 'swemaps.favs.v1';
   const RECENT_KEY = 'swemaps.recent.v1';
-  function loadFavs() { try { state.favorites = JSON.parse(localStorage.getItem(FAV_KEY) || '[]') || []; } catch(_) { state.favorites=[]; } }
-  function saveFavs() { localStorage.setItem(FAV_KEY, JSON.stringify(state.favorites.slice(0,200))); }
+  let _favSet = new Set();
+  function rebuildFavSet() { _favSet = new Set(state.favorites.map(f => f.key)); }
+  function loadFavs() { try { state.favorites = JSON.parse(localStorage.getItem(FAV_KEY) || '[]') || []; } catch(_) { state.favorites=[]; } rebuildFavSet(); }
+  function saveFavs() { localStorage.setItem(FAV_KEY, JSON.stringify(state.favorites.slice(0,200))); rebuildFavSet(); }
   function loadRecents() { try { state.recents = JSON.parse(localStorage.getItem(RECENT_KEY) || '[]') || []; } catch(_) { state.recents=[]; } }
   function saveRecents() { localStorage.setItem(RECENT_KEY, JSON.stringify(state.recents.slice(0,20))); }
   function favId(cam) { return `${cam.kind||'cam'}:${cam.id || cam.Id || cam.name}`; }
-  function isFav(cam) { const id=favId(cam); return state.favorites.some(f=>f.key===id); }
+  function isFav(cam) { return _favSet.has(favId(cam)); }
   function toggleFav(cam) {
     const key=favId(cam);
     const i=state.favorites.findIndex(f=>f.key===key);
@@ -1420,7 +1473,7 @@ out center tags;`;
       if (kind === 'traffic') {
         if (cam.Deleted) return;
         if (state.onlyActive && !cam.Active) return;
-        const hay = normalizeText([cam.Name, cam.Description, cam.Location, cam.Id].filter(Boolean).join(' '));
+        const hay = camHay(cam);
         if (q && !hay.includes(q)) return;
       } else if (kind === 'safety') {
         if (cam.Deleted) return;
@@ -1430,7 +1483,7 @@ out center tags;`;
         if (state.onlyImage && !isImageUrl(String(cam.url || ''))) return;
         if (state.sourceFilter && !camSources(cam).includes(state.sourceFilter)) return;
         if (state.categoryFilter && camCategory(cam) !== state.categoryFilter) return;
-        const hay = normalizeText([cam.name, cam.description, cam.operator, cam.url, cam.id, ...camSources(cam)].filter(Boolean).join(' '));
+        const hay = camHay(cam, camSources(cam).join(' '));
         if (q && !hay.includes(q)) return;
       }
       out.push({kind, cam, pos});
