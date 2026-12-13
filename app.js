@@ -150,7 +150,7 @@ const HUTS_URL = './data/osm-huts.json';
     radiusKm: Number(localStorage.getItem('swemaps.radiusKm') || 0),
     watchFavs: localStorage.getItem('swemaps.watchFavs') === '1',
     huts: [],
-    hutsOn: localStorage.getItem('swemaps.huts') === '1',
+    hutsOn: localStorage.getItem('swemaps.huts') !== '0',
     hutsLoaded: false,
     hutsLoading: false,
   };
@@ -2173,6 +2173,7 @@ out center tags;`;
       const cat = p.get('cat'); if (cat) { state.categoryFilter = cat; if (els.categoryFilter) els.categoryFilter.value = cat; }
       const r = Number(p.get('r')); if (Number.isFinite(r) && r > 0) { state.radiusKm = r; if (els.radiusFilter) els.radiusFilter.value = String(r); }
       if (p.get('huts') === '1') state.hutsOn = true;
+      else if (p.get('huts') === '0') state.hutsOn = false;
       const cam = p.get('cam'); if (cam) state.focusCam = cam;
     } catch (_) {}
   }
@@ -2192,7 +2193,7 @@ out center tags;`;
       if (state.sourceFilter) p.set('src', state.sourceFilter);
       if (state.categoryFilter) p.set('cat', state.categoryFilter);
       if (state.radiusKm > 0) p.set('r', String(state.radiusKm));
-      if (state.hutsOn) p.set('huts', '1');
+      if (!state.hutsOn) p.set('huts', '0');
       const url = `${location.pathname}?${p.toString()}`;
       history.replaceState(null, '', url);
     } catch (_) {}
@@ -2216,7 +2217,12 @@ out center tags;`;
     if (els.livePulseInterval) els.livePulseInterval.value = String(state.livePulseMs || 30000);
     updateLivePulseStatus();
     if (els.toggleHuts) els.toggleHuts.checked = !!state.hutsOn;
-    if (state.hutsOn) { els.hudHutsPill?.classList.remove('hidden'); loadHuts().then(renderHuts); hutCluster.addTo(map); }
+    if (state.hutsOn) {
+      els.hudHutsPill?.classList.remove('hidden');
+      const bootHuts = () => { loadHuts().then(renderHuts); hutCluster.addTo(map); };
+      if ('requestIdleCallback' in window) requestIdleCallback(bootHuts, { timeout: 3000 });
+      else setTimeout(bootHuts, 900);
+    }
 
     const tasks = [loadWebcams(), loadStaticWebcams(), loadStaticTraffic(), loadStaticSafety(), loadHealth()];
     if (saved) tasks.push(loadTraffic());

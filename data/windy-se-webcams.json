@@ -3108,5 +3108,915 @@
     "description": "Källa: Windy Webcams",
     "operator": "Windy",
     "website": ""
+  },
+  {
+    "id": "windy/1516458028",
+    "lat": 55.582140001,
+    "lon": 12.916172146796953,
+    "name": "Vaster: Limhamns Småbåtshamn - Limhamn - Öresundsbron",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1516458028/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1664228305",
+    "lat": 55.58439922858111,
+    "lon": 12.918774503085444,
+    "name": "Malmö: Limhamns Småbåtshamn",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1664228305/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1628143637",
+    "lat": 55.584282860549614,
+    "lon": 12.919397518088111,
+    "name": "Malmö: Limhamns Småbåtshamn",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1628143637/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1516458396",
+    "lat": 55.584760689138,
+    "lon": 12.919675111771,
+    "name": "Vaster: Limhamns Småbåtshamn - Limhamn - Øresund",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1516458396/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1701350537",
+    "lat": 55.38269760152988,
+    "lon": 12.821677923202515,
+    "name": "Skanör med Falsterbo: Falsterbo Golfklubb",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1701350537/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1325846369",
+    "lat": 55.410362,
+    "lon": 12.932917,
+    "name": "Höllviken: Falsterbokanalen husbilsparkering",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1325846369/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1498423455",
+    "lat": 55.390676,
+    "lon": 12.907172,
+    "name": "Ljunghusen: Ljunghusens Golf Club",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1498423455/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1469457869",
+    "lat": 55.65922,
+    "lon": 13.14427,
+    "name": "Lund: Hjärup nordöst",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1469457869/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1469458161",
+    "lat": 55.93888,
+    "lon": 12.81848,
+    "name": "Glumslöv: söderut",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1469458161/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1460528832",
+    "lat": 55.592491452938,
+    "lon": 13.683428764343,
+    "name": "Sövde: Sjöbo Flying Club",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1460528832/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1440564477",
+    "lat": 55.425425,
+    "lon": 13.84983,
+    "name": "Stora Herrestad: Ystad Beach",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1440564477/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1321290803",
+    "lat": 55.6585663823546,
+    "lon": 13.635470867157,
+    "name": "Karups sommarby: Björka by",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1321290803/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1630783824",
+    "lat": 56.65915140362202,
+    "lon": 12.850420475006104,
+    "name": "Halmstad",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1630783824/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1530562873",
+    "lat": 56.602183,
+    "lon": 12.921235,
+    "name": "Laxvik: Påarp - Larssons Våtmark",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1530562873/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1793909336",
+    "lat": 56.67447222222222,
+    "lon": 12.85675,
+    "name": "Halmstad",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1793909336/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1305140908",
+    "lat": 56.8582970637376,
+    "lon": 12.6450061798096,
+    "name": "Eftra: Falkenberg › North-West",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1305140908/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1521118933",
+    "lat": 56.552739,
+    "lon": 13.734929,
+    "name": "Strömsnäsbruk: Kronoberg, Sweden",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1521118933/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1325782055",
+    "lat": 56.2105467687609,
+    "lon": 15.2744293212891,
+    "name": "Ronnebyhamn: Ronneby torg",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1325782055/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1436260817",
+    "lat": 56.195263,
+    "lon": 15.284984,
+    "name": "Ronnebyhamn: Direktörsvillan",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1436260817/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1401806253",
+    "lat": 56.66397564997,
+    "lon": 16.369783915405,
+    "name": "Kalmar: Öland Bridge - Sweden",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1401806253/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1286953613",
+    "lat": 56.885453,
+    "lon": 16.723015,
+    "name": "Köpingsvik: se, Öland - Viken",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1286953613/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1793912530",
+    "lat": 57.315048,
+    "lon": 12.147742,
+    "name": "Frillesås: Vendelsö",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1793912530/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1600353591",
+    "lat": 57.51533308372373,
+    "lon": 11.938249507661164,
+    "name": "Kungsbacka: Budskär",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1600353591/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1793919835",
+    "lat": 57.67095,
+    "lon": 12.11226,
+    "name": "Stora Bråta: Mölnlycke Östra",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1793919835/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1750882820",
+    "lat": 57.6477,
+    "lon": 12.02265,
+    "name": "Eriksberg: Åbromotet Mobil",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1750882820/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1312809569",
+    "lat": 57.3032996753151,
+    "lon": 13.5389757156372,
+    "name": "Anderstorp: Gislaved",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1312809569/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1600240602",
+    "lat": 57.626080724820014,
+    "lon": 16.530087780444973,
+    "name": "Västervik: Nordic Resort AB - SLINGSVIKEN",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1600240602/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1594637162",
+    "lat": 57.7387768210356,
+    "lon": 16.673892657597715,
+    "name": "Västervik: Vastervik Resort",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1594637162/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1340358239",
+    "lat": 57.7578368283295,
+    "lon": 16.6307487484301,
+    "name": "Gunnebo: Västervik, Skeppsbrofjärden",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1340358239/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1344953505",
+    "lat": 58.3521408762763,
+    "lon": 11.939252614975,
+    "name": "Ammenäs: Uddevalla",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1344953505/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1328619529",
+    "lat": 58.214538,
+    "lon": 11.929693,
+    "name": "Grinneröd: Ljungskile",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1328619529/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1663964459",
+    "lat": 58.32676,
+    "lon": 11.84132,
+    "name": "Sunningen: Uddevallabron Norra",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1663964459/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1332263904",
+    "lat": 57.891915,
+    "lon": 12.330206,
+    "name": "Ostads distrikt: Mjörn sett från Björboholm",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1332263904/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1433421066",
+    "lat": 57.929894116004,
+    "lon": 12.086693644524,
+    "name": "Alafors: Ale Municipality",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1433421066/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1389645140",
+    "lat": 58.3574144186912,
+    "lon": 14.6841024761964,
+    "name": "Skedet: Ombergsliden",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1389645140/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1653160199",
+    "lat": 58.707082310306646,
+    "lon": 14.125368189811692,
+    "name": "Töreboda",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1653160199/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1309679629",
+    "lat": 58.70959,
+    "lon": 13.822432,
+    "name": "Leksberg: Mariestad",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1309679629/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1423920738",
+    "lat": 58.191736,
+    "lon": 16.850368,
+    "name": "Fyrudden: Fångö Taxibåtar AB - Fyruddens Gästhamn",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1423920738/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1423920599",
+    "lat": 58.191727,
+    "lon": 16.850377,
+    "name": "Fyrudden: M/S Ellen af Harstena - Fyruddens Gästhamn",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1423920599/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1460298694",
+    "lat": 58.662563491205,
+    "lon": 17.11407623291,
+    "name": "Oxelösund: Oxelösunds Hamn - Södermanland, Sweden: Oxelösunds Hamn",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1460298694/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1603222616",
+    "lat": 59.51273792519452,
+    "lon": 12.312178918849941,
+    "name": "Årjäng: Barlingshult",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1603222616/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1478338388",
+    "lat": 59.029062028565,
+    "lon": 12.233781249352,
+    "name": "Flatebyn: First Hotel Bengtsfors - Bengtsfors - lelang",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1478338388/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1425250322",
+    "lat": 59.526633467109,
+    "lon": 13.332424163818,
+    "name": "Kil: Fryksta - Värmlands län, Sverige: Frykstabacken",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1425250322/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1309860469",
+    "lat": 59.5293239333473,
+    "lon": 13.3353853225708,
+    "name": "Kil: Frykstabacken",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1309860469/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1705564060",
+    "lat": 59.33672991777754,
+    "lon": 14.94292974472046,
+    "name": "Örebro",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1705564060/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1705591657",
+    "lat": 59.33908109250048,
+    "lon": 14.943122863769533,
+    "name": "Ånnaboda",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1705591657/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1627812983",
+    "lat": 59.518884595358976,
+    "lon": 16.66212916374207,
+    "name": "Västerås",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1627812983/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1519743459",
+    "lat": 59.25816,
+    "lon": 17.60851,
+    "name": "Salems kommun: Salem Golf Club",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1519743459/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1718830844",
+    "lat": 59.55874181932472,
+    "lon": 16.619052886962894,
+    "name": "Västerås",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1718830844/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1469458655",
+    "lat": 59.64641,
+    "lon": 17.01777,
+    "name": "Ullunda: VMS Ullundatunneln",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1469458655/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1469458731",
+    "lat": 59.21243,
+    "lon": 17.75451,
+    "name": "Salem: Tpl",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1469458731/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1469458355",
+    "lat": 59.31246,
+    "lon": 18.15507,
+    "name": "Boo: Vikdalen",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1469458355/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1592919855",
+    "lat": 59.12088705551361,
+    "lon": 18.30557090927979,
+    "name": "Jordbro: Karlslunds Marina ek för - Karlslunds Hamnkrog",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1592919855/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1521020108",
+    "lat": 59.45293,
+    "lon": 18.18887,
+    "name": "Rydbo",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1521020108/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1462286601",
+    "lat": 60.1244812153,
+    "lon": 14.4048790375,
+    "name": "Hammarbacken: Säfsen",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1462286601/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1691414873",
+    "lat": 60.11888040354641,
+    "lon": 14.421637042871485,
+    "name": "Ludvika kommun",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1691414873/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1352471740",
+    "lat": 60.1235103304155,
+    "lon": 14.4296514987946,
+    "name": "Säfsbyn: Säfsen Alpin Skidbacken",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1352471740/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1628899208",
+    "lat": 60.1524422143808,
+    "lon": 15.19308462738991,
+    "name": "Ludvika: Ludvika Centrum",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1628899208/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1417123632",
+    "lat": 60.391959498664,
+    "lon": 15.384013652802,
+    "name": "Grevbo: Romme Alpin",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1417123632/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1719057221",
+    "lat": 60.08820329743903,
+    "lon": 15.095742002595216,
+    "name": "Ludvika: Ludvika Airport",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1719057221/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1750257163",
+    "lat": 60.08785419793624,
+    "lon": 15.094273388385774,
+    "name": "Ludvika: Ludvika Airport",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1750257163/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1745677103",
+    "lat": 60.08212813274571,
+    "lon": 15.08860588335665,
+    "name": "Ludvika: Ludvika Segelflygklubb",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1745677103/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1730020315",
+    "lat": 60.47984400383432,
+    "lon": 15.656070370741684,
+    "name": "Borlänge",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1730020315/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1698843810",
+    "lat": 60.50971532812907,
+    "lon": 15.469002127647402,
+    "name": "Borlänge: Bergebo motionscentral",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1698843810/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1793919197",
+    "lat": 60.581167,
+    "lon": 15.677565,
+    "name": "Roxnäs: Roxnäs udde - Runn",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1793919197/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1614153598",
+    "lat": 60.585852281072135,
+    "lon": 16.58197596833946,
+    "name": "Lem: Västra Gästrike Flygklubb",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1614153598/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1353055474",
+    "lat": 61.2654466108466,
+    "lon": 12.8849029541016,
+    "name": "Stöten: i Sälen, vy från toppen",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1353055474/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1483117147",
+    "lat": 61.018793297145,
+    "lon": 14.218704700579,
+    "name": "Södra Hemulberg: Norra Garberg - Dalarnas län, Sverige: Norra Garberg",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1483117147/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1349989206",
+    "lat": 61.035372,
+    "lon": 13.346988,
+    "name": "Transtrand: Kläppen DiscgolfPark - Sparven Knapplift - Ugglan Knapplift - Kläppen Ski Resort",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1349989206/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1349989207",
+    "lat": 61.035157427447,
+    "lon": 13.34646821022,
+    "name": "Transtrand: Klappen",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1349989207/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1451855037",
+    "lat": 61.624816268217,
+    "lon": 15.971229672432,
+    "name": "Ljusdals kommun: Harsa farm",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1451855037/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1462285242",
+    "lat": 62.542626,
+    "lon": 12.459614,
+    "name": "Bruksvallarna: Fjällkällan - Funäsfjällen",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1462285242/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1714455736",
+    "lat": 62.69190892599471,
+    "lon": 12.374553680419922,
+    "name": "Harjedalens kommun",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1714455736/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1679058464",
+    "lat": 62.113843735867036,
+    "lon": 13.294977147389206,
+    "name": "Linsell distrikt",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1679058464/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1718624645",
+    "lat": 61.99068913463119,
+    "lon": 14.320077896118166,
+    "name": "Sveg distrikt: Björnberget",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1718624645/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1262603129",
+    "lat": 62.8418743109081,
+    "lon": 13.8273990154266,
+    "name": "Bergs kommun: Galå Fjällgård",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1262603129/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1482235703",
+    "lat": 62.368307715408,
+    "lon": 17.275818586349033,
+    "name": "Sundsvalls Gustav Adolf District: Sidsjöns friluftsområde",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1482235703/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1325447819",
+    "lat": 62.300169,
+    "lon": 17.374523,
+    "name": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1325447819/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1740043193",
+    "lat": 62.06772830385479,
+    "lon": 16.728727250275885,
+    "name": "Nordanstigs kommun",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1740043193/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1714455874",
+    "lat": 63.107670429490874,
+    "lon": 13.752651214599611,
+    "name": "Are kommun",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1714455874/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1610805956",
+    "lat": 63.08499832851001,
+    "lon": 13.773296367929143,
+    "name": "Are kommun",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1610805956/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1369571511",
+    "lat": 63.17839165317694,
+    "lon": 14.643121452536436,
+    "name": "Östersund: Östersunds rådhus",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1369571511/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1741432047",
+    "lat": 64.35448208968249,
+    "lon": 20.527786730672236,
+    "name": "Skelleftea kommun: Bygdsiljumsbacken",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1741432047/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1216894327",
+    "lat": 65.7098848546469,
+    "lon": 15.2640438079834,
+    "name": "Tärnaby: Storuman, Sweden",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1216894327/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1255011696",
+    "lat": 65.8159840422728,
+    "lon": 15.0898504257202,
+    "name": "Hemavan: Centrumbacken",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1255011696/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1350040811",
+    "lat": 65.9,
+    "lon": 18.0666667,
+    "name": "Arjeplogs kommun: Jokkmokk - Lappland Sverige",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1350040811/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1330520007",
+    "lat": 65.6658318247067,
+    "lon": 20.9512281417847,
+    "name": "Korsträsk: Kanis Skidbacken",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1330520007/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1793887668",
+    "lat": 65.58578036486428,
+    "lon": 22.151726663578305,
+    "name": "Luleå",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1793887668/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1422962221",
+    "lat": 66.276500324601,
+    "lon": 16.657676696777,
+    "name": "Adolfström: Tjakta",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1422962221/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1595660676",
+    "lat": 66.15974735354895,
+    "lon": 20.00637588500977,
+    "name": "Jokkmokks kommun",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1595660676/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
+  },
+  {
+    "id": "windy/1582371905",
+    "lat": 67.79899832674427,
+    "lon": 19.86487122832752,
+    "name": "Puoltsa: Ofelas Icelandic horses and guide service",
+    "url": "https://imgproxy.windy.com/_/full/plain/current/1582371905/original.jpg?v=2",
+    "description": "Källa: Windy Webcams",
+    "operator": "Windy",
+    "website": ""
   }
 ]

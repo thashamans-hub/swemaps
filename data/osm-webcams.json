@@ -3738,5 +3738,75 @@
     "description": "Källa: OpenStreetMap",
     "operator": "Västerås Ski Center",
     "website": "https://www.vedbobacken.se/"
+  },
+  {
+    "id": "osm/node/1417674716",
+    "lat": 69.0916729,
+    "lon": 18.2972056,
+    "name": "Fv86 Andsvatnet (167moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=208417",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674736",
+    "lat": 69.1435032,
+    "lon": 19.0510769,
+    "name": "E6 Heia (229 moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=100102",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/1417674884",
+    "lat": 69.1467555,
+    "lon": 20.7467849,
+    "name": "E8 Galgo (509 moh)",
+    "url": "http://webkamera.vegvesen.no/kamera?id=100104",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12916591530",
+    "lat": 69.2756402,
+    "lon": 20.5113733,
+    "name": "E8 Halsebakkan øvre",
+    "url": "https://www.vegvesen.no/en/traffic-information/traffic-information/webkamera/#/vis/3000043_2",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12916686110",
+    "lat": 69.2851891,
+    "lon": 20.4658058,
+    "name": "E8 Halsebakkan nedre",
+    "url": "https://www.vegvesen.no/en/traffic-information/traffic-information/webkamera/#/vis/3000015_1",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12916752918",
+    "lat": 69.3121303,
+    "lon": 20.3905504,
+    "name": "E8 Lullemoen",
+    "url": "https://www.vegvesen.no/en/traffic-information/traffic-information/webkamera/#/3000153_1",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
+  },
+  {
+    "id": "osm/node/12916759304",
+    "lat": 69.2897782,
+    "lon": 20.4390062,
+    "name": "E8 Silobakken",
+    "url": "https://www.vegvesen.no/en/traffic-information/traffic-information/webkamera/#/3000080_1",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": ""
   }
 ]

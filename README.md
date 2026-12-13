@@ -15,7 +15,7 @@ SweMaps är en snabb, statisk kartapp för svenska kameror – byggd för att hi
 - **Favoriter & senast visade**: sparas lokalt i webbläsaren, med export/import (JSON).
 - **Kameravisning**: popup i karta, uppdatera bild, helskärm/bildvisare med zoom/pan/tidsstämpel, lägg till i multivisning, kopiera koordinat/kameralänk, Google Maps, rapportera fel.
 - **Live Pulse**: auto-uppdatera synliga kamerabilder med valbart intervall, manuell uppdatering av vy, bevaka favoriter och valfri webbläsarnotis.
-- **Friluftsliv (OSM)**: stugor & vindskydd i hela Sverige som eget lager (laddas först när du slår på det).
+- **Friluftsliv (OSM)**: stugor & vindskydd i hela Sverige som eget lager (på som standard, laddas lazy efter start, kan stängas av).
 - **Google Street View**: öppna gatu-vy direkt från kamera- och stugpopups.
 - **Multivisning**: se flera kameror samtidigt.
 - **Slumpa kamera**: hoppa till en slumpad kamera i aktuell vy.

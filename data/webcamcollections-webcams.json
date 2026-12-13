@@ -3128,5 +3128,75 @@
     "description": "Källa: WebcamCollections. Webbkamera live med vy över Volgsjön i Vilhelmina i södra Lappland. Följ snön och ljuset vid sjön och kolla vädret och prognosen i Vilhelmina just nu.",
     "operator": "",
     "website": "https://webcamcollections.com/countries/sweden/vilhelmina/volgsjon"
+  },
+  {
+    "id": "wcc/orsa-orsa-gronklitt-barnomradet",
+    "lat": 61.210488962821,
+    "lon": 14.539169839749396,
+    "name": "Orsa Grönklitt, Barnområdet - Sverige",
+    "url": "https://webcamcollections.com/kamerabild/6b1af6648ecb30ac899b41fc/webbkamera-sweden-orsa-orsa-gronklitt-barnomradet.jpg",
+    "description": "Källa: WebcamCollections.",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/orsa/orsa-gronklitt-barnomradet"
+  },
+  {
+    "id": "wcc/orsa-orsa-gronklitt-langdarena-isbjornsbacken",
+    "lat": 61.21772676347271,
+    "lon": 14.54057397387933,
+    "name": "Orsa Grönklitt, Längdarena Isbjörnsbacken - Sverige",
+    "url": "https://webcamcollections.com/kamerabild/6b1af4cab481a05768c1b758/webbkamera-sweden-orsa-orsa-gronklitt-langdarena-isbjornsbacken.jpg",
+    "description": "Källa: WebcamCollections.",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/orsa/orsa-gronklitt-langdarena-isbjornsbacken"
+  },
+  {
+    "id": "wcc/orsa-orsa-gronklitt-sodra-skidomradet",
+    "lat": 61.21330264499294,
+    "lon": 14.54153554569862,
+    "name": "Orsa Grönklitt, Södra skidområdet - Sverige",
+    "url": "https://webcamcollections.com/kamerabild/6b1af1638ecb30ac899afa58/webbkamera-sweden-orsa-orsa-gronklitt-sodra-skidomradet.jpg",
+    "description": "Källa: WebcamCollections.",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/orsa/orsa-gronklitt-sodra-skidomradet"
+  },
+  {
+    "id": "wcc/ulricehamn-skibikehike-dalen",
+    "lat": 57.820186204141834,
+    "lon": 13.41274375199315,
+    "name": "SkiBikeHike, Dalen - Sverige",
+    "url": "https://webcamcollections.com/kamerabild/6b1c4430b2a74310f5863a4d/webbkamera-sweden-ulricehamn-skibikehike-dalen.jpg",
+    "description": "Källa: WebcamCollections.",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/ulricehamn/skibikehike/dalen"
+  },
+  {
+    "id": "wcc/ulricehamn-skibikehike-glantan",
+    "lat": 57.81883403251877,
+    "lon": 13.411254672400235,
+    "name": "SkiBikeHike, Gläntan - Sverige",
+    "url": "https://webcamcollections.com/kamerabild/6b1c397cb2a74310f585d16d/webbkamera-sweden-ulricehamn-skibikehike-glantan.jpg",
+    "description": "Källa: WebcamCollections.",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/ulricehamn/skibikehike/glantan"
+  },
+  {
+    "id": "wcc/ulricehamn-skibikehike-toppen",
+    "lat": 57.822728819399856,
+    "lon": 13.40616161097224,
+    "name": "SkiBikeHike, Toppen - Sverige",
+    "url": "https://webcamcollections.com/kamerabild/6b1c4664b2a74310f58648eb/webbkamera-sweden-ulricehamn-skibikehike-toppen.jpg",
+    "description": "Källa: WebcamCollections.",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/ulricehamn/skibikehike/toppen"
+  },
+  {
+    "id": "wcc/ulricehamn-skibikehike-ulricabacken",
+    "lat": 57.822122726157026,
+    "lon": 13.414290613719553,
+    "name": "SkiBikeHike, Ulricabacken - Sverige",
+    "url": "https://webcamcollections.com/kamerabild/6b1c49a20fe7f2459685d4b3/webbkamera-sweden-ulricehamn-skibikehike-ulricabacken.jpg",
+    "description": "Källa: WebcamCollections.",
+    "operator": "",
+    "website": "https://webcamcollections.com/countries/sweden/ulricehamn/skibikehike/ulricabacken"
   }
 ]

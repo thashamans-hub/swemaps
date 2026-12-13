@@ -1,5 +1,10 @@
 # Changelog
 
+## vNext (2026-12-13)
+- Fler kameror: +91 Windy, +7 OSM-webbkameror, +7 WebcamCollections, +6 LiveCamsMap.
+- Stugor/vindskydd: lagret på som standard med lazy laddning (kan stängas av, sparas i permalänk).
+- Datauppdatering via Overpass-mirror (maps.mail.ru) när overpass-api.de inte svarar.
+
 ## vNext (2026-12-04)
 - Friluftsliv-lager: 9699 stugor & vindskydd från OSM i hela Sverige (laddas på begäran, eget kluster/ikon/popup).
 - Google Street View-länk i kamera- och stugpopups.

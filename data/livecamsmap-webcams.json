@@ -618,5 +618,65 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/jarva-stadsdelsomrade-south-west-tpl-akalla-1793920401"
+  },
+  {
+    "id": "lcm/lund-north-east-1793919196",
+    "lat": 55.71414,
+    "lon": 13.15983,
+    "name": "Lund › North-east",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793919196/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/lund-north-east-1793919196"
+  },
+  {
+    "id": "lcm/bo-gs-ga-rd-south-ha-ggviksleden-1793920398",
+    "lat": 59.43091,
+    "lon": 17.92194,
+    "name": "Bögs gård › South: Häggviksleden",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793920398/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/bo-gs-ga-rd-south-ha-ggviksleden-1793920398"
+  },
+  {
+    "id": "lcm/bo-gs-ga-rd-north-west-uppsalava-gen-1793920399",
+    "lat": 59.43238,
+    "lon": 17.92266,
+    "name": "Bögs gård › North-west: Uppsalavägen",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793920399/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/bo-gs-ga-rd-north-west-uppsalava-gen-1793920399"
+  },
+  {
+    "id": "lcm/jarva-stadsdelsomrade-south-west-trafikverket-fo-rbifart-stockholm-1793920402",
+    "lat": 59.42456,
+    "lon": 17.91458,
+    "name": "Jarva stadsdelsomrade › South-west: Trafikverket Förbifart Stockholm",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793920402/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/jarva-stadsdelsomrade-south-west-trafikverket-fo-rbifart-stockholm-1793920402"
+  },
+  {
+    "id": "lcm/bo-gs-ga-rd-south-west-hansta-so-dra-1793920400",
+    "lat": 59.42968,
+    "lon": 17.92003,
+    "name": "Bögs gård › South-west: Hansta Södra",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793920400/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/bo-gs-ga-rd-south-west-hansta-so-dra-1793920400"
+  },
+  {
+    "id": "lcm/bo-gs-ga-rd-south-west-norra-kolonnva-gen-1793920397",
+    "lat": 59.42685,
+    "lon": 17.9185,
+    "name": "Bögs gård › South-west: Norra Kolonnvägen",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793920397/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/bo-gs-ga-rd-south-west-norra-kolonnva-gen-1793920397"
   }
 ]
