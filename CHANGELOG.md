@@ -1,5 +1,11 @@
 # Changelog
 
+## vNext (2026-12-13, stabilisering)
+- E2E/CI verifierad lokalt: tvärplattforms-webServer (`py`/`python3`/`python`), html-reporter, Node 22 + `npm ci`.
+- Buggfixar från E2E: dubblett-id `near-me` (kartknapp var död), `APP_VERSION`/whatsnew-scope, saknad `clear-broken-favs`-knapp.
+- i18n: `t()`-interpolering `{n}`, reversibel `applyLang`, saknade `near.*`-nycklar, ~60 HTML-texter inkopplade.
+- Datakvalitet: diakritik-foldning, riktningsveto, vaplan-placeholder-guard, klusterstraff (score 74,9→79,6).
+
 ## vNext (2026-12-13)
 - Fler kameror: +91 Windy, +7 OSM-webbkameror, +7 WebcamCollections, +6 LiveCamsMap.
 - Stugor/vindskydd: lagret på som standard med lazy laddning (kan stängas av, sparas i permalänk).

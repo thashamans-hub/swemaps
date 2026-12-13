@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate SweMaps data files and write data/quality-report.json."""
 from __future__ import annotations
-import json, re, time, math
+import json, re, time, math, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,7 +13,33 @@ def load(p):
     except Exception as e: return {"__error__": str(e)}
 
 def norm_name(v):
-    return re.sub(r"[^a-z0-9]+", " ", str(v or "").lower()).strip()
+    # Fold diacritics (å→a, ä→a, ö→o) instead of deleting the chars, so
+    # "Växjö" becomes "vaxjo" (one token) rather than "v xj".
+    s = unicodedata.normalize("NFKD", str(v or "").lower())
+    s = s.encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+STOP_TOKENS = {"vaplan", "live", "webcam", "kamera", "camera", "sverige", "sweden", "timelapse", "district", "the"}
+OPPOSITES = [
+    ("norr", "soder"), ("norra", "sodra"), ("norrut", "soderut"),
+    ("nordost", "sydvast"), ("nordvast", "sydost"),
+    ("ost", "vast"), ("ostra", "vastra"),
+    ("north", "south"), ("east", "west"),
+    ("northeast", "southwest"), ("northwest", "southeast"),
+]
+
+def source_num(cid):
+    m = re.search(r"(\d{5,})$", str(cid or ""))
+    return m.group(1) if m else ""
+
+def is_vaplan_placeholder(a, b):
+    if not (str(a.get("id", "")).startswith("vaplan/") and str(b.get("id", "")).startswith("vaplan/")):
+        return False
+    if not a.get("url") or not b.get("url") or a["url"].lower() == b["url"].lower():
+        return False
+    ta = set(norm_name(a["name"]).split()) - {"vaplan"}
+    tb = set(norm_name(b["name"]).split()) - {"vaplan"}
+    return bool(ta) and ta == tb
 
 def haversine_m(lat1, lon1, lat2, lon2):
     R = 6371000
@@ -24,9 +50,10 @@ def haversine_m(lat1, lon1, lat2, lon2):
 
 def main():
     issues = []
-    stats = {"files": 0, "webcams": 0, "traffic": 0, "safety": 0, "badCoords": 0, "missingName": 0, "missingUrl": 0, "duplicateIds": 0, "duplicateCoords": 0, "suspiciousDupes": 0}
+    stats = {"files": 0, "webcams": 0, "traffic": 0, "safety": 0, "badCoords": 0, "missingName": 0, "missingUrl": 0, "duplicateIds": 0, "duplicateCoords": 0, "suspiciousDupes": 0, "placeholderCoords": 0, "dupeClusters": 0}
     seen_ids = set()
-    seen_coord_name = set()
+    seen_coord_name = {}
+    dupcoord_pairs = []
     seen_urls = {}
     items_for_dupe = []
 
@@ -72,8 +99,11 @@ def main():
                 if cid in seen_ids: stats["duplicateIds"] += 1
                 else: seen_ids.add(cid)
             key = (round(latf,4), round(lonf,4), norm_name(name)[:30])
-            if key in seen_coord_name: stats["duplicateCoords"] += 1
-            else: seen_coord_name.add(key)
+            if key in seen_coord_name:
+                stats["duplicateCoords"] += 1
+                if seen_coord_name[key] and cid:
+                    dupcoord_pairs.append((seen_coord_name[key], cid))
+            else: seen_coord_name[key] = cid
             if url:
                 ukey = url.lower()
                 if ukey in seen_urls:
@@ -82,11 +112,16 @@ def main():
                     seen_urls[ukey] = cid
             items_for_dupe.append({"file":p.name,"id":cid,"name":str(name),"lat":latf,"lon":lonf,"url":url})
 
-    # suspicious dupes: close distance + similar name
+    # Suspicious dupes: close distance + similar name. Direction tokens are
+    # discriminating (norrut vs soderut = different cameras on the same mast),
+    # so opposite directions veto a match unless a hard id match says otherwise.
+    # Vaplan entries share a city-centroid coordinate with distinct URLs and
+    # are reported separately as placeholderCoords instead of dupes.
     buckets = {}
     for it in items_for_dupe:
         k = (round(it["lat"],2), round(it["lon"],2))
         buckets.setdefault(k, []).append(it)
+    flagged_pairs = []
     for group in buckets.values():
         if len(group) < 2: continue
         for i in range(len(group)):
@@ -94,17 +129,51 @@ def main():
                 a,b = group[i], group[j]
                 d = haversine_m(a["lat"],a["lon"],b["lat"],b["lon"])
                 if d > 120: continue
+                if is_vaplan_placeholder(a, b):
+                    stats["placeholderCoords"] += 1
+                    continue
                 na, nb = norm_name(a["name"]), norm_name(b["name"])
                 if not na or not nb: continue
-                shared = set(na.split()) & set(nb.split())
-                if len(shared) >= 2 or na[:18]==nb[:18]:
+                ta, tb = set(na.split()), set(nb.split())
+                shared = ta & tb
+                sa, sb = source_num(a["id"]), source_num(b["id"])
+                hard = bool(sa) and sa == sb
+                veto = any((x in ta and y in tb) or (y in ta and x in tb) for x, y in OPPOSITES)
+                if veto and not hard: continue
+                rare_shared = {t for t in shared if len(t) >= 3 and t not in STOP_TOKENS}
+                union_t = ta | tb
+                jaccard = (len(shared) / len(union_t)) if union_t else 0
+                coverage = (len(shared) / min(len(ta), len(tb))) if ta and tb else 0
+                similar = bool(rare_shared) and jaccard >= 0.34 and coverage >= 0.5
+                if d > 50 and not hard and na != nb: similar = False
+                if hard or similar:
                     stats["suspiciousDupes"] += 1
+                    flagged_pairs.append((a["id"], b["id"]))
                     if len(issues) < 500:
                         issues.append({"type":"suspicious_dupe","distanceM":int(d),"a":a["id"],"b":b["id"],"nameA":a["name"][:60],"nameB":b["name"][:60]})
 
+    # Cluster-based penalty: count extra ids per cluster, not pairs, and do
+    # not double-penalize pairs that are both duplicateCoords and suspicious.
+    parent = {}
+    def find(x):
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]; x = parent[x]
+        return x
+    def union(x, y):
+        rx, ry = find(x), find(y)
+        if rx != ry: parent[ry] = rx
+    for x, y in flagged_pairs + dupcoord_pairs:
+        if x and y and x != y: union(x, y)
+    clusters = {}
+    for x in list(parent.keys()):
+        clusters.setdefault(find(x), set()).add(x)
+    dupe_extra = sum(len(v) - 1 for v in clusters.values() if len(v) > 1)
+    stats["dupeClusters"] = sum(1 for v in clusters.values() if len(v) > 1)
+
     # quality score 0-100
     total = max(1, stats["webcams"]+stats["traffic"]+stats["safety"])
-    penalty = (stats["badCoords"]*3 + stats["duplicateIds"]*2 + stats["duplicateCoords"] + stats["suspiciousDupes"]*0.5 + stats["missingName"]*0.2)
+    penalty = (stats["badCoords"]*3 + stats["duplicateIds"]*2 + dupe_extra + stats["missingName"]*0.2)
     score = max(0, round(100 - (penalty/total)*100, 1))
 
     report = {"generatedAt": int(time.time()), "qualityScore": score, "stats": stats, "issues": issues[:500], "issueCount": len(issues)}

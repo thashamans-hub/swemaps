@@ -177,31 +177,37 @@ const HUTS_URL = './data/osm-huts.json';
       'live.title':'Live Pulse','live.desc':'Auto-refresh visible camera images and monitor in real time.','live.toggle':'Live Pulse (auto-refresh)',
       'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.','fav.clearBroken':'Clear broken','msg.noBrokenFavs':'No broken favorites.','msg.removedBrokenFavs':'Removed broken favorites.','popup.fullscreen':'Fullscreen','popup.active':'Active','popup.inactive':'Inactive','popup.direction':'Direction','popup.noImage':'No image available','popup.updated':'Update',
       'multi.title':'Multi view','multi.desc':'Add cameras from the map to watch several at once.','multi.open':'Open multi view','multi.none':'0 cameras selected',
-      'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km','huts.title':'Outdoors (OSM)','huts.desc':'Cabins & wind shelters across Sweden. Loads only when you enable the layer.','huts.toggle':'Cabins & wind shelters'
+      'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km','near.unsupported':'Geolocation is not supported.','near.locating':'Getting your position...','near.ok':'Showing cameras near you.','near.fail':'Could not get position.','near.noRadius':'No radius','near.youAreHere':'You are here','huts.title':'Outdoors (OSM)','huts.desc':'Cabins & wind shelters across Sweden. Loads only when you enable the layer.','huts.toggle':'Cabins & wind shelters','huts.loading':'Loading...','huts.loadFail':'Could not load','hud.traffic':'traffic','hud.safety':'safety','hud.webcam':'web','hud.huts':'cabins','hud.inView':'in view','category.road':'Road/traffic','category.harbor':'Harbor/marina','category.ski':'Ski/mountain','category.city':'City/square','category.nature':'Nature/weather','category.other':'Other','common.close':'Close','common.unknown':'Unknown','common.camera':'Camera','fav.desc':'Save cameras you want to find quickly.','api.tvPlaceholder':'Paste your key','api.windyPlaceholder':'Paste your Windy key','filter.searchPlaceholder':'e.g. Stockholm, E4, Gothenburg','filter.proxyPlaceholder':'e.g. https://wsrv.nl/?url=','map.menu':'☰ Menu','map.explore':'🧭 Explore','explorer.title':'Explore in view','explorer.empty':'No cameras in current view.','explorer.sortDistance':'Nearest centre','explorer.sortName':'Name','explorer.sortStable':'Most stable','shortcuts.title':'Keyboard shortcuts','shortcuts.focusSearch':'Focus search','shortcuts.theme':'Toggle dark/light mode','shortcuts.share':'Copy shareable link','shortcuts.random':'Random camera in view','shortcuts.filter':'Show/hide filter panel (mobile: menu)','shortcuts.help':'Show this help','shortcuts.closeDialogs':'Close dialogs/multi view','onboarding.start':'Get started','onboarding.desc':'Fast map of Swedish traffic and webcams.','stats.total':'Total','stats.selectedCounties':'Selected counties','stats.allCounties':'All','health.ok':'OK','health.down':'Down','health.unstable':'Unstable','live.onStatus':'On · every {s}s','overlay.loadingCameras':'Loading cameras...','multi.count':'{n} cameras','multi.remove':'Remove','popup.noPreview':'No preview available','popup.imgLoadFail':'Could not load image','viewer.enhance':'Enhance image','viewer.normalImage':'Normal image','fav.alertProblems':'{n} watched favorite(s) have problems.','status.version':'Version {version}','search.metaCount':'{n} cameras in view',"whatsnew.title":"What's new",'stats.traffic':'Traffic','stats.safety':'Safety','stats.web':'Web','stats.favorites':'Favorites','onboarding.shortcutSearch':'Search cameras and places','onboarding.shortcutRandom':'Random camera in view','onboarding.shortcutTheme':'Toggle dark/light mode','onboarding.shortcutShare':'Share current view','onboarding.tipSkane':'Tip: Skåne loads first for a fast start. Choose counties or “Show all counties” for more.','onboarding.title':'Welcome to SweMaps','map.styleLabel':'Map style','lan.bannerOnlySkane':'Showing only Skåne – click to show all counties','multi.refreshAll':'Refresh all','viewer.openSource':'Open source','viewer.reset':'Reset','footer.attribution':'Map data © OpenStreetMap contributors. Traffic cameras © Trafikverket. Webcams from OpenStreetMap tags.'
     }
   };
-  function t(key, fallback='') {
+  function t(key, fallback='', vars) {
     const lang = state.lang || 'sv';
-    if (lang === 'sv') return fallback;
-    return (I18N[lang] && I18N[lang][key]) || fallback;
+    let out = lang === 'sv' ? fallback : ((I18N[lang] && I18N[lang][key]) || fallback);
+    if (vars) for (const [k, v] of Object.entries(vars)) out = out.replaceAll(`{${k}}`, String(v));
+    return out;
   }
   function applyLang() {
     const lang = state.lang || 'sv';
     document.documentElement.lang = lang;
     const dict = I18N[lang] || {};
     document.querySelectorAll('[data-i18n]').forEach(el => {
+      // Capture original (Swedish) markup once so toggling back restores it,
+      // even for elements without an explicit data-i18n-sv attribute.
+      if (el.dataset.i18nOrig == null) el.dataset.i18nOrig = el.innerHTML;
       const k = el.getAttribute('data-i18n');
-      const v = lang === 'sv' ? el.getAttribute('data-i18n-sv') : dict[k];
+      const v = lang === 'sv' ? (el.getAttribute('data-i18n-sv') ?? el.dataset.i18nOrig) : dict[k];
       if (v != null) el.innerHTML = v;
     });
     document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      if (el.dataset.i18nPhOrig == null) el.dataset.i18nPhOrig = el.getAttribute('placeholder') || '';
       const k = el.getAttribute('data-i18n-placeholder');
-      const v = lang === 'sv' ? el.getAttribute('data-i18n-sv-placeholder') : dict[k];
+      const v = lang === 'sv' ? (el.getAttribute('data-i18n-sv-placeholder') ?? el.dataset.i18nPhOrig) : dict[k];
       if (v != null) el.setAttribute('placeholder', v);
     });
     document.querySelectorAll('[data-i18n-title]').forEach(el => {
+      if (el.dataset.i18nTitleOrig == null) el.dataset.i18nTitleOrig = el.getAttribute('title') || '';
       const k = el.getAttribute('data-i18n-title');
-      const v = lang === 'sv' ? el.getAttribute('data-i18n-sv-title') : dict[k];
+      const v = lang === 'sv' ? (el.getAttribute('data-i18n-sv-title') ?? el.dataset.i18nTitleOrig) : dict[k];
       if (v != null) el.setAttribute('title', v);
     });
     if (els.langToggle) els.langToggle.textContent = lang === 'sv' ? 'EN' : 'SV';
@@ -1132,7 +1138,7 @@ out center tags;`;
     if (key !== _srcOptionsKey) {
       const vals = new Set();
       for (const cam of all) for (const src of camSources(cam)) vals.add(src);
-      els.sourceFilter.innerHTML = ['<option value="">Alla källor</option>'].concat([...vals].sort((a,b)=>a.localeCompare(b,'sv')).map(v => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`)).join('');
+      els.sourceFilter.innerHTML = [`<option value="">${escapeHtml(t('filter.allSources','Alla källor'))}</option>`].concat([...vals].sort((a,b)=>a.localeCompare(b,'sv')).map(v => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`)).join('');
       _srcOptionsKey = key;
     }
     if (current && [...els.sourceFilter.options].some(o => o.value === current)) { els.sourceFilter.value = current; state.sourceFilter = current; }
@@ -1226,7 +1232,7 @@ out center tags;`;
   async function loadHuts() {
     if (state.hutsLoaded || state.hutsLoading) return state.hutsLoaded;
     state.hutsLoading = true;
-    updateHutsStatus('Laddar...');
+    updateHutsStatus(t('huts.loading','Laddar...'));
     try {
       const res = await fetch(HUTS_URL);
       if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -1238,7 +1244,7 @@ out center tags;`;
       return true;
     } catch (e) {
       log('Kunde inte ladda stugor/vindskydd: ' + e.message, 'error');
-      updateHutsStatus('Kunde inte laddas');
+      updateHutsStatus(t('huts.loadFail','Kunde inte laddas'));
       return false;
     } finally { state.hutsLoading = false; }
   }
@@ -1293,12 +1299,12 @@ out center tags;`;
       await loadHuts();
       hutCluster.addTo(map);
       renderHuts();
-      if (!state.hutsLoaded) updateHutsStatus('Kunde inte laddas');
+      if (!state.hutsLoaded) updateHutsStatus(t('huts.loadFail','Kunde inte laddas'));
     } else {
       try { map.removeLayer(hutCluster); } catch (_) {}
       if (els.countHuts) els.countHuts.textContent = '0';
       if (els.hudHuts) els.hudHuts.textContent = '0';
-      updateHutsStatus('Av');
+      updateHutsStatus(t('live.off','Av'));
     }
     schedulePermalink();
   }
@@ -1525,12 +1531,13 @@ out center tags;`;
     if (els.favAlerts) {
       if (!broken.length) { els.favAlerts.innerHTML = ''; }
       else {
-        els.favAlerts.innerHTML = `<div style="padding:8px 10px;border-radius:10px;background:rgba(255,90,79,0.08);border:1px solid rgba(255,90,79,0.15);color:#b33a31"><strong>${broken.length}</strong> bevakad favorit har problem.</div>`;
+        els.favAlerts.innerHTML = `<div style="padding:8px 10px;border-radius:10px;background:rgba(255,90,79,0.08);border:1px solid rgba(255,90,79,0.15);color:#b33a31">${escapeHtml(t('fav.alertProblems', `${broken.length} bevakad favorit har problem.`, { n: broken.length }))}</div>`;
       }
     }
     if (!state.watchFavs || !broken.length) return;
-    showToast(`${broken.length} bevakad(e) favorit(er) har problem.`, 4500);
-    if ('Notification' in window && Notification.permission==='granted') { try{ new Notification('SweMaps',{body:`${broken.length} bevakad(e) favorit(er) har problem.`}); }catch(_){ } }
+    const alertMsg = t('fav.alertProblems', `${broken.length} bevakad favorit har problem.`, { n: broken.length });
+    showToast(alertMsg, 4500);
+    if ('Notification' in window && Notification.permission==='granted') { try{ new Notification('SweMaps',{body:alertMsg}); }catch(_){ } }
   }
   async function loadHealth() {
     try {
@@ -1572,7 +1579,7 @@ out center tags;`;
   }
   function renderFavs() {
     if (!els.favList) return;
-    if (!state.favorites.length) { els.favList.innerHTML='Inga favoriter ännu.'; return; }
+    if (!state.favorites.length) { els.favList.innerHTML=escapeHtml(t('fav.none','Inga favoriter ännu.')); return; }
     els.favList.innerHTML = state.favorites.slice(0,30).map(f=>`<div class="fav-item"><button data-fav-open="${escapeHtml(f.key)}">${escapeHtml(f.name)}</button><button class="fav-remove" data-fav-remove="${escapeHtml(f.key)}" aria-label="Ta bort favorit">×</button></div>`).join('');
   }
   function renderRecents() {
@@ -1803,8 +1810,9 @@ out center tags;`;
     state.lang = state.lang === 'sv' ? 'en' : 'sv';
     localStorage.setItem('swemaps.lang', state.lang);
     applyLang();
+  });
   const APP_VERSION = '2026.12.04-mega';
-  if (els.appVersion) els.appVersion.textContent = `Version ${APP_VERSION}`;
+  if (els.appVersion) els.appVersion.textContent = t('status.version', `Version ${APP_VERSION}`, { version: APP_VERSION });
   const wnKey = 'swemaps.whatsnew.' + APP_VERSION;
   if (!localStorage.getItem(wnKey) && els.whatsNewModal) {
     els.whatsNewModal.classList.remove('hidden');
@@ -1813,7 +1821,6 @@ out center tags;`;
     els.whatsNewClose?.addEventListener('click', closeWN, { once: true });
     els.whatsNewModal.addEventListener('click', (e) => { if (e.target === els.whatsNewModal) closeWN(); }, { once: true });
   }
-  });
   applyLang();
 
   // New UI handlers
@@ -1850,10 +1857,10 @@ out center tags;`;
     const panel = els.livePulse?.closest('.panel');
     if (panel) panel.classList.toggle('live-active', !!state.livePulse);
     if (msg) { els.livePulseStatus.textContent = msg; return; }
-    if (!state.livePulse) { els.livePulseStatus.textContent = 'Av'; return; }
+    if (!state.livePulse) { els.livePulseStatus.textContent = t('live.off','Av'); return; }
     const s = Math.round(state.livePulseMs/1000);
     const ago = state.livePulseLast ? Math.max(0, Math.round((Date.now()-state.livePulseLast)/1000)) : null;
-    els.livePulseStatus.textContent = `På · var ${s}s` + (ago!=null ? ` · senast ${ago}s sedan` : '');
+    els.livePulseStatus.textContent = t('live.onStatus', `På · var ${s}s`, { s }) + (ago!=null ? ` · senast ${ago}s sedan` : '');
   }
   function refreshVisibleCameraImages() {
     const imgs = document.querySelectorAll('.leaflet-popup-content .cam-img, #multi-grid .cam-img, .cam-media img.cam-img');
@@ -1994,8 +2001,8 @@ out center tags;`;
     const unstable = Object.values(state.health || {}).filter(v => v && v.ok && v.stability === 'unstable').length;
     const byLan = state.selectedLans.has('__all__') ? 'Alla' : [...state.selectedLans].length;
     els.statsContent.innerHTML = [
-      ['Totalt', total], ['Trafik', state.traffic.length], ['Säkerhet', state.safety.length], ['Webb', allWeb.length],
-      ['Favoriter', favs], ['Svarar', okCount], ['Instabil', unstable], ['Nere', down], ['Valda län', byLan]
+      [t('stats.total','Totalt'), total], [t('stats.traffic','Trafik'), state.traffic.length], [t('stats.safety','Säkerhet'), state.safety.length], [t('stats.web','Webb'), allWeb.length],
+      [t('stats.favorites','Favoriter'), favs], [t('popup.responds','Svarar'), okCount], [t('health.unstable','Instabil'), unstable], [t('health.down','Nere'), down], [t('stats.selectedCounties','Valda län'), byLan]
     ].map(([k,v]) => `<div class="stat-card"><strong>${escapeHtml(String(v))}</strong><span>${escapeHtml(k)}</span></div>`).join('');
   }
   els.statsToggle?.addEventListener('click', () => {
@@ -2141,7 +2148,11 @@ out center tags;`;
   sidebarBackdrop?.addEventListener('click', () => setDrawer(false));
   map.on('click', () => { if (window.innerWidth <= 900) setDrawer(false); });
 
-  document.getElementById('near-me')?.addEventListener('click', () => {
+  // Map "Nära mig" button delegates to the sidebar handler (sets userPos +
+  // radius and re-renders). Previously both buttons shared id="near-me", so
+  // getElementById only ever wired the sidebar button.
+  document.getElementById('near-me-map')?.addEventListener('click', () => {
+    if (els.nearMe) { els.nearMe.click(); return; }
     if (!navigator.geolocation) { log('Geolokalisering stöds inte i din webbläsare.', 'error'); return; }
     log('Hämtar din position...', 'info');
     navigator.geolocation.getCurrentPosition((pos) => {

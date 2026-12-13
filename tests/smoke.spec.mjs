@@ -1,6 +1,11 @@
 import { test, expect } from '@playwright/test';
 
 test('SweMaps loads and key UI works', async ({ page }) => {
+  // Seed first-visit flags so onboarding/whatsnew modals don't intercept clicks.
+  await page.addInitScript(() => {
+    localStorage.setItem('swemaps.onboarded', '1');
+    localStorage.setItem('swemaps.whatsnew.2026.12.04-mega', '1');
+  });
   await page.goto('/?v=test');
   await expect(page.locator('#app')).toBeVisible();
   await expect(page.locator('#map')).toBeVisible();
@@ -10,6 +15,9 @@ test('SweMaps loads and key UI works', async ({ page }) => {
   await expect(page.locator('#near-me')).toBeVisible();
   await expect(page.locator('#radius-filter')).toBeVisible();
   await expect(page.locator('#lang-toggle')).toBeVisible();
+
+  // Belt & braces: close any modal that still appeared (Escape closes topmost first)
+  for (let i = 0; i < 3; i++) await page.keyboard.press('Escape').catch(() => {});
 
   // Theme toggle
   await page.locator('#theme-toggle').click();

@@ -25,7 +25,7 @@
         <div class="brand-mark"><span style="position:relative;z-index:1">SM</span></div>
         <div>
           <h1>SweMaps</h1>
-          <p>Sveriges kameror på kartan</p>
+          <p data-i18n="brand.tag">Sveriges kameror på kartan</p>
         </div>
       </div>
       <div class="toolbar-row">
@@ -46,7 +46,7 @@
 
             <section class="panel">
         <h2 data-i18n="lan.title" data-i18n-sv="Län">Län</h2>
-        <p class="muted"><strong>Skåne visas först</strong> för snabbare start. Klicka på ett eller flera län, eller välj “Alla län” för att se alla kameror.</p>
+        <p class="muted" data-i18n="lan.desc"><strong>Skåne visas först</strong> för snabbare start. Klicka på ett eller flera län, eller välj “Alla län” för att se alla kameror.</p>
         <div class="row" style="margin-bottom:8px">
           <button id="lan-all" class="btn primary" data-i18n="lan.all" data-i18n-sv="Visa alla län">Visa alla län</button>
           <button id="lan-none" class="btn" data-i18n="lan.none" data-i18n-sv="Bara Skåne">Bara Skåne</button>
@@ -84,7 +84,7 @@
 
       <section class="panel">
         <h2 data-i18n="safety.title" data-i18n-sv="Utan livebild (valfritt)">Utan livebild (valfritt)</h2>
-        <p class="muted">Fartkameraplatser - inga livebilder finns i källan.</p>
+        <p class="muted" data-i18n="safety.desc">Fartkameraplatser - inga livebilder finns i källan.</p>
         <label class="toggle-row">
           <input type="checkbox" id="toggle-safety">
           <span class="swatch swatch-safety"></span>
@@ -94,37 +94,37 @@
       </section>
 
       <section class="panel">
-        <h2>Kräver API-nyckel (valfritt)</h2>
-        <p class="muted">Gratis kameror fungerar utan nyckel. Lägg in nycklar bara om du vill hämta extra live-data.</p>
+        <h2 data-i18n="api.title">Kräver API-nyckel (valfritt)</h2>
+        <p class="muted" data-i18n="api.desc">Gratis kameror fungerar utan nyckel. Lägg in nycklar bara om du vill hämta extra live-data.</p>
 
         <label class="field">
           <span data-i18n="api.tv" data-i18n-sv="Trafikverket API-nyckel">Trafikverket API-nyckel</span>
-          <input type="password" id="api-key" placeholder="Klistra in din nyckel" autocomplete="off">
+          <input type="password" id="api-key" placeholder="Klistra in din nyckel" data-i18n-placeholder="api.tvPlaceholder" autocomplete="off">
         </label>
         <div class="row">
-          <button id="save-key" class="btn primary">Spara & hämta</button>
+          <button id="save-key" class="btn primary" data-i18n="api.saveFetch">Spara & hämta</button>
           <button id="clear-key" class="btn" data-i18n="api.clear" data-i18n-sv="Rensa">Rensa</button>
         </div>
-        <p class="muted small">Hämta nyckel: <a href="https://developer.trafikinfo.trafikverket.se/" target="_blank" rel="noopener">developer.trafikinfo.trafikverket.se</a></p>
+        <p class="muted small"><span data-i18n="api.getKey">Hämta nyckel: </span><a href="https://developer.trafikinfo.trafikverket.se/" target="_blank" rel="noopener">developer.trafikinfo.trafikverket.se</a></p>
 
         <hr style="border:none;border-top:1px solid rgba(69,52,28,0.1);margin:12px 0">
 
         <label class="field">
           <span data-i18n="api.windy" data-i18n-sv="Windy Webcams API-nyckel">Windy Webcams API-nyckel</span>
-          <input type="password" id="windy-key" placeholder="Klistra in din Windy-nyckel" autocomplete="off">
+          <input type="password" id="windy-key" placeholder="Klistra in din Windy-nyckel" data-i18n-placeholder="api.windyPlaceholder" autocomplete="off">
         </label>
         <div class="row">
-          <button id="save-windy-key" class="btn primary">Spara & hämta</button>
+          <button id="save-windy-key" class="btn primary" data-i18n="api.saveFetch">Spara & hämta</button>
           <button id="clear-windy-key" class="btn" data-i18n="api.clear" data-i18n-sv="Rensa">Rensa</button>
         </div>
-        <p class="muted small">Hämta nyckel: <a href="https://api.windy.com/webcams" target="_blank" rel="noopener">api.windy.com/webcams</a></p>
+        <p class="muted small"><span data-i18n="api.getKey">Hämta nyckel: </span><a href="https://api.windy.com/webcams" target="_blank" rel="noopener">api.windy.com/webcams</a></p>
       </section>
 
       <section class="panel">
         <h2 data-i18n="filter.title" data-i18n-sv="Filter">Filter</h2>
         <label class="field">
           <span data-i18n="filter.search" data-i18n-sv="Sök namn/plats">Sök namn/plats</span>
-          <input type="search" id="search" placeholder="t.ex. Stockholm, E4, Göteborg">
+          <input type="search" id="search" placeholder="t.ex. Stockholm, E4, Göteborg" data-i18n-placeholder="filter.searchPlaceholder">
         </label>
         <label class="toggle-row compact">
           <input type="checkbox" id="only-active" checked>
@@ -132,7 +132,7 @@
         </label>
         <label class="field">
           <span data-i18n="filter.proxy" data-i18n-sv="Bildproxy-prefix (valfri)">Bildproxy-prefix (valfri)</span>
-          <input id="img-proxy" type="text" autocomplete="off" placeholder="t.ex. https://wsrv.nl/?url=">
+          <input id="img-proxy" type="text" autocomplete="off" placeholder="t.ex. https://wsrv.nl/?url=" data-i18n-placeholder="filter.proxyPlaceholder">
         </label>
         <label class="toggle-row compact">
           <input type="checkbox" id="hide-broken">
@@ -148,12 +148,12 @@
         </label>
         <label class="field">
           <span data-i18n="filter.source" data-i18n-sv="Källa">Källa</span>
-          <select id="source-filter"><option value="">Alla källor</option></select>
+          <select id="source-filter"><option value="" data-i18n="filter.allSources">Alla källor</option></select>
         </label>
         <div class="row" style="margin-top:8px">
           <button id="near-me" class="btn" type="button" data-i18n="near.btn" data-i18n-sv="Nära mig">Nära mig</button>
           <select id="radius-filter" class="btn" style="flex:1;min-width:120px">
-            <option value="0">Ingen radie</option>
+            <option value="0" data-i18n="near.noRadius">Ingen radie</option>
             <option value="5">5 km</option>
             <option value="10">10 km</option>
             <option value="25">25 km</option>
@@ -164,34 +164,35 @@
         <label class="field">
           <span data-i18n="filter.category" data-i18n-sv="Kategori">Kategori</span>
           <select id="category-filter">
-            <option value="">Alla kategorier</option>
-            <option value="road">Väg/trafik</option>
-            <option value="harbor">Hamn/marina</option>
-            <option value="ski">Skid/fjäll</option>
-            <option value="city">Stad/torg</option>
-            <option value="nature">Natur/väder</option>
-            <option value="other">Övrigt</option>
+            <option value="" data-i18n="filter.allCats">Alla kategorier</option>
+            <option value="road" data-i18n="category.road">Väg/trafik</option>
+            <option value="harbor" data-i18n="category.harbor">Hamn/marina</option>
+            <option value="ski" data-i18n="category.ski">Skid/fjäll</option>
+            <option value="city" data-i18n="category.city">Stad/torg</option>
+            <option value="nature" data-i18n="category.nature">Natur/väder</option>
+            <option value="other" data-i18n="category.other">Övrigt</option>
           </select>
         </label>
               <div class="row" style="margin-top:4px">
-          <button id="reset-filters" class="btn" type="button">Återställ filter</button>
+          <button id="reset-filters" class="btn" type="button" data-i18n="filter.reset">Återställ filter</button>
         </div>
       </section>
 
       <section class="panel hidden" id="stats-panel">
-        <h2>Statistik</h2>
+        <h2 data-i18n="toolbar.stats">Statistik</h2>
         <div id="stats-content" class="stats-grid muted small"></div>
       </section>
 
       <section class="panel">
         <h2 data-i18n="fav.title" data-i18n-sv="Favoriter">Favoriter</h2>
-        <p class="muted">Spara kameror du vill hitta snabbt.</p>
+        <p class="muted" data-i18n="fav.desc">Spara kameror du vill hitta snabbt.</p>
         <div id="fav-alerts" class="muted small" style="margin-bottom:8px"></div>
         <div id="fav-list" class="fav-list muted small">Inga favoriter ännu.</div>
         <div class="row" style="margin-top:8px;flex-wrap:wrap">
-          <button id="export-favs" class="btn" type="button">Exportera</button>
-          <button id="import-favs-btn" class="btn" type="button">Importera</button>
-          <button id="clear-favs" class="btn" type="button">Rensa</button>
+          <button id="export-favs" class="btn" type="button" data-i18n="fav.export">Exportera</button>
+          <button id="import-favs-btn" class="btn" type="button" data-i18n="fav.import">Importera</button>
+          <button id="clear-favs" class="btn" type="button" data-i18n="fav.clear">Rensa</button>
+          <button id="clear-broken-favs" class="btn" type="button" data-i18n="fav.clearBroken">Rensa trasiga</button>
           <input id="import-favs" type="file" accept="application/json" hidden>
         </div>
       </section>
@@ -203,7 +204,7 @@
 
             <section class="panel">
         <h2 data-i18n="live.title" data-i18n-sv="Live Pulse">Live Pulse</h2>
-        <p class="muted">Auto-uppdatera synliga bildkameror och håll koll i realtid.</p>
+        <p class="muted" data-i18n="live.desc">Auto-uppdatera synliga bildkameror och håll koll i realtid.</p>
         <label class="toggle-row compact">
           <input type="checkbox" id="live-pulse">
           <span data-i18n="live.toggle" data-i18n-sv="Live Pulse (auto-refresh)">Live Pulse (auto-refresh)</span>
@@ -230,7 +231,7 @@
 
       <section class="panel">
         <h2 data-i18n="multi.title" data-i18n-sv="Multivisning">Multivisning</h2>
-        <p class="muted">Lägg till kameror från kartan för att se flera samtidigt.</p>
+        <p class="muted" data-i18n="multi.desc">Lägg till kameror från kartan för att se flera samtidigt.</p>
         <div class="row">
           <button id="open-multi" class="btn primary" data-i18n="multi.open" data-i18n-sv="Öppna multivisning">Öppna multivisning</button>
           <button id="clear-multi" class="btn" data-i18n="multi.clear" data-i18n-sv="Rensa">Rensa</button>
@@ -251,9 +252,9 @@
 
     <main class="map-wrap">
             <div class="map-controls">
-        <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny">☰ Meny</button>
-        <button id="near-me" class="btn map-btn" type="button" aria-label="Nära mig">📍 Nära mig</button>
-        <button id="explorer-toggle" class="btn map-btn" type="button" aria-label="Utforskare">🧭 Utforska</button>
+        <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny" data-i18n="map.menu">☰ Meny</button>
+        <button id="near-me-map" class="btn map-btn" type="button" aria-label="Nära mig" data-i18n="near.btn">📍 Nära mig</button>
+        <button id="explorer-toggle" class="btn map-btn" type="button" aria-label="Utforskare" data-i18n="map.explore">🧭 Utforska</button>
         <select id="basemap-select" class="btn map-btn map-select" aria-label="Kartstil">
           <option value="auto">Karta: Auto</option>
           <option value="light">Karta: Ljus</option>
@@ -262,7 +263,7 @@
         </select>
       </div>
       <div id="map" role="application" aria-label="Karta med kameror"></div>
-      <button id="lan-banner" class="lan-banner" type="button">Visar bara Skåne – klicka för att visa alla län</button>
+      <button id="lan-banner" class="lan-banner" type="button" data-i18n="lan.bannerOnlySkane">Visar bara Skåne – klicka för att visa alla län</button>
       <div class="map-overlay" id="map-overlay">
         <div class="overlay-card">
           <div class="spinner"></div>
@@ -273,37 +274,37 @@
       <aside id="explorer" class="explorer hidden" aria-label="Kamerautforskare">
         <div class="explorer-head">
           <div>
-            <h2>Utforska i vy</h2>
+            <h2 data-i18n="explorer.title">Utforska i vy</h2>
             <p id="explorer-meta" class="muted small">0 kameror</p>
           </div>
           <div class="row">
             <select id="explorer-sort" class="btn map-select" aria-label="Sortering">
-              <option value="distance">Närmast centrum</option>
-              <option value="name">Namn</option>
-              <option value="stable">Stabilast</option>
+              <option value="distance" data-i18n="explorer.sortDistance">Närmast centrum</option>
+              <option value="name" data-i18n="explorer.sortName">Namn</option>
+              <option value="stable" data-i18n="explorer.sortStable">Stabilast</option>
             </select>
-            <button id="explorer-close" class="btn" type="button">Stäng</button>
+            <button id="explorer-close" class="btn" type="button" data-i18n="common.close">Stäng</button>
           </div>
         </div>
         <div id="explorer-list" class="explorer-list"></div>
       </aside>
       <div class="map-hud" id="map-hud">
-        <div class="hud-pill"><span class="hud-dot traffic"></span><strong id="hud-traffic">0</strong><span>trafik</span></div>
-        <div class="hud-pill"><span class="hud-dot safety"></span><strong id="hud-safety">0</strong><span>säkerhet</span></div>
-        <div class="hud-pill"><span class="hud-dot webcam"></span><strong id="hud-webcam">0</strong><span>webb</span></div>
-        <div class="hud-pill hud-huts hidden" id="hud-huts-pill"><span class="hud-dot huts"></span><strong id="hud-huts">0</strong><span>stugor</span></div>
-        <div class="hud-pill hud-total"><strong id="hud-total">0</strong><span>i vy</span></div>
+        <div class="hud-pill"><span class="hud-dot traffic"></span><strong id="hud-traffic">0</strong><span data-i18n="hud.traffic">trafik</span></div>
+        <div class="hud-pill"><span class="hud-dot safety"></span><strong id="hud-safety">0</strong><span data-i18n="hud.safety">säkerhet</span></div>
+        <div class="hud-pill"><span class="hud-dot webcam"></span><strong id="hud-webcam">0</strong><span data-i18n="hud.webcam">webb</span></div>
+        <div class="hud-pill hud-huts hidden" id="hud-huts-pill"><span class="hud-dot huts"></span><strong id="hud-huts">0</strong><span data-i18n="hud.huts">stugor</span></div>
+        <div class="hud-pill hud-total"><strong id="hud-total">0</strong><span data-i18n="hud.inView">i vy</span></div>
       </div>
       <section id="multi-view" class="multi-view hidden" aria-label="Multivisning">
         <div class="multi-head">
           <div>
-            <h2>Multivisning</h2>
+            <h2 data-i18n="multi.title">Multivisning</h2>
             <p id="multi-sub">0 kameror</p>
           </div>
           <div class="multi-actions">
-            <button id="multi-refresh-all" class="btn">Uppdatera alla</button>
-            <button id="multi-fullscreen" class="btn">Helskärm</button>
-            <button id="multi-close" class="btn">Stäng</button>
+            <button id="multi-refresh-all" class="btn" data-i18n="multi.refreshAll">Uppdatera alla</button>
+            <button id="multi-fullscreen" class="btn" data-i18n="popup.fullscreen">Helskärm</button>
+            <button id="multi-close" class="btn" data-i18n="common.close">Stäng</button>
           </div>
         </div>
         <div id="multi-grid" class="multi-grid"></div>
@@ -312,14 +313,14 @@
   </div>
 
   <svg width="0" height="0" style="position:absolute"><filter id="cam-sharpen"><feConvolveMatrix order="3" kernelMatrix="0 -1 0 -1 5 -1 0 -1 0" divisor="1"/></filter></svg>
-  <button id="fs-enhance" class="fs-enhance hidden" type="button">Förbättra bild</button>
+  <button id="fs-enhance" class="fs-enhance hidden" type="button" data-i18n="viewer.enhance">Förbättra bild</button>
   <div id="img-viewer" class="img-viewer hidden" aria-hidden="true">
     <div class="img-viewer-bar">
       <div id="img-viewer-title" class="img-viewer-title"></div>
       <div class="img-viewer-actions">
-        <a id="img-viewer-open" class="cam-btn" href="#" target="_blank" rel="noopener">Öppna källa</a>
-        <button id="img-viewer-reset" class="cam-btn" type="button">Återställ</button>
-        <button id="img-viewer-close" class="cam-btn" type="button">Stäng</button>
+        <a id="img-viewer-open" class="cam-btn" href="#" target="_blank" rel="noopener" data-i18n="viewer.openSource">Öppna källa</a>
+        <button id="img-viewer-reset" class="cam-btn" type="button" data-i18n="viewer.reset">Återställ</button>
+        <button id="img-viewer-close" class="cam-btn" type="button" data-i18n="common.close">Stäng</button>
       </div>
     </div>
     <div id="img-viewer-stage" class="img-viewer-stage"><img id="img-viewer-img" alt="" /></div>
@@ -327,28 +328,28 @@
   </div>
   <div id="onboarding-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Välkommen">
     <div class="modal-card">
-      <div class="modal-head"><h2>Välkommen till SweMaps</h2><button id="onboarding-close" class="btn" type="button">Kom igång</button></div>
+      <div class="modal-head"><h2 data-i18n="onboarding.title">Välkommen till SweMaps</h2><button id="onboarding-close" class="btn" type="button" data-i18n="onboarding.start">Kom igång</button></div>
       <div class="modal-body">
-        <p class="muted">Snabb karta över svenska trafik- och webbkameror.</p>
-        <div class="shortcut-row"><kbd>/</kbd><span>Sök kameror och platser</span></div>
-        <div class="shortcut-row"><kbd>R</kbd><span>Slumpa en kamera i vyn</span></div>
-        <div class="shortcut-row"><kbd>T</kbd><span>Växla mörkt/ljust läge</span></div>
-        <div class="shortcut-row"><kbd>S</kbd><span>Dela aktuell vy</span></div>
-        <p class="muted small">Tips: Skåne visas först för snabb start. Välj län eller "Visa alla län" för mer.</p>
+        <p class="muted" data-i18n="onboarding.desc">Snabb karta över svenska trafik- och webbkameror.</p>
+        <div class="shortcut-row"><kbd>/</kbd><span data-i18n="onboarding.shortcutSearch">Sök kameror och platser</span></div>
+        <div class="shortcut-row"><kbd>R</kbd><span data-i18n="onboarding.shortcutRandom">Slumpa en kamera i vyn</span></div>
+        <div class="shortcut-row"><kbd>T</kbd><span data-i18n="onboarding.shortcutTheme">Växla mörkt/ljust läge</span></div>
+        <div class="shortcut-row"><kbd>S</kbd><span data-i18n="onboarding.shortcutShare">Dela aktuell vy</span></div>
+        <p class="muted small" data-i18n="onboarding.tipSkane">Tips: Skåne visas först för snabb start. Välj län eller "Visa alla län" för mer.</p>
       </div>
     </div>
   </div>
   <div id="shortcuts-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Kortkommandon">
     <div class="modal-card">
-      <div class="modal-head"><h2>Kortkommandon</h2><button id="shortcuts-close" class="btn" type="button">Stäng</button></div>
+      <div class="modal-head"><h2 data-i18n="shortcuts.title">Kortkommandon</h2><button id="shortcuts-close" class="btn" type="button" data-i18n="common.close">Stäng</button></div>
       <div class="modal-body">
-        <div class="shortcut-row"><kbd>/</kbd><span>Fokusera sök</span></div>
-        <div class="shortcut-row"><kbd>T</kbd><span>Byt mörkt/ljust läge</span></div>
-        <div class="shortcut-row"><kbd>S</kbd><span>Kopiera delbar länk</span></div>
-        <div class="shortcut-row"><kbd>R</kbd><span>Slumpa kamera i vy</span></div>
-        <div class="shortcut-row"><kbd>F</kbd><span>Visa/dölj filterpanel (mobil: meny)</span></div>
-        <div class="shortcut-row"><kbd>?</kbd><span>Visa denna hjälp</span></div>
-        <div class="shortcut-row"><kbd>Esc</kbd><span>Stäng dialoger/multivisning</span></div>
+        <div class="shortcut-row"><kbd>/</kbd><span data-i18n="shortcuts.focusSearch">Fokusera sök</span></div>
+        <div class="shortcut-row"><kbd>T</kbd><span data-i18n="shortcuts.theme">Byt mörkt/ljust läge</span></div>
+        <div class="shortcut-row"><kbd>S</kbd><span data-i18n="shortcuts.share">Kopiera delbar länk</span></div>
+        <div class="shortcut-row"><kbd>R</kbd><span data-i18n="shortcuts.random">Slumpa kamera i vy</span></div>
+        <div class="shortcut-row"><kbd>F</kbd><span data-i18n="shortcuts.filter">Visa/dölj filterpanel (mobil: meny)</span></div>
+        <div class="shortcut-row"><kbd>?</kbd><span data-i18n="shortcuts.help">Visa denna hjälp</span></div>
+        <div class="shortcut-row"><kbd>Esc</kbd><span data-i18n="shortcuts.closeDialogs">Stäng dialoger/multivisning</span></div>
       </div>
     </div>
   </div>
@@ -376,7 +377,7 @@ if ('serviceWorker' in navigator) {
 
   <div id="whatsnew-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Vad är nytt">
     <div class="modal-card">
-      <div class="modal-head"><h2>Vad är nytt</h2><button id="whatsnew-close" class="btn" aria-label="Stäng">✕</button></div>
+      <div class="modal-head"><h2 data-i18n="whatsnew.title">Vad är nytt</h2><button id="whatsnew-close" class="btn" aria-label="Stäng">✕</button></div>
       <div style="padding:14px 16px;font-size:0.9rem;line-height:1.5">
         <ul style="margin:0;padding-left:18px">
           <li>SV/EN språkväxlare</li>
@@ -387,6 +388,6 @@ if ('serviceWorker' in navigator) {
       </div>
     </div>
   </div>
-  <script src="app.js?v=mega-26"></script>
+  <script src="app.js?v=mega-28"></script>
 </body>
 </html>
