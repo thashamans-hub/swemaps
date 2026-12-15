@@ -175,9 +175,22 @@ const HUTS_URL = './data/osm-huts.json';
       'fav.title':'Favorites','fav.export':'Export','fav.import':'Import','fav.clear':'Clear','fav.none':'No favorites yet. Open a camera and click "☆ Favorite".',
       'recent.title':'Recently viewed','recent.clear':'Clear','recent.none':'No viewed cameras yet.',
       'live.title':'Live Pulse','live.desc':'Auto-refresh visible camera images and monitor in real time.','live.toggle':'Live Pulse (auto-refresh)',
-      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.','fav.clearBroken':'Clear broken','msg.noBrokenFavs':'No broken favorites.','msg.removedBrokenFavs':'Removed broken favorites.','popup.fullscreen':'Fullscreen','popup.active':'Active','popup.inactive':'Inactive','popup.direction':'Direction','popup.noImage':'No image available','popup.updated':'Update',
+      'live.interval':'Interval','live.notify':'Enable notifications','live.refresh':'Refresh view','live.off':'Off','live.watchFavs':'Watch favorites (notify on issues)','popup.fav':'☆ Favorite','popup.multi':'Add to multi view','popup.copyLink':'Copy link','popup.report':'Report issue','popup.copyCoord':'Copy coordinate','popup.gmaps':'Google Maps','popup.website':'Website','popup.refresh':'Refresh image','popup.open':'Open','popup.safetyNoImg':'Speed camera location - no live image in source.','popup.broken':'Not responding (health check)','popup.responds':'Responding','msg.copiedCoords':'Coordinates copied.','msg.copiedLink':'Camera link copied.','msg.copyFail':'Could not copy link.','msg.refreshed':'Refreshed camera images.','fav.clearBroken':'Clear broken','msg.noBrokenFavs':'No broken favorites.','msg.removedBrokenFavs':'Removed {n} broken favorite(s).','popup.fullscreen':'Fullscreen','popup.active':'Active','popup.inactive':'Inactive','popup.direction':'Direction','popup.noImage':'No image available','popup.updated':'Update',
       'multi.title':'Multi view','multi.desc':'Add cameras from the map to watch several at once.','multi.open':'Open multi view','multi.none':'0 cameras selected',
-      'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km','near.unsupported':'Geolocation is not supported.','near.locating':'Getting your position...','near.ok':'Showing cameras near you.','near.fail':'Could not get position.','near.noRadius':'No radius','near.youAreHere':'You are here','huts.title':'Outdoors (OSM)','huts.desc':'Cabins & wind shelters across Sweden. Loads only when you enable the layer.','huts.toggle':'Cabins & wind shelters','huts.loading':'Loading...','huts.loadFail':'Could not load','hud.traffic':'traffic','hud.safety':'safety','hud.webcam':'web','hud.huts':'cabins','hud.inView':'in view','category.road':'Road/traffic','category.harbor':'Harbor/marina','category.ski':'Ski/mountain','category.city':'City/square','category.nature':'Nature/weather','category.other':'Other','common.close':'Close','common.unknown':'Unknown','common.camera':'Camera','fav.desc':'Save cameras you want to find quickly.','api.tvPlaceholder':'Paste your key','api.windyPlaceholder':'Paste your Windy key','filter.searchPlaceholder':'e.g. Stockholm, E4, Gothenburg','filter.proxyPlaceholder':'e.g. https://wsrv.nl/?url=','map.menu':'☰ Menu','map.explore':'🧭 Explore','explorer.title':'Explore in view','explorer.empty':'No cameras in current view.','explorer.sortDistance':'Nearest centre','explorer.sortName':'Name','explorer.sortStable':'Most stable','shortcuts.title':'Keyboard shortcuts','shortcuts.focusSearch':'Focus search','shortcuts.theme':'Toggle dark/light mode','shortcuts.share':'Copy shareable link','shortcuts.random':'Random camera in view','shortcuts.filter':'Show/hide filter panel (mobile: menu)','shortcuts.help':'Show this help','shortcuts.closeDialogs':'Close dialogs/multi view','onboarding.start':'Get started','onboarding.desc':'Fast map of Swedish traffic and webcams.','stats.total':'Total','stats.selectedCounties':'Selected counties','stats.allCounties':'All','health.ok':'OK','health.down':'Down','health.unstable':'Unstable','live.onStatus':'On · every {s}s','overlay.loadingCameras':'Loading cameras...','multi.count':'{n} cameras','multi.remove':'Remove','popup.noPreview':'No preview available','popup.imgLoadFail':'Could not load image','viewer.enhance':'Enhance image','viewer.normalImage':'Normal image','fav.alertProblems':'{n} watched favorite(s) have problems.','status.version':'Version {version}','search.metaCount':'{n} cameras in view',"whatsnew.title":"What's new",'stats.traffic':'Traffic','stats.safety':'Safety','stats.web':'Web','stats.favorites':'Favorites','onboarding.shortcutSearch':'Search cameras and places','onboarding.shortcutRandom':'Random camera in view','onboarding.shortcutTheme':'Toggle dark/light mode','onboarding.shortcutShare':'Share current view','onboarding.tipSkane':'Tip: Skåne loads first for a fast start. Choose counties or “Show all counties” for more.','onboarding.title':'Welcome to SweMaps','map.styleLabel':'Map style','lan.bannerOnlySkane':'Showing only Skåne – click to show all counties','multi.refreshAll':'Refresh all','viewer.openSource':'Open source','viewer.reset':'Reset','footer.attribution':'Map data © OpenStreetMap contributors. Traffic cameras © Trafikverket. Webcams from OpenStreetMap tags.'
+      'status.title':'Status','near.title':'Near me','near.btn':'Near me','near.radius':'Radius','near.off':'Off','near.km':'km','near.unsupported':'Geolocation is not supported.','near.locating':'Getting your position...','near.ok':'Showing cameras near you.','near.fail':'Could not get position.','near.noRadius':'No radius','near.youAreHere':'You are here','huts.title':'Outdoors (OSM)','huts.desc':'Cabins & wind shelters across Sweden. Loads only when you enable the layer.','huts.toggle':'Cabins & wind shelters','huts.loading':'Loading...','huts.loadFail':'Could not load','hud.traffic':'traffic','hud.safety':'safety','hud.webcam':'web','hud.huts':'cabins','hud.inView':'in view','category.road':'Road/traffic','category.harbor':'Harbor/marina','category.ski':'Ski/mountain','category.city':'City/square','category.nature':'Nature/weather','category.other':'Other','common.close':'Close','common.unknown':'Unknown','common.camera':'Camera','fav.desc':'Save cameras you want to find quickly.','api.tvPlaceholder':'Paste your key','api.windyPlaceholder':'Paste your Windy key','filter.searchPlaceholder':'e.g. Stockholm, E4, Gothenburg','filter.proxyPlaceholder':'e.g. https://wsrv.nl/?url=','map.menu':'☰ Menu','map.explore':'🧭 Explore','explorer.title':'Explore in view','explorer.empty':'No cameras in current view.','explorer.sortDistance':'Nearest centre','explorer.sortName':'Name','explorer.sortStable':'Most stable','shortcuts.title':'Keyboard shortcuts','shortcuts.focusSearch':'Focus search','shortcuts.theme':'Toggle dark/light mode','shortcuts.share':'Copy shareable link','shortcuts.random':'Random camera in view','shortcuts.filter':'Show/hide filter panel (mobile: menu)','shortcuts.help':'Show this help','shortcuts.closeDialogs':'Close dialogs/multi view','onboarding.start':'Get started','onboarding.desc':'Fast map of Swedish traffic and webcams.','stats.total':'Total','stats.selectedCounties':'Selected counties','stats.allCounties':'All','health.ok':'OK','health.down':'Down','health.unstable':'Unstable','live.onStatus':'On · every {s}s','overlay.loadingCameras':'Loading cameras...','multi.count':'{n} cameras','multi.remove':'Remove','popup.noPreview':'No preview available','popup.imgLoadFail':'Could not load image','viewer.enhance':'Enhance image','viewer.normalImage':'Normal image','fav.alertProblems':'{n} watched favorite(s) have problems.','status.version':'Version {version}','search.metaCount':'{n} cameras in view',"whatsnew.title":"What's new",'stats.traffic':'Traffic','stats.safety':'Safety','stats.web':'Web','stats.favorites':'Favorites','onboarding.shortcutSearch':'Search cameras and places','onboarding.shortcutRandom':'Random camera in view','onboarding.shortcutTheme':'Toggle dark/light mode','onboarding.shortcutShare':'Share current view','onboarding.tipSkane':'Tip: Skåne loads first for a fast start. Choose counties or “Show all counties” for more.','onboarding.title':'Welcome to SweMaps','map.styleLabel':'Map style','lan.bannerOnlySkane':'Showing only Skåne – click to show all counties','multi.refreshAll':'Refresh all','viewer.openSource':'Open source','viewer.reset':'Reset','footer.attribution':'Map data © OpenStreetMap contributors. Traffic cameras © Trafikverket. Webcams from OpenStreetMap tags.',
+      'msg.randomNone':'No cameras in view to pick.','msg.randomOk':'Picked a random camera in view.','msg.filtersReset':'Filters reset.','msg.copyLinkPrompt':'Copy the link:','msg.copyCoordsPrompt':'Copy coordinates:','msg.newVersion':'New version available – reload the page.',
+      'live.notifyUnsupported':'Notifications are not supported in this browser.','live.notifyGranted':'Notifications enabled.','live.notifyDenied':'Notification permission denied or dismissed.','live.lastAgo':' · last {ago}s ago',
+      'fav.exported':'Favorites exported.','fav.imported':'Favorites imported.','fav.importFail':'Import failed.','fav.removeAria':'Remove favorite',
+      'toolbar.theme.darkOn':'Dark mode on','toolbar.theme.lightOn':'Light mode on','toolbar.shareTitle':'Copy link (S)','toolbar.themeTitle':'Toggle theme (T)','toolbar.randomTitle':'Random camera (R)','toolbar.shortcutsTitle':'Keyboard shortcuts (?)','toolbar.langTitle':'Switch language (SV/EN)',
+      'cams.kindSafety':'Traffic safety camera','cams.kindWebcam':'Webcam','cams.trafficShort':'Traffic camera',
+      'popup.county':'County:','popup.checkedAt':'Checked:','popup.sources':'Sources:','popup.noUrl':'No URL','popup.stillImage':'Still image','popup.embed':'Embed/stream',
+      'multi.empty':'No cameras selected yet. Click a camera on the map and choose "Add to multi view".','multi.countSelected':'{n} cameras selected',
+      'huts.feeMaybe':'May require a fee','huts.feeFree':'Free of charge','huts.inDb':'{n} in database',
+      'explorer.meta':'{n} cameras in view','explorer.metaMore':'(showing {shown})','explorer.kindTraffic':'Traffic camera','explorer.kindSafety':'Traffic safety','explorer.kindWebcam':'Webcam',
+      'search.metaFor':'for "{q}"','search.metaBrokenHidden':'broken hidden','search.metaImageOnly':'image only','search.metaFavsOnly':'favorites',
+      'viewer.imgLoadFail':'Could not load the image. Try refreshing or open the source.','viewer.meta':'Shown: {time} | Scroll to zoom, drag to pan',
+      'overlay.loadingMap':'Loading map…','map.styleAuto':'Map: Auto','map.styleLight':'Map: Light','map.styleDark':'Map: Dark','map.styleSatellite':'Map: Satellite',
+      'whatsnew.item1':'SV/EN language switcher','whatsnew.item2':'Near me + radius filter (saved in the link)','whatsnew.item3':'Live Pulse + watch favorites','whatsnew.item4':'Better health badges, performance and CI/E2E'
     }
   };
   function t(key, fallback='', vars) {
@@ -212,6 +225,10 @@ const HUTS_URL = './data/osm-huts.json';
     });
     if (els.langToggle) els.langToggle.textContent = lang === 'sv' ? 'EN' : 'SV';
     if (els.themeToggle) els.themeToggle.textContent = state.dark ? t('toolbar.theme.light','Ljust läge') : t('toolbar.theme.dark','Mörkt läge');
+    // Dynamic counters/labels are set from JS (they carry {n} or state);
+    // refresh them so a language switch does not leave stale text behind.
+    updateMultiMeta();
+    updateFsEnhance();
   }
   // --- Utilities ---
   function log(message, type = 'info') {
@@ -468,31 +485,31 @@ const HUTS_URL = './data/osm-huts.json';
   function mediaHtml(cam, large = false) {
     const url = cam.url || '';
     const safeUrl = /^https?:\/\//i.test(url) ? url : '';
-    const name = escapeHtml(cam.name || 'Kamera');
-    if (!safeUrl) return `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
+    const name = escapeHtml(cam.name || t('common.camera','Kamera'));
+    if (!safeUrl) return `<div class="no-img">${t('popup.noPreview','Ingen förhandsvisning tillgänglig')}</div>`;
     if (cam.kind === 'traffic' || isImageUrl(safeUrl)) {
       const cls = large ? 'cam-img cam-img-large' : 'cam-img';
-      return `<img class="${cls}" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+      return `<img class="${cls}" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>${escapeHtml(t('popup.imgLoadFail','Kunde inte ladda bild'))}</div>'">`;
     }
     return `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
   }
 
   function updateMultiMeta() {
     const n = state.multi.length;
-    if (els.multiCount) els.multiCount.textContent = `${n} kameror valda`;
-    if (els.multiSub) els.multiSub.textContent = `${n} kameror`;
+    if (els.multiCount) els.multiCount.textContent = t('multi.countSelected','{n} kameror valda',{n});
+    if (els.multiSub) els.multiSub.textContent = t('multi.count','{n} kameror',{n});
   }
 
   function renderMulti() {
     updateMultiMeta();
     if (!els.multiGrid) return;
     if (!state.multi.length) {
-      els.multiGrid.innerHTML = `<div class="muted">Inga kameror valda ännu. Klicka på en kamera i kartan och välj "Lägg till i multivisning".</div>`;
+      els.multiGrid.innerHTML = `<div class="muted">${t('multi.empty','Inga kameror valda ännu. Klicka på en kamera i kartan och välj "Lägg till i multivisning".')}</div>`;
       return;
     }
     els.multiGrid.innerHTML = state.multi.map((cam) => {
       const key = escapeHtml(camKey(cam));
-      const name = escapeHtml(cam.name || 'Kamera');
+      const name = escapeHtml(cam.name || t('common.camera','Kamera'));
       const meta = escapeHtml([cam.kindLabel, cam.location].filter(Boolean).join(' · '));
       const mKind = (cam.kind === 'traffic' || isImageUrl(cam.url || '')) ? 'image' : 'iframe';
       return `<article class="multi-card" data-key="${key}">
@@ -503,7 +520,7 @@ const HUTS_URL = './data/osm-huts.json';
           <div class="multi-card-actions">
             <button class="btn small" data-action="refresh" data-key="${key}">${t('popup.updated','Uppdatera')}</button>
             <button class="btn small" data-action="fullscreen" data-key="${key}">${t('popup.fullscreen','Helskärm')}</button>
-            <button class="btn small danger" data-action="remove" data-key="${key}">Ta bort</button>
+            <button class="btn small danger" data-action="remove" data-key="${key}">${t('multi.remove','Ta bort')}</button>
           </div>
         </div>
       </article>`;
@@ -548,13 +565,13 @@ const HUTS_URL = './data/osm-huts.json';
   function rebuildMedia(container) {
     const src = container?.getAttribute('data-src') || '';
     const kind = container?.getAttribute('data-kind') || 'image';
-    const title = container?.getAttribute('data-title') || 'Kamera';
+    const title = container?.getAttribute('data-title') || t('common.camera','Kamera');
     if (!src) return false;
     if (kind === 'iframe') {
       container.innerHTML = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(withFreshSrc(src))}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${escapeHtml(title)}"></iframe></div>`;
       return true;
     }
-    container.innerHTML = `<img class="cam-img cam-img-large" src="${escapeHtml(withFreshSrc(src))}" alt="${escapeHtml(title)}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+    container.innerHTML = `<img class="cam-img cam-img-large" src="${escapeHtml(withFreshSrc(src))}" alt="${escapeHtml(title)}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>${escapeHtml(t('popup.imgLoadFail','Kunde inte ladda bild'))}</div>'">`;
     return true;
   }
 
@@ -606,7 +623,7 @@ const HUTS_URL = './data/osm-huts.json';
       btn.classList.add('hidden');
       if (btn.parentElement !== document.body) document.body.appendChild(btn);
     }
-    btn.textContent = img?.classList.contains('enhanced') ? 'Normal bild' : 'Förbättra bild';
+    btn.textContent = img?.classList.contains('enhanced') ? t('viewer.normalImage','Normal bild') : t('viewer.enhance','Förbättra bild');
   }
 
   // --- Image viewer ---
@@ -621,11 +638,11 @@ const HUTS_URL = './data/osm-huts.json';
   function openImageViewer(src, title, openUrl) {
     if (!imgViewer || !imgViewerImg) return;
     iv.scale = 1; iv.x = 0; iv.y = 0; applyIv();
-    imgViewerImg.onerror = () => { imgViewerMeta.textContent = 'Kunde inte ladda bilden. Försök uppdatera eller öppna källan.'; };
+    imgViewerImg.onerror = () => { imgViewerMeta.textContent = t('viewer.imgLoadFail','Kunde inte ladda bilden. Försök uppdatera eller öppna källan.'); };
     imgViewerImg.src = src || '';
-    imgViewerImg.alt = title || 'Kamera';
-    imgViewerTitle.textContent = title || 'Kamera';
-    imgViewerMeta.textContent = `Visad: ${new Date().toLocaleString('sv-SE')} | Scrolla för zoom, dra för att panorera`;
+    imgViewerImg.alt = title || t('common.camera','Kamera');
+    imgViewerTitle.textContent = title || t('common.camera','Kamera');
+    imgViewerMeta.textContent = t('viewer.meta','Visad: {time} | Scrolla för zoom, dra för att panorera',{time:new Date().toLocaleString('sv-SE')});
     if (imgViewerOpen) { imgViewerOpen.href = openUrl || src || '#'; imgViewerOpen.style.display = (openUrl||src) ? '' : 'none'; }
     imgViewer.classList.remove('hidden');
     imgViewer.setAttribute('aria-hidden','false');
@@ -660,6 +677,8 @@ const HUTS_URL = './data/osm-huts.json';
   });
 
   window.SweMaps = {
+    // Exposed so the inline service-worker toast in index.html can translate.
+    t,
     debugFocus(lat,lon,kind,id){ focusCamPos(lat,lon,kind,id); },
     addToMultiById(id, kind) {
       let cam = null;
@@ -686,13 +705,13 @@ const HUTS_URL = './data/osm-huts.json';
       const media = popup?.querySelector('.cam-media, .cam-img, .cam-embed-wrap, .cam-embed');
       if (!media) return;
       const img = media.matches('img') ? media : media.querySelector('img');
-      if (img) { openImageViewer(img.currentSrc || img.src, media.getAttribute('data-title') || img.alt || 'Kamera', media.getAttribute('data-src') || img.src); return; }
+      if (img) { openImageViewer(img.currentSrc || img.src, media.getAttribute('data-title') || img.alt || t('common.camera','Kamera'), media.getAttribute('data-src') || img.src); return; }
       fullscreenElement(media.tagName === 'IFRAME' ? media.parentElement : media);
     },
     async copyCoords(lat, lon) {
       const txt = `${lat}, ${lon}`;
       try { await navigator.clipboard.writeText(txt); log(t('msg.copiedCoords','Koordinater kopierade.'), 'ok'); showToast(t('msg.copiedCoords','Koordinater kopierade.')); }
-      catch (_) { prompt('Kopiera koordinater:', txt); }
+      catch (_) { prompt(t('msg.copyCoordsPrompt','Kopiera koordinater:'), txt); }
     },
     async copyCamLink(kind, id) {
       try {
@@ -779,8 +798,8 @@ const HUTS_URL = './data/osm-huts.json';
     const health = camHealthLabel(cam);
     const metaParts = [active, loc, dir, time, health].filter(Boolean);
     const img = safePhoto
-      ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>Bild kunde inte laddas</div>'">`
-      : `<div class="no-img">Ingen bild tillgänglig</div>`;
+      ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>${escapeHtml(t('popup.imgLoadFail','Kunde inte ladda bild'))}</div>'">`
+      : `<div class="no-img">${t('popup.noImage','Ingen bild tillgänglig')}</div>`;
     const mediaWrap = `<div class="cam-media" data-src="${escapeHtml(safePhoto)}" data-kind="image" data-title="${name}">${img}</div>`;
     const id = escapeHtml(String(cam.Id || ''));
     const pos = parseWGS84(cam.Geometry?.WGS84);
@@ -789,7 +808,7 @@ const HUTS_URL = './data/osm-huts.json';
     return `<div class="cam-popup cam-popup-large">
       ${mediaWrap}
       <div class="cam-body">
-        <div class="cam-kind traffic">${t('cams.traffic','Trafikkamera')}</div>
+        <div class="cam-kind traffic">${t('cams.trafficShort','Trafikkamera')}</div>
         <h3>${name}</h3>
         ${desc ? `<p>${desc}</p>` : ''}
         ${metaParts.length ? `<div class="meta">${escapeHtml(metaParts.join(' · '))}</div>` : ''}
@@ -834,17 +853,17 @@ const HUTS_URL = './data/osm-huts.json';
 
   function safetyPopup(cam) {
     const name = escapeHtml(cam.Name || cam.Id || 'Trafiksäkerhetskamera');
-    const bearing = cam.Bearing != null ? `Riktning: ${escapeHtml(cam.Bearing)}°` : '';
-    const county = Array.isArray(cam.CountyNo) && cam.CountyNo.length ? `Län: ${cam.CountyNo.map(escapeHtml).join(', ')}` : '';
+    const bearing = cam.Bearing != null ? `${t('popup.direction','Riktning')}: ${escapeHtml(cam.Bearing)}°` : '';
+    const county = Array.isArray(cam.CountyNo) && cam.CountyNo.length ? `${t('popup.county','Län:')} ${cam.CountyNo.map(escapeHtml).join(', ')}` : '';
     const meta = [county, bearing].filter(Boolean).join(' · ');
     const id = escapeHtml(String(cam.Id || ''));
     const pos = parseWGS84(cam.Geometry?.WGS84);
     const gmaps = pos ? `https://www.google.com/maps?q=${encodeURIComponent(pos.lat+','+pos.lon)}` : '';
     const coordsBtn = pos ? `<button class="cam-btn" onclick="SweMaps.copyCoords(${pos.lat},${pos.lon})">${t('popup.copyCoord','Kopiera koordinat')}</button><a class="cam-btn" href="${gmaps}" target="_blank" rel="noopener">${t('popup.gmaps','Google Maps')}</a><a class="cam-btn" href="${streetViewUrl(pos.lat,pos.lon)}" target="_blank" rel="noopener">Street View</a>` : '';
     return `<div class="cam-popup cam-popup-large">
-      <div class="no-img">Ingen livebild tillgänglig (hastighetskamera)</div>
+      <div class="no-img">${t('popup.safetyNoImg','Ingen livebild tillgänglig (hastighetskamera)')}</div>
       <div class="cam-body">
-        <div class="cam-kind traffic" style="color:#92400e">Trafiksäkerhetskamera</div>
+        <div class="cam-kind traffic" style="color:#92400e">${t('cams.kindSafety','Trafiksäkerhetskamera')}</div>
         <h3>${name}</h3>
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
         <div class="popup-tools">
@@ -1045,12 +1064,12 @@ out center tags;`;
   }
 
   function camStatusLabel(cam) {
-    if (cam.kind === 'traffic') return cam.Active === false ? 'Inaktiv' : 'Trafikkamera';
-    if (cam.kind === 'safety') return 'Trafiksäkerhetskamera';
+    if (cam.kind === 'traffic') return cam.Active === false ? t('popup.inactive','Inaktiv') : t('cams.trafficShort','Trafikkamera');
+    if (cam.kind === 'safety') return t('cams.kindSafety','Trafiksäkerhetskamera');
     const u = String(cam.url || '');
-    if (!u) return 'Ingen URL';
-    if (isImageUrl(u)) return 'Stillbild';
-    return 'Embed/ström';
+    if (!u) return t('popup.noUrl','Ingen URL');
+    if (isImageUrl(u)) return t('popup.stillImage','Stillbild');
+    return t('popup.embed','Embed/ström');
   }
 
   function webcamPopup(cam) {
@@ -1064,18 +1083,18 @@ out center tags;`;
     const h = state.health[camHealthId(cam)];
     const checked = h?.checkedAt ? new Date(h.checkedAt * 1000).toLocaleString('sv-SE') : '';
     const status = camStatusLabel(cam);
-    const meta = [op, status, health, checked ? `Kontrollerad: ${checked}` : ''].filter(Boolean).join(' · ');
+    const meta = [op, status, health, checked ? `${t('popup.checkedAt','Kontrollerad:')} ${checked}` : ''].filter(Boolean).join(' · ');
     const sources = Array.isArray(cam.sources) ? cam.sources.filter(s => s && s.label) : [];
-    const sourcesHtml = sources.length ? `<div class="meta">Källor: ${sources.map(s => escapeHtml(s.label)).filter((v,i,a)=>a.indexOf(v)===i).join(', ')}</div>` : '';
+    const sourcesHtml = sources.length ? `<div class="meta">${t('popup.sources','Källor:')} ${sources.map(s => escapeHtml(s.label)).filter((v,i,a)=>a.indexOf(v)===i).join(', ')}</div>` : '';
     const id = escapeHtml(String(cam.id || ''));
     const reportUrl = escapeHtml(reportCamUrl(cam));
 
-    let media = `<div class="no-img">Ingen förhandsvisning tillgänglig</div>`;
+    let media = `<div class="no-img">${t('popup.noPreview','Ingen förhandsvisning tillgänglig')}</div>`;
     let mediaKind = 'image';
     if (safeUrl) {
       if (isImageUrl(safeUrl) || cam.kind === 'traffic') {
         mediaKind = 'image';
-        media = `<img class="cam-img cam-img-large" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>Kunde inte ladda bild</div>'">`;
+        media = `<img class="cam-img cam-img-large" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>${escapeHtml(t('popup.imgLoadFail','Kunde inte ladda bild'))}</div>'">`;
       } else {
         mediaKind = 'iframe';
         media = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
@@ -1085,7 +1104,7 @@ out center tags;`;
     return `<div class="cam-popup cam-popup-large">
       <div class="cam-media" data-src="${escapeHtml(safeUrl)}" data-kind="${mediaKind}" data-title="${name}">${media}</div>
       <div class="cam-body">
-        <div class="cam-kind webcam">Webbkamera</div>
+        <div class="cam-kind webcam">${t('cams.kindWebcam','Webbkamera')}</div>
         <h3>${name}</h3>
         ${desc ? `<p>${desc}</p>` : ''}
         ${meta ? `<div class="meta">${escapeHtml(meta)}</div>` : ''}
@@ -1208,8 +1227,8 @@ out center tags;`;
     const typeLabel = escapeHtml(h.type || 'Skydd');
     const desc = h.description ? `<p>${escapeHtml(h.description)}</p>` : '';
     const op = h.operator ? `<div class="meta">${escapeHtml(h.operator)}</div>` : '';
-    const fee = h.fee === 'yes' ? '<div class="meta" style="color:#b45309">Kan kräva avgift</div>' : (h.fee === 'no' ? '<div class="meta">Avgiftsfri</div>' : '');
-    const site = h.website && /^https?:/i.test(h.website) ? `<a class="cam-btn" href="${escapeHtml(h.website)}" target="_blank" rel="noopener">Webbplats</a>` : '';
+    const fee = h.fee === 'yes' ? `<div class="meta" style="color:#b45309">${t('huts.feeMaybe','Kan kräva avgift')}</div>` : (h.fee === 'no' ? `<div class="meta">${t('huts.feeFree','Avgiftsfri')}</div>` : '');
+    const site = h.website && /^https?:/i.test(h.website) ? `<a class="cam-btn" href="${escapeHtml(h.website)}" target="_blank" rel="noopener">${t('popup.website','Webbplats')}</a>` : '';
     const osm = h.osmUrl ? `<a class="cam-btn" href="${escapeHtml(h.osmUrl)}" target="_blank" rel="noopener">OpenStreetMap</a>` : '';
     return `<div class="cam-popup hut-popup">
       <div class="cam-body">
@@ -1220,7 +1239,7 @@ out center tags;`;
         <div class="popup-tools">
           <a class="cam-btn" href="${streetViewUrl(Number(h.lat), Number(h.lon))}" target="_blank" rel="noopener">Street View</a>
           <a class="cam-btn" href="https://www.google.com/maps?q=${encodeURIComponent(h.lat+','+h.lon)}" target="_blank" rel="noopener">Google Maps</a>
-          <button class="cam-btn" onclick="SweMaps.copyCoords(${Number(h.lat)},${Number(h.lon)})">Kopiera koordinat</button>
+          <button class="cam-btn" onclick="SweMaps.copyCoords(${Number(h.lat)},${Number(h.lon)})">${t('popup.copyCoord','Kopiera koordinat')}</button>
           ${site}${osm}
         </div>
       </div>
@@ -1240,7 +1259,7 @@ out center tags;`;
       state.huts = Array.isArray(d) ? d : [];
       state.hutsLoaded = true;
       log(`Laddade ${state.huts.length} stugor/vindskydd (OSM).`, 'ok');
-      updateHutsStatus(`${state.huts.length} i databasen`);
+      updateHutsStatus(t('huts.inDb','{n} i databasen',{n:state.huts.length}));
       return true;
     } catch (e) {
       log('Kunde inte ladda stugor/vindskydd: ' + e.message, 'error');
@@ -1338,8 +1357,8 @@ out center tags;`;
           const key = `${lat.toFixed(4)},${lon.toFixed(4)}|${normName(name).slice(0,40)}`;
           const urlKey = url.toLowerCase();
           let srcLabel = String(cam.description || cam.operator || cam.source || '').replace(/^Källa:\s*/i, '').trim();
-          if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || 'Okänd'; } catch (_) { srcLabel = 'Okänd'; } }
-          if (!srcLabel) srcLabel = 'Okänd';
+          if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || t('common.unknown','Okänd'); } catch (_) { srcLabel = t('common.unknown','Okänd'); } }
+          if (!srcLabel) srcLabel = t('common.unknown','Okänd');
           const existing = byKey.get(key) || (urlKey ? byUrl.get(urlKey) : undefined);
           if (existing) {
             existing.sources = existing.sources || [];
@@ -1378,8 +1397,8 @@ out center tags;`;
           const key = `${lat.toFixed(4)},${lon.toFixed(4)}|${normName(name).slice(0,40)}`;
           const urlKey = url.toLowerCase();
           let srcLabel = String(c.description||c.operator||c.source||'').replace(/^Källa:\s*/i,'').trim();
-          if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || 'Okänd'; } catch(_) { srcLabel='Okänd'; } }
-          if (!srcLabel) srcLabel = 'Okänd';
+          if (!srcLabel && url) { try { srcLabel = new URL(url).hostname || t('common.unknown','Okänd'); } catch(_) { srcLabel=t('common.unknown','Okänd'); } }
+          if (!srcLabel) srcLabel = t('common.unknown','Okänd');
           const existing = byKey.get(key) || merged.find(m => urlKey && String(m.url||'').toLowerCase() === urlKey);
           if (existing) {
             existing.sources = existing.sources || [];
@@ -1517,9 +1536,9 @@ out center tags;`;
   function camHealthLabel(cam) {
     const h = state.health[camHealthId(cam)];
     if (!h) return '';
-    if (h.stability === 'down') return 'Nere';
-    if (h.stability === 'unstable') return 'Instabil';
-    return h.ok ? 'Svarar' : 'Svarar ej';
+    if (h.stability === 'down') return t('health.down','Nere');
+    if (h.stability === 'unstable') return t('health.unstable','Instabil');
+    return h.ok ? t('health.ok','Svarar') : t('popup.broken','Svarar ej');
   }
   function checkFavoriteAlerts() {
     const broken = [];
@@ -1580,11 +1599,15 @@ out center tags;`;
   function renderFavs() {
     if (!els.favList) return;
     if (!state.favorites.length) { els.favList.innerHTML=escapeHtml(t('fav.none','Inga favoriter ännu.')); return; }
-    els.favList.innerHTML = state.favorites.slice(0,30).map(f=>`<div class="fav-item"><button data-fav-open="${escapeHtml(f.key)}">${escapeHtml(f.name)}</button><button class="fav-remove" data-fav-remove="${escapeHtml(f.key)}" aria-label="Ta bort favorit">×</button></div>`).join('');
+    // Dynamic content: drop data-i18n so applyLang does not wipe the list.
+    els.favList.removeAttribute('data-i18n');
+    els.favList.innerHTML = state.favorites.slice(0,30).map(f=>`<div class="fav-item"><button data-fav-open="${escapeHtml(f.key)}">${escapeHtml(f.name)}</button><button class="fav-remove" data-fav-remove="${escapeHtml(f.key)}" aria-label="${escapeHtml(t('fav.removeAria','Ta bort favorit'))}">×</button></div>`).join('');
   }
   function renderRecents() {
     if (!els.recentList) return;
-    if (!state.recents.length) { els.recentList.innerHTML='Inga visade kameror ännu.'; return; }
+    if (!state.recents.length) { els.recentList.innerHTML=escapeHtml(t('recent.none','Inga visade kameror ännu.')); return; }
+    // Dynamic content: drop data-i18n so applyLang does not wipe the list.
+    els.recentList.removeAttribute('data-i18n');
     els.recentList.innerHTML = state.recents.slice(0,15).map(f=>`<div class="fav-item"><button data-fav-open="${escapeHtml(f.key)}">${escapeHtml(f.name)}</button></div>`).join('');
   }
   function focusCamByKey(key) {
@@ -1634,7 +1657,7 @@ out center tags;`;
   }
   function randomVisibleCamera() {
     const cams = getVisibleCameras();
-    if (!cams.length) { showToast('Inga kameror i vy att slumpa.'); log('Inga kameror i vy att slumpa.', 'info'); return; }
+    if (!cams.length) { showToast(t('msg.randomNone','Inga kameror i vy att slumpa.')); log('Inga kameror i vy att slumpa.', 'info'); return; }
     const pick = cams[Math.floor(Math.random() * cams.length)];
     map.setView([pick.pos.lat, pick.pos.lon], Math.max(map.getZoom(), 13), { animate: true });
     setTimeout(() => {
@@ -1648,7 +1671,7 @@ out center tags;`;
       }
       if (best) { (pick.kind === 'traffic' ? trafficCluster : pick.kind === 'safety' ? safetyCluster : webcamCluster).zoomToShowLayer(best, () => best.openPopup()); }
     }, 350);
-    showToast('Slumpade en kamera i vy.');
+    showToast(t('msg.randomOk','Slumpade en kamera i vy.'));
   }
   function resetFilters() {
     state.search = ''; state.onlyImage = false; state.onlyFavs = false; state.hideBroken = false; state.sourceFilter = ''; state.categoryFilter = '';
@@ -1660,7 +1683,7 @@ out center tags;`;
     if (els.sourceFilter) els.sourceFilter.value = '';
     if (els.categoryFilter) els.categoryFilter.value = '';
     rerenderAll();
-    showToast('Filter återställda.');
+    showToast(t('msg.filtersReset','Filter återställda.'));
   }
 
   function camStability(cam) {
@@ -1675,7 +1698,7 @@ out center tags;`;
     const center = map.getCenter();
     const sort = els.explorerSort?.value || 'distance';
     const scored = cams.map(c => {
-      const name = c.cam.name || c.cam.Name || c.cam.id || c.cam.Id || 'Kamera';
+      const name = c.cam.name || c.cam.Name || c.cam.id || c.cam.Id || t('common.camera','Kamera');
       const d = center.distanceTo([c.pos.lat, c.pos.lon]);
       const stable = camStability(c.cam);
       return { ...c, name, d, stable };
@@ -1684,20 +1707,20 @@ out center tags;`;
     else if (sort === 'stable') scored.sort((a,b)=>b.stable - a.stable || a.d - b.d);
     else scored.sort((a,b)=>a.d - b.d);
     const top = scored.slice(0, 120);
-    if (els.explorerMeta) els.explorerMeta.textContent = `${cams.length} kameror i vy${cams.length>top.length ? ` (visar ${top.length})` : ''}`;
+    if (els.explorerMeta) els.explorerMeta.textContent = t('explorer.meta','{n} kameror i vy',{n:cams.length}) + (cams.length>top.length ? ` ${t('explorer.metaMore','(visar {shown})',{shown:top.length})}` : '');
     els.explorerList.innerHTML = top.map(c => {
       const h = state.health[camHealthId(c.cam)];
       const stab = h ? (h.stability || (h.ok ? 'stable':'down')) : '';
-      const label = stab === 'down' ? 'Nere' : stab === 'unstable' ? 'Instabil' : 'OK';
+      const label = stab === 'down' ? t('health.down','Nere') : stab === 'unstable' ? t('health.unstable','Instabil') : t('health.ok','OK');
       const badge = h ? `<span class="explorer-badge${h.ok && stab!=='unstable' ? '' : ' bad'}">${label}</span>` : '';
-      const meta = c.kind === 'traffic' ? 'Trafikkamera' : c.kind === 'safety' ? 'Trafiksäkerhet' : 'Webbkamera';
+      const meta = c.kind === 'traffic' ? t('explorer.kindTraffic','Trafikkamera') : c.kind === 'safety' ? t('explorer.kindSafety','Trafiksäkerhet') : t('explorer.kindWebcam','Webbkamera');
       const dist = c.d < 1000 ? `${Math.round(c.d)} m` : `${(c.d/1000).toFixed(1)} km`;
       return `<button type="button" class="explorer-item" data-kind="${c.kind}" data-lat="${c.pos.lat}" data-lon="${c.pos.lon}" data-id="${escapeHtml(String(c.cam.id||c.cam.Id||''))}">
         <span class="explorer-dot ${c.kind}"></span>
         <div><h3>${escapeHtml(c.name)}</h3><p>${meta} · ${dist}</p></div>
         ${badge}
       </button>`;
-    }).join('') || '<div class="muted small" style="padding:8px">Inga kameror i aktuell vy.</div>';
+    }).join('') || `<div class="muted small" style="padding:8px">${t('explorer.empty','Inga kameror i aktuell vy.')}</div>`;
   }
   function focusCamPos(lat, lon, kind, id) {
     try { map.setView([lat, lon], Math.max(map.getZoom(), 14), { animate: false }); } catch(e) { log('Kunde inte fokusera karta: '+e.message,'error'); }
@@ -1860,7 +1883,7 @@ out center tags;`;
     if (!state.livePulse) { els.livePulseStatus.textContent = t('live.off','Av'); return; }
     const s = Math.round(state.livePulseMs/1000);
     const ago = state.livePulseLast ? Math.max(0, Math.round((Date.now()-state.livePulseLast)/1000)) : null;
-    els.livePulseStatus.textContent = t('live.onStatus', `På · var ${s}s`, { s }) + (ago!=null ? ` · senast ${ago}s sedan` : '');
+    els.livePulseStatus.textContent = t('live.onStatus', `På · var ${s}s`, { s }) + (ago!=null ? t('live.lastAgo',' · senast {ago}s sedan',{ago}) : '');
   }
   function refreshVisibleCameraImages() {
     const imgs = document.querySelectorAll('.leaflet-popup-content .cam-img, #multi-grid .cam-img, .cam-media img.cam-img');
@@ -1902,9 +1925,9 @@ out center tags;`;
   });
   els.refreshVisible?.addEventListener('click', () => { refreshVisibleCameraImages(); });
   els.notifyPerm?.addEventListener('click', async () => {
-    if (!('Notification' in window)) { showToast('Notiser stöds inte i denna webbläsare.'); return; }
+    if (!('Notification' in window)) { showToast(t('live.notifyUnsupported','Notiser stöds inte i denna webbläsare.')); return; }
     const perm = await Notification.requestPermission();
-    showToast(perm === 'granted' ? 'Notiser aktiverade.' : 'Notisbehörighet nekades eller avvisades.');
+    showToast(perm === 'granted' ? t('live.notifyGranted','Notiser aktiverade.') : t('live.notifyDenied','Notisbehörighet nekades eller avvisades.'));
   });
   els.watchFavs?.addEventListener('change', () => {
     state.watchFavs = !!els.watchFavs.checked;
@@ -1930,7 +1953,7 @@ out center tags;`;
     a.download = 'swemaps-favoriter.json';
     a.click();
     URL.revokeObjectURL(a.href);
-    showToast('Favoriter exporterade.');
+    showToast(t('fav.exported','Favoriter exporterade.'));
   });
   els.importFavsBtn?.addEventListener('click', () => els.importFavs?.click());
   els.importFavs?.addEventListener('change', async (e) => {
@@ -1942,8 +1965,8 @@ out center tags;`;
       for (const it of data) { if (it && it.key) byKey.set(it.key, it); }
       state.favorites = [...byKey.values()].slice(0, 500);
       saveFavs(); renderFavs(); rerenderAll();
-      showToast('Favoriter importerade.');
-    } catch (err) { log('Kunde inte importera favoriter: ' + err.message, 'error'); showToast('Import misslyckades.'); }
+      showToast(t('fav.imported','Favoriter importerade.'));
+    } catch (err) { log('Kunde inte importera favoriter: ' + err.message, 'error'); showToast(t('fav.importFail','Import misslyckades.')); }
     e.target.value = '';
   });
 
@@ -1975,7 +1998,7 @@ out center tags;`;
     if (typing) return;
     const k = e.key.toLowerCase();
     if (k === '/') { e.preventDefault(); (els.globalSearch || els.search)?.focus(); }
-    else if (k === 't') { applyTheme(!state.dark); showToast(state.dark ? 'Mörkt läge på' : 'Ljust läge på'); }
+    else if (k === 't') { applyTheme(!state.dark); showToast(state.dark ? t('toolbar.theme.darkOn','Mörkt läge på') : t('toolbar.theme.lightOn','Ljust läge på')); }
     else if (k === 's') { e.preventDefault(); els.shareLink?.click(); }
     else if (k === 'r') { randomVisibleCamera(); }
     else if (k === 'f') { if (window.innerWidth <= 900) setDrawerSafe(!drawerOpen); else (els.globalSearch||els.search)?.focus(); }
@@ -1986,8 +2009,8 @@ out center tags;`;
   els.shareLink?.addEventListener('click', async () => {
     writePermalink();
     const url = location.href;
-    try { await navigator.clipboard.writeText(url); log('Länk kopierad till urklipp.', 'ok'); showToast('Länk kopierad!'); }
-    catch (_) { prompt('Kopiera länken:', url); }
+    try { await navigator.clipboard.writeText(url); log('Länk kopierad till urklipp.', 'ok'); showToast(t('msg.copiedLink','Länk kopierad!')); }
+    catch (_) { prompt(t('msg.copyLinkPrompt','Kopiera länken:'), url); }
   });
 
   // Stats
@@ -1999,7 +2022,7 @@ out center tags;`;
     const okCount = Object.values(state.health || {}).filter(v => v && v.ok).length;
     const down = Object.values(state.health || {}).filter(v => v && v.ok === false).length;
     const unstable = Object.values(state.health || {}).filter(v => v && v.ok && v.stability === 'unstable').length;
-    const byLan = state.selectedLans.has('__all__') ? 'Alla' : [...state.selectedLans].length;
+    const byLan = state.selectedLans.has('__all__') ? t('stats.allCounties','Alla') : [...state.selectedLans].length;
     els.statsContent.innerHTML = [
       [t('stats.total','Totalt'), total], [t('stats.traffic','Trafik'), state.traffic.length], [t('stats.safety','Säkerhet'), state.safety.length], [t('stats.web','Webb'), allWeb.length],
       [t('stats.favorites','Favoriter'), favs], [t('popup.responds','Svarar'), okCount], [t('health.unstable','Instabil'), unstable], [t('health.down','Nere'), down], [t('stats.selectedCounties','Valda län'), byLan]
@@ -2033,11 +2056,11 @@ out center tags;`;
     if (!els.searchMeta) return;
     const q = (state.search || '').trim();
     const parts = [];
-    parts.push(`<strong>${totalShown}</strong> kameror i vy`);
-    if (q) parts.push(`för "<strong>${escapeHtml(q)}</strong>"`);
-    if (state.hideBroken) parts.push('trasiga dolda');
-    if (state.onlyImage) parts.push('bara bild');
-    if (state.onlyFavs) parts.push('favoriter');
+    parts.push(`<strong>${escapeHtml(t('search.metaCount','{n} kameror i vy',{n:totalShown}))}</strong>`);
+    if (q) parts.push(t('search.metaFor','för "{q}"',{q:`<strong>${escapeHtml(q)}</strong>`}));
+    if (state.hideBroken) parts.push(t('search.metaBrokenHidden','trasiga dolda'));
+    if (state.onlyImage) parts.push(t('search.metaImageOnly','bara bild'));
+    if (state.onlyFavs) parts.push(t('search.metaFavsOnly','favoriter'));
     els.searchMeta.innerHTML = parts.join(' · ');
   }
   function rerenderAll() {
@@ -2084,7 +2107,7 @@ out center tags;`;
     });
     const removed = before - state.favorites.length;
     saveFavs(); renderFavs(); checkFavoriteAlerts();
-    showToast(removed ? `Tog bort ${removed} trasig(a) favorit(er).` : 'Inga trasiga favoriter.');
+    showToast(removed ? t('msg.removedBrokenFavs','Tog bort {n} trasig(a) favorit(er).',{n:removed}) : t('msg.noBrokenFavs','Inga trasiga favoriter.'));
   });
   document.addEventListener('click', (e) => {
     const open = e.target.closest('[data-fav-open]');
@@ -2094,7 +2117,7 @@ out center tags;`;
     const tog = e.target.closest('[data-fav-toggle]');
     if (tog) {
       const key=tog.getAttribute('data-fav-toggle');
-      const name=tog.getAttribute('data-fav-name') || 'Kamera';
+      const name=tog.getAttribute('data-fav-name') || t('common.camera','Kamera');
       const kind=key.split(':')[0]; const id=key.split(':').slice(1).join(':');
       toggleFav({kind,id,name});
       tog.textContent = isFav({kind,id,name}) ? '★ Favorit' : '☆ Favorit';
@@ -2105,7 +2128,7 @@ out center tags;`;
     const tog = el?.querySelector('[data-fav-toggle]');
     if (tog) {
       const key=tog.getAttribute('data-fav-toggle'); const kind=key.split(':')[0]; const id=key.split(':').slice(1).join(':');
-      const name=tog.getAttribute('data-fav-name')||'Kamera';
+      const name=tog.getAttribute('data-fav-name')||t('common.camera','Kamera');
       addRecent({kind,id,name});
       tog.textContent = isFav({kind,id,name}) ? '★ Favorit' : '☆ Favorit';
     }
@@ -2158,7 +2181,7 @@ out center tags;`;
     navigator.geolocation.getCurrentPosition((pos) => {
       const { latitude, longitude } = pos.coords;
       map.setView([latitude, longitude], 12);
-      L.circleMarker([latitude, longitude], { radius: 8, color: '#1f6feb', fillColor: '#4ea1ff', fillOpacity: 0.9 }).addTo(map).bindPopup('Du är här').openPopup();
+      L.circleMarker([latitude, longitude], { radius: 8, color: '#1f6feb', fillColor: '#4ea1ff', fillOpacity: 0.9 }).addTo(map).bindPopup(t('near.youAreHere','Du är här')).openPopup();
       log('Visar kameror nära din position.', 'ok');
     }, (err) => {
       log(`Kunde inte hämta position: ${err.message || err}`, 'error');
@@ -2213,7 +2236,7 @@ out center tags;`;
   map.on('moveend', () => { clearTimeout(schedulePermalink._rt); schedulePermalink._rt = setTimeout(rerenderAll, 150); });
 
   async function init() {
-    setOverlay(true, 'Laddar kameror...');
+    setOverlay(true, t('overlay.loadingCameras','Laddar kameror...'));
     const saved = localStorage.getItem(STORAGE_KEY);
     const savedWindy = localStorage.getItem(STORAGE_KEY_WINDY);
     const savedProxy = localStorage.getItem(STORAGE_KEY_PROXY);

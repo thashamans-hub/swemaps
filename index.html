@@ -29,12 +29,12 @@
         </div>
       </div>
       <div class="toolbar-row">
-        <button id="share-link" class="btn" type="button" title="Kopiera länk (S)" data-i18n="toolbar.share" data-i18n-sv="Dela">Dela</button>
-        <button id="theme-toggle" class="btn" type="button" title="Byt tema (T)">Mörkt läge</button>
+        <button id="share-link" class="btn" type="button" title="Kopiera länk (S)" data-i18n="toolbar.share" data-i18n-title="toolbar.shareTitle" data-i18n-sv="Dela">Dela</button>
+        <button id="theme-toggle" class="btn" type="button" title="Byt tema (T)" data-i18n-title="toolbar.themeTitle">Mörkt läge</button>
         <button id="stats-toggle" class="btn" type="button" data-i18n="toolbar.stats" data-i18n-sv="Statistik">Statistik</button>
-        <button id="random-cam" class="btn" type="button" title="Slumpa kamera (R)" data-i18n="toolbar.random" data-i18n-sv="Slumpa">Slumpa</button>
-        <button id="shortcuts-btn" class="btn" type="button" title="Kortkommandon (?)">?</button>
-        <button id="lang-toggle" class="btn" type="button" title="Switch language">EN</button>
+        <button id="random-cam" class="btn" type="button" title="Slumpa kamera (R)" data-i18n="toolbar.random" data-i18n-title="toolbar.randomTitle" data-i18n-sv="Slumpa">Slumpa</button>
+        <button id="shortcuts-btn" class="btn" type="button" title="Kortkommandon (?)" data-i18n-title="toolbar.shortcutsTitle">?</button>
+        <button id="lang-toggle" class="btn" type="button" title="Switch language" data-i18n-title="toolbar.langTitle">EN</button>
       </div>
       <div class="search-wrap panel-compact">
         <label class="field" style="margin:0">
@@ -187,7 +187,7 @@
         <h2 data-i18n="fav.title" data-i18n-sv="Favoriter">Favoriter</h2>
         <p class="muted" data-i18n="fav.desc">Spara kameror du vill hitta snabbt.</p>
         <div id="fav-alerts" class="muted small" style="margin-bottom:8px"></div>
-        <div id="fav-list" class="fav-list muted small">Inga favoriter ännu.</div>
+        <div id="fav-list" class="fav-list muted small" data-i18n="fav.none">Inga favoriter ännu.</div>
         <div class="row" style="margin-top:8px;flex-wrap:wrap">
           <button id="export-favs" class="btn" type="button" data-i18n="fav.export">Exportera</button>
           <button id="import-favs-btn" class="btn" type="button" data-i18n="fav.import">Importera</button>
@@ -199,7 +199,7 @@
 
       <section class="panel">
         <h2 data-i18n="recent.title" data-i18n-sv="Senast visade">Senast visade</h2>
-        <div id="recent-list" class="fav-list muted small">Inga visade kameror ännu.</div>
+        <div id="recent-list" class="fav-list muted small" data-i18n="recent.none">Inga visade kameror ännu.</div>
       </section>
 
             <section class="panel">
@@ -233,10 +233,10 @@
         <h2 data-i18n="multi.title" data-i18n-sv="Multivisning">Multivisning</h2>
         <p class="muted" data-i18n="multi.desc">Lägg till kameror från kartan för att se flera samtidigt.</p>
         <div class="row">
-          <button id="open-multi" class="btn primary" data-i18n="multi.open" data-i18n-sv="Öppna multivisning">Öppna multivisning</button>
+          <button id="open-multi" class="btn primary" data-i18n="multi.open" data-i18n-title="multi.title" data-i18n-sv="Öppna multivisning">Öppna multivisning</button>
           <button id="clear-multi" class="btn" data-i18n="multi.clear" data-i18n-sv="Rensa">Rensa</button>
         </div>
-        <p class="muted small" id="multi-count">0 kameror valda</p>
+        <p class="muted small" id="multi-count" data-i18n="multi.none">0 kameror valda</p>
       </section>
 
       <section class="panel status-panel">
@@ -246,20 +246,20 @@
       </section>
 
       <footer class="sidebar-footer">
-        <p>Kartdata © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-bidragsgivare. Trafikkameror © Trafikverket. Webbkameror från OpenStreetMap-taggar.</p>
+        <p data-i18n="footer.attribution">Kartdata © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-bidragsgivare. Trafikkameror © Trafikverket. Webbkameror från OpenStreetMap-taggar.</p>
       </footer>
     </aside>
 
     <main class="map-wrap">
             <div class="map-controls">
         <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny" data-i18n="map.menu">☰ Meny</button>
-        <button id="near-me-map" class="btn map-btn" type="button" aria-label="Nära mig" data-i18n="near.btn">📍 Nära mig</button>
-        <button id="explorer-toggle" class="btn map-btn" type="button" aria-label="Utforskare" data-i18n="map.explore">🧭 Utforska</button>
-        <select id="basemap-select" class="btn map-btn map-select" aria-label="Kartstil">
-          <option value="auto">Karta: Auto</option>
-          <option value="light">Karta: Ljus</option>
-          <option value="dark">Karta: Mörk</option>
-          <option value="satellite">Karta: Satellit</option>
+        <button id="near-me-map" class="btn map-btn" type="button" aria-label="Nära mig" data-i18n="near.btn" data-i18n-title="near.btn">📍 Nära mig</button>
+        <button id="explorer-toggle" class="btn map-btn" type="button" aria-label="Utforskare" data-i18n="map.explore" data-i18n-title="explorer.title">🧭 Utforska</button>
+        <select id="basemap-select" class="btn map-btn map-select" aria-label="Kartstil" data-i18n-title="map.styleLabel">
+          <option value="auto" data-i18n="map.styleAuto">Karta: Auto</option>
+          <option value="light" data-i18n="map.styleLight">Karta: Ljus</option>
+          <option value="dark" data-i18n="map.styleDark">Karta: Mörk</option>
+          <option value="satellite" data-i18n="map.styleSatellite">Karta: Satellit</option>
         </select>
       </div>
       <div id="map" role="application" aria-label="Karta med kameror"></div>
@@ -267,11 +267,11 @@
       <div class="map-overlay" id="map-overlay">
         <div class="overlay-card">
           <div class="spinner"></div>
-          <div id="overlay-text">Laddar karta…</div>
+          <div id="overlay-text" data-i18n="overlay.loadingMap">Laddar karta…</div>
         </div>
       </div>
 
-      <aside id="explorer" class="explorer hidden" aria-label="Kamerautforskare">
+      <aside id="explorer" class="explorer hidden" aria-label="Kamerautforskare" data-i18n-title="explorer.title">
         <div class="explorer-head">
           <div>
             <h2 data-i18n="explorer.title">Utforska i vy</h2>
@@ -326,7 +326,7 @@
     <div id="img-viewer-stage" class="img-viewer-stage"><img id="img-viewer-img" alt="" /></div>
     <div id="img-viewer-meta" class="img-viewer-meta"></div>
   </div>
-  <div id="onboarding-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Välkommen">
+  <div id="onboarding-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Välkommen" data-i18n-title="onboarding.title">
     <div class="modal-card">
       <div class="modal-head"><h2 data-i18n="onboarding.title">Välkommen till SweMaps</h2><button id="onboarding-close" class="btn" type="button" data-i18n="onboarding.start">Kom igång</button></div>
       <div class="modal-body">
@@ -339,7 +339,7 @@
       </div>
     </div>
   </div>
-  <div id="shortcuts-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Kortkommandon">
+  <div id="shortcuts-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Kortkommandon" data-i18n-title="shortcuts.title">
     <div class="modal-card">
       <div class="modal-head"><h2 data-i18n="shortcuts.title">Kortkommandon</h2><button id="shortcuts-close" class="btn" type="button" data-i18n="common.close">Stäng</button></div>
       <div class="modal-body">
@@ -366,7 +366,7 @@ if ('serviceWorker' in navigator) {
         nw.addEventListener('statechange', () => {
           if (nw.state === 'installed' && navigator.serviceWorker.controller) {
             const t = document.getElementById('toast');
-            if (t) { t.textContent = 'Ny version tillgänglig – ladda om sidan.'; t.classList.remove('hidden'); t.classList.add('show'); }
+            if (t) { const tv = (window.SweMaps && window.SweMaps.t) ? window.SweMaps.t('msg.newVersion','Ny version tillgänglig – ladda om sidan.') : 'Ny version tillgänglig – ladda om sidan.'; t.textContent = tv; t.classList.remove('hidden'); t.classList.add('show'); }
           }
         });
       });
@@ -375,19 +375,19 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 
-  <div id="whatsnew-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Vad är nytt">
+  <div id="whatsnew-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Vad är nytt" data-i18n-title="whatsnew.title">
     <div class="modal-card">
-      <div class="modal-head"><h2 data-i18n="whatsnew.title">Vad är nytt</h2><button id="whatsnew-close" class="btn" aria-label="Stäng">✕</button></div>
+      <div class="modal-head"><h2 data-i18n="whatsnew.title">Vad är nytt</h2><button id="whatsnew-close" class="btn" aria-label="Stäng" data-i18n-title="common.close">✕</button></div>
       <div style="padding:14px 16px;font-size:0.9rem;line-height:1.5">
         <ul style="margin:0;padding-left:18px">
-          <li>SV/EN språkväxlare</li>
-          <li>Nära mig + radiefilter (sparas i länk)</li>
-          <li>Live Pulse + bevaka favoriter</li>
-          <li>Bättre hälsobadges, prestanda och CI/E2E</li>
+          <li data-i18n="whatsnew.item1">SV/EN språkväxlare</li>
+          <li data-i18n="whatsnew.item2">Nära mig + radiefilter (sparas i länk)</li>
+          <li data-i18n="whatsnew.item3">Live Pulse + bevaka favoriter</li>
+          <li data-i18n="whatsnew.item4">Bättre hälsobadges, prestanda och CI/E2E</li>
         </ul>
       </div>
     </div>
   </div>
-  <script src="app.js?v=mega-28"></script>
+  <script src="app.js?v=mega-29"></script>
 </body>
 </html>

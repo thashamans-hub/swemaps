@@ -45,6 +45,27 @@ test('SweMaps loads and key UI works', async ({ page }) => {
   await expect(page.locator('#clear-broken-favs')).toBeVisible();
 });
 
+test('Language toggle is reversible (SV -> EN -> SV)', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('swemaps.onboarded', '1');
+    localStorage.setItem('swemaps.whatsnew.2026.12.04-mega', '1');
+  });
+  await page.goto('/?v=test');
+  const tag = page.locator('[data-i18n="brand.tag"]');
+  await expect(tag).toBeVisible();
+  const original = await tag.textContent();
+
+  // SV -> EN
+  await page.locator('#lang-toggle').click();
+  await expect(tag).not.toHaveText(original);
+  const english = await tag.textContent();
+  expect(english).not.toBe(original);
+
+  // EN -> SV must restore the original markup text
+  await page.locator('#lang-toggle').click();
+  await expect(tag).toHaveText(original);
+});
+
 test('Permalink keeps radius param', async ({ page }) => {
   await page.goto('/?v=test&r=25');
   await expect(page.locator('#radius-filter')).toHaveValue('25');
