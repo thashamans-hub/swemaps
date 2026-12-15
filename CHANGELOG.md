@@ -1,5 +1,11 @@
 # Changelog
 
+## vNext (2026-12-14)
+- i18n fullföljd: ~85 anropspunkter + 55 nya EN-nycklar, 26 HTML-attribut (data-i18n/-title), reversibelt SV↔EN-verifierat av E2E.
+- Dubblettanalys: flaggade par 1764→1088 (riktning/bearing-veto, windy-id-namespace, samma-källa-URL-veto, stoppordet `webbkamera`, coverage 0.7); 25 exakta URL-dubbletter rensade ur data (webcams 2405→2380); qualityScore 79,6→83,4.
+- Rapportfix: `dupeIssues` med egen cap (reporterings-trunkering 475/1764 borta).
+- E2E: nytt test för SV→EN→SV-roundtrip.
+
 ## vNext (2026-12-13, stabilisering)
 - E2E/CI verifierad lokalt: tvärplattforms-webServer (`py`/`python3`/`python`), html-reporter, Node 22 + `npm ci`.
 - Buggfixar från E2E: dubblett-id `near-me` (kartknapp var död), `APP_VERSION`/whatsnew-scope, saknad `clear-broken-favs`-knapp.

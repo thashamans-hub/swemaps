@@ -370,16 +370,6 @@
     "website": ""
   },
   {
-    "id": "osm/node/4346086247",
-    "lat": 63.4412903,
-    "lon": 10.4022738,
-    "name": "Trondheim Havn",
-    "url": "http://trondheimhavn.no/turistskipskaia-webkamera.aspx",
-    "description": "Källa: OpenStreetMap",
-    "operator": "Trondheim Havn",
-    "website": ""
-  },
-  {
     "id": "osm/node/4346113211",
     "lat": 63.4406588,
     "lon": 10.410426,
@@ -453,16 +443,6 @@
     "id": "osm/node/4347148910",
     "lat": 63.4364764,
     "lon": 10.391649,
-    "name": "Trondheim Havn",
-    "url": "http://trondheimhavn.no/ila-webkamera.aspx",
-    "description": "Källa: OpenStreetMap",
-    "operator": "Trondheim Havn",
-    "website": ""
-  },
-  {
-    "id": "osm/node/4347148911",
-    "lat": 63.436483,
-    "lon": 10.3916367,
     "name": "Trondheim Havn",
     "url": "http://trondheimhavn.no/ila-webkamera.aspx",
     "description": "Källa: OpenStreetMap",
@@ -1630,36 +1610,6 @@
     "website": ""
   },
   {
-    "id": "osm/node/11099604586",
-    "lat": 60.1478225,
-    "lon": 24.7545155,
-    "name": "Nokkalan Majakka Webcam",
-    "url": "yes",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/nokkalan-majakka-espoo.html"
-  },
-  {
-    "id": "osm/node/11099648010",
-    "lat": 60.1663455,
-    "lon": 24.9431946,
-    "name": "Erottaja Webcam",
-    "url": "yes",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/helsinki-erottaja-square.html"
-  },
-  {
-    "id": "osm/node/11099663809",
-    "lat": 60.3251896,
-    "lon": 24.7395693,
-    "name": "Serena Webcam",
-    "url": "yes",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/serena-waterpark-ski-cam.html"
-  },
-  {
     "id": "osm/node/11167590341",
     "lat": 59.4364841,
     "lon": 24.7514783,
@@ -1975,26 +1925,6 @@
     "lon": 24.7385765,
     "name": "Webbkamera",
     "url": "https://ristmikud.tallinn.ee/last/cam211.jpg",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": ""
-  },
-  {
-    "id": "osm/node/12412776180",
-    "lat": 56.2125164,
-    "lon": 15.5938558,
-    "name": "Karlskrona Västra österut",
-    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638150.jpg?type=fullsize&maxage=140",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": ""
-  },
-  {
-    "id": "osm/node/12412776181",
-    "lat": 56.2125292,
-    "lon": 15.5938244,
-    "name": "Karlskrona Västra västerut",
-    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638149.jpg?type=fullsize&maxage=140",
     "description": "Källa: OpenStreetMap",
     "operator": "",
     "website": ""
@@ -2850,16 +2780,6 @@
     "website": ""
   },
   {
-    "id": "osm/node/13256040435",
-    "lat": 59.3161321,
-    "lon": 24.5201919,
-    "name": "Webbkamera",
-    "url": "https://tarktee.ee/",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": ""
-  },
-  {
     "id": "osm/node/13326010838",
     "lat": 59.4308922,
     "lon": 24.7822292,
@@ -2875,36 +2795,6 @@
     "lon": 15.581552,
     "name": "1004 Rosenholm K.krona",
     "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/RoadConditionCamera_39635500.jpg?type=fullsize&maxage=140",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": ""
-  },
-  {
-    "id": "osm/node/13328333295",
-    "lat": 56.2063106,
-    "lon": 15.6419719,
-    "name": "Karlskrona Östra österut",
-    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638196.jpg?type=fullsize&maxage=140",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": ""
-  },
-  {
-    "id": "osm/node/13328333296",
-    "lat": 56.2063059,
-    "lon": 15.6420044,
-    "name": "Karlskrona Östra västerut",
-    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638194.jpg?type=fullsize&maxage=140",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": ""
-  },
-  {
-    "id": "osm/node/13328333297",
-    "lat": 56.2063083,
-    "lon": 15.6419882,
-    "name": "Karlskrona Östra norrut",
-    "url": "https://api.trafikinfo.trafikverket.se/v2/Images/data/road.infrastructure.camera/TrafficFlowCamera_39638195.jpg?type=fullsize&maxage=140",
     "description": "Källa: OpenStreetMap",
     "operator": "",
     "website": ""
@@ -3640,16 +3530,6 @@
     "website": ""
   },
   {
-    "id": "osm/node/13484634300",
-    "lat": 59.5110587,
-    "lon": 10.2078198,
-    "name": "Grelland",
-    "url": "https://www.vegvesen.no/trafikk/vaerveikamera/0729012?lng=10.20783&lat=59.51106&zoom=16",
-    "description": "Kamera og værstasjon  Retning Larvik",
-    "operator": "Statens vegvesen",
-    "website": ""
-  },
-  {
     "id": "osm/node/13484635288",
     "lat": 59.5701163,
     "lon": 10.0597887,
@@ -3688,16 +3568,6 @@
     "description": "Källa: OpenStreetMap",
     "operator": "AS Saarte Liinid",
     "website": "https://saarteliinid.ee/virtsu/"
-  },
-  {
-    "id": "osm/node/13850571431",
-    "lat": 66.0545842,
-    "lon": 17.897022,
-    "name": "Webbkamera",
-    "url": "http://194.103.218.16/axis-cgi/mjpg/video.cgi",
-    "description": "Källa: OpenStreetMap",
-    "operator": "",
-    "website": ""
   },
   {
     "id": "osm/node/13938337312",

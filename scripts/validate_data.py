@@ -19,14 +19,33 @@ def norm_name(v):
     s = s.encode("ascii", "ignore").decode("ascii")
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
-STOP_TOKENS = {"vaplan", "live", "webcam", "kamera", "camera", "sverige", "sweden", "timelapse", "district", "the"}
+STOP_TOKENS = {"vaplan", "live", "webcam", "webbkamera", "kamera", "camera", "sverige", "sweden", "timelapse", "district", "the"}
 OPPOSITES = [
     ("norr", "soder"), ("norra", "sodra"), ("norrut", "soderut"),
     ("nordost", "sydvast"), ("nordvast", "sydost"),
     ("ost", "vast"), ("ostra", "vastra"),
     ("north", "south"), ("east", "west"),
     ("northeast", "southwest"), ("northwest", "southeast"),
+    ("osterut", "vasterut"), ("norrgaende", "sodergaende"),
+    ("ostgaende", "vastgaende"), ("ostergaende", "vastergaende"),
+    ("sydgaende", "nordgaende"),
 ]
+
+def windy_num(cid):
+    """Extract the embedded windy camera id, if any (windy/NNN, wcio/windy:NNN,
+    oc/windy-NNN, lcm/...-NNN). Different windy ids = different cameras."""
+    m = re.search(r"windy[-:/](\d{5,})", str(cid or ""))
+    if m: return m.group(1)
+    m = re.search(r"^lcm/.+-(\d{5,})$", str(cid or ""))
+    return m.group(1) if m else ""
+
+def bearing_diff(b1, b2):
+    try:
+        x, y = float(b1) % 360, float(b2) % 360
+        d = abs(x - y)
+        return min(d, 360 - d)
+    except (TypeError, ValueError):
+        return None
 
 def source_num(cid):
     m = re.search(r"(\d{5,})$", str(cid or ""))
@@ -110,7 +129,8 @@ def main():
                     issues.append({"file":p.name,"type":"duplicate_url","id":cid,"url":url[:120],"other":seen_urls[ukey]})
                 else:
                     seen_urls[ukey] = cid
-            items_for_dupe.append({"file":p.name,"id":cid,"name":str(name),"lat":latf,"lon":lonf,"url":url})
+            bearing = c.get("Bearing") if c.get("Bearing") is not None else c.get("Direction")
+            items_for_dupe.append({"file":p.name,"id":cid,"name":str(name),"lat":latf,"lon":lonf,"url":url,"bearing":bearing})
 
     # Suspicious dupes: close distance + similar name. Direction tokens are
     # discriminating (norrut vs soderut = different cameras on the same mast),
@@ -122,6 +142,7 @@ def main():
         k = (round(it["lat"],2), round(it["lon"],2))
         buckets.setdefault(k, []).append(it)
     flagged_pairs = []
+    dupe_issues = []
     for group in buckets.values():
         if len(group) < 2: continue
         for i in range(len(group)):
@@ -138,19 +159,36 @@ def main():
                 shared = ta & tb
                 sa, sb = source_num(a["id"]), source_num(b["id"])
                 hard = bool(sa) and sa == sb
+                # Same file + both have URLs + different URLs = distinct feeds
+                # (same-name cameras on one mast, or generic "Webbkamera" tags).
+                if a["file"] == b["file"] and a["url"] and b["url"] and a["url"].lower() != b["url"].lower():
+                    continue
+                # Safety vs traffic product lines are different camera networks.
+                af_safety = "safety" in a["file"]; bf_safety = "safety" in b["file"]
+                if af_safety != bf_safety and not hard:
+                    continue
+                # Opposite headings on the same mast = different cameras.
+                bd = bearing_diff(a.get("bearing"), b.get("bearing"))
+                if bd is not None and bd > 45 and not hard:
+                    continue
+                # Same name but different embedded windy ids = different cameras.
+                wa, wb = windy_num(a["id"]), windy_num(b["id"])
+                if wa and wb and wa != wb and not hard:
+                    continue
                 veto = any((x in ta and y in tb) or (y in ta and x in tb) for x, y in OPPOSITES)
                 if veto and not hard: continue
                 rare_shared = {t for t in shared if len(t) >= 3 and t not in STOP_TOKENS}
                 union_t = ta | tb
                 jaccard = (len(shared) / len(union_t)) if union_t else 0
                 coverage = (len(shared) / min(len(ta), len(tb))) if ta and tb else 0
-                similar = bool(rare_shared) and jaccard >= 0.34 and coverage >= 0.5
+                similar = bool(rare_shared) and jaccard >= 0.34 and coverage >= 0.7
                 if d > 50 and not hard and na != nb: similar = False
-                if hard or similar:
+                same_url = bool(a["url"]) and a["url"].lower() == b["url"].lower()
+                if hard or same_url or similar:
                     stats["suspiciousDupes"] += 1
                     flagged_pairs.append((a["id"], b["id"]))
-                    if len(issues) < 500:
-                        issues.append({"type":"suspicious_dupe","distanceM":int(d),"a":a["id"],"b":b["id"],"nameA":a["name"][:60],"nameB":b["name"][:60]})
+                    if len(dupe_issues) < 2000:
+                        dupe_issues.append({"type":"suspicious_dupe","distanceM":int(d),"a":a["id"],"b":b["id"],"nameA":a["name"][:60],"nameB":b["name"][:60]})
 
     # Cluster-based penalty: count extra ids per cluster, not pairs, and do
     # not double-penalize pairs that are both duplicateCoords and suspicious.
@@ -176,7 +214,7 @@ def main():
     penalty = (stats["badCoords"]*3 + stats["duplicateIds"]*2 + dupe_extra + stats["missingName"]*0.2)
     score = max(0, round(100 - (penalty/total)*100, 1))
 
-    report = {"generatedAt": int(time.time()), "qualityScore": score, "stats": stats, "issues": issues[:500], "issueCount": len(issues)}
+    report = {"generatedAt": int(time.time()), "qualityScore": score, "stats": stats, "issues": issues[:500], "issueCount": len(issues), "dupeIssues": dupe_issues, "dupeIssueCount": len(dupe_issues)}
     OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps({"qualityScore": score, **stats}, ensure_ascii=False))
     print(f"Wrote {OUT} issues={len(issues)}")

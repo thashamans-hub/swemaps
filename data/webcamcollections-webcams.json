@@ -1680,56 +1680,6 @@
     "website": "https://webcamcollections.com/countries/sweden/valdemarsvik/gryts-archipelago-1"
   },
   {
-    "id": "wcc/varberg-kasa-strand",
-    "lat": 57.08852650508082,
-    "lon": 12.242032467932601,
-    "name": "Varberg, Kåsa Strand",
-    "url": "https://www.youtube.com/embed/p49CeURYHUM",
-    "description": "Källa: WebcamCollections",
-    "operator": "",
-    "website": "https://webcamcollections.com/countries/sweden/varberg/kasa-strand"
-  },
-  {
-    "id": "wcc/varberg-varbergs-torg",
-    "lat": 57.105323044363864,
-    "lon": 12.249762241294663,
-    "name": "Varberg, Varbergs torg",
-    "url": "https://www.youtube.com/embed/BMTxMn6IYBQ",
-    "description": "Källa: WebcamCollections",
-    "operator": "",
-    "website": "https://webcamcollections.com/countries/sweden/varberg/varbergs-torg"
-  },
-  {
-    "id": "wcc/varberg-apelviken",
-    "lat": 57.08140137543833,
-    "lon": 12.261421364144473,
-    "name": "Varberg, Apelviken",
-    "url": "https://www.youtube.com/embed/7TVhopVz3Gg",
-    "description": "Källa: WebcamCollections",
-    "operator": "",
-    "website": "https://webcamcollections.com/countries/sweden/varberg/apelviken"
-  },
-  {
-    "id": "wcc/varberg-brunnsparken",
-    "lat": 57.106083593652784,
-    "lon": 12.24839419849575,
-    "name": "Varberg, Brunnsparken",
-    "url": "https://www.youtube.com/embed/IEDF51akADs",
-    "description": "Källa: WebcamCollections",
-    "operator": "",
-    "website": "https://webcamcollections.com/countries/sweden/varberg/brunnsparken"
-  },
-  {
-    "id": "wcc/varberg-varbergs-fastning",
-    "lat": 57.105380452225525,
-    "lon": 12.249052995448327,
-    "name": "Varberg, Varbergs fästning",
-    "url": "https://www.youtube.com/embed/fp39XWPMqag",
-    "description": "Källa: WebcamCollections",
-    "operator": "",
-    "website": "https://webcamcollections.com/countries/sweden/varberg/varbergs-fastning"
-  },
-  {
     "id": "wcc/vemdalen-vemdalsskalet-skalet-express",
     "lat": 62.480598513245,
     "lon": 13.972554495441925,
