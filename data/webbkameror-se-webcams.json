@@ -1,0 +1,152 @@
+[
+  {
+    "id": "wk/apelviken",
+    "lat": 57.08140137543833,
+    "lon": 12.261421364144473,
+    "name": "Apelviken",
+    "url": "https://img.youtube.com/vi/7TVhopVz3Gg/hqdefault.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/varberg/apelviken"
+  },
+  {
+    "id": "wk/kasa-strand",
+    "lat": 57.08852650508082,
+    "lon": 12.242032467932601,
+    "name": "Kåsa Strand",
+    "url": "https://img.youtube.com/vi/p49CeURYHUM/hqdefault.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/varberg/kasa-strand"
+  },
+  {
+    "id": "wk/leksands-gk",
+    "lat": 60.75285380582217,
+    "lon": 15.03112354358595,
+    "name": "Leksands GK",
+    "url": "https://www.leksandsgk.com/Cam/leksandsgk_640.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/leksand/leksands-gk"
+  },
+  {
+    "id": "wk/krafttanken",
+    "lat": 60.152257445922665,
+    "lon": 15.191260746157743,
+    "name": "Krafttanken",
+    "url": "https://www.liveevent.se/ludvika/ludvika_4_320.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/ludvika/krafttanken"
+  },
+  {
+    "id": "wk/varbergs-torg",
+    "lat": 57.105323044363864,
+    "lon": 12.249762241294663,
+    "name": "Varbergs torg",
+    "url": "https://img.youtube.com/vi/BMTxMn6IYBQ/hqdefault.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/varberg/varbergs-torg"
+  },
+  {
+    "id": "wk/varbergs-fastning",
+    "lat": 57.105380452225525,
+    "lon": 12.249052995448327,
+    "name": "Varbergs fästning",
+    "url": "https://img.youtube.com/vi/fp39XWPMqag/hqdefault.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/varberg/varbergs-fastning"
+  },
+  {
+    "id": "wk/karingon-2",
+    "lat": 58.11269777424594,
+    "lon": 11.362608697399262,
+    "name": "Käringön 2 (2)",
+    "url": "https://proxy-3.webbkameror.se/current/CJRuHUfgS4Y/1701534920623.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/karingon/karingon-2"
+  },
+  {
+    "id": "wk/orsa-gronklitt-norrbacken",
+    "lat": 61.21751531465113,
+    "lon": 14.534219857116684,
+    "name": "Norrbacken",
+    "url": "https://velitftp.swedencentral.cloudapp.azure.com/ftp/images/norrbacken.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/orsa/orsa-gronklitt-norrbacken"
+  },
+  {
+    "id": "wk/mora-church-2",
+    "lat": 61.00718080364031,
+    "lon": 14.540811715911396,
+    "name": "Mora, Mora kyrka västerut",
+    "url": "https://kamera.mora.se/ramdisk/zorngarden.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/mora/mora-church-2"
+  },
+  {
+    "id": "wk/hemus-skidstadion",
+    "lat": 61.00771077075148,
+    "lon": 14.500544557340902,
+    "name": "Mora skidstadion, Hemus",
+    "url": "https://kamera.mora.se/ramdisk/skidstadion.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/mora/hemus-skidstadion"
+  },
+  {
+    "id": "wk/klinga-soderkoping-golf-club",
+    "lat": 58.55546620195988,
+    "lon": 16.099810788360603,
+    "name": "Klinga, NSGK",
+    "url": "https://www.liveevent.se/webbkamera/nsgk/klinga_1_320.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/norrkoping/klinga-soderkoping-golf-club"
+  },
+  {
+    "id": "wk/orsa-gronklitt-langdcentrum",
+    "lat": 61.2112795983874,
+    "lon": 14.532267208953842,
+    "name": "Längdcentrum",
+    "url": "https://velitftp.swedencentral.cloudapp.azure.com/ftp/images/langdcentrum.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/orsa/orsa-gronklitt-langdcentrum"
+  },
+  {
+    "id": "wk/vreta-kloster-gk",
+    "lat": 58.52787988018335,
+    "lon": 15.518299435581952,
+    "name": "Vreta Kloster GK",
+    "url": "https://alkottebo.se/WCT/vkgk/kamera1_temp.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/linkoping/vreta-kloster-gk"
+  },
+  {
+    "id": "wk/oskarshamn-harbor-entrance",
+    "lat": 57.26177172302507,
+    "lon": 16.466934365259096,
+    "name": "Hamninloppet",
+    "url": "https://proxy-3.webbkameror.se/current/CJRuHUfgS4Y/1701608332150.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/oskarshamn/oskarshamn-harbor-entrance"
+  },
+  {
+    "id": "wk/brunnsparken",
+    "lat": 57.106083593652784,
+    "lon": 12.24839419849575,
+    "name": "Brunnsparken",
+    "url": "https://img.youtube.com/vi/IEDF51akADs/hqdefault.jpg",
+    "description": "Källa: Webbkameror.se",
+    "operator": "",
+    "website": "https://www.webbkameror.se/countries/sweden/varberg/brunnsparken"
+  }
+]

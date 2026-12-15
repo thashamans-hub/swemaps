@@ -1,6 +1,7 @@
 # Changelog
 
 ## vNext (2026-12-14)
+- Ny kamerakälla: webbkameror.se (Next.js-folder-träd under /countries/sweden, koordinater från kamerasidornas GeoPosition) – 217 listade, 15 nya efter dedupe.
 - i18n fullföljd: ~85 anropspunkter + 55 nya EN-nycklar, 26 HTML-attribut (data-i18n/-title), reversibelt SV↔EN-verifierat av E2E.
 - Dubblettanalys: flaggade par 1764→1088 (riktning/bearing-veto, windy-id-namespace, samma-källa-URL-veto, stoppordet `webbkamera`, coverage 0.7); 25 exakta URL-dubbletter rensade ur data (webcams 2405→2380); qualityScore 79,6→83,4.
 - Rapportfix: `dupeIssues` med egen cap (reporterings-trunkering 475/1764 borta).

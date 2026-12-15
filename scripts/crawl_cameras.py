@@ -188,6 +188,56 @@ def crawl_opencctv(seen):
     print(f"  found {len(items)}, {len(out)} new")
     return out
 
+def crawl_webbkameror(seen):
+    """webbkameror.se (Next.js): folder tree under /countries/sweden, camera
+    entries in the Apollo state, coordinates on each camera page (GeoPosition)."""
+    print("[webbkameror.se] crawling...")
+    base = "https://www.webbkameror.se"
+    def apollo(u):
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', get_text(u), re.S)
+        return json.loads(m.group(1))["props"]["pageProps"].get("initialApolloState") or {} if m else {}
+    try:
+        root = get_text(base + "/countries/sweden")
+    except Exception as e:
+        print("  err", e); return []
+    folders = sorted(set(re.findall(r'href="(/countries/sweden/[^"]*)"', root)))
+    cams = {}
+    def list_folder(path):
+        out = {}
+        try: aps = apollo(base + path)
+        except Exception: return out
+        for k, v in aps.items():
+            if not k.startswith("MediaBlurb:"): continue
+            url = v.get("url") or ""
+            if not url.startswith("/countries/sweden"): continue
+            if v.get("countryCode") not in (None, "SE"): continue
+            if v.get("isFolder"):
+                if url not in folders: folders.append(url)
+            elif v.get("imageUrl") or v.get("mediaType") == "WEBCAM":
+                out[url] = v
+        return out
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+        for out in ex.map(list_folder, list(folders)):
+            cams.update(out)
+    def fetch(path):
+        try: html = get_text(base + path)
+        except Exception: return None
+        m = re.search(r'"GeoPosition","lat":([0-9.\-]+),"long":([0-9.\-]+)', html)
+        if not m: return None
+        lat, lon = float(m.group(1)), float(m.group(2))
+        if not in_se(lat, lon): return None
+        meta = cams[path]
+        slug = path.rsplit("/", 1)[-1]
+        return {"id": "wk/" + slug, "lat": lat, "lon": lon,
+                "name": str(meta.get("title") or slug), "url": str(meta.get("imageUrl") or ""),
+                "description": "Källa: Webbkameror.se", "operator": "", "website": base + path}
+    out = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+        for r in ex.map(fetch, list(cams)):
+            if r: add_cam(out, seen, r)
+    print(f"  {len(cams)} listed, {len(out)} new")
+    return out
+
 def discover_sources():
     """Best-effort search for new Sweden webcam sources. Writes review queue."""
     print("[discover] Searching public sources for Sweden webcam candidates...")
@@ -301,8 +351,9 @@ def main():
     new_wcio = crawl_worldcamio(seen)
     new_lcm = crawl_livecamsmap(seen)
     new_oc = crawl_opencctv(seen)
+    new_wk = crawl_webbkameror(seen)
 
-    summary = {"worldcamio": len(new_wcio), "livecamsmap": len(new_lcm), "opencctv": len(new_oc)}
+    summary = {"worldcamio": len(new_wcio), "livecamsmap": len(new_lcm), "opencctv": len(new_oc), "webbkameror": len(new_wk)}
     print("New cameras:", summary)
     if args.dry_run:
         print("Dry run - no files written.")
@@ -324,6 +375,7 @@ def main():
     merge_file("worldcamio-webcams.json", new_wcio)
     merge_file("livecamsmap-webcams.json", new_lcm)
     merge_file("opencctv-se-webcams.json", new_oc)
+    merge_file("webbkameror-se-webcams.json", new_wk)
 
 if __name__ == "__main__":
     main()
