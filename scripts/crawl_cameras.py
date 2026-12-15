@@ -212,13 +212,20 @@ def crawl_webbkameror(seen):
             if not url.startswith("/countries/sweden"): continue
             if v.get("countryCode") not in (None, "SE"): continue
             if v.get("isFolder"):
-                if url not in folders: folders.append(url)
+                if url not in folders and url not in visited: folders.append(url)
             elif v.get("imageUrl") or v.get("mediaType") == "WEBCAM":
                 out[url] = v
         return out
-    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
-        for out in ex.map(list_folder, list(folders)):
-            cams.update(out)
+    # BFS: child folders found while listing must be visited too (batched).
+    visited = set()
+    while folders:
+        batch = folders[:20]; folders = folders[20:]
+        batch = [p for p in batch if p not in visited]
+        if not batch: continue
+        visited.update(batch)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+            for out in ex.map(list_folder, batch):
+                cams.update(out)
     def fetch(path):
         try: html = get_text(base + path)
         except Exception: return None
