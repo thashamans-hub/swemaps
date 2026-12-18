@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b1210">
+  <meta name="swemaps-vapid" content="">
   <meta name="description" content="Karta över svenska trafik- och webbkameror.">
   <link rel="manifest" href="./manifest.webmanifest">
   <title>SweMaps – Sveriges kameror</title>
@@ -196,6 +197,15 @@
           <button id="clear-broken-favs" class="btn" type="button" data-i18n="fav.clearBroken">Rensa trasiga</button>
           <input id="import-favs" type="file" accept="application/json" hidden>
         </div>
+        <div class="row" style="margin-top:8px;flex-wrap:wrap;gap:6px">
+          <input id="worker-url" type="url" placeholder="Worker-URL (valfritt)" autocomplete="off" style="flex:1;min-width:150px">
+          <button id="gh-login" class="btn" type="button" data-i18n="sync.login">Logga in med GitHub</button>
+          <button id="sync-upload" class="btn" type="button" data-i18n="sync.upload">Spara moln</button>
+          <button id="sync-download" class="btn" type="button" data-i18n="sync.download">Hämta moln</button>
+          <button id="collection-share" class="btn" type="button" data-i18n="sync.share">Dela samling</button>
+          <button id="collection-open" class="btn" type="button" data-i18n="sync.open">Öppna samling</button>
+          <span id="sync-status" class="muted small" data-i18n="sync.loggedOut">Ej inloggad</span>
+        </div>
       </section>
 
       <section class="panel">
@@ -248,6 +258,7 @@
 
       <footer class="sidebar-footer">
         <p data-i18n="footer.attribution">Kartdata © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-bidragsgivare. Trafikkameror © Trafikverket. Webbkameror från OpenStreetMap-taggar.</p>
+        <p class="muted small"><a href="./dashboard.html">Källdashboard</a> · <a href="./embed.html">Bädda in</a></p>
       </footer>
     </aside>
 

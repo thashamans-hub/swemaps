@@ -1,0 +1,158 @@
+{
+  "generatedAt": 1797619511,
+  "total": 6495,
+  "sources": [
+    {
+      "file": "trafikverket-safety-cameras.json",
+      "count": 2826,
+      "withUrl": 0,
+      "healthChecked": 0,
+      "ok": 0,
+      "okPct": null,
+      "categories": {
+        "other": 2826
+      }
+    },
+    {
+      "file": "trafikverket-cameras.json",
+      "count": 1593,
+      "withUrl": 1593,
+      "healthChecked": 1593,
+      "ok": 1593,
+      "okPct": 100.0,
+      "categories": {
+        "other": 1593
+      }
+    },
+    {
+      "file": "worldcamio-webcams.json",
+      "count": 424,
+      "withUrl": 424,
+      "healthChecked": 424,
+      "ok": 8,
+      "okPct": 1.9,
+      "categories": {
+        "other": 424
+      }
+    },
+    {
+      "file": "windy-se-webcams.json",
+      "count": 402,
+      "withUrl": 402,
+      "healthChecked": 402,
+      "ok": 402,
+      "okPct": 100.0,
+      "categories": {
+        "other": 402
+      }
+    },
+    {
+      "file": "osm-webcams.json",
+      "count": 368,
+      "withUrl": 368,
+      "healthChecked": 366,
+      "ok": 68,
+      "okPct": 18.6,
+      "categories": {
+        "other": 368
+      }
+    },
+    {
+      "file": "webcamcollections-webcams.json",
+      "count": 315,
+      "withUrl": 315,
+      "healthChecked": 315,
+      "ok": 273,
+      "okPct": 86.7,
+      "categories": {
+        "other": 315
+      }
+    },
+    {
+      "file": "vaplan-webcams.json",
+      "count": 194,
+      "withUrl": 194,
+      "healthChecked": 194,
+      "ok": 47,
+      "okPct": 24.2,
+      "categories": {
+        "other": 194
+      }
+    },
+    {
+      "file": "opencctv-se-webcams.json",
+      "count": 153,
+      "withUrl": 153,
+      "healthChecked": 152,
+      "ok": 152,
+      "okPct": 100.0,
+      "categories": {
+        "city": 51,
+        "ski": 29,
+        "traffic": 17,
+        "nature": 16,
+        "port": 14,
+        "water": 10,
+        "airport": 7,
+        "beach": 6,
+        "weather": 2,
+        "science": 1
+      }
+    },
+    {
+      "file": "worldcam-webcams.json",
+      "count": 142,
+      "withUrl": 142,
+      "healthChecked": 142,
+      "ok": 139,
+      "okPct": 97.9,
+      "categories": {
+        "other": 142
+      }
+    },
+    {
+      "file": "livecamsmap-webcams.json",
+      "count": 50,
+      "withUrl": 50,
+      "healthChecked": 50,
+      "ok": 50,
+      "okPct": 100.0,
+      "categories": {
+        "other": 50
+      }
+    },
+    {
+      "file": "webbkameror-se-webcams.json",
+      "count": 15,
+      "withUrl": 15,
+      "healthChecked": 0,
+      "ok": 0,
+      "okPct": null,
+      "categories": {
+        "other": 15
+      }
+    },
+    {
+      "file": "webcamtaxi-webcams.json",
+      "count": 12,
+      "withUrl": 12,
+      "healthChecked": 12,
+      "ok": 12,
+      "okPct": 100.0,
+      "categories": {
+        "other": 12
+      }
+    },
+    {
+      "file": "manual-webcams.json",
+      "count": 1,
+      "withUrl": 1,
+      "healthChecked": 1,
+      "ok": 1,
+      "okPct": 100.0,
+      "categories": {
+        "other": 1
+      }
+    }
+  ]
+}

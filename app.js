@@ -92,6 +92,13 @@ const HUTS_URL = './data/osm-huts.json';
     clearFavs: document.getElementById('clear-favs'),
     clearRecents: document.getElementById('clear-recents'),
     offlineFavs: document.getElementById('offline-favs'),
+    workerUrl: document.getElementById('worker-url'),
+    ghLogin: document.getElementById('gh-login'),
+    syncUpload: document.getElementById('sync-upload'),
+    syncDownload: document.getElementById('sync-download'),
+    syncStatus: document.getElementById('sync-status'),
+    collectionShare: document.getElementById('collection-share'),
+    collectionOpen: document.getElementById('collection-open'),
     lanList: document.getElementById('lan-list'),
     lanAll: document.getElementById('lan-all'),
     lanNone: document.getElementById('lan-none'),
@@ -221,7 +228,7 @@ const HUTS_URL = './data/osm-huts.json';
       'search.metaFor':'for "{q}"','search.metaBrokenHidden':'broken hidden','search.metaImageOnly':'image only','search.metaFavsOnly':'favorites',
       'viewer.imgLoadFail':'Could not load the image. Try refreshing or open the source.','viewer.meta':'Shown: {time} | Scroll to zoom, drag to pan',
       'overlay.loadingMap':'Loading map…','map.styleAuto':'Map: Auto','map.styleLight':'Map: Light','map.styleDark':'Map: Dark','map.styleSatellite':'Map: Satellite',
-      'whatsnew.item1':'SV/EN language switcher','whatsnew.item2':'Near me + radius filter (saved in the link)','whatsnew.item3':'Live Pulse + watch favorites','whatsnew.item4':'Better health badges, performance and CI/E2E','aria.sidebar':'Sidebar','aria.showMenu':'Show menu','aria.explorer':'Explorer','aria.map':'Map with cameras','aria.explorerPanel':'Camera explorer','aria.sort':'Sorting','fav.offline':'Offline','fav.offlineSaved':'Saved {n} items for offline.','fav.offlineUnavailable':'Offline cache needs the app to run as an installed PWA.','map.heatUnavailable':'The heat map could not be loaded.','map.measureHint':'Click the map to measure distance.','map.embedPrompt':'Copy the embed code:'
+      'whatsnew.item1':'SV/EN language switcher','whatsnew.item2':'Near me + radius filter (saved in the link)','whatsnew.item3':'Live Pulse + watch favorites','whatsnew.item4':'Better health badges, performance and CI/E2E','aria.sidebar':'Sidebar','aria.showMenu':'Show menu','aria.explorer':'Explorer','aria.map':'Map with cameras','aria.explorerPanel':'Camera explorer','aria.sort':'Sorting','fav.offline':'Offline','fav.offlineSaved':'Saved {n} items for offline.','fav.offlineUnavailable':'Offline cache needs the app to run as an installed PWA.','map.heatUnavailable':'The heat map could not be loaded.','map.measureHint':'Click the map to measure distance.','map.embedPrompt':'Copy the embed code:','sync.login':'Sign in with GitHub','sync.upload':'Save to cloud','sync.download':'Load from cloud','sync.share':'Share collection','sync.open':'Open collection','sync.loggedOut':'Not signed in','sync.loggedIn':'Signed in as {user}','sync.done':'Signed in. Favorites can now sync.','sync.noWorker':'Enter the worker URL first.','sync.fail':'Cloud sync failed.','sync.needLogin':'Sign in first.','sync.uploaded':'Favorites saved to the cloud.','sync.downloaded':'Fetched {n} favorites.','sync.shareCode':'Share this code:','sync.openCode':'Enter collection code:'
     },
     de: {
       'toolbar.share':'Teilen','toolbar.theme.dark':'Dunkler Modus','toolbar.theme.light':'Heller Modus','toolbar.stats':'Statistik','toolbar.random':'Zufällig',
@@ -2172,13 +2179,122 @@ out center tags;`;
     if (!('Notification' in window)) { showToast(t('live.notifyUnsupported','Notiser stöds inte i denna webbläsare.')); return; }
     const perm = await Notification.requestPermission();
     showToast(perm === 'granted' ? t('live.notifyGranted','Notiser aktiverade.') : t('live.notifyDenied','Notisbehörighet nekades eller avvisades.'));
+    if (perm === 'granted') setupPush();
   });
   els.watchFavs?.addEventListener('change', () => {
     state.watchFavs = !!els.watchFavs.checked;
     localStorage.setItem('swemaps.watchFavs', state.watchFavs ? '1':'0');
     if (state.watchFavs) checkFavoriteAlerts();
+    setupBackgroundWatch(state.watchFavs);
   });
   if (els.watchFavs) els.watchFavs.checked = !!state.watchFavs;
+
+  // --- Cloud sync / shared collections (Cloudflare worker) ---
+  const SYNC_TOKEN_KEY = 'swemaps.sync.token';
+  const SYNC_USER_KEY = 'swemaps.sync.user';
+  const WORKER_KEY = 'swemaps.worker';
+  let syncToken = localStorage.getItem(SYNC_TOKEN_KEY) || '';
+  let syncUser = localStorage.getItem(SYNC_USER_KEY) || '';
+  function workerBase() {
+    return (els.workerUrl?.value || localStorage.getItem(WORKER_KEY) || '').trim().replace(/\/+$/, '');
+  }
+  function renderSyncStatus() {
+    if (!els.syncStatus) return;
+    els.syncStatus.textContent = syncToken
+      ? t('sync.loggedIn', `Inloggad som ${syncUser || 'GitHub'}`, { user: syncUser || 'GitHub' })
+      : t('sync.loggedOut', 'Ej inloggad');
+  }
+  // OAuth callback lands with #sync=<token>&user=<login>
+  try {
+    const hp = new URLSearchParams(location.hash.replace(/^#/, ''));
+    if (hp.get('sync')) {
+      syncToken = hp.get('sync');
+      syncUser = hp.get('user') || '';
+      localStorage.setItem(SYNC_TOKEN_KEY, syncToken);
+      localStorage.setItem(SYNC_USER_KEY, syncUser);
+      history.replaceState(null, '', location.pathname + location.search);
+      showToast(t('sync.done', 'Inloggad. Favoriter kan nu synkas.'));
+    }
+  } catch (_) {}
+  if (els.workerUrl) els.workerUrl.value = localStorage.getItem(WORKER_KEY) || '';
+  els.workerUrl?.addEventListener('change', () => localStorage.setItem(WORKER_KEY, els.workerUrl.value.trim()));
+  renderSyncStatus();
+
+  function mergeFavorites(list) {
+    let added = 0;
+    for (const f of list || []) {
+      if (!f || !f.key) continue;
+      if (!state.favorites.some(x => x.key === f.key)) { state.favorites.push(f); added++; }
+    }
+    saveFavs(); renderFavs(); checkFavoriteAlerts();
+    return added;
+  }
+  async function syncCall(path, opts = {}) {
+    const base = workerBase();
+    if (!base) { showToast(t('sync.noWorker', 'Ange worker-URL först.')); return null; }
+    try {
+      const res = await fetch(base + path, {
+        ...opts,
+        headers: { 'Content-Type': 'application/json', ...(syncToken ? { Authorization: `Bearer ${syncToken}` } : {}), ...(opts.headers || {}) }
+      });
+      if (!res.ok) { showToast(t('sync.fail', 'Molnsynken misslyckades.') + ` (${res.status})`); return null; }
+      return res.json().catch(() => ({}));
+    } catch (e) {
+      showToast(t('sync.fail', 'Molnsynken misslyckades.'));
+      return null;
+    }
+  }
+  els.ghLogin?.addEventListener('click', () => {
+    const base = workerBase();
+    if (!base) { showToast(t('sync.noWorker', 'Ange worker-URL först.')); return; }
+    window.open(base + '/auth/github', '_blank', 'noopener');
+  });
+  els.syncUpload?.addEventListener('click', async () => {
+    if (!syncToken) { showToast(t('sync.needLogin', 'Logga in först.')); return; }
+    const r = await syncCall('/api/favorites', { method: 'PUT', body: JSON.stringify({ favorites: state.favorites }) });
+    if (r) showToast(t('sync.uploaded', 'Favoriter sparade i molnet.'));
+  });
+  els.syncDownload?.addEventListener('click', async () => {
+    if (!syncToken) { showToast(t('sync.needLogin', 'Logga in först.')); return; }
+    const r = await syncCall('/api/favorites');
+    if (r && Array.isArray(r.favorites)) showToast(t('sync.downloaded', 'Hämtade {n} favoriter.', { n: mergeFavorites(r.favorites) }));
+  });
+  els.collectionShare?.addEventListener('click', async () => {
+    if (!state.favorites.length) { showToast(t('fav.none', 'Inga favoriter ännu.')); return; }
+    const r = await syncCall('/api/collections', { method: 'POST', body: JSON.stringify({ name: 'SweMaps-samling', cams: state.favorites }) });
+    if (r && r.id) prompt(t('sync.shareCode', 'Dela denna kod:'), r.id);
+  });
+  els.collectionOpen?.addEventListener('click', async () => {
+    const id = prompt(t('sync.openCode', 'Ange samlingskod:'));
+    if (!id) return;
+    const r = await syncCall('/api/collections?id=' + encodeURIComponent(id.trim()));
+    if (r && Array.isArray(r.cams)) showToast(t('sync.downloaded', 'Hämtade {n} favoriter.', { n: mergeFavorites(r.cams) }));
+  });
+
+  // Background health watch: let the service worker check favorites periodically.
+  async function setupBackgroundWatch(on) {
+    try {
+      const reg = await navigator.serviceWorker?.ready;
+      if (!reg) return;
+      reg.active?.postMessage({ type: 'set-watch-favs', favs: state.favorites.map(f => ({ id: String(f.id || (f.key || '').split(':').slice(1).join(':')), name: f.name || '' })) });
+      if ('periodicSync' in reg) {
+        try {
+          if (on) await reg.periodicSync.register('swemaps-health', { minInterval: 6 * 60 * 60 * 1000 });
+          else await reg.periodicSync.unregister('swemaps-health');
+        } catch (_) {}
+      }
+    } catch (_) {}
+  }
+  async function setupPush() {
+    try {
+      const vapid = document.querySelector('meta[name="swemaps-vapid"]')?.content;
+      if (!vapid || !workerBase() || !('PushManager' in window)) return;
+      const reg = await navigator.serviceWorker?.ready;
+      if (!reg) return;
+      const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: Uint8Array.from(atob(vapid.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0)) });
+      await fetch(workerBase() + '/api/push/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(sub) });
+    } catch (_) {}
+  }
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && state.livePulse) updateLivePulseStatus(); });
   function openShortcuts(open) {
     if (!els.shortcutsModal) return;

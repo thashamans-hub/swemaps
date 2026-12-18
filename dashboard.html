@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweMaps – källdashboard</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0b1210; color: #e8efe9; }
+    main { max-width: 900px; margin: 0 auto; padding: 28px 18px 60px; }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    .sub { opacity: .7; font-size: 14px; margin-bottom: 22px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 24px; }
+    .card { background: #121b16; border: 1px solid #1f2d25; border-radius: 12px; padding: 12px 14px; }
+    .card b { display: block; font-size: 22px; }
+    .card span { font-size: 12px; opacity: .7; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #1c2a22; white-space: nowrap; }
+    th { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; opacity: .6; }
+    td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .bar { display: inline-block; height: 6px; border-radius: 3px; background: #2fbf71; vertical-align: middle; margin-right: 6px; }
+    .bar.warn { background: #e5a83d; }
+    .bar.bad { background: #e5484d; }
+    .file { font-family: ui-monospace, monospace; }
+    a { color: #6fe3a1; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>SweMaps – källdashboard</h1>
+  <p class="sub">Kameror per källa, hälsokontroll och kategorier. <a href="./">← Till kartan</a></p>
+  <div class="cards" id="cards"></div>
+  <table>
+    <thead><tr><th>Källa</th><th>Kameror</th><th>Med URL</th><th>Hälsokollade</th><th>Svarar</th><th>Toppkategorier</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</main>
+<script>
+(async () => {
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  try {
+    const d = await (await fetch('./data/source-stats.json', { cache: 'no-store' })).json();
+    const tot = d.total || 0;
+    const okAll = d.sources.reduce((a, s) => a + (s.ok || 0), 0);
+    const checkedAll = d.sources.reduce((a, s) => a + (s.healthChecked || 0), 0);
+    document.getElementById('cards').innerHTML = [
+      [tot, 'kameror totalt'],
+      [d.sources.length, 'källor'],
+      [checkedAll ? Math.round(100 * okAll / checkedAll) + '%' : '–', 'svarar (hälsokoll)'],
+      [new Date(d.generatedAt * 1000).toLocaleString('sv-SE'), 'genererad'],
+    ].map(([v, l]) => `<div class="card"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+    const max = Math.max(...d.sources.map(s => s.count));
+    document.getElementById('rows').innerHTML = d.sources.map(s => {
+      const pct = s.okPct;
+      const cls = pct == null ? '' : pct >= 80 ? '' : pct >= 50 ? 'warn' : 'bad';
+      const cats = Object.entries(s.categories || {}).slice(0, 3).map(([k, v]) => `${esc(k)} ${v}`).join(', ');
+      return `<tr>
+        <td class="file">${esc(s.file)}</td>
+        <td class="num"><span class="bar" style="width:${Math.max(6, Math.round(60 * s.count / max))}px"></span>${s.count}</td>
+        <td class="num">${s.withUrl}</td>
+        <td class="num">${s.healthChecked}</td>
+        <td class="num">${pct == null ? '–' : `<span class="bar ${cls}" style="width:${Math.round(pct / 2)}px"></span>${pct}%`}</td>
+        <td>${cats}</td>
+      </tr>`;
+    }).join('');
+  } catch (e) {
+    document.querySelector('main').insertAdjacentHTML('beforeend', '<p>Kunde inte ladda statistik. Kör <code>py scripts/build_source_stats.py</code>.</p>');
+  }
+})();
+</script>
+</body>
+</html>

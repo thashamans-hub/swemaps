@@ -1,5 +1,8 @@
 # Changelog
 
+## vNext (2026-12-18)
+- 18-punktsplan genomförd: hälsostatus som standard + uptime-sparklines, fullständig permalänk, dubbelttrensning (319 borttagna, score 87,5) + granskningskö, bildproxy-fallback, logg-i18n/aria-labels, Overpass-spegelrotation, fler E2E-tester + Lighthouse-CI, täthetskarta/avståndsmätning/inbäddning, chunkad utforskare, SEO-sidor (6495) + sitemap, offline-förcache, DE/NO/FI-språk, GitHub-OAuth/molnsynk/delade samlingar/push-registrering i workern, källdashboard.
+
 ## vNext (2026-12-14)
 - Ny kamerakälla: webbkameror.se (Next.js-folder-träd under /countries/sweden, koordinater från kamerasidornas GeoPosition) – 217 listade, 15 nya efter dedupe.
 - i18n fullföljd: ~85 anropspunkter + 55 nya EN-nycklar, 26 HTML-attribut (data-i18n/-title), reversibelt SV↔EN-verifierat av E2E.

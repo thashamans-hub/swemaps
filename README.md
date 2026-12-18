@@ -27,6 +27,21 @@ SweMaps är en snabb, statisk kartapp för svenska kameror – byggd för att hi
 - **Valfria nycklar**: Trafikverket API-nyckel och Windy Webcams API-nyckel.
 - **Valfri bildproxy**: eget proxy-prefix för CORS/cache (t.ex. `https://wsrv.nl/?url=`).
 
+## Nytt (senaste versionen)
+
+- **5 språk**: SV/EN/DE/NO/FI med automatisk fallback till engelska för ej översatta nycklar.
+- **Hälsostatus på som standard** + uptime-sparkline per kamera i popupen (från `data/health-history.json`).
+- **Fullständig permalänk**: vy, lager, kategori, källa, radie, stugor, språk, kartstil och fokuserad kamera.
+- **Kartverktyg**: täthetskarta (heatmap), avståndsmätning och inbäddningskod.
+- **Inbäddning**: `embed.html` – fristående widget för iframe på andra sajter.
+- **Offline**: favoritbilder och valda län kan förcachas via service workern.
+- **Molnsynk**: GitHub-OAuth och synkade favoriter via Cloudflare-workern; delade samlingar med kod.
+- **Bakgrundsbevakning**: periodisk hälsokontroll av favoriter i service workern + push-registrering.
+- **Datakvalitet**: automatisk dubblettrensning (`scripts/dedupe_cameras.py`) och granskningskö i `data/dupe-review.json`.
+- **Källdashboard**: `dashboard.html` med kameror/hälsa per källa (`data/source-stats.json`).
+- **SEO**: statiska kamerasidor i `kamera/`, `sitemap.xml` och `robots.txt`.
+- **Fler tester**: E2E för stugor, permalänk och utforskaren; Lighthouse-a11y i CI.
+
 ## Kör lokalt (Windows)
 
 ```bat
@@ -92,10 +107,16 @@ server.py                   # Lokal server + Trafikverket-proxy
 scripts/
   crawl_cameras.py          # Crawler/discovery
   split_by_lan.py           # Bygger data/lan/*.json
-  health_check.py           # Hälsokontroll
+  health_check.py           # Hälsokontroll (+ uptime-historik)
+  dedupe_cameras.py         # Rensar bekräftade dubbletter + granskningskö
+  build_seo_pages.py        # Statiska kamerasidor + sitemap
+  build_source_stats.py     # data/source-stats.json till dashboard
 data/
   *.json                    # Källdata
   lan/*.json                # Per-län chunks
+kamera/*.html               # SEO-sidor per kamera
+embed.html                  # Inbäddningsbar widget
+dashboard.html              # Källdashboard
 .github/workflows/          # Automation
 ```
 
@@ -121,7 +142,11 @@ data/
 
 ## Backend-light (valfritt)
 
-- `cloudflare/worker.js` - enkel Cloudflare Worker för image-proxy/caching.
+- `cloudflare/worker.js` - Cloudflare Worker för image-proxy, GitHub-OAuth, favoritsync och delade samlingar.
+  - KV-bindning: `FAVS`
+  - Secrets/vars: `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, `SESSION_SECRET`, `APP_URL`
+  - Endpoints: `/auth/github`, `/auth/github/callback`, `/api/favorites` (GET/PUT), `/api/collections` (POST/GET), `/api/push/subscribe`
+  - Appen ansluter via fältet "Worker-URL" i favoritpanelen.
 
 ## Bildproxy (CORS/cache)
 
