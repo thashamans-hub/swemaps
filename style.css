@@ -909,3 +909,7 @@ body.dark .cam-popup .cam-kind.hut { background: rgba(215,184,168,0.12); color:#
 .health-spark .hs-dot.ok { background:#2fbf71; opacity:.95; }
 .health-spark .hs-dot.bad { background:#e5484d; opacity:1; }
 .health-spark .hs-dot.na { background:#c2cbc6; opacity:.35; }
+
+/* Panel heading with trailing action button */
+.panel-head-row { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.panel-head-row h2 { margin:0; }

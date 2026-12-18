@@ -66,6 +66,43 @@ test('Language toggle is reversible (SV -> EN -> SV)', async ({ page }) => {
   await expect(tag).toHaveText(original);
 });
 
+test('Huts layer loads OSM cabins', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('swemaps.onboarded', '1');
+    localStorage.setItem('swemaps.whatsnew.2026.12.04-mega', '1');
+    localStorage.setItem('swemaps.huts', '0'); // start off so the toggle loads it
+  });
+  await page.goto('/?v=test');
+  await expect(page.locator('#toggle-huts')).toBeVisible();
+  await page.locator('#toggle-huts').check();
+  await expect(page.locator('#hud-huts')).not.toHaveText('0', { timeout: 30000 });
+});
+
+test('Permalink restores language, layers and broken-filter', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('swemaps.onboarded', '1');
+    localStorage.setItem('swemaps.whatsnew.2026.12.04-mega', '1');
+  });
+  await page.goto('/?v=test&lang=en&layers=sw&broken=0');
+  await expect(page.locator('[data-i18n="brand.tag"]')).toHaveText("Sweden's cameras on the map");
+  await expect(page.locator('#toggle-traffic')).not.toBeChecked();
+  await expect(page.locator('#toggle-safety')).toBeChecked();
+  await expect(page.locator('#toggle-webcam')).toBeChecked();
+  await expect(page.locator('#hide-broken')).not.toBeChecked();
+});
+
+test('Explorer lists cameras in view', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('swemaps.onboarded', '1');
+    localStorage.setItem('swemaps.whatsnew.2026.12.04-mega', '1');
+  });
+  await page.goto('/?v=test');
+  await expect(page.locator('#hud-total')).not.toHaveText('0', { timeout: 25000 });
+  await page.locator('#explorer-toggle').click();
+  await expect(page.locator('#explorer')).toBeVisible();
+  await expect(page.locator('#explorer-list > *').first()).toBeVisible({ timeout: 15000 });
+});
+
 test('Permalink keeps radius param', async ({ page }) => {
   await page.goto('/?v=test&r=25');
   await expect(page.locator('#radius-filter')).toHaveValue('25');

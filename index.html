@@ -20,7 +20,7 @@
   <a class="skip-link" href="#map">Hoppa till kartan</a>
   <div id="app">
     <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
-  <aside class="sidebar" id="sidebar" aria-label="Sidopanel" role="complementary">
+  <aside class="sidebar" id="sidebar" aria-label="Sidopanel" data-i18n-aria-label="aria.sidebar" role="complementary">
       <div class="brand">
         <div class="brand-mark"><span style="position:relative;z-index:1">SM</span></div>
         <div>
@@ -198,7 +198,7 @@
       </section>
 
       <section class="panel">
-        <h2 data-i18n="recent.title" data-i18n-sv="Senast visade">Senast visade</h2>
+        <div class="panel-head-row"><h2 data-i18n="recent.title" data-i18n-sv="Senast visade">Senast visade</h2><button id="clear-recents" class="btn" type="button" data-i18n="recent.clear">Rensa</button></div>
         <div id="recent-list" class="fav-list muted small" data-i18n="recent.none">Inga visade kameror ännu.</div>
       </section>
 
@@ -252,17 +252,17 @@
 
     <main class="map-wrap">
             <div class="map-controls">
-        <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny" data-i18n="map.menu">☰ Meny</button>
-        <button id="near-me-map" class="btn map-btn" type="button" aria-label="Nära mig" data-i18n="near.btn" data-i18n-title="near.btn">📍 Nära mig</button>
-        <button id="explorer-toggle" class="btn map-btn" type="button" aria-label="Utforskare" data-i18n="map.explore" data-i18n-title="explorer.title">🧭 Utforska</button>
-        <select id="basemap-select" class="btn map-btn map-select" aria-label="Kartstil" data-i18n-title="map.styleLabel">
+        <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny" data-i18n-aria-label="aria.showMenu" data-i18n="map.menu">☰ Meny</button>
+        <button id="near-me-map" class="btn map-btn" type="button" aria-label="Nära mig" data-i18n-aria-label="near.btn" data-i18n="near.btn" data-i18n-title="near.btn">📍 Nära mig</button>
+        <button id="explorer-toggle" class="btn map-btn" type="button" aria-label="Utforskare" data-i18n-aria-label="aria.explorer" data-i18n="map.explore" data-i18n-title="explorer.title">🧭 Utforska</button>
+        <select id="basemap-select" class="btn map-btn map-select" aria-label="Kartstil" data-i18n-aria-label="map.styleLabel" data-i18n-title="map.styleLabel">
           <option value="auto" data-i18n="map.styleAuto">Karta: Auto</option>
           <option value="light" data-i18n="map.styleLight">Karta: Ljus</option>
           <option value="dark" data-i18n="map.styleDark">Karta: Mörk</option>
           <option value="satellite" data-i18n="map.styleSatellite">Karta: Satellit</option>
         </select>
       </div>
-      <div id="map" role="application" aria-label="Karta med kameror"></div>
+      <div id="map" role="application" aria-label="Karta med kameror" data-i18n-aria-label="aria.map"></div>
       <button id="lan-banner" class="lan-banner" type="button" data-i18n="lan.bannerOnlySkane">Visar bara Skåne – klicka för att visa alla län</button>
       <div class="map-overlay" id="map-overlay">
         <div class="overlay-card">
@@ -271,14 +271,14 @@
         </div>
       </div>
 
-      <aside id="explorer" class="explorer hidden" aria-label="Kamerautforskare" data-i18n-title="explorer.title">
+      <aside id="explorer" class="explorer hidden" aria-label="Kamerautforskare" data-i18n-aria-label="aria.explorerPanel" data-i18n-title="explorer.title">
         <div class="explorer-head">
           <div>
             <h2 data-i18n="explorer.title">Utforska i vy</h2>
             <p id="explorer-meta" class="muted small">0 kameror</p>
           </div>
           <div class="row">
-            <select id="explorer-sort" class="btn map-select" aria-label="Sortering">
+            <select id="explorer-sort" class="btn map-select" aria-label="Sortering" data-i18n-aria-label="aria.sort">
               <option value="distance" data-i18n="explorer.sortDistance">Närmast centrum</option>
               <option value="name" data-i18n="explorer.sortName">Namn</option>
               <option value="stable" data-i18n="explorer.sortStable">Stabilast</option>
@@ -295,7 +295,7 @@
         <div class="hud-pill hud-huts hidden" id="hud-huts-pill"><span class="hud-dot huts"></span><strong id="hud-huts">0</strong><span data-i18n="hud.huts">stugor</span></div>
         <div class="hud-pill hud-total"><strong id="hud-total">0</strong><span data-i18n="hud.inView">i vy</span></div>
       </div>
-      <section id="multi-view" class="multi-view hidden" aria-label="Multivisning">
+      <section id="multi-view" class="multi-view hidden" aria-label="Multivisning" data-i18n-aria-label="multi.title">
         <div class="multi-head">
           <div>
             <h2 data-i18n="multi.title">Multivisning</h2>
@@ -326,7 +326,7 @@
     <div id="img-viewer-stage" class="img-viewer-stage"><img id="img-viewer-img" alt="" /></div>
     <div id="img-viewer-meta" class="img-viewer-meta"></div>
   </div>
-  <div id="onboarding-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Välkommen" data-i18n-title="onboarding.title">
+  <div id="onboarding-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Välkommen" data-i18n-aria-label="onboarding.title" data-i18n-title="onboarding.title">
     <div class="modal-card">
       <div class="modal-head"><h2 data-i18n="onboarding.title">Välkommen till SweMaps</h2><button id="onboarding-close" class="btn" type="button" data-i18n="onboarding.start">Kom igång</button></div>
       <div class="modal-body">
@@ -339,7 +339,7 @@
       </div>
     </div>
   </div>
-  <div id="shortcuts-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Kortkommandon" data-i18n-title="shortcuts.title">
+  <div id="shortcuts-modal" class="modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Kortkommandon" data-i18n-aria-label="shortcuts.title" data-i18n-title="shortcuts.title">
     <div class="modal-card">
       <div class="modal-head"><h2 data-i18n="shortcuts.title">Kortkommandon</h2><button id="shortcuts-close" class="btn" type="button" data-i18n="common.close">Stäng</button></div>
       <div class="modal-body">
@@ -375,9 +375,9 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 
-  <div id="whatsnew-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Vad är nytt" data-i18n-title="whatsnew.title">
+  <div id="whatsnew-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Vad är nytt" data-i18n-aria-label="whatsnew.title" data-i18n-title="whatsnew.title">
     <div class="modal-card">
-      <div class="modal-head"><h2 data-i18n="whatsnew.title">Vad är nytt</h2><button id="whatsnew-close" class="btn" aria-label="Stäng" data-i18n-title="common.close">✕</button></div>
+      <div class="modal-head"><h2 data-i18n="whatsnew.title">Vad är nytt</h2><button id="whatsnew-close" class="btn" aria-label="Stäng" data-i18n-aria-label="common.close" data-i18n-title="common.close">✕</button></div>
       <div style="padding:14px 16px;font-size:0.9rem;line-height:1.5">
         <ul style="margin:0;padding-left:18px">
           <li data-i18n="whatsnew.item1">SV/EN språkväxlare</li>

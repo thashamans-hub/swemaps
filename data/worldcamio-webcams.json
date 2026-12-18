@@ -50,16 +50,6 @@
     "website": "https://worldcam.io/cameras/opencctv%3Awebcamtaxi-sweden-skane-trelleborg-cam"
   },
   {
-    "id": "wcio/opencctv:windy-1600353591",
-    "lat": 57.51533,
-    "lon": 11.93825,
-    "name": "Budskär, Kungsbacka Sweden",
-    "url": "https://worldcam.io/api/cameras/opencctv%3Awindy-1600353591/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "opencctv",
-    "website": "https://worldcam.io/cameras/opencctv%3Awindy-1600353591"
-  },
-  {
     "id": "wcio/windy:1171025446",
     "lat": 61.03179,
     "lon": 13.35846,
@@ -80,16 +70,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1216891584"
   },
   {
-    "id": "wcio/windy:1216907981",
-    "lat": 64.62101,
-    "lon": 16.65905,
-    "name": "Lovliden: Vilhelmina volgsjövägen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1216907981/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1216907981"
-  },
-  {
     "id": "wcio/windy:1216908149",
     "lat": 56.87826,
     "lon": 14.80841,
@@ -108,56 +88,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1230041026"
-  },
-  {
-    "id": "wcio/windy:1242976557",
-    "lat": 61.37871,
-    "lon": 17.10623,
-    "name": "Trono distrikt: Skärså",
-    "url": "https://worldcam.io/api/cameras/windy%3A1242976557/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1242976557"
-  },
-  {
-    "id": "wcio/windy:1325447819",
-    "lat": 62.30017,
-    "lon": 17.37452,
-    "name": "Njurunda District › West: Nolbybacken, Nolby, Sundsvall",
-    "url": "https://worldcam.io/api/cameras/windy%3A1325447819/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1325447819"
-  },
-  {
-    "id": "wcio/windy:1325846369",
-    "lat": 55.41036,
-    "lon": 12.93292,
-    "name": "Hollviken › North: Falsterbokanalen husbilsparkering",
-    "url": "https://worldcam.io/api/cameras/windy%3A1325846369/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1325846369"
-  },
-  {
-    "id": "wcio/windy:1332263904",
-    "lat": 57.89192,
-    "lon": 12.33021,
-    "name": "Jarna › East: Mjörn sett från Björboholm",
-    "url": "https://worldcam.io/api/cameras/windy%3A1332263904/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1332263904"
-  },
-  {
-    "id": "wcio/windy:1346151001",
-    "lat": 59.31384,
-    "lon": 18.10333,
-    "name": "Stockholm › North-west: Danvikstull",
-    "url": "https://worldcam.io/api/cameras/windy%3A1346151001/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1346151001"
   },
   {
     "id": "wcio/windy:1346260812",
@@ -190,16 +120,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1349785210"
   },
   {
-    "id": "wcio/windy:1349874005",
-    "lat": 64.62684,
-    "lon": 16.65628,
-    "name": "Lovliden: Vilhelmina - Sky View",
-    "url": "https://worldcam.io/api/cameras/windy%3A1349874005/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1349874005"
-  },
-  {
     "id": "wcio/windy:1350078011",
     "lat": 59.24173,
     "lon": 17.83662,
@@ -208,16 +128,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1350078011"
-  },
-  {
-    "id": "wcio/windy:1350078013",
-    "lat": 59.27991,
-    "lon": 18.09159,
-    "name": "Stockholm › North-west: Sockenvägen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078013/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078013"
   },
   {
     "id": "wcio/windy:1350078017",
@@ -230,16 +140,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1350078017"
   },
   {
-    "id": "wcio/windy:1350078018",
-    "lat": 59.2608,
-    "lon": 18.09938,
-    "name": "Stockholm › North-west: Tpl Gubbängen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078018/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078018"
-  },
-  {
     "id": "wcio/windy:1350078019",
     "lat": 59.29602,
     "lon": 18.03488,
@@ -250,16 +150,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1350078019"
   },
   {
-    "id": "wcio/windy:1350078023",
-    "lat": 59.3076,
-    "lon": 18.0768,
-    "name": "Stockholm › North-west: Götgatan",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078023/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078023"
-  },
-  {
     "id": "wcio/windy:1350078025",
     "lat": 59.31545,
     "lon": 18.03419,
@@ -268,66 +158,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1350078025"
-  },
-  {
-    "id": "wcio/windy:1350078026",
-    "lat": 59.27275,
-    "lon": 18.09376,
-    "name": "Stockholm › North-west: Skogskyrkogården",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078026/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078026"
-  },
-  {
-    "id": "wcio/windy:1350078030",
-    "lat": 59.26185,
-    "lon": 18.12012,
-    "name": "Farsta stadsdelsomrade › South-west: Sköndal",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078030/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078030"
-  },
-  {
-    "id": "wcio/windy:1350078035",
-    "lat": 59.29923,
-    "lon": 18.07753,
-    "name": "Stockholm › South-west: Talltunneln mynning",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078035/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078035"
-  },
-  {
-    "id": "wcio/windy:1350078036",
-    "lat": 59.30922,
-    "lon": 18.12298,
-    "name": "Stockholm › South-west: Sicklatunneln mynning",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078036/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078036"
-  },
-  {
-    "id": "wcio/windy:1350078039",
-    "lat": 59.28861,
-    "lon": 18.08806,
-    "name": "Stockholm › North-west: Tele2 Arena",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078039/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078039"
-  },
-  {
-    "id": "wcio/windy:1350078040",
-    "lat": 59.31311,
-    "lon": 18.45838,
-    "name": "Gustavsberg › North-west: Ålstäket",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078040/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078040"
   },
   {
     "id": "wcio/windy:1350078042",
@@ -350,16 +180,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1350078047"
   },
   {
-    "id": "wcio/windy:1350078050",
-    "lat": 59.31444,
-    "lon": 18.21361,
-    "name": "Stockholm › North-west: Tpl Skuru",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078050/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078050"
-  },
-  {
     "id": "wcio/windy:1350078058",
     "lat": 59.33868,
     "lon": 18.03054,
@@ -368,56 +188,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1350078058"
-  },
-  {
-    "id": "wcio/windy:1350078067",
-    "lat": 59.30785,
-    "lon": 18.07713,
-    "name": "Stockholm › South-west: Götgatan-Ringvägen mot SÖS",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078067/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078067"
-  },
-  {
-    "id": "wcio/windy:1350078070",
-    "lat": 59.24913,
-    "lon": 18.09934,
-    "name": "Farsta stadsdelsomrade › North-west: Tpl Farsta",
-    "url": "https://worldcam.io/api/cameras/windy%3A1350078070/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1350078070"
-  },
-  {
-    "id": "wcio/windy:1351973495",
-    "lat": 59.31156,
-    "lon": 18.42768,
-    "name": "Gustavsberg › South-west: Mölnvik",
-    "url": "https://worldcam.io/api/cameras/windy%3A1351973495/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1351973495"
-  },
-  {
-    "id": "wcio/windy:1354476616",
-    "lat": 59.18651,
-    "lon": 17.5186,
-    "name": "Alvsjo postort › South-east: Tpl Almnäs",
-    "url": "https://worldcam.io/api/cameras/windy%3A1354476616/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1354476616"
-  },
-  {
-    "id": "wcio/windy:1360298515",
-    "lat": 59.18417,
-    "lon": 17.64278,
-    "name": "Tveta › North-east: Motorvägsbron",
-    "url": "https://worldcam.io/api/cameras/windy%3A1360298515/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1360298515"
   },
   {
     "id": "wcio/windy:1375510916",
@@ -450,26 +220,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1401279821"
   },
   {
-    "id": "wcio/windy:1415093162",
-    "lat": 66.11391,
-    "lon": 17.94891,
-    "name": "Arjeplog › South-east: Galtispouda",
-    "url": "https://worldcam.io/api/cameras/windy%3A1415093162/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1415093162"
-  },
-  {
-    "id": "wcio/windy:1423920599",
-    "lat": 58.19173,
-    "lon": 16.85038,
-    "name": "Fyrudden › South-east: M/S Ellen af Harstena - Fyruddens Gästhamn",
-    "url": "https://worldcam.io/api/cameras/windy%3A1423920599/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1423920599"
-  },
-  {
     "id": "wcio/windy:1423921186",
     "lat": 58.1488,
     "lon": 16.98656,
@@ -490,16 +240,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1428922890"
   },
   {
-    "id": "wcio/windy:1440564477",
-    "lat": 55.42543,
-    "lon": 13.84983,
-    "name": "Stora Herrestad › South-east: Ystad Beach",
-    "url": "https://worldcam.io/api/cameras/windy%3A1440564477/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1440564477"
-  },
-  {
     "id": "wcio/windy:1440564978",
     "lat": 55.42519,
     "lon": 13.84983,
@@ -510,16 +250,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1440564978"
   },
   {
-    "id": "wcio/windy:1462285242",
-    "lat": 62.54263,
-    "lon": 12.45961,
-    "name": "Bruksvallarna › North-east: Fjällkällan - Funäsfjällen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1462285242/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1462285242"
-  },
-  {
     "id": "wcio/windy:1467710266",
     "lat": 58.93945,
     "lon": 11.1712,
@@ -528,36 +258,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1467710266"
-  },
-  {
-    "id": "wcio/windy:1469457880",
-    "lat": 55.54634,
-    "lon": 12.97918,
-    "name": "Bunkeflostrand › North-east: Naffentorp Södra österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469457880/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469457880"
-  },
-  {
-    "id": "wcio/windy:1469457887",
-    "lat": 55.54757,
-    "lon": 12.98097,
-    "name": "Bunkeflostrand › South-east: Naffentorp Norra österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469457887/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469457887"
-  },
-  {
-    "id": "wcio/windy:1469457892",
-    "lat": 55.72266,
-    "lon": 13.0903,
-    "name": "Fjelie › North-west: Flädie norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469457892/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469457892"
   },
   {
     "id": "wcio/windy:1469457902",
@@ -580,46 +280,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469457975"
   },
   {
-    "id": "wcio/windy:1469457981",
-    "lat": 55.50834,
-    "lon": 13.32497,
-    "name": "Norrskog › South-east: Börringekloster österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469457981/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469457981"
-  },
-  {
-    "id": "wcio/windy:1469457986",
-    "lat": 55.92388,
-    "lon": 12.8358,
-    "name": "Barslov › North-west: Landskrona Norra nordväst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469457986/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469457986"
-  },
-  {
-    "id": "wcio/windy:1469457992",
-    "lat": 55.87544,
-    "lon": 12.87897,
-    "name": "Barslov › North-west: Landskrona Södra norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469457992/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469457992"
-  },
-  {
-    "id": "wcio/windy:1469457999",
-    "lat": 55.58452,
-    "lon": 13.114,
-    "name": "Oster › North: Sallerup norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469457999/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469457999"
-  },
-  {
     "id": "wcio/windy:1469458001",
     "lat": 55.72018,
     "lon": 13.22328,
@@ -630,16 +290,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469458001"
   },
   {
-    "id": "wcio/windy:1469458004",
-    "lat": 55.621,
-    "lon": 13.05883,
-    "name": "Malmo: Norr › South-west: Sege sydväst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458004/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458004"
-  },
-  {
     "id": "wcio/windy:1469458008",
     "lat": 56.0187,
     "lon": 12.78115,
@@ -648,206 +298,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469458008"
-  },
-  {
-    "id": "wcio/windy:1469458013",
-    "lat": 56.40379,
-    "lon": 12.94368,
-    "name": "Ostra Karup › South: Hallandsås Norra söderut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458013/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458013"
-  },
-  {
-    "id": "wcio/windy:1469458018",
-    "lat": 56.36781,
-    "lon": 12.934,
-    "name": "Ostra Karup › South: E20",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458018/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458018"
-  },
-  {
-    "id": "wcio/windy:1469458021",
-    "lat": 56.36778,
-    "lon": 12.93382,
-    "name": "Ostra Karup › North: Hallandsås Södra norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458021/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458021"
-  },
-  {
-    "id": "wcio/windy:1469458023",
-    "lat": 56.66686,
-    "lon": 16.46165,
-    "name": "Saxnas › North-west: Ölandsbron Lågbro västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458023/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458023"
-  },
-  {
-    "id": "wcio/windy:1469458053",
-    "lat": 56.68042,
-    "lon": 16.38726,
-    "name": "Kalmar › East: Öland Bridge - Skalloarna",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458053/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458053"
-  },
-  {
-    "id": "wcio/windy:1469458055",
-    "lat": 56.68331,
-    "lon": 16.37215,
-    "name": "Kalmar › North-west: Ölandsbron Svinö västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458055/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458055"
-  },
-  {
-    "id": "wcio/windy:1469458060",
-    "lat": 56.68296,
-    "lon": 16.32836,
-    "name": "Kalmar › North-west: Ölandsleden TPL norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458060/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458060"
-  },
-  {
-    "id": "wcio/windy:1469458062",
-    "lat": 56.68304,
-    "lon": 16.32774,
-    "name": "Kalmar › South: E22",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458062/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458062"
-  },
-  {
-    "id": "wcio/windy:1469458084",
-    "lat": 57.75829,
-    "lon": 14.15698,
-    "name": "Kattilstorp › West: Ljungarum västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458084/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458084"
-  },
-  {
-    "id": "wcio/windy:1469458087",
-    "lat": 57.75758,
-    "lon": 14.13656,
-    "name": "Kattilstorp › North-east: Göteborgsbacken Haga nordost",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458087/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458087"
-  },
-  {
-    "id": "wcio/windy:1469458107",
-    "lat": 57.74949,
-    "lon": 14.12539,
-    "name": "Kattilstorp › North-east: Göteborgsbacken Bårarp österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458107/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458107"
-  },
-  {
-    "id": "wcio/windy:1469458112",
-    "lat": 57.75379,
-    "lon": 14.10975,
-    "name": "Jonkoping › South-east: Göteborgsbacken sydost",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458112/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458112"
-  },
-  {
-    "id": "wcio/windy:1469458120",
-    "lat": 57.75809,
-    "lon": 14.10678,
-    "name": "Jonkoping › North-west: Hedenstorp norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458120/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458120"
-  },
-  {
-    "id": "wcio/windy:1469458122",
-    "lat": 55.80067,
-    "lon": 14.14876,
-    "name": "Ahus › South: Olseröd söderut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458122/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458122"
-  },
-  {
-    "id": "wcio/windy:1469458128",
-    "lat": 55.79279,
-    "lon": 13.44415,
-    "name": "Hurva › North-east: norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458128/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458128"
-  },
-  {
-    "id": "wcio/windy:1469458159",
-    "lat": 55.93888,
-    "lon": 12.81848,
-    "name": "Glumslov › North: norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458159/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458159"
-  },
-  {
-    "id": "wcio/windy:1469458165",
-    "lat": 56.08733,
-    "lon": 12.78267,
-    "name": "Allerum › West: Kropp västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458165/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458165"
-  },
-  {
-    "id": "wcio/windy:1469458170",
-    "lat": 56.08033,
-    "lon": 12.77801,
-    "name": "Allerum › North: Kropp Södra norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458170/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458170"
-  },
-  {
-    "id": "wcio/windy:1469458178",
-    "lat": 55.62663,
-    "lon": 13.05358,
-    "name": "Malmo: Norr › North: Spillepengen norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458178/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458178"
-  },
-  {
-    "id": "wcio/windy:1469458181",
-    "lat": 55.77061,
-    "lon": 13.3182,
-    "name": "Eslov › East: Gårdstånga österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458181/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458181"
   },
   {
     "id": "wcio/windy:1469458197",
@@ -908,66 +358,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469458309"
-  },
-  {
-    "id": "wcio/windy:1469458346",
-    "lat": 59.31351,
-    "lon": 18.44088,
-    "name": "Gustavsberg › South-west: Grisslinge",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458346/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458346"
-  },
-  {
-    "id": "wcio/windy:1469458352",
-    "lat": 59.31177,
-    "lon": 18.16614,
-    "name": "Boo › South-west: Tpl Nacka",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458352/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458352"
-  },
-  {
-    "id": "wcio/windy:1469458358",
-    "lat": 59.31203,
-    "lon": 18.15023,
-    "name": "Boo › South-west: Tpl Kvarnholmen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458358/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458358"
-  },
-  {
-    "id": "wcio/windy:1469458360",
-    "lat": 59.3109,
-    "lon": 18.14085,
-    "name": "Boo › South-west: Marinstaden",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458360/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458360"
-  },
-  {
-    "id": "wcio/windy:1469458362",
-    "lat": 59.31028,
-    "lon": 18.13414,
-    "name": "Boo › South-west: Svindersvik",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458362/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458362"
-  },
-  {
-    "id": "wcio/windy:1469458365",
-    "lat": 59.30813,
-    "lon": 18.11188,
-    "name": "Sodermalms stadsdelsomrade › West: Tpl Lugnet",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458365/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458365"
   },
   {
     "id": "wcio/windy:1469458371",
@@ -1140,16 +530,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469458447"
   },
   {
-    "id": "wcio/windy:1469458451",
-    "lat": 59.18583,
-    "lon": 17.64305,
-    "name": "Tveta › North-east: Motorvägsbron Norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458451/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458451"
-  },
-  {
     "id": "wcio/windy:1469458462",
     "lat": 59.13527,
     "lon": 18.15667,
@@ -1158,16 +538,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469458462"
-  },
-  {
-    "id": "wcio/windy:1469458647",
-    "lat": 59.14556,
-    "lon": 17.65,
-    "name": "Pershagen › North-west",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458647/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458647"
   },
   {
     "id": "wcio/windy:1469458672",
@@ -1268,96 +638,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469458706"
-  },
-  {
-    "id": "wcio/windy:1469458708",
-    "lat": 59.22822,
-    "lon": 17.79098,
-    "name": "Lill-Tumba › North-east: Fårberget",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458708/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458708"
-  },
-  {
-    "id": "wcio/windy:1469458710",
-    "lat": 59.22711,
-    "lon": 17.78863,
-    "name": "Lill-Tumba › North-east: Lindhov",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458710/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458710"
-  },
-  {
-    "id": "wcio/windy:1469458713",
-    "lat": 59.22453,
-    "lon": 17.7853,
-    "name": "Hovsta › North-east",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458713/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458713"
-  },
-  {
-    "id": "wcio/windy:1469458715",
-    "lat": 59.2229,
-    "lon": 17.7841,
-    "name": "Lill-Tumba › North-east: Getryggen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458715/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458715"
-  },
-  {
-    "id": "wcio/windy:1469458718",
-    "lat": 59.22,
-    "lon": 17.78242,
-    "name": "Salems kommun › North-east: Bornsjön",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458718/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458718"
-  },
-  {
-    "id": "wcio/windy:1469458720",
-    "lat": 59.2168,
-    "lon": 17.77924,
-    "name": "Salem › North-east: Nedre Söderby",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458720/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458720"
-  },
-  {
-    "id": "wcio/windy:1469458723",
-    "lat": 59.21463,
-    "lon": 17.77487,
-    "name": "Salem › North-east: Övre Söderby",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458723/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458723"
-  },
-  {
-    "id": "wcio/windy:1469458726",
-    "lat": 59.2135,
-    "lon": 17.77052,
-    "name": "Salem › North-east: Södertäljevägen - E20",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458726/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458726"
-  },
-  {
-    "id": "wcio/windy:1469458728",
-    "lat": 59.21281,
-    "lon": 17.76347,
-    "name": "Salem › North-east: norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458728/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458728"
   },
   {
     "id": "wcio/windy:1469458734",
@@ -1540,16 +820,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469458817"
   },
   {
-    "id": "wcio/windy:1469458821",
-    "lat": 57.60094,
-    "lon": 12.05612,
-    "name": "Kallered › North-west: Kålleredsmotet norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458821/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458821"
-  },
-  {
     "id": "wcio/windy:1469458835",
     "lat": 57.79975,
     "lon": 11.99617,
@@ -1558,36 +828,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469458835"
-  },
-  {
-    "id": "wcio/windy:1469458841",
-    "lat": 57.67967,
-    "lon": 12.31879,
-    "name": "Skalmered › North-west: Flygplatsmotet NV",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458841/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458841"
-  },
-  {
-    "id": "wcio/windy:1469458844",
-    "lat": 57.6855,
-    "lon": 12.2097,
-    "name": "Landvetter › West: 75 Landvettermotet",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458844/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458844"
-  },
-  {
-    "id": "wcio/windy:1469458846",
-    "lat": 57.56966,
-    "lon": 12.05728,
-    "name": "Hallesas › North-east: Lindomemotet",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458846/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458846"
   },
   {
     "id": "wcio/windy:1469458849",
@@ -1710,46 +950,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469458939"
   },
   {
-    "id": "wcio/windy:1469458948",
-    "lat": 58.35105,
-    "lon": 11.82618,
-    "name": "Vasemyren › West: Herrestad västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458948/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458948"
-  },
-  {
-    "id": "wcio/windy:1469458952",
-    "lat": 58.35232,
-    "lon": 11.86893,
-    "name": "Vasemyren › North-east: Kärragård CPL norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458952/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458952"
-  },
-  {
-    "id": "wcio/windy:1469458977",
-    "lat": 58.35607,
-    "lon": 11.91185,
-    "name": "Sorvik › North-west: Brattåsmotet norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458977/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458977"
-  },
-  {
-    "id": "wcio/windy:1469458986",
-    "lat": 58.35117,
-    "lon": 11.81876,
-    "name": "Vasemyren › North-west: Torpmotet norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469458986/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469458986"
-  },
-  {
     "id": "wcio/windy:1469458997",
     "lat": 57.68693,
     "lon": 11.90368,
@@ -1758,26 +958,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469458997"
-  },
-  {
-    "id": "wcio/windy:1469459001",
-    "lat": 57.64712,
-    "lon": 12.02107,
-    "name": "Tulebo › North-east: Åbromotet norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459001/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459001"
-  },
-  {
-    "id": "wcio/windy:1469459007",
-    "lat": 57.65329,
-    "lon": 12.01887,
-    "name": "Tulebo › North: Åbromotet Norra norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459007/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459007"
   },
   {
     "id": "wcio/windy:1469459012",
@@ -1828,16 +1008,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469459035"
-  },
-  {
-    "id": "wcio/windy:1469459037",
-    "lat": 57.63173,
-    "lon": 12.03525,
-    "name": "Tulebo › South: Peppared söderut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459037/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459037"
   },
   {
     "id": "wcio/windy:1469459048",
@@ -1900,16 +1070,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469459067"
   },
   {
-    "id": "wcio/windy:1469459072",
-    "lat": 57.67219,
-    "lon": 12.09154,
-    "name": "Rada › South-east: Mölnlyckemotet österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459072/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459072"
-  },
-  {
     "id": "wcio/windy:1469459082",
     "lat": 57.75049,
     "lon": 11.87427,
@@ -1948,16 +1108,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469459137"
-  },
-  {
-    "id": "wcio/windy:1469459144",
-    "lat": 58.35217,
-    "lon": 11.849,
-    "name": "Vasemyren › East: Kissleberg österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459144/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459144"
   },
   {
     "id": "wcio/windy:1469459149",
@@ -2030,186 +1180,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469459185"
   },
   {
-    "id": "wcio/windy:1469459189",
-    "lat": 59.20804,
-    "lon": 17.70732,
-    "name": "Umea › North-east: Ersboda",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459189/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459189"
-  },
-  {
-    "id": "wcio/windy:1469459193",
-    "lat": 59.20413,
-    "lon": 17.67826,
-    "name": "Viksater › North-east: Getan",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459193/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459193"
-  },
-  {
-    "id": "wcio/windy:1469459195",
-    "lat": 59.20661,
-    "lon": 17.68855,
-    "name": "Viksater › East: Getasjön norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459195/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459195"
-  },
-  {
-    "id": "wcio/windy:1469459198",
-    "lat": 59.20591,
-    "lon": 17.68399,
-    "name": "Viksater › North-east: Getasjön södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459198/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459198"
-  },
-  {
-    "id": "wcio/windy:1469459200",
-    "lat": 59.21107,
-    "lon": 17.72378,
-    "name": "Salems kommun › East: Hallinge",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459200/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459200"
-  },
-  {
-    "id": "wcio/windy:1469459202",
-    "lat": 59.21136,
-    "lon": 17.73998,
-    "name": "Hallsta › North-east",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459202/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459202"
-  },
-  {
-    "id": "wcio/windy:1469459205",
-    "lat": 59.20964,
-    "lon": 17.71517,
-    "name": "Salems kommun › North-east: Igelsjön",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459205/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459205"
-  },
-  {
-    "id": "wcio/windy:1469459208",
-    "lat": 59.21102,
-    "lon": 17.73547,
-    "name": "Gudmundrå District › North-east: Korpberget",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459208/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459208"
-  },
-  {
-    "id": "wcio/windy:1469459211",
-    "lat": 59.20108,
-    "lon": 17.66623,
-    "name": "Viksater › North-east: Moraberg norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459211/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459211"
-  },
-  {
-    "id": "wcio/windy:1469459214",
-    "lat": 59.21065,
-    "lon": 17.72019,
-    "name": "Salems kommun › North-east: Nytorp",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459214/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459214"
-  },
-  {
-    "id": "wcio/windy:1469459217",
-    "lat": 59.21113,
-    "lon": 17.72747,
-    "name": "Salems kommun › South-east: Rönninge",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459217/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459217"
-  },
-  {
-    "id": "wcio/windy:1469459220",
-    "lat": 59.21213,
-    "lon": 17.74817,
-    "name": "Salem › North-east: södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459220/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459220"
-  },
-  {
-    "id": "wcio/windy:1469459223",
-    "lat": 59.19947,
-    "lon": 17.66283,
-    "name": "Viksater › North-east: Moraberg Shopping Center",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459223/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459223"
-  },
-  {
-    "id": "wcio/windy:1469459225",
-    "lat": 59.20656,
-    "lon": 17.69888,
-    "name": "Salems kommun › North-east: Tullan norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459225/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459225"
-  },
-  {
-    "id": "wcio/windy:1469459228",
-    "lat": 59.20657,
-    "lon": 17.69404,
-    "name": "Viksater › South-east: Tullan södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459228/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459228"
-  },
-  {
-    "id": "wcio/windy:1469459231",
-    "lat": 59.20708,
-    "lon": 17.703,
-    "name": "Salems kommun › North-east: Tullen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459231/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459231"
-  },
-  {
-    "id": "wcio/windy:1469459234",
-    "lat": 59.20326,
-    "lon": 17.67471,
-    "name": "Viksater › North-east: Tuvängen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459234/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459234"
-  },
-  {
-    "id": "wcio/windy:1469459237",
-    "lat": 59.19768,
-    "lon": 17.66066,
-    "name": "Viksater › North-east: Moraberg södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459237/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459237"
-  },
-  {
     "id": "wcio/windy:1469459240",
     "lat": 59.33274,
     "lon": 17.98639,
@@ -2218,16 +1188,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469459240"
-  },
-  {
-    "id": "wcio/windy:1469459244",
-    "lat": 58.53963,
-    "lon": 15.01706,
-    "name": "Motala › South: Motalabron Bridge",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459244/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459244"
   },
   {
     "id": "wcio/windy:1469459249",
@@ -2320,56 +1280,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469459270"
   },
   {
-    "id": "wcio/windy:1469459273",
-    "lat": 59.24405,
-    "lon": 18.10621,
-    "name": "Farsta stadsdelsomrade › North-west: Tpl Larsboda",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459273/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459273"
-  },
-  {
-    "id": "wcio/windy:1469459275",
-    "lat": 59.22936,
-    "lon": 18.12469,
-    "name": "Stockholm › North-east: Trångsund",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459275/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459275"
-  },
-  {
-    "id": "wcio/windy:1469459280",
-    "lat": 59.21836,
-    "lon": 18.13365,
-    "name": "Stockholm › South-east: Tpl Skogås",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459280/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459280"
-  },
-  {
-    "id": "wcio/windy:1469459282",
-    "lat": 59.18891,
-    "lon": 18.14546,
-    "name": "Svartbacken › North-west: Vega",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459282/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459282"
-  },
-  {
-    "id": "wcio/windy:1469459285",
-    "lat": 59.17881,
-    "lon": 18.15694,
-    "name": "Svartbacken › North-west: Handen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459285/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459285"
-  },
-  {
     "id": "wcio/windy:1469459288",
     "lat": 59.15409,
     "lon": 18.15466,
@@ -2378,16 +1288,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469459288"
-  },
-  {
-    "id": "wcio/windy:1469459290",
-    "lat": 59.19962,
-    "lon": 18.13194,
-    "name": "Larkstaden › North-west: Tpl Länna",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459290/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459290"
   },
   {
     "id": "wcio/windy:1469459293",
@@ -2438,16 +1338,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469459304"
-  },
-  {
-    "id": "wcio/windy:1469459307",
-    "lat": 59.35993,
-    "lon": 16.92054,
-    "name": "Harad › North-east: VMS Strängnäs",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459307/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459307"
   },
   {
     "id": "wcio/windy:1469459310",
@@ -2590,86 +1480,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469459345"
   },
   {
-    "id": "wcio/windy:1469459353",
-    "lat": 59.1949,
-    "lon": 17.65913,
-    "name": "Viksater › North-east: Fornhöjden norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459353/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459353"
-  },
-  {
-    "id": "wcio/windy:1469459356",
-    "lat": 59.19331,
-    "lon": 17.65776,
-    "name": "Viksater › North-east: Fornhöjden södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459356/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459356"
-  },
-  {
-    "id": "wcio/windy:1469459359",
-    "lat": 59.19178,
-    "lon": 17.65558,
-    "name": "Viksater › North-east: Hagaberg norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459359/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459359"
-  },
-  {
-    "id": "wcio/windy:1469459362",
-    "lat": 59.19049,
-    "lon": 17.6525,
-    "name": "Viksater › North-east: Hagaberg södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459362/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459362"
-  },
-  {
-    "id": "wcio/windy:1469459364",
-    "lat": 59.18946,
-    "lon": 17.64885,
-    "name": "Tvetaberg › North-east: Sofiehill",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459364/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459364"
-  },
-  {
-    "id": "wcio/windy:1469459366",
-    "lat": 59.18835,
-    "lon": 17.64568,
-    "name": "Tveta › North-east: Viksängen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459366/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459366"
-  },
-  {
-    "id": "wcio/windy:1469459369",
-    "lat": 59.30326,
-    "lon": 18.11368,
-    "name": "Boo › North-east: Tpl Sickla mot Nacka",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459369/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459369"
-  },
-  {
-    "id": "wcio/windy:1469459374",
-    "lat": 59.30336,
-    "lon": 18.11348,
-    "name": "Boo › South-west: Tpl Sickla mot E4/E20",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459374/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459374"
-  },
-  {
     "id": "wcio/windy:1469459377",
     "lat": 59.3864,
     "lon": 18.04394,
@@ -2698,76 +1508,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469459382"
-  },
-  {
-    "id": "wcio/windy:1469459384",
-    "lat": 59.31296,
-    "lon": 18.17615,
-    "name": "Boo › South-west: Trafikplats Skvaltan",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459384/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459384"
-  },
-  {
-    "id": "wcio/windy:1469459388",
-    "lat": 59.31634,
-    "lon": 18.20067,
-    "name": "Boo › South-west: Ektorp",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459388/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459388"
-  },
-  {
-    "id": "wcio/windy:1469459390",
-    "lat": 59.18077,
-    "lon": 17.64207,
-    "name": "Tveta › North-east: Motorvägsbron södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459390/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459390"
-  },
-  {
-    "id": "wcio/windy:1469459393",
-    "lat": 59.17899,
-    "lon": 17.64235,
-    "name": "Tveta › North-west: Tpl Saltskog norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459393/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459393"
-  },
-  {
-    "id": "wcio/windy:1469459395",
-    "lat": 59.17708,
-    "lon": 17.64378,
-    "name": "Tveta › North-west: Trafikplats Saltskog",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459395/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459395"
-  },
-  {
-    "id": "wcio/windy:1469459399",
-    "lat": 59.17853,
-    "lon": 17.6451,
-    "name": "Tveta › North-west: Tpl Saltskog östra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459399/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459399"
-  },
-  {
-    "id": "wcio/windy:1469459403",
-    "lat": 59.17711,
-    "lon": 17.64278,
-    "name": "Tveta › West: Tpl Saltskog västra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459403/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459403"
   },
   {
     "id": "wcio/windy:1469459408",
@@ -2900,56 +1640,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469459450"
   },
   {
-    "id": "wcio/windy:1469459452",
-    "lat": 59.45241,
-    "lon": 16.3199,
-    "name": "Kvicksund › North-west: Kvicksund Bridge",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459452/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459452"
-  },
-  {
-    "id": "wcio/windy:1469459455",
-    "lat": 59.4272,
-    "lon": 16.08972,
-    "name": "Valskog › South-east: Kungsörsbron",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459455/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459455"
-  },
-  {
-    "id": "wcio/windy:1469459458",
-    "lat": 59.25094,
-    "lon": 18.17042,
-    "name": "Skarpnacks stadsdelsomrade › North-west: Trafikplats Älta",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459458/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459458"
-  },
-  {
-    "id": "wcio/windy:1469459460",
-    "lat": 59.53417,
-    "lon": 17.00885,
-    "name": "Bredsand › South-west: Hjulstabron",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459460/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459460"
-  },
-  {
-    "id": "wcio/windy:1469459462",
-    "lat": 59.364,
-    "lon": 17.20588,
-    "name": "Stallarholmen › North-east: Stallarholmsbron",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459462/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459462"
-  },
-  {
     "id": "wcio/windy:1469459464",
     "lat": 59.35519,
     "lon": 18.03592,
@@ -2970,16 +1660,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1469459467"
   },
   {
-    "id": "wcio/windy:1469459469",
-    "lat": 59.93896,
-    "lon": 18.84764,
-    "name": "Almsta › North-east: Gåsvik",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459469/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459469"
-  },
-  {
     "id": "wcio/windy:1469459475",
     "lat": 59.19621,
     "lon": 17.8324,
@@ -2988,76 +1668,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1469459475"
-  },
-  {
-    "id": "wcio/windy:1469459478",
-    "lat": 59.30405,
-    "lon": 18.07961,
-    "name": "Enskede-Arsta-Vantors stadsdelsomrade › North-west: Skansbron",
-    "url": "https://worldcam.io/api/cameras/windy%3A1469459478/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1469459478"
-  },
-  {
-    "id": "wcio/windy:1475584734",
-    "lat": 55.61359,
-    "lon": 13.1147,
-    "name": "Nordana › North-east: Sunnanå Öster",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584734/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584734"
-  },
-  {
-    "id": "wcio/windy:1475584739",
-    "lat": 55.60363,
-    "lon": 13.06909,
-    "name": "Oster › South-west: Bulltofta västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584739/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584739"
-  },
-  {
-    "id": "wcio/windy:1475584746",
-    "lat": 55.56962,
-    "lon": 13.0457,
-    "name": "Soder › South-west: Hindby sydväst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584746/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584746"
-  },
-  {
-    "id": "wcio/windy:1475584748",
-    "lat": 55.55868,
-    "lon": 13.07756,
-    "name": "Oster › North-east: Fredriksberg Norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584748/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584748"
-  },
-  {
-    "id": "wcio/windy:1475584752",
-    "lat": 55.56462,
-    "lon": 13.00116,
-    "name": "Vaster › South: Lindeborg Söder",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584752/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584752"
-  },
-  {
-    "id": "wcio/windy:1475584757",
-    "lat": 55.54821,
-    "lon": 13.00248,
-    "name": "Vaster › North: Petersborg Norr",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584757/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584757"
   },
   {
     "id": "wcio/windy:1475584762",
@@ -3070,16 +1680,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1475584762"
   },
   {
-    "id": "wcio/windy:1475584767",
-    "lat": 55.64163,
-    "lon": 13.10706,
-    "name": "Arlovgarden › South-west: Kronetorp Sydväst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584767/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584767"
-  },
-  {
     "id": "wcio/windy:1475584777",
     "lat": 55.69799,
     "lon": 13.21806,
@@ -3088,46 +1688,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1475584777"
-  },
-  {
-    "id": "wcio/windy:1475584781",
-    "lat": 56.01773,
-    "lon": 14.11666,
-    "name": "Ahus › North: Hässleholmsvägen - Malmövägen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584781/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584781"
-  },
-  {
-    "id": "wcio/windy:1475584793",
-    "lat": 55.76592,
-    "lon": 12.98784,
-    "name": "Sandskogen › North-west: Löddeköpinge nordväst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475584793/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475584793"
-  },
-  {
-    "id": "wcio/windy:1475585211",
-    "lat": 57.52786,
-    "lon": 12.04879,
-    "name": "Vallda › North-west: Sandsjöbacka faunabro norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475585211/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475585211"
-  },
-  {
-    "id": "wcio/windy:1475585215",
-    "lat": 57.63653,
-    "lon": 12.03197,
-    "name": "Tulebo › North-west: Åbromotet Södra norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1475585215/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1475585215"
   },
   {
     "id": "wcio/windy:1475585219",
@@ -3158,16 +1718,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1475585230"
-  },
-  {
-    "id": "wcio/windy:1480180301",
-    "lat": 65.53313,
-    "lon": 17.53707,
-    "name": "Sorsele: Västerbotten, Sweden",
-    "url": "https://worldcam.io/api/cameras/windy%3A1480180301/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1480180301"
   },
   {
     "id": "wcio/windy:1480537736",
@@ -3250,16 +1800,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1484771414"
   },
   {
-    "id": "wcio/windy:1485721836",
-    "lat": 59.35704,
-    "lon": 18.10381,
-    "name": "Ostermalms stadsdelsomrade › South-east: Tpl Ropsten mot Norra Länken",
-    "url": "https://worldcam.io/api/cameras/windy%3A1485721836/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1485721836"
-  },
-  {
     "id": "wcio/windy:1492719802",
     "lat": 59.48855,
     "lon": 18.10982,
@@ -3310,16 +1850,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1498423130"
   },
   {
-    "id": "wcio/windy:1498769200",
-    "lat": 59.8733,
-    "lon": 17.66721,
-    "name": "Uppsala › South-west: Uppsala University - Uppsala slott",
-    "url": "https://worldcam.io/api/cameras/windy%3A1498769200/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1498769200"
-  },
-  {
     "id": "wcio/windy:1520336396",
     "lat": 59.50047,
     "lon": 17.92503,
@@ -3328,16 +1858,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1520336396"
-  },
-  {
-    "id": "wcio/windy:1521019862",
-    "lat": 57.92416,
-    "lon": 12.53146,
-    "name": "Alingsas distrikt › South-west: Alingsås Svearondellen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521019862/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521019862"
   },
   {
     "id": "wcio/windy:1521019871",
@@ -3380,16 +1900,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1521019912"
   },
   {
-    "id": "wcio/windy:1521019933",
-    "lat": 56.80712,
-    "lon": 12.73635,
-    "name": "Halmstad › South-east: Getinge sydost",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521019933/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521019933"
-  },
-  {
     "id": "wcio/windy:1521019938",
     "lat": 57.67732,
     "lon": 11.89591,
@@ -3398,16 +1908,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1521019938"
-  },
-  {
-    "id": "wcio/windy:1521019949",
-    "lat": 57.92741,
-    "lon": 12.54629,
-    "name": "Alingsas distrikt › South-west: Götarondellen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521019949/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521019949"
   },
   {
     "id": "wcio/windy:1521019953",
@@ -3430,36 +1930,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1521019954"
   },
   {
-    "id": "wcio/windy:1521019975",
-    "lat": 56.71035,
-    "lon": 12.88849,
-    "name": "Halmstad › South-east: Norra söderut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521019975/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521019975"
-  },
-  {
-    "id": "wcio/windy:1521019977",
-    "lat": 56.65055,
-    "lon": 12.90371,
-    "name": "Halmstad › North-east: Syd norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521019977/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521019977"
-  },
-  {
-    "id": "wcio/windy:1521019982",
-    "lat": 56.8745,
-    "lon": 12.63058,
-    "name": "Heberg › North-west: nordväst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521019982/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521019982"
-  },
-  {
     "id": "wcio/windy:1521020006",
     "lat": 57.70136,
     "lon": 11.95048,
@@ -3478,16 +1948,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1521020008"
-  },
-  {
-    "id": "wcio/windy:1521020030",
-    "lat": 56.75977,
-    "lon": 12.83901,
-    "name": "Kvibille › North-west",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521020030/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521020030"
   },
   {
     "id": "wcio/windy:1521020064",
@@ -3550,36 +2010,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1521020112"
   },
   {
-    "id": "wcio/windy:1521020132",
-    "lat": 56.45478,
-    "lon": 12.94702,
-    "name": "Laholm › North-west: Skottorp norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521020132/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521020132"
-  },
-  {
-    "id": "wcio/windy:1521020136",
-    "lat": 56.54197,
-    "lon": 12.9693,
-    "name": "Halmstad › South-east: Snapparp",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521020136/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521020136"
-  },
-  {
-    "id": "wcio/windy:1521020148",
-    "lat": 56.83356,
-    "lon": 12.70963,
-    "name": "Stenstorp › North-west: Susedalen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521020148/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521020148"
-  },
-  {
     "id": "wcio/windy:1521020200",
     "lat": 59.42678,
     "lon": 18.06358,
@@ -3610,16 +2040,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1521020293"
   },
   {
-    "id": "wcio/windy:1521118933",
-    "lat": 56.55274,
-    "lon": 13.73493,
-    "name": "Stromsnasbruk › South-west: Kronoberg, Sweden",
-    "url": "https://worldcam.io/api/cameras/windy%3A1521118933/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1521118933"
-  },
-  {
     "id": "wcio/windy:1526293243",
     "lat": 58.93761,
     "lon": 11.17241,
@@ -3630,16 +2050,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1526293243"
   },
   {
-    "id": "wcio/windy:1530303666",
-    "lat": 59.30105,
-    "lon": 18.10571,
-    "name": "Sodermalms stadsdelsomrade › South-west: Sicklalänken V",
-    "url": "https://worldcam.io/api/cameras/windy%3A1530303666/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1530303666"
-  },
-  {
     "id": "wcio/windy:1530562804",
     "lat": 57.71556,
     "lon": 12.94522,
@@ -3648,16 +2058,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1530562804"
-  },
-  {
-    "id": "wcio/windy:1530562873",
-    "lat": 56.60218,
-    "lon": 12.92124,
-    "name": "Laxvik › North: Påarp - Larssons Våtmark",
-    "url": "https://worldcam.io/api/cameras/windy%3A1530562873/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1530562873"
   },
   {
     "id": "wcio/windy:1530735601",
@@ -3710,16 +2110,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1530735660"
   },
   {
-    "id": "wcio/windy:1530735666",
-    "lat": 57.47217,
-    "lon": 12.05637,
-    "name": "Onsala kyrkby › North-west: Kungsbacka syd NV",
-    "url": "https://worldcam.io/api/cameras/windy%3A1530735666/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1530735666"
-  },
-  {
     "id": "wcio/windy:1530735686",
     "lat": 57.76469,
     "lon": 12.00994,
@@ -3728,36 +2118,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1530735686"
-  },
-  {
-    "id": "wcio/windy:1530735695",
-    "lat": 59.36677,
-    "lon": 13.14336,
-    "name": "Grums › North-east: Nyängsrondellen nordost",
-    "url": "https://worldcam.io/api/cameras/windy%3A1530735695/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1530735695"
-  },
-  {
-    "id": "wcio/windy:1530735706",
-    "lat": 59.30093,
-    "lon": 18.10584,
-    "name": "Sodermalms stadsdelsomrade › North-east: Sicklalänken Ö",
-    "url": "https://worldcam.io/api/cameras/windy%3A1530735706/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1530735706"
-  },
-  {
-    "id": "wcio/windy:1530735710",
-    "lat": 56.85101,
-    "lon": 12.67974,
-    "name": "Eftra › South-east: Slöinge sydöst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1530735710/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1530735710"
   },
   {
     "id": "wcio/windy:1537474840",
@@ -3810,56 +2170,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1561580525"
   },
   {
-    "id": "wcio/windy:1562271615",
-    "lat": 59.32397,
-    "lon": 18.06666,
-    "name": "Stockholm › South-east: Centralbron N",
-    "url": "https://worldcam.io/api/cameras/windy%3A1562271615/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1562271615"
-  },
-  {
-    "id": "wcio/windy:1562271658",
-    "lat": 59.29384,
-    "lon": 18.08487,
-    "name": "Enskede-Arsta-Vantors stadsdelsomrade › South-east: Globen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1562271658/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1562271658"
-  },
-  {
-    "id": "wcio/windy:1562271662",
-    "lat": 59.29839,
-    "lon": 18.08265,
-    "name": "Enskede-Arsta-Vantors stadsdelsomrade › North-west: Gullmarsplan",
-    "url": "https://worldcam.io/api/cameras/windy%3A1562271662/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1562271662"
-  },
-  {
-    "id": "wcio/windy:1562271682",
-    "lat": 59.30598,
-    "lon": 18.07569,
-    "name": "Enskede-Arsta-Vantors stadsdelsomrade › North-west: Johanneshovsbron N",
-    "url": "https://worldcam.io/api/cameras/windy%3A1562271682/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1562271682"
-  },
-  {
-    "id": "wcio/windy:1562271684",
-    "lat": 59.30207,
-    "lon": 18.07903,
-    "name": "Enskede-Arsta-Vantors stadsdelsomrade › North-west: Johanneshovsbron S",
-    "url": "https://worldcam.io/api/cameras/windy%3A1562271684/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1562271684"
-  },
-  {
     "id": "wcio/windy:1562271767",
     "lat": 59.32956,
     "lon": 18.05436,
@@ -3878,16 +2188,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1562271770"
-  },
-  {
-    "id": "wcio/windy:1562358013",
-    "lat": 59.32127,
-    "lon": 18.06825,
-    "name": "Stockholm › North-west: Centralbron",
-    "url": "https://worldcam.io/api/cameras/windy%3A1562358013/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1562358013"
   },
   {
     "id": "wcio/windy:1565986818",
@@ -3940,16 +2240,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1565986936"
   },
   {
-    "id": "wcio/windy:1565986968",
-    "lat": 57.61011,
-    "lon": 12.04543,
-    "name": "Kallered › North-west: Norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1565986968/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1565986968"
-  },
-  {
     "id": "wcio/windy:1565986989",
     "lat": 57.74806,
     "lon": 12.00673,
@@ -3970,16 +2260,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1565987004"
   },
   {
-    "id": "wcio/windy:1565987011",
-    "lat": 57.67451,
-    "lon": 12.06629,
-    "name": "Landvetter › North-west: Rådasjön Väst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1565987011/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1565987011"
-  },
-  {
     "id": "wcio/windy:1565987061",
     "lat": 57.79009,
     "lon": 11.92657,
@@ -3990,16 +2270,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1565987061"
   },
   {
-    "id": "wcio/windy:1565987114",
-    "lat": 57.48856,
-    "lon": 12.04543,
-    "name": "Onsala kyrkby › South-west: Kungsbacka Centrum",
-    "url": "https://worldcam.io/api/cameras/windy%3A1565987114/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1565987114"
-  },
-  {
     "id": "wcio/windy:1565987207",
     "lat": 57.70312,
     "lon": 11.86046,
@@ -4008,36 +2278,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1565987207"
-  },
-  {
-    "id": "wcio/windy:1566246156",
-    "lat": 56.85821,
-    "lon": 13.94338,
-    "name": "Ljungby › North-east: Norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1566246156/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1566246156"
-  },
-  {
-    "id": "wcio/windy:1566246158",
-    "lat": 56.85813,
-    "lon": 13.94338,
-    "name": "Ljungby › South: Norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1566246158/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1566246158"
-  },
-  {
-    "id": "wcio/windy:1566246160",
-    "lat": 56.81262,
-    "lon": 13.9031,
-    "name": "Sodra Ljunga › North: Ljungby Södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1566246160/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1566246160"
   },
   {
     "id": "wcio/windy:1566591660",
@@ -4200,16 +2440,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1587068406"
   },
   {
-    "id": "wcio/windy:1587068420",
-    "lat": 57.56302,
-    "lon": 11.9632,
-    "name": "Billdal › North-east: Lindåsmotet norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1587068420/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1587068420"
-  },
-  {
     "id": "wcio/windy:1587068425",
     "lat": 57.88505,
     "lon": 11.94429,
@@ -4260,16 +2490,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1587559211"
   },
   {
-    "id": "wcio/windy:1592658870",
-    "lat": 56.36817,
-    "lon": 14.24953,
-    "name": "Osby › South-west",
-    "url": "https://worldcam.io/api/cameras/windy%3A1592658870/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1592658870"
-  },
-  {
     "id": "wcio/windy:1593548402",
     "lat": 68.41068,
     "lon": 18.693,
@@ -4310,16 +2530,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1605477495"
   },
   {
-    "id": "wcio/windy:1612953323",
-    "lat": 65.25059,
-    "lon": 15.48502,
-    "name": "Vilhelmina kommun",
-    "url": "https://worldcam.io/api/cameras/windy%3A1612953323/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1612953323"
-  },
-  {
     "id": "wcio/windy:1615580419",
     "lat": 58.96279,
     "lon": 17.90638,
@@ -4358,16 +2568,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1617222020"
-  },
-  {
-    "id": "wcio/windy:1617222028",
-    "lat": 57.6806,
-    "lon": 12.16613,
-    "name": "Roset › South-west: Bårhultsmotet västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1617222028/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1617222028"
   },
   {
     "id": "wcio/windy:1617222039",
@@ -4430,26 +2630,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1617222067"
   },
   {
-    "id": "wcio/windy:1620766273",
-    "lat": 67.85999,
-    "lon": 19.02775,
-    "name": "Kiruna kommun › North-east: Nikkaluokta",
-    "url": "https://worldcam.io/api/cameras/windy%3A1620766273/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1620766273"
-  },
-  {
-    "id": "wcio/windy:1621926063",
-    "lat": 65.6353,
-    "lon": 21.35485,
-    "name": "Klovertrask",
-    "url": "https://worldcam.io/api/cameras/windy%3A1621926063/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1621926063"
-  },
-  {
     "id": "wcio/windy:1621974008",
     "lat": 57.71175,
     "lon": 11.96885,
@@ -4510,46 +2690,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1630354808"
   },
   {
-    "id": "wcio/windy:1636037218",
-    "lat": 59.36959,
-    "lon": 13.49653,
-    "name": "Karlstad › West: Mariebergsviken",
-    "url": "https://worldcam.io/api/cameras/windy%3A1636037218/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1636037218"
-  },
-  {
-    "id": "wcio/windy:1637425815",
-    "lat": 65.25114,
-    "lon": 15.49933,
-    "name": "Vilhelmina kommun: Kittelfjäll",
-    "url": "https://worldcam.io/api/cameras/windy%3A1637425815/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1637425815"
-  },
-  {
-    "id": "wcio/windy:1637425896",
-    "lat": 65.25104,
-    "lon": 15.48719,
-    "name": "Vilhelmina kommun: Kittelfjäll",
-    "url": "https://worldcam.io/api/cameras/windy%3A1637425896/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1637425896"
-  },
-  {
-    "id": "wcio/windy:1657223329",
-    "lat": 56.18433,
-    "lon": 12.58036,
-    "name": "Hoganas › West",
-    "url": "https://worldcam.io/api/cameras/windy%3A1657223329/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1657223329"
-  },
-  {
     "id": "wcio/windy:1662719203",
     "lat": 55.39415,
     "lon": 13.02395,
@@ -4558,26 +2698,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1662719203"
-  },
-  {
-    "id": "wcio/windy:1663964451",
-    "lat": 58.32307,
-    "lon": 11.84919,
-    "name": "Sundsvik › North-west: Uddevallabron Södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1663964451/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1663964451"
-  },
-  {
-    "id": "wcio/windy:1663964459",
-    "lat": 58.32676,
-    "lon": 11.84132,
-    "name": "Sunningen › South-east: Uddevallabron Norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1663964459/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1663964459"
   },
   {
     "id": "wcio/windy:1663964515",
@@ -5100,26 +3220,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1663965716"
   },
   {
-    "id": "wcio/windy:1663965747",
-    "lat": 57.64313,
-    "lon": 12.00282,
-    "name": "Aby › North-west: Åbromotet Västra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1663965747/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1663965747"
-  },
-  {
-    "id": "wcio/windy:1663965772",
-    "lat": 57.64399,
-    "lon": 12.00991,
-    "name": "Aby › South-west: Åbromotet",
-    "url": "https://worldcam.io/api/cameras/windy%3A1663965772/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1663965772"
-  },
-  {
     "id": "wcio/windy:1663965793",
     "lat": 58.70681,
     "lon": 11.37868,
@@ -5160,46 +3260,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1663965822"
   },
   {
-    "id": "wcio/windy:1663965836",
-    "lat": 58.35198,
-    "lon": 11.87414,
-    "name": "Kurverod › South-east: Kärratunneln Södra Mynning Bom",
-    "url": "https://worldcam.io/api/cameras/windy%3A1663965836/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1663965836"
-  },
-  {
-    "id": "wcio/windy:1663965854",
-    "lat": 58.35289,
-    "lon": 11.88885,
-    "name": "Skogslyckan › North-east: Sörvikstunneln Södra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1663965854/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1663965854"
-  },
-  {
-    "id": "wcio/windy:1663965860",
-    "lat": 58.35518,
-    "lon": 11.89935,
-    "name": "Kurverod › South-west: Sörvikstunneln Norra",
-    "url": "https://worldcam.io/api/cameras/windy%3A1663965860/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1663965860"
-  },
-  {
-    "id": "wcio/windy:1663965893",
-    "lat": 57.59809,
-    "lon": 11.95511,
-    "name": "Billdal › North-west: Brottkärrsmotet",
-    "url": "https://worldcam.io/api/cameras/windy%3A1663965893/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1663965893"
-  },
-  {
     "id": "wcio/windy:1664050867",
     "lat": 57.68293,
     "lon": 11.90513,
@@ -5208,16 +3268,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1664050867"
-  },
-  {
-    "id": "wcio/windy:1664050929",
-    "lat": 58.35232,
-    "lon": 11.88479,
-    "name": "Kissleberg › South-west: Kärratunneln Norra Mynning Bom",
-    "url": "https://worldcam.io/api/cameras/windy%3A1664050929/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1664050929"
   },
   {
     "id": "wcio/windy:1664050945",
@@ -5530,16 +3580,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1680553223"
   },
   {
-    "id": "wcio/windy:1681849202",
-    "lat": 59.30102,
-    "lon": 18.10214,
-    "name": "Branslestationen › South-west: Hammarbyrondellen",
-    "url": "https://worldcam.io/api/cameras/windy%3A1681849202/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1681849202"
-  },
-  {
     "id": "wcio/windy:1683750021",
     "lat": 59.30615,
     "lon": 18.0146,
@@ -5740,36 +3780,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1695784807"
   },
   {
-    "id": "wcio/windy:1696969229",
-    "lat": 58.29154,
-    "lon": 11.87005,
-    "name": "Bua › North-west: Lerbomotet",
-    "url": "https://worldcam.io/api/cameras/windy%3A1696969229/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1696969229"
-  },
-  {
-    "id": "wcio/windy:1697055724",
-    "lat": 58.30501,
-    "lon": 12.32403,
-    "name": "Stallbacka › North-west: Stallbackabron Södra nordväst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1697055724/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1697055724"
-  },
-  {
-    "id": "wcio/windy:1697142006",
-    "lat": 58.31709,
-    "lon": 12.30646,
-    "name": "Overby › North-west: Stallbackabron Norra norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1697142006/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1697142006"
-  },
-  {
     "id": "wcio/windy:1698178814",
     "lat": 57.71007,
     "lon": 11.85791,
@@ -5790,16 +3800,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1698178836"
   },
   {
-    "id": "wcio/windy:1698178868",
-    "lat": 58.44489,
-    "lon": 11.69457,
-    "name": "Valbo-Ryrs distrikt › South-east: Saltkällemotet söderut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1698178868/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1698178868"
-  },
-  {
     "id": "wcio/windy:1698783601",
     "lat": 57.63433,
     "lon": 11.93122,
@@ -5808,26 +3808,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1698783601"
-  },
-  {
-    "id": "wcio/windy:1699042834",
-    "lat": 56.01959,
-    "lon": 14.17281,
-    "name": "Ahus: Vattentornsomradet › South-west: Kristianstad E22 Väst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1699042834/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1699042834"
-  },
-  {
-    "id": "wcio/windy:1699302030",
-    "lat": 56.01792,
-    "lon": 14.15214,
-    "name": "Langebro › South-west: Vilan västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1699302030/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1699302030"
   },
   {
     "id": "wcio/windy:1700166024",
@@ -5910,66 +3890,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1701462142"
   },
   {
-    "id": "wcio/windy:1704918030",
-    "lat": 58.21337,
-    "lon": 11.91527,
-    "name": "Ljungskile › North-east: Lyckornamotet Norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1704918030/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1704918030"
-  },
-  {
-    "id": "wcio/windy:1705004431",
-    "lat": 58.02496,
-    "lon": 11.8446,
-    "name": "Berg › North-east: Stora Högamotet norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1705004431/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1705004431"
-  },
-  {
-    "id": "wcio/windy:1705263630",
-    "lat": 57.16861,
-    "lon": 12.27988,
-    "name": "Tofta › North-west: Varberg Nord norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1705263630/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1705263630"
-  },
-  {
-    "id": "wcio/windy:1705695603",
-    "lat": 57.6232,
-    "lon": 12.03581,
-    "name": "Alvered › South-east: Torrekullamotet söderut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1705695603/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1705695603"
-  },
-  {
-    "id": "wcio/windy:1705695620",
-    "lat": 58.11458,
-    "lon": 11.87909,
-    "name": "Myren › North-east: Ödsmålsbron norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1705695620/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1705695620"
-  },
-  {
-    "id": "wcio/windy:1705695657",
-    "lat": 57.55187,
-    "lon": 12.05346,
-    "name": "Jagebacka › North-west: Sandsjöbacka rastplats norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1705695657/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1705695657"
-  },
-  {
     "id": "wcio/windy:1707201733",
     "lat": 55.67531,
     "lon": 13.05944,
@@ -5998,26 +3918,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1709065217"
-  },
-  {
-    "id": "wcio/windy:1711484405",
-    "lat": 55.94556,
-    "lon": 13.88627,
-    "name": "Satarod › North-east: österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1711484405/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1711484405"
-  },
-  {
-    "id": "wcio/windy:1711570812",
-    "lat": 59.38321,
-    "lon": 13.47971,
-    "name": "Strand › South-west: Klaramotet västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1711570812/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1711570812"
   },
   {
     "id": "wcio/windy:1714988829",
@@ -6058,16 +3958,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1726690852"
-  },
-  {
-    "id": "wcio/windy:1731097227",
-    "lat": 59.31373,
-    "lon": 18.22701,
-    "name": "Eknas › West: Betalstation Skurubron",
-    "url": "https://worldcam.io/api/cameras/windy%3A1731097227/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1731097227"
   },
   {
     "id": "wcio/windy:1731529219",
@@ -6190,16 +4080,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1732738824"
   },
   {
-    "id": "wcio/windy:1734121204",
-    "lat": 56.20628,
-    "lon": 15.64188,
-    "name": "Vedeby › North-east: Karlskrona Östra norrut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1734121204/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1734121204"
-  },
-  {
     "id": "wcio/windy:1734726015",
     "lat": 58.70805,
     "lon": 11.37383,
@@ -6230,16 +4110,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1740082809"
   },
   {
-    "id": "wcio/windy:1741432047",
-    "lat": 64.35448,
-    "lon": 20.52779,
-    "name": "Skelleftea kommun: Bygdsiljumsbacken",
-    "url": "https://worldcam.io/api/cameras/windy%3A1741432047/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1741432047"
-  },
-  {
     "id": "wcio/windy:1742502018",
     "lat": 57.72602,
     "lon": 11.99797,
@@ -6248,26 +4118,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1742502018"
-  },
-  {
-    "id": "wcio/windy:1743711606",
-    "lat": 58.35634,
-    "lon": 13.86519,
-    "name": "Sjogerstad-Radene distrikt › North-west: Skultorpstunneln Norra Bom",
-    "url": "https://worldcam.io/api/cameras/windy%3A1743711606/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1743711606"
-  },
-  {
-    "id": "wcio/windy:1743711619",
-    "lat": 58.35278,
-    "lon": 13.86551,
-    "name": "Sjogerstad-Radene distrikt › South: Skultorpstunneln Södra Bom",
-    "url": "https://worldcam.io/api/cameras/windy%3A1743711619/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1743711619"
   },
   {
     "id": "wcio/windy:1746562818",
@@ -6288,56 +4138,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1748463623"
-  },
-  {
-    "id": "wcio/windy:1749673215",
-    "lat": 57.6859,
-    "lon": 12.28487,
-    "name": "Knos › East: Flygplatsmotet Västra österut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1749673215/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1749673215"
-  },
-  {
-    "id": "wcio/windy:1749673230",
-    "lat": 57.66845,
-    "lon": 12.52685,
-    "name": "Sjobo › North-west: Kullamotet Västra nordväst",
-    "url": "https://worldcam.io/api/cameras/windy%3A1749673230/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1749673230"
-  },
-  {
-    "id": "wcio/windy:1757619686",
-    "lat": 62.30041,
-    "lon": 17.37456,
-    "name": "Njurunda District › South-west: Nolbybacken",
-    "url": "https://worldcam.io/api/cameras/windy%3A1757619686/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1757619686"
-  },
-  {
-    "id": "wcio/windy:1758011587",
-    "lat": 62.30072,
-    "lon": 17.37458,
-    "name": "Njurunda District",
-    "url": "https://worldcam.io/api/cameras/windy%3A1758011587/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1758011587"
-  },
-  {
-    "id": "wcio/windy:1758123023",
-    "lat": 64.62437,
-    "lon": 16.65751,
-    "name": "Vilhelmina",
-    "url": "https://worldcam.io/api/cameras/windy%3A1758123023/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1758123023"
   },
   {
     "id": "wcio/windy:1793898368",
@@ -6370,26 +4170,6 @@
     "website": "https://worldcam.io/cameras/windy%3A1793906975"
   },
   {
-    "id": "wcio/windy:1793910947",
-    "lat": 56.21181,
-    "lon": 15.6012,
-    "name": "Allatorp › North-west: Karlskrona Rosenholm västerut",
-    "url": "https://worldcam.io/api/cameras/windy%3A1793910947/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1793910947"
-  },
-  {
-    "id": "wcio/windy:1793912303",
-    "lat": 55.76221,
-    "lon": 13.00752,
-    "name": "Löddeköpinge › South-east",
-    "url": "https://worldcam.io/api/cameras/windy%3A1793912303/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1793912303"
-  },
-  {
     "id": "wcio/windy:1793912967",
     "lat": 59.11042,
     "lon": 11.27537,
@@ -6398,26 +4178,6 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1793912967"
-  },
-  {
-    "id": "wcio/windy:1793914637",
-    "lat": 63.8,
-    "lon": 20.3,
-    "name": "Umea › North: Ume&aring",
-    "url": "https://worldcam.io/api/cameras/windy%3A1793914637/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "windy",
-    "website": "https://worldcam.io/cameras/windy%3A1793914637"
-  },
-  {
-    "id": "wcio/argus:opencctv_trafikverket_trafikverket-SE_STA_CAMERA_Orion_50435494",
-    "lat": 59.646409,
-    "lon": 17.017773,
-    "name": "VMS Ullundatunneln",
-    "url": "https://worldcam.io/api/cameras/argus%3Aopencctv_trafikverket_trafikverket-SE_STA_CAMERA_Orion_50435494/preview",
-    "description": "Källa: WorldCam.io",
-    "operator": "argus",
-    "website": "https://worldcam.io/cameras/argus%3Aopencctv_trafikverket_trafikverket-SE_STA_CAMERA_Orion_50435494"
   },
   {
     "id": "wcio/argus:opencctv_camstreamer_camstreamer-772077466-webbkamera-goeteborgs-golf-klubb",

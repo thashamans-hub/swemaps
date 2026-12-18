@@ -245,6 +245,52 @@ def crawl_webbkameror(seen):
     print(f"  {len(cams)} listed, {len(out)} new")
     return out
 
+OVERPASS_MIRRORS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+]
+
+def crawl_osm_webcams(seen):
+    """Refresh OSM webcam-tagged objects via Overpass, rotating mirrors."""
+    print("[osm] crawling webcam tags via Overpass...")
+    q = """
+[out:json][timeout:180];
+(
+  nwr["contact:webcam"](55.0,10.0,70.0,25.0);
+  nwr["camera:type"="webcam"](55.0,10.0,70.0,25.0);
+);
+out center tags;
+"""
+    data = urllib.parse.urlencode({"data": q}).encode()
+    res = None
+    for m in OVERPASS_MIRRORS:
+        try:
+            req = urllib.request.Request(m, data=data, headers={**UA, "Content-Type": "application/x-www-form-urlencoded", "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=240, context=CTX) as r:
+                res = json.loads(r.read().decode("utf-8", "replace"))
+            print("  mirror ok:", m.split("/")[2])
+            break
+        except Exception as e:
+            print("  mirror failed:", m.split("/")[2], str(e)[:80])
+    if not res:
+        print("  all mirrors failed")
+        return []
+    out = []
+    for e in res.get("elements", []):
+        lat = e.get("lat") or (e.get("center") or {}).get("lat")
+        lon = e.get("lon") or (e.get("center") or {}).get("lon")
+        if lat is None or lon is None: continue
+        tg = e.get("tags") or {}
+        url = tg.get("contact:webcam") or tg.get("image") or ""
+        add_cam(out, seen, {"id": f"osm/{e['type']}/{e['id']}", "lat": lat, "lon": lon,
+                            "name": tg.get("name") or tg.get("operator") or "Webbkamera",
+                            "url": url, "description": "Källa: OpenStreetMap",
+                            "operator": tg.get("operator") or "", "website": tg.get("website") or ""})
+    print(f"  {len(out)} new")
+    return out
+
 def discover_sources():
     """Best-effort search for new Sweden webcam sources. Writes review queue."""
     print("[discover] Searching public sources for Sweden webcam candidates...")
@@ -359,8 +405,9 @@ def main():
     new_lcm = crawl_livecamsmap(seen)
     new_oc = crawl_opencctv(seen)
     new_wk = crawl_webbkameror(seen)
+    new_osm = crawl_osm_webcams(seen)
 
-    summary = {"worldcamio": len(new_wcio), "livecamsmap": len(new_lcm), "opencctv": len(new_oc), "webbkameror": len(new_wk)}
+    summary = {"worldcamio": len(new_wcio), "livecamsmap": len(new_lcm), "opencctv": len(new_oc), "webbkameror": len(new_wk), "osm": len(new_osm)}
     print("New cameras:", summary)
     if args.dry_run:
         print("Dry run - no files written.")
@@ -383,6 +430,7 @@ def main():
     merge_file("livecamsmap-webcams.json", new_lcm)
     merge_file("opencctv-se-webcams.json", new_oc)
     merge_file("webbkameror-se-webcams.json", new_wk)
+    merge_file("osm-webcams.json", new_osm)
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,5054 @@
+{
+  "generatedAt": null,
+  "count": 631,
+  "items": [
+    {
+      "a": "wcc/stockholm-sergels-torg",
+      "b": "worldcam/5222",
+      "distanceM": 74,
+      "nameA": "Stockholm, Sergels torg",
+      "nameB": "Stockholm - Sergels torg",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500024",
+      "b": "windy/1469457869",
+      "distanceM": 0,
+      "nameA": "Hjärup nordöst",
+      "nameB": "Lund: Hjärup nordöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500025",
+      "b": "windy/1469457872",
+      "distanceM": 0,
+      "nameA": "Hjärup sydväst",
+      "nameB": "Lund: Hjärup sydväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_605",
+      "b": "windy/1521020108",
+      "distanceM": 0,
+      "nameA": "Rydbo ",
+      "nameB": "Rydbo",
+      "status": "review"
+    },
+    {
+      "a": "lcm/lundby-north-west-ivarsbergsmotet-norrut-1469458993",
+      "b": "SE_STA_CAMERA_Orion_4500089",
+      "distanceM": 0,
+      "nameA": "Lundby › North-west: Ivarsbergsmotet norrut",
+      "nameB": "Ivarsbergsmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001298",
+      "b": "windy/1663964459",
+      "distanceM": 0,
+      "nameA": "Uddevallabron Norra",
+      "nameB": "Sunningen: Uddevallabron Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_500",
+      "b": "windy/1469459220",
+      "distanceM": 0,
+      "nameA": "Salem södra",
+      "nameB": "Salem: södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_434",
+      "b": "windy/1469458731",
+      "distanceM": 0,
+      "nameA": "Tpl Salem",
+      "nameB": "Salem: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "lcm/morby-south-tpl-centrum-norra-1664050801",
+      "b": "SE_STA_CAMERA_0_50438873",
+      "distanceM": 0,
+      "nameA": "Morby › South: Tpl - Centrum Norra",
+      "nameB": "Tpl Mörby Centrum Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438871",
+      "b": "wcio/windy:1663964543",
+      "distanceM": 0,
+      "nameA": "Tpl Mörby Centrum",
+      "nameB": "Morby › South: Tpl - Centrum",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438869",
+      "b": "wcio/windy:1663964537",
+      "distanceM": 0,
+      "nameA": "Tpl Mörby Centrum Södra",
+      "nameB": "Morby › South-east: Tpl - Centrum Södra",
+      "status": "review"
+    },
+    {
+      "a": "lcm/tureberg-south-west-tpl-ha-ggvik-so-dra-1731615613",
+      "b": "SE_STA_CAMERA_0_50450501",
+      "distanceM": 0,
+      "nameA": "Tureberg › South-west: Tpl Häggvik Södra",
+      "nameB": "Tpl Häggvik Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450499",
+      "b": "wcio/windy:1732738824",
+      "distanceM": 0,
+      "nameA": "Tpl Häggvik Ramp mot NoL",
+      "nameB": "Tureberg › South-west: Tpl Häggvik Ramp mot NoL",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450495",
+      "b": "wcio/windy:1731529232",
+      "distanceM": 0,
+      "nameA": "Töjnan Norra",
+      "nameB": "Tureberg › South-east: Töjnan Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001934",
+      "b": "wcio/windy:1664050945",
+      "distanceM": 0,
+      "nameA": "Gullbergstunneln Bom Påfart Kämpegatan",
+      "nameB": "Stampen › South-west: Gullbergstunneln Bom Påfart Kämpegatan",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001167",
+      "b": "wcio/windy:1621974008",
+      "distanceM": 0,
+      "nameA": "Götatunneln Mynning Lillabommen västerut",
+      "nameB": "Stampen › South-west: Götatunneln Mynning Lillabommen väster",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001933",
+      "b": "wcio/windy:1663964830",
+      "distanceM": 0,
+      "nameA": "Gullbergstunneln Västra Mynning",
+      "nameB": "Stampen › North-east: Gullbergstunneln Västra Mynning",
+      "status": "review"
+    },
+    {
+      "a": "lcm/stockholm-north-east-sveaplan-roslagstull-1469458292",
+      "b": "SE_STA_CAMERA_Orion_313",
+      "distanceM": 0,
+      "nameA": "Stockholm › North-east: Sveaplan/Roslagstull",
+      "nameB": "Sveaplan/Roslagstull",
+      "status": "review"
+    },
+    {
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "SE_STA_CAMERA_Orion_318",
+      "distanceM": 27,
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Hornsg-Långholmsg. mot Liljeholmsbadet",
+      "status": "review"
+    },
+    {
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "SE_STA_CAMERA_Orion_319",
+      "distanceM": 42,
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Hornsg.-Långholmsg. mot Slussen",
+      "status": "review"
+    },
+    {
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "SE_STA_CAMERA_Orion_320",
+      "distanceM": 0,
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Hornsg.-Långholmsg. mot Västerbron",
+      "status": "review"
+    },
+    {
+      "a": "lcm/hagerstensasen-south-east-hornsg-la-ngholmsg-mot-liljeholmsbron-1469458301",
+      "b": "SE_STA_CAMERA_Orion_321",
+      "distanceM": 0,
+      "nameA": "Hagerstensasen › South-east: Hornsg.-Långholmsg. mot Liljeho",
+      "nameB": "Hornsg.-Långholmsg. mot Liljeholmsbron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_318",
+      "b": "wcio/windy:1350078025",
+      "distanceM": 0,
+      "nameA": "Hornsg-Långholmsg. mot Liljeholmsbadet",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_318",
+      "b": "wcio/windy:1350078042",
+      "distanceM": 15,
+      "nameA": "Hornsg-Långholmsg. mot Liljeholmsbadet",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_319",
+      "b": "wcio/windy:1350078025",
+      "distanceM": 15,
+      "nameA": "Hornsg.-Långholmsg. mot Slussen",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_319",
+      "b": "wcio/windy:1350078042",
+      "distanceM": 0,
+      "nameA": "Hornsg.-Långholmsg. mot Slussen",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_320",
+      "b": "wcio/windy:1350078025",
+      "distanceM": 27,
+      "nameA": "Hornsg.-Långholmsg. mot Västerbron",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_320",
+      "b": "wcio/windy:1350078042",
+      "distanceM": 43,
+      "nameA": "Hornsg.-Långholmsg. mot Västerbron",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_321",
+      "b": "wcio/windy:1350078025",
+      "distanceM": 27,
+      "nameA": "Hornsg.-Långholmsg. mot Liljeholmsbron",
+      "nameB": "Stockholm › South-west: Hornsg-Långholmsg. mot Liljeholmsbad",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_321",
+      "b": "wcio/windy:1350078042",
+      "distanceM": 43,
+      "nameA": "Hornsg.-Långholmsg. mot Liljeholmsbron",
+      "nameB": "Stockholm › North-east: Hornsg.-Långholmsg. mot Slussen",
+      "status": "review"
+    },
+    {
+      "a": "lcm/stockholm-north-west-sveava-gen-norrut-1350078021",
+      "b": "SE_STA_CAMERA_Orion_308",
+      "distanceM": 0,
+      "nameA": "Stockholm › North-west: Sveavägen norrut",
+      "nameB": "Sveavägen norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_347",
+      "b": "windy/1469458358",
+      "distanceM": 0,
+      "nameA": "Tpl Kvarnholmen",
+      "nameB": "Boo: Tpl Kvarnholmen",
+      "status": "review"
+    },
+    {
+      "a": "lcm/stockholm-north-east-odengatan-sveava-gen-mot-valhallava-gen-1350078054",
+      "b": "SE_STA_CAMERA_Orion_307",
+      "distanceM": 0,
+      "nameA": "Stockholm › North-east: Odengatan-Sveavägen mot Valhallaväge",
+      "nameB": "Odengatan-Sveavägen mot Valhallavägen",
+      "status": "review"
+    },
+    {
+      "a": "lcm/lulea-north-ormberget-stadium-1568055502",
+      "b": "worldcam/7603",
+      "distanceM": 44,
+      "nameA": "Lulea › North: Ormberget Stadium",
+      "nameB": "Luleå - Ormberget",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001978",
+      "b": "wcio/windy:1630354808",
+      "distanceM": 0,
+      "nameA": "Hagenmotet Södra norrut",
+      "nameB": "Fiskeback › North-west: Hagenmotet Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "lcm/porjus-1349785807",
+      "b": "SE_STA_CAMERA_VViS_2528_K1",
+      "distanceM": 112,
+      "nameA": "Porjus",
+      "nameB": "Porjus",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_346",
+      "b": "windy/1469458355",
+      "distanceM": 0,
+      "nameA": "Vikdalen",
+      "nameB": "Boo: Vikdalen",
+      "status": "review"
+    },
+    {
+      "a": "lcm/stora-bra-ta-east-mo-lnlycke-o-stra-1793919834",
+      "b": "SE_STA_CAMERA_0_1075004088",
+      "distanceM": 0,
+      "nameA": "Stora Bråta › East: Mölnlycke Östra",
+      "nameB": "Mölnlycke Östra",
+      "status": "review"
+    },
+    {
+      "a": "lcm/stora-bra-ta-east-mo-lnlycke-o-stra-1793919834",
+      "b": "SE_STA_CAMERA_0_1075004089",
+      "distanceM": 0,
+      "nameA": "Stora Bråta › East: Mölnlycke Östra",
+      "nameB": "Mölnlycke Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075004088",
+      "b": "windy/1793919835",
+      "distanceM": 0,
+      "nameA": "Mölnlycke Östra",
+      "nameB": "Stora Bråta: Mölnlycke Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075004089",
+      "b": "windy/1793919835",
+      "distanceM": 0,
+      "nameA": "Mölnlycke Östra",
+      "nameB": "Stora Bråta: Mölnlycke Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_515",
+      "b": "wcio/windy:1469459260",
+      "distanceM": 0,
+      "nameA": "Tpl Hjulsta östra",
+      "nameB": "Spanga-Tensta stadsdelsomrade › East: Tpl Hjulsta östra",
+      "status": "review"
+    },
+    {
+      "a": "oc/webcamtaxi-sweden-halland-apelviken-varberg",
+      "b": "webcamtaxi/apelviken-varberg",
+      "distanceM": 0,
+      "nameA": "Apelviken, Varberg",
+      "nameB": "Apelviken, Varberg",
+      "status": "review"
+    },
+    {
+      "a": "oc/windy-1216884324",
+      "b": "worldcam/7600",
+      "distanceM": 19,
+      "nameA": "Bleket: Mossholmens Marina",
+      "nameB": "Bleket - Mossholmens Marina",
+      "status": "review"
+    },
+    {
+      "a": "wcc/falsterbo-falsterbo-gk",
+      "b": "windy/1701350537",
+      "distanceM": 4,
+      "nameA": "Falsterbo Golfklubb",
+      "nameB": "Skanör med Falsterbo: Falsterbo Golfklubb",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-12412776181",
+      "b": "SE_STA_CAMERA_0_1610623278",
+      "distanceM": 5,
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Karlskrona Västra västerut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-12412776181",
+      "b": "windy/1711398006",
+      "distanceM": 5,
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Stromshall: Karlskrona Västra västerut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-12412776180",
+      "b": "SE_STA_CAMERA_0_1610623279",
+      "distanceM": 3,
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Karlskrona Västra österut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-12412776180",
+      "b": "windy/1711398026",
+      "distanceM": 3,
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623278",
+      "b": "windy/1711398006",
+      "distanceM": 0,
+      "nameA": "Karlskrona Västra västerut",
+      "nameB": "Stromshall: Karlskrona Västra västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623279",
+      "b": "windy/1711398026",
+      "distanceM": 0,
+      "nameA": "Karlskrona Västra österut",
+      "nameB": "Stromshall: Karlskrona Västra österut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-13328333297",
+      "b": "SE_STA_CAMERA_0_1610623287",
+      "distanceM": 7,
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Karlskrona Östra norrut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-13328333297",
+      "b": "windy/1734121204",
+      "distanceM": 7,
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra norrut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-13328333296",
+      "b": "SE_STA_CAMERA_0_1610623286",
+      "distanceM": 7,
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Karlskrona Östra västerut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-13328333296",
+      "b": "windy/1745439605",
+      "distanceM": 8,
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra västerut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-13328333295",
+      "b": "SE_STA_CAMERA_0_1610623288",
+      "distanceM": 6,
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Karlskrona Östra österut",
+      "status": "review"
+    },
+    {
+      "a": "oc/osm-13328333295",
+      "b": "windy/1734121212",
+      "distanceM": 6,
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623287",
+      "b": "windy/1734121204",
+      "distanceM": 0,
+      "nameA": "Karlskrona Östra norrut",
+      "nameB": "Vedeby: Karlskrona Östra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623288",
+      "b": "windy/1734121212",
+      "distanceM": 0,
+      "nameA": "Karlskrona Östra österut",
+      "nameB": "Vedeby: Karlskrona Östra österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623286",
+      "b": "windy/1745439605",
+      "distanceM": 0,
+      "nameA": "Karlskrona Östra västerut",
+      "nameB": "Vedeby: Karlskrona Östra västerut",
+      "status": "review"
+    },
+    {
+      "a": "wcc/frykstabacken",
+      "b": "windy/1309860469",
+      "distanceM": 50,
+      "nameA": "Kil, Frykstabacken",
+      "nameB": "Kil: Frykstabacken",
+      "status": "review"
+    },
+    {
+      "a": "oc/openwebcamdb-kristianstad-stora-torg-square",
+      "b": "webcamtaxi/kristianstad-stora-torg-cam",
+      "distanceM": 0,
+      "nameA": "Kristianstad Stora Torg Square",
+      "nameB": "Stora Torg Square, Kristianstad",
+      "status": "review"
+    },
+    {
+      "a": "oc/windy-1793908008",
+      "b": "worldcam/40686",
+      "distanceM": 35,
+      "nameA": "Kungalv › North-east: Ale Disc Golf Center",
+      "nameB": "Ale - Nol - Ale Disc Golf Center",
+      "status": "review"
+    },
+    {
+      "a": "oc/windy-1793898926",
+      "b": "worldcam/37638",
+      "distanceM": 0,
+      "nameA": "Leksand › East: Västanviksbadets Camping Leksand",
+      "nameB": "Leksand - Västanviksbadets Camping Leksand",
+      "status": "review"
+    },
+    {
+      "a": "oc/webcamtaxi-sweden-halland-lajets-camping-traslovslage",
+      "b": "webcamtaxi/lajets-camping-traslovslage",
+      "distanceM": 0,
+      "nameA": "Läjets Camping, Träslövsläge",
+      "nameB": "Läjets Camping, Träslövsläge",
+      "status": "review"
+    },
+    {
+      "a": "oc/webcamtaxi-sweden-halland-laejets-camping-varberg",
+      "b": "webcamtaxi/laejets-camping-varberg",
+      "distanceM": 0,
+      "nameA": "Läjets Camping, Varberg",
+      "nameB": "Läjets Camping, Varberg",
+      "status": "review"
+    },
+    {
+      "a": "oc/webcamtaxi-sweden-halland-poolviken-cam",
+      "b": "webcamtaxi/poolviken-cam",
+      "distanceM": 0,
+      "nameA": "Poolviken Cam, Varberg",
+      "nameB": "Poolviken Cam, Varberg",
+      "status": "review"
+    },
+    {
+      "a": "oc/windy-1309692963",
+      "b": "worldcam/35574",
+      "distanceM": 46,
+      "nameA": "Porjus Northern Lights",
+      "nameB": "Porjus - Northern Lights",
+      "status": "review"
+    },
+    {
+      "a": "oc/camstreamer-40093061-rengsfallet-valsjoebyn-live",
+      "b": "wcc/rengsfallet-by-valsjobyn",
+      "distanceM": 28,
+      "nameA": "Rengsfallet, Valsjöbyn – Live",
+      "nameB": "Valsjöbyn, Rengsfallet",
+      "status": "review"
+    },
+    {
+      "a": "oc/webcamtaxi-sweden-stockholm-county-city-livecam",
+      "b": "webcamtaxi/city-livecam",
+      "distanceM": 0,
+      "nameA": "Stockholm city Live, Sweden",
+      "nameB": "Stockholm City Live, Sweden",
+      "status": "review"
+    },
+    {
+      "a": "oc/camstreamer-960488448-store-mosse-nationalpark-live",
+      "b": "wcc/hillerstorp-storemosse-nationalpark",
+      "distanceM": 9,
+      "nameA": "Store Mosse nationalpark - Live",
+      "nameB": "Hillerstorp, Store Mosse Nationalpark",
+      "status": "review"
+    },
+    {
+      "a": "oc/webcamera24-sweden-tullbron-falkenberg",
+      "b": "worldcam/37508",
+      "distanceM": 21,
+      "nameA": "Tullbron, Falkenberg",
+      "nameB": "Falkenberg - Tullbron",
+      "status": "review"
+    },
+    {
+      "a": "oc/openwebcamdb-varberg-fortress-coastal-panorama",
+      "b": "webcamtaxi/varberg-fortress",
+      "distanceM": 0,
+      "nameA": "Varberg Fortress Coastal Panorama",
+      "nameB": "Varberg Fortress",
+      "status": "review"
+    },
+    {
+      "a": "oc/openwebcamdb-varberg-kasa-beach-coastal-panorama",
+      "b": "webcamtaxi/varberg-kasa-beach-cam",
+      "distanceM": 0,
+      "nameA": "Varberg Kåsa Beach Coastal Panorama",
+      "nameB": "Kåsa Beach Cam, Varberg",
+      "status": "review"
+    },
+    {
+      "a": "windy/1440564477",
+      "b": "worldcam/20634",
+      "distanceM": 28,
+      "nameA": "Stora Herrestad: Ystad Beach",
+      "nameB": "Ystad - Beach",
+      "status": "review"
+    },
+    {
+      "a": "osm/node/13328333294",
+      "b": "SE_STA_CAMERA_VViS_1004_K1",
+      "distanceM": 1,
+      "nameA": "1004 Rosenholm K.krona",
+      "nameB": "Rosenholm K.krona",
+      "status": "review"
+    },
+    {
+      "a": "osm/way/735479075",
+      "b": "wcc/vasteras-vedbobacken",
+      "distanceM": 17,
+      "nameA": "Vedbobacken",
+      "nameB": "Västerås, Vedbobacken",
+      "status": "review"
+    },
+    {
+      "a": "wcc/vasteras-vedbobacken",
+      "b": "wcio/windy:1394031684",
+      "distanceM": 69,
+      "nameA": "Västerås, Vedbobacken",
+      "nameB": "Vasteras: Vedbobacken",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001058",
+      "b": "wcio/windy:1521019912",
+      "distanceM": 0,
+      "nameA": "Falutorget Norra",
+      "nameB": "Gothenburg › South-west: Falutorget Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001936",
+      "b": "wcio/windy:1663964857",
+      "distanceM": 0,
+      "nameA": "Gullbergstunneln Östra mynning",
+      "nameB": "Stampen › South-west: Gullbergstunneln Östra mynning",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001059",
+      "b": "wcio/windy:1521019912",
+      "distanceM": 0,
+      "nameA": "Falutorget Norra",
+      "nameB": "Gothenburg › South-west: Falutorget Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001937",
+      "b": "wcio/windy:1663964842",
+      "distanceM": 0,
+      "nameA": "Gullbergstunneln Bom Falutorget",
+      "nameB": "Stampen › South: Gullbergstunneln Bom Falutorget",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001999",
+      "b": "wcio/windy:1663965242",
+      "distanceM": 0,
+      "nameA": "Tynneredsmotet Södra",
+      "nameB": "Angas › North-west: Tynneredsmotet Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002000",
+      "b": "wcio/windy:1663965242",
+      "distanceM": 0,
+      "nameA": "Tynneredsmotet Södra",
+      "nameB": "Angas › North-west: Tynneredsmotet Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002002",
+      "b": "wcio/windy:1663965346",
+      "distanceM": 0,
+      "nameA": "Frölundamotet Västra",
+      "nameB": "Angas › North-west: Frölundamotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002003",
+      "b": "wcio/windy:1663965346",
+      "distanceM": 0,
+      "nameA": "Frölundamotet Västra",
+      "nameB": "Angas › North-west: Frölundamotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002627",
+      "b": "wcio/windy:1663965010",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Rödasten Högsboleden bom",
+      "nameB": "Sanna › South: Älvsborgsbron Rödasten Högsboleden bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002601",
+      "b": "wcio/windy:1664137209",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Rödasten  E45.01 bom",
+      "nameB": "Sanna › North-west: Älvsborgsbron Rödasten E45.01 bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001340",
+      "b": "wcio/windy:1530562804",
+      "distanceM": 0,
+      "nameA": "Annelundsmotet västerut",
+      "nameB": "Vanga distrikt › West: Annelundsmotet västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500123",
+      "b": "windy/1469459072",
+      "distanceM": 0,
+      "nameA": "Mölnlyckemotet österut",
+      "nameB": "Mölnlycke: Mölnlyckemotet österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500124",
+      "b": "windy/1469459074",
+      "distanceM": 0,
+      "nameA": "Mölnlyckemotet västerut",
+      "nameB": "Råda: Mölnlyckemotet västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000833",
+      "b": "wcio/windy:1734726015",
+      "distanceM": 0,
+      "nameA": "Gerumstunneln Norra mynning söderut",
+      "nameB": "Fossum › South-east: Gerumstunneln Norra mynning söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000834",
+      "b": "wcio/windy:1663965799",
+      "distanceM": 0,
+      "nameA": "Gerumstunneln Norrabom södergående",
+      "nameB": "Fossum › North-west: Gerumstunneln Norrabom södergående",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001988",
+      "b": "wcio/windy:1663965122",
+      "distanceM": 0,
+      "nameA": "Fiskebäcksmotet Södra",
+      "nameB": "Guldringen › North-west: Fiskebäcksmotet Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001981",
+      "b": "wcio/windy:1663965100",
+      "distanceM": 0,
+      "nameA": "Fiskebäcksmotet Norra",
+      "nameB": "Fiskeback › North-west: Fiskebäcksmotet Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001987",
+      "b": "wcio/windy:1663965122",
+      "distanceM": 0,
+      "nameA": "Fiskebäcksmotet Södra",
+      "nameB": "Guldringen › North-west: Fiskebäcksmotet Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001982",
+      "b": "wcio/windy:1663965100",
+      "distanceM": 0,
+      "nameA": "Fiskebäcksmotet Norra",
+      "nameB": "Fiskeback › North-west: Fiskebäcksmotet Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002054",
+      "b": "windy/1663965772",
+      "distanceM": 0,
+      "nameA": "Åbromotet",
+      "nameB": "Aby: Åbromotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002054",
+      "b": "windy/1663965784",
+      "distanceM": 0,
+      "nameA": "Åbromotet",
+      "nameB": "Aby: Åbromotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002053",
+      "b": "windy/1663965772",
+      "distanceM": 0,
+      "nameA": "Åbromotet",
+      "nameB": "Aby: Åbromotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002053",
+      "b": "windy/1663965784",
+      "distanceM": 0,
+      "nameA": "Åbromotet",
+      "nameB": "Aby: Åbromotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500153",
+      "b": "wcio/windy:1475585230",
+      "distanceM": 0,
+      "nameA": "Fiskhamnsmotet österut",
+      "nameB": "Centrum › East: Fiskhamnsmotet österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002732",
+      "b": "wcio/windy:1663965024",
+      "distanceM": 0,
+      "nameA": "Fiskhamnsmotet Väst",
+      "nameB": "Majorna › North-east: Fiskhamnsmotet Väst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002731",
+      "b": "wcio/windy:1663965024",
+      "distanceM": 0,
+      "nameA": "Fiskhamnsmotet Väst",
+      "nameB": "Majorna › North-east: Fiskhamnsmotet Väst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003841",
+      "b": "windy/1704918030",
+      "distanceM": 0,
+      "nameA": "Lyckornamotet Norrut",
+      "nameB": "Ljungskile: Lyckornamotet Norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003842",
+      "b": "windy/1704918042",
+      "distanceM": 0,
+      "nameA": "Lyckornamotet Söderut",
+      "nameB": "Ljungskile: Lyckornamotet Söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001863",
+      "b": "wcio/windy:1574454175",
+      "distanceM": 0,
+      "nameA": "Sörredsmotet Syd nordväst",
+      "nameB": "Vastra Hisingen › North-west: Sörredsmotet Syd nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002035",
+      "b": "wcio/windy:1663965609",
+      "distanceM": 0,
+      "nameA": "Söderleden Sisjö Golfbana Östra västerut",
+      "nameB": "Eklanda › West: Söderleden Sisjö Golfbana Östra västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001586",
+      "b": "windy/1663965836",
+      "distanceM": 0,
+      "nameA": "Kärratunneln Södra Mynning Bom",
+      "nameB": "Kurverod: Kärratunneln Södra Mynning Bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500071",
+      "b": "windy/1469458952",
+      "distanceM": 0,
+      "nameA": "Kärragård CPL norrut",
+      "nameB": "Vasemyren: Kärragård CPL norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500073",
+      "b": "windy/1469458957",
+      "distanceM": 0,
+      "nameA": "Kärragård CPL västerut",
+      "nameB": "Vasemyren: Kärragård CPL västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500072",
+      "b": "windy/1469458955",
+      "distanceM": 0,
+      "nameA": "Kärragård CPL söderut",
+      "nameB": "Vasemyren: Kärragård CPL söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500074",
+      "b": "windy/1469458961",
+      "distanceM": 0,
+      "nameA": "Kärragård CPL österut",
+      "nameB": "Vasemyren: Kärragård CPL österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500118",
+      "b": "wcio/windy:1469459060",
+      "distanceM": 0,
+      "nameA": "Eriksbergsmotet Öst västerut",
+      "nameB": "Lundby › South-west: Eriksbergsmotet Öst västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000983",
+      "b": "wcio/windy:1709065217",
+      "distanceM": 0,
+      "nameA": "Järnbrottsmotet högmast V158 sydväst",
+      "nameB": "Hogsbo › South-west: Järnbrottsmotet högmast V158 sydväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000982",
+      "b": "wcio/windy:1709065217",
+      "distanceM": 0,
+      "nameA": "Järnbrottsmotet högmast V158 nordväst",
+      "nameB": "Hogsbo › South-west: Järnbrottsmotet högmast V158 sydväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001994",
+      "b": "wcio/windy:1663965170",
+      "distanceM": 0,
+      "nameA": "Tynneredsmotet Norra",
+      "nameB": "Skattegarden › South-east: Tynneredsmotet Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001993",
+      "b": "wcio/windy:1663965170",
+      "distanceM": 0,
+      "nameA": "Tynneredsmotet Norra",
+      "nameB": "Skattegarden › South-east: Tynneredsmotet Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002663",
+      "b": "wcio/windy:1663964797",
+      "distanceM": 0,
+      "nameA": "Tingstadstunneln Södra bom E45",
+      "nameB": "Olskroken › North-east: Tingstadstunneln Södra bom E45",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002664",
+      "b": "wcio/windy:1663964847",
+      "distanceM": 0,
+      "nameA": "Tingstadstunneln Södra bom E45 nordöst",
+      "nameB": "Stampen › North-east: Tingstadstunneln Södra bom E45 nordöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000543",
+      "b": "wcio/windy:1521020092",
+      "distanceM": 0,
+      "nameA": "Olskroksmotet norrut",
+      "nameB": "Gothenburg › North-west: Olskroksmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500103",
+      "b": "wcio/windy:1469459026",
+      "distanceM": 0,
+      "nameA": "Gullbergsmotet Östra nordost",
+      "nameB": "Gothenburg › North-east: Gullbergsmotet Östra nordost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500066",
+      "b": "wcio/windy:1469458939",
+      "distanceM": 0,
+      "nameA": "Gullbergsmotet Västra nordöst",
+      "nameB": "Gothenburg › North-east: Gullbergsmotet Västra nordöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002045",
+      "b": "wcio/windy:1663965716",
+      "distanceM": 0,
+      "nameA": "Fässbergsmotet Östra",
+      "nameB": "Solangen › North-west: Fässbergsmotet Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002044",
+      "b": "wcio/windy:1663965716",
+      "distanceM": 0,
+      "nameA": "Fässbergsmotet Östra",
+      "nameB": "Solangen › North-west: Fässbergsmotet Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002012",
+      "b": "wcio/windy:1663965402",
+      "distanceM": 0,
+      "nameA": "Järnbrottsmotet Västra",
+      "nameB": "Angas › North-west: Järnbrottsmotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002008",
+      "b": "wcio/windy:1663965382",
+      "distanceM": 0,
+      "nameA": "Frölundamotet Östra",
+      "nameB": "Angas › North-west: Frölundamotet Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002009",
+      "b": "wcio/windy:1663965382",
+      "distanceM": 0,
+      "nameA": "Frölundamotet Östra",
+      "nameB": "Angas › North-west: Frölundamotet Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002011",
+      "b": "wcio/windy:1663965402",
+      "distanceM": 0,
+      "nameA": "Järnbrottsmotet Västra",
+      "nameB": "Angas › North-west: Järnbrottsmotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000865",
+      "b": "wcio/windy:1521019871",
+      "distanceM": 0,
+      "nameA": "Angeredsbron västerut",
+      "nameB": "Angered › West: Angeredsbron västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001589",
+      "b": "windy/1663965854",
+      "distanceM": 0,
+      "nameA": "Sörvikstunneln Södra",
+      "nameB": "Skogslyckan: Sörvikstunneln Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001649",
+      "b": "windy/1663965870",
+      "distanceM": 0,
+      "nameA": "Sörvikstunneln Ö K48 överledning västra",
+      "nameB": "Kurverod: Sörvikstunneln Ö K48 överledning västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001645",
+      "b": "windy/1663965880",
+      "distanceM": 0,
+      "nameA": "Kärratunneln Norra Överledning",
+      "nameB": "Kurverod: Kärratunneln Norra Överledning",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500129",
+      "b": "wcio/windy:1469459089",
+      "distanceM": 0,
+      "nameA": "Olskroksmotet Ö nordost",
+      "nameB": "Gothenburg › North-east: Olskroksmotet Ö nordost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500150",
+      "b": "wcio/windy:1475585224",
+      "distanceM": 0,
+      "nameA": "Gullbergsmotet Norra norrut",
+      "nameB": "Gothenburg › North-east: Gullbergsmotet Norra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438907",
+      "b": "wcio/windy:1664828483",
+      "distanceM": 0,
+      "nameA": "Täby Park Norra",
+      "nameB": "Bergtorp › South-west: Täby Park Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438909",
+      "b": "wcio/windy:1664828654",
+      "distanceM": 0,
+      "nameA": "Tpl Viggbyholm Södra",
+      "nameB": "Bergtorp › South-west: Tpl Viggbyholm Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500143",
+      "b": "windy/1475585211",
+      "distanceM": 0,
+      "nameA": "Sandsjöbacka faunabro norrut",
+      "nameB": "Vallda: Sandsjöbacka faunabro norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500145",
+      "b": "windy/1475585213",
+      "distanceM": 0,
+      "nameA": "Sandsjöbacka faunabro söderut",
+      "nameB": "Vallda: Sandsjöbacka faunabro söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000980",
+      "b": "wcio/windy:1709065204",
+      "distanceM": 0,
+      "nameA": "Järnbrottsmotet södra V158 norrut",
+      "nameB": "Askim › North-west: Järnbrottsmotet södra V158 norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500011",
+      "b": "wcio/windy:1469458791",
+      "distanceM": 0,
+      "nameA": "Bäckebol Norra söderut",
+      "nameB": "Angered › South: Bäckebol Norra söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002609",
+      "b": "wcio/windy:1664050867",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Rödasten E6.20 bom",
+      "nameB": "Sanna › South-west: Älvsborgsbron Rödasten E6.20 bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438288",
+      "b": "wcio/windy:1566591663",
+      "distanceM": 0,
+      "nameA": "Fruängen norra",
+      "nameB": "Hagerstensasen › South-east: Fruängen norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438917",
+      "b": "wcio/windy:1664828523",
+      "distanceM": 0,
+      "nameA": "Tpl Hägernäs Södra",
+      "nameB": "Viggbyholm › South-west: Tpl Hägernäs Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500024",
+      "b": "wcio/windy:1469458835",
+      "distanceM": 0,
+      "nameA": "Kärra Norrleden österut",
+      "nameB": "Norra Hisingen › East: Kärra Norrleden österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002556",
+      "b": "wcio/windy:1622233209",
+      "distanceM": 0,
+      "nameA": "Kusttorgsmotet nordost",
+      "nameB": "Majorna › North-east: Kusttorgsmotet nordost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500107",
+      "b": "windy/1469459037",
+      "distanceM": 0,
+      "nameA": "Peppared söderut",
+      "nameB": "Tulebo: Peppared söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500108",
+      "b": "windy/1469459040",
+      "distanceM": 0,
+      "nameA": "Peppared norrut",
+      "nameB": "Tulebo: Peppared norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_608",
+      "b": "wcio/windy:1495657426",
+      "distanceM": 0,
+      "nameA": "VMS Hagby ",
+      "nameB": "Rebbegarden › North-east: VMS Hagby",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002033",
+      "b": "wcio/windy:1663965601",
+      "distanceM": 0,
+      "nameA": "Söderleden Sisjö Golfbana Västra österut",
+      "nameB": "Eklanda › East: Söderleden Sisjö Golfbana Västra österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002029",
+      "b": "wcio/windy:1663965575",
+      "distanceM": 0,
+      "nameA": "Söderleden Sisjömotet Östra västerut",
+      "nameB": "Askim › West: Söderleden Sisjömotet Östra västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500148",
+      "b": "wcio/windy:1475585219",
+      "distanceM": 0,
+      "nameA": "Lindholmsmotet Öst nordöst",
+      "nameB": "Gothenburg › North-east: Lindholmsmotet Öst nordöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500009",
+      "b": "windy/1475584750",
+      "distanceM": 0,
+      "nameA": "Fredriksberg Österut",
+      "nameB": "Oster: Fredriksberg Österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500008",
+      "b": "windy/1475584748",
+      "distanceM": 0,
+      "nameA": "Fredriksberg Norrut",
+      "nameB": "Oster: Fredriksberg Norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_584",
+      "b": "wcio/windy:1469459450",
+      "distanceM": 0,
+      "nameA": "Tpl Bergshamra östra",
+      "nameB": "Bergshamra › North-west: Tpl - östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_583",
+      "b": "wcio/windy:1469459447",
+      "distanceM": 0,
+      "nameA": "Tpl Bergshamra norra",
+      "nameB": "Bergshamra › South: Tpl - norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_576",
+      "b": "wcio/windy:1469459426",
+      "distanceM": 0,
+      "nameA": "Tpl Bergshamra västra",
+      "nameB": "Bergshamra › South-west: Tpl - västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_582",
+      "b": "wcio/windy:1469459445",
+      "distanceM": 0,
+      "nameA": "Tpl Bergshamra södra",
+      "nameB": "Bergshamra › South-east: Tpl - södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500101",
+      "b": "wcio/windy:1469459021",
+      "distanceM": 0,
+      "nameA": "Lackarebäcksmotet S norrut",
+      "nameB": "Tulebo › North-west: Lackarebäcksmotet S norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500030",
+      "b": "wcio/windy:1469458849",
+      "distanceM": 0,
+      "nameA": "Partillemotet Västerut",
+      "nameB": "Ojersjo › East: Partillemotet Västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002298",
+      "b": "wcio/windy:1617222051",
+      "distanceM": 0,
+      "nameA": "Kodemotet söderut",
+      "nameB": "Hammar › South-east: Kodemotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500057",
+      "b": "wcio/windy:1469458915",
+      "distanceM": 0,
+      "nameA": "Almökrysset österut",
+      "nameB": "Myggenas › South-east: Almökrysset österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500098",
+      "b": "wcio/windy:1469459012",
+      "distanceM": 0,
+      "nameA": "Lackarebäcksmotet N söderut",
+      "nameB": "Tulebo › South-east: Lackarebäcksmotet N söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003839",
+      "b": "windy/1705004447",
+      "distanceM": 0,
+      "nameA": "Stora Högamotet söderut",
+      "nameB": "Berg: Stora Högamotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003727",
+      "b": "windy/1705004431",
+      "distanceM": 0,
+      "nameA": "Stora Högamotet norrut",
+      "nameB": "Berg: Stora Högamotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002549",
+      "b": "wcio/windy:1617222067",
+      "distanceM": 0,
+      "nameA": "Stora Vikenmotet norrut",
+      "nameB": "Granas › North-east: Stora Vikenmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001310",
+      "b": "wcio/windy:1617222056",
+      "distanceM": 0,
+      "nameA": "Lärjemotet Syd norrut",
+      "nameB": "Hjallbo › North-east: Lärjemotet Syd norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002238",
+      "b": "wcio/windy:1617222039",
+      "distanceM": 0,
+      "nameA": "Jerikotunneln Östra",
+      "nameB": "Skatebacken › South-west: Jerikotunneln Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002237",
+      "b": "wcio/windy:1617222039",
+      "distanceM": 0,
+      "nameA": "Jerikotunneln Östra",
+      "nameB": "Skatebacken › South-west: Jerikotunneln Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438734",
+      "b": "wcio/windy:1683750021",
+      "distanceM": 0,
+      "nameA": "Tpl Nybohov Södra",
+      "nameB": "Hinken › North-west: Tpl Nybohov Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438728",
+      "b": "wcio/windy:1680466918",
+      "distanceM": 0,
+      "nameA": "Kontrollplats Gröndal",
+      "nameB": "Jungfrudansen › North-west: Kontrollplats Gröndal",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438732",
+      "b": "wcio/windy:1680466929",
+      "distanceM": 0,
+      "nameA": "Tpl Nybohov ",
+      "nameB": "Skoflickaren › North-west: Tpl Nybohov",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438730",
+      "b": "wcio/windy:1683750049",
+      "distanceM": 0,
+      "nameA": "Tpl Nybohov Norra",
+      "nameB": "Sigfridslunden › North-west: Tpl Nybohov Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438905",
+      "b": "wcio/windy:1664828468",
+      "distanceM": 0,
+      "nameA": "Täby Park",
+      "nameB": "Nytorp › South-west: Täby Park",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438903",
+      "b": "wcio/windy:1664828451",
+      "distanceM": 0,
+      "nameA": "Täby Park Södra",
+      "nameB": "Nytorp › South-west: Täby Park Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_295",
+      "b": "wcio/windy:1469458242",
+      "distanceM": 0,
+      "nameA": "Lilla Frescati",
+      "nameB": "Bergshamra › South-east: Lilla Frescati",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438282",
+      "b": "wcio/windy:1566591834",
+      "distanceM": 0,
+      "nameA": "Tpl Västertorp norra",
+      "nameB": "Hagerstensasen › North-east: Tpl Västertorp norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438280",
+      "b": "wcio/windy:1566591770",
+      "distanceM": 0,
+      "nameA": "Solberga södra",
+      "nameB": "Hagerstensasen › North-east: Solberga södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450513",
+      "b": "wcio/windy:1732652431",
+      "distanceM": 0,
+      "nameA": "Tpl Häggvik Östra",
+      "nameB": "Sodra Haggvik › North-east: Tpl Häggvik Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_333",
+      "b": "windy/1350078070",
+      "distanceM": 0,
+      "nameA": "Tpl Farsta",
+      "nameB": "Farsta stadsdelsomrade: Tpl Farsta",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_535",
+      "b": "wcio/windy:1469459310",
+      "distanceM": 0,
+      "nameA": "Trafikplats Sörentorp",
+      "nameB": "Bergshamra › South-east: Trafikplats Sörentorp",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_536",
+      "b": "wcio/windy:1469459313",
+      "distanceM": 0,
+      "nameA": "Trafikplats Sörentorp S",
+      "nameB": "Bergshamra › South-east: Trafikplats Sörentorp S",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438708",
+      "b": "wcio/windy:1684182037",
+      "distanceM": 0,
+      "nameA": "Tpl Fredhäll Södra",
+      "nameB": "Marieberg › South-west: Tpl Fredhäll Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438700",
+      "b": "wcio/windy:1680466853",
+      "distanceM": 0,
+      "nameA": "Tpl Kristineberg",
+      "nameB": "Kristineberg › South-east: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438702",
+      "b": "wcio/windy:1684268407",
+      "distanceM": 0,
+      "nameA": "Tpl Fredhäll Norra",
+      "nameB": "Kristineberg › South: Tpl Fredhäll Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438704",
+      "b": "wcio/windy:1683836445",
+      "distanceM": 0,
+      "nameA": "Tpl Fredhäll ",
+      "nameB": "Fredhall › South-west: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_598",
+      "b": "wcio/windy:1483561697",
+      "distanceM": 0,
+      "nameA": "Tpl Tomteboda Östra",
+      "nameB": "Bergshamra › South-west: Tpl Tomteboda Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438696",
+      "b": "wcio/windy:1684182110",
+      "distanceM": 0,
+      "nameA": "Tpl Kristineberg Norra",
+      "nameB": "Stadshagen › South-west: Tpl Kristineberg Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_597",
+      "b": "wcio/windy:1483561695",
+      "distanceM": 0,
+      "nameA": "Tpl Tomteboda Södra",
+      "nameB": "Bergshamra › South-east: Tpl Tomteboda Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438891",
+      "b": "wcio/windy:1663964613",
+      "distanceM": 0,
+      "nameA": "Tpl Lahäll Södra",
+      "nameB": "Lahall › South-west: Tpl - Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438895",
+      "b": "wcio/windy:1664828431",
+      "distanceM": 0,
+      "nameA": "Tpl Lahäll Norra",
+      "nameB": "Lahall › South-west: Tpl - Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_334",
+      "b": "windy/1350078018",
+      "distanceM": 0,
+      "nameA": "Tpl Gubbängen",
+      "nameB": "Stockholm: Tpl Gubbängen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_540",
+      "b": "wcio/windy:1469459323",
+      "distanceM": 0,
+      "nameA": "Trafikplats Järva krog N",
+      "nameB": "Bergshamra › South-east: Trafikplats Järva krog N",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_328",
+      "b": "windy/1350078035",
+      "distanceM": 0,
+      "nameA": "Talltunneln mynning",
+      "nameB": "Stockholm: Talltunneln mynning",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_368000116",
+      "b": "windy/1562271615",
+      "distanceM": 0,
+      "nameA": "Centralbron N",
+      "nameB": "Stockholm: Centralbron N",
+      "status": "review"
+    },
+    {
+      "a": "wcc/stockholm-slussen-stockholm-slussen-gamla-stan-slussplan",
+      "b": "worldcam/5223",
+      "distanceM": 28,
+      "nameA": "Stockholm, Slussen, vy mot Gamla Stan, Slussplan, Kornhamnst",
+      "nameB": "Stockholm - Slussen, Gamla stan",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_456",
+      "b": "wcio/windy:1469459156",
+      "distanceM": 0,
+      "nameA": "Hanstavägen vid Ärvinge",
+      "nameB": "Rinkeby-Kista stadsdelsomrade › North-west: Hanstavägen vid ",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450482",
+      "b": "windy/1731097227",
+      "distanceM": 0,
+      "nameA": "Betalstation Skurubron",
+      "nameB": "Eknas: Betalstation Skurubron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_322",
+      "b": "windy/1350078067",
+      "distanceM": 33,
+      "nameA": "Götgatan-Ringvägen mot Medborgarplatsen",
+      "nameB": "Stockholm: Götgatan-Ringvägen mot SÖS",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_322",
+      "b": "windy/1350078027",
+      "distanceM": 0,
+      "nameA": "Götgatan-Ringvägen mot Medborgarplatsen",
+      "nameB": "Stockholm: Götgatan-Ringvägen mot Skanstullsbron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_324",
+      "b": "windy/1350078067",
+      "distanceM": 0,
+      "nameA": "Götgatan-Ringvägen mot SÖS",
+      "nameB": "Stockholm: Götgatan-Ringvägen mot SÖS",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_324",
+      "b": "windy/1350078027",
+      "distanceM": 33,
+      "nameA": "Götgatan-Ringvägen mot SÖS",
+      "nameB": "Stockholm: Götgatan-Ringvägen mot Skanstullsbron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_325",
+      "b": "windy/1469458306",
+      "distanceM": 0,
+      "nameA": "Götgatan-Ringvägen mot Renstiernas gata",
+      "nameB": "Enskede-Arsta-Vantors stadsdelsomrade: Götgatan-Ringvägen mo",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_323",
+      "b": "windy/1350078067",
+      "distanceM": 33,
+      "nameA": "Götgatan-Ringvägen mot Skanstullsbron",
+      "nameB": "Stockholm: Götgatan-Ringvägen mot SÖS",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_323",
+      "b": "windy/1350078027",
+      "distanceM": 0,
+      "nameA": "Götgatan-Ringvägen mot Skanstullsbron",
+      "nameB": "Stockholm: Götgatan-Ringvägen mot Skanstullsbron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610622997",
+      "b": "windy/1566246160",
+      "distanceM": 0,
+      "nameA": "Ljungby Södra",
+      "nameB": "Södra Ljunga: Ljungby Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610622997",
+      "b": "windy/1566246162",
+      "distanceM": 0,
+      "nameA": "Ljungby Södra",
+      "nameB": "Södra Ljunga: Ljungby Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610622998",
+      "b": "windy/1566246160",
+      "distanceM": 0,
+      "nameA": "Ljungby Södra",
+      "nameB": "Södra Ljunga: Ljungby Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610622998",
+      "b": "windy/1566246162",
+      "distanceM": 0,
+      "nameA": "Ljungby Södra",
+      "nameB": "Södra Ljunga: Ljungby Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623263",
+      "b": "windy/1699302061",
+      "distanceM": 0,
+      "nameA": "Vilan österut",
+      "nameB": "Langebro: Vilan österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623262",
+      "b": "windy/1699302030",
+      "distanceM": 0,
+      "nameA": "Vilan västerut",
+      "nameB": "Langebro: Vilan västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500033",
+      "b": "windy/1475584790",
+      "distanceM": 0,
+      "nameA": "Lomma norrut",
+      "nameB": "Håbo-Tibble kyrkby: Lomma norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500057",
+      "b": "windy/1469458023",
+      "distanceM": 0,
+      "nameA": "Ölandsbron Lågbro västerut",
+      "nameB": "Saxnäs: Ölandsbron Lågbro västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500042",
+      "b": "windy/1469457989",
+      "distanceM": 0,
+      "nameA": "Landskrona Norra sydöst",
+      "nameB": "Barslov: Landskrona Norra sydöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500041",
+      "b": "windy/1469457986",
+      "distanceM": 0,
+      "nameA": "Landskrona Norra nordväst",
+      "nameB": "Barslov: Landskrona Norra nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500048",
+      "b": "windy/1469458004",
+      "distanceM": 0,
+      "nameA": "Sege sydväst",
+      "nameB": "Malmö: Norr: Sege sydväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500049",
+      "b": "windy/1469458006",
+      "distanceM": 0,
+      "nameA": "Sege nordost",
+      "nameB": "Malmö: Norr: Sege nordost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500001",
+      "b": "windy/1475584734",
+      "distanceM": 0,
+      "nameA": "Sunnanå Öster",
+      "nameB": "Nordanå: Sunnanå Öster",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500002",
+      "b": "windy/1475584737",
+      "distanceM": 0,
+      "nameA": "Sunnanå Väster",
+      "nameB": "Nordanå: Sunnanå Väster",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623001",
+      "b": "windy/1566246158",
+      "distanceM": 8,
+      "nameA": "Ljungby Norra",
+      "nameB": "Ljungby: Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623001",
+      "b": "windy/1566246156",
+      "distanceM": 0,
+      "nameA": "Ljungby Norra",
+      "nameB": "Ljungby: Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623002",
+      "b": "windy/1566246158",
+      "distanceM": 8,
+      "nameA": "Ljungby Norra",
+      "nameB": "Ljungby: Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623002",
+      "b": "windy/1566246156",
+      "distanceM": 0,
+      "nameA": "Ljungby Norra",
+      "nameB": "Ljungby: Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500023",
+      "b": "windy/1475584783",
+      "distanceM": 0,
+      "nameA": "Härlöv söderut",
+      "nameB": "Ahus: Härlöv söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500020",
+      "b": "wcio/windy:1475584777",
+      "distanceM": 0,
+      "nameA": "Gastelyckan Norr",
+      "nameB": "Lund › North: Gastelyckan Norr",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500010",
+      "b": "windy/1475584752",
+      "distanceM": 0,
+      "nameA": "Lindeborg Söder",
+      "nameB": "Vaster: Lindeborg Söder",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500011",
+      "b": "windy/1475584752",
+      "distanceM": 0,
+      "nameA": "Lindeborg Väster",
+      "nameB": "Vaster: Lindeborg Söder",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500011",
+      "b": "windy/1475584755",
+      "distanceM": 0,
+      "nameA": "Lindeborg Väster",
+      "nameB": "Vaster: Lindeborg",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500043",
+      "b": "windy/1469457992",
+      "distanceM": 0,
+      "nameA": "Landskrona Södra norrut",
+      "nameB": "Barslov: Landskrona Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500044",
+      "b": "windy/1469457996",
+      "distanceM": 0,
+      "nameA": "Landskrona Södra söderut",
+      "nameB": "Barslov: Landskrona Södra söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500053",
+      "b": "windy/1469458013",
+      "distanceM": 0,
+      "nameA": "Hallandsås Norra söderut",
+      "nameB": "Östra Karup: Hallandsås Norra söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500054",
+      "b": "windy/1469458016",
+      "distanceM": 0,
+      "nameA": "Hallandsås Norra norrut",
+      "nameB": "Östra Karup: Hallandsås Norra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500012",
+      "b": "windy/1475584757",
+      "distanceM": 0,
+      "nameA": "Petersborg Norr",
+      "nameB": "Vaster: Petersborg Norr",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500013",
+      "b": "windy/1475584759",
+      "distanceM": 0,
+      "nameA": "Petersborg Söder",
+      "nameB": "Vaster: Petersborg Söder",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500056",
+      "b": "windy/1469458021",
+      "distanceM": 0,
+      "nameA": "Hallandsås Södra norrut",
+      "nameB": "Östra Karup: Hallandsås Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623267",
+      "b": "windy/1699042848",
+      "distanceM": 0,
+      "nameA": "Kristianstad E22 Öst",
+      "nameB": "Ahus: Vattentornsomradet: Kristianstad E22 Öst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623266",
+      "b": "windy/1699042834",
+      "distanceM": 0,
+      "nameA": "Kristianstad E22 Väst",
+      "nameB": "Ahus: Vattentornsomradet: Kristianstad E22 Väst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500040",
+      "b": "windy/1469457984",
+      "distanceM": 0,
+      "nameA": "Börringekloster nordväst",
+      "nameB": "Norrskog: Börringekloster nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500039",
+      "b": "windy/1469457981",
+      "distanceM": 0,
+      "nameA": "Börringekloster österut",
+      "nameB": "Norrskog: Börringekloster österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500045",
+      "b": "windy/1469457999",
+      "distanceM": 0,
+      "nameA": "Sallerup norrut",
+      "nameB": "Oster: Sallerup norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500050",
+      "b": "wcio/windy:1469458008",
+      "distanceM": 0,
+      "nameA": "Helsingborg Södra norrut",
+      "nameB": "Paarp › North: Helsingborg Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500005",
+      "b": "windy/1475584744",
+      "distanceM": 0,
+      "nameA": "Hindby norrut",
+      "nameB": "Soder: Hindby norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500006",
+      "b": "windy/1475584746",
+      "distanceM": 0,
+      "nameA": "Hindby sydväst",
+      "nameB": "Soder: Hindby sydväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500037",
+      "b": "wcio/windy:1469457975",
+      "distanceM": 0,
+      "nameA": "Maglarp nordväst",
+      "nameB": "Kurland › North-west: Maglarp nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500027",
+      "b": "windy/1469457885",
+      "distanceM": 0,
+      "nameA": "Naffentorp Södra västerut",
+      "nameB": "Bunkeflostrand: Naffentorp Södra västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500026",
+      "b": "windy/1469457880",
+      "distanceM": 0,
+      "nameA": "Naffentorp Södra österut",
+      "nameB": "Bunkeflostrand: Naffentorp Södra österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500028",
+      "b": "windy/1469457887",
+      "distanceM": 0,
+      "nameA": "Naffentorp Norra österut",
+      "nameB": "Bunkeflostrand: Naffentorp Norra österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438752",
+      "b": "wcio/windy:1663964686",
+      "distanceM": 0,
+      "nameA": "Västberga Allé Södra",
+      "nameB": "Svardsliljan › North-east: Västberga Allé Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438754",
+      "b": "wcio/windy:1670530805",
+      "distanceM": 0,
+      "nameA": "Tpl Västberga Norra",
+      "nameB": "Vastberga › North-east: Tpl - Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438750",
+      "b": "wcio/windy:1616098824",
+      "distanceM": 0,
+      "nameA": "Västberga Allé",
+      "nameB": "Vildrosen › North-east: Västberga Allé",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438925",
+      "b": "wcio/windy:1664828662",
+      "distanceM": 0,
+      "nameA": "Hägernäs strand Norra",
+      "nameB": "Hagernas strand › South-west: Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438923",
+      "b": "wcio/windy:1664914822",
+      "distanceM": 0,
+      "nameA": "Hägernäs strand Södra",
+      "nameB": "Hagernas › South-west: strand Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438921",
+      "b": "wcio/windy:1664828530",
+      "distanceM": 0,
+      "nameA": "Tpl Hägernäs Norra",
+      "nameB": "Hagernas › South-west: Tpl - Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438927",
+      "b": "wcio/windy:1664828620",
+      "distanceM": 0,
+      "nameA": "Tpl Arninge Södra",
+      "nameB": "Hagernas › South-west: Tpl Arninge Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_268",
+      "b": "wcio/windy:1230041026",
+      "distanceM": 0,
+      "nameA": "Tpl Danderyds kyrka",
+      "nameB": "Danderyd › South: Tpl Danderyds kyrka",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438714",
+      "b": "wcio/windy:1680466863",
+      "distanceM": 0,
+      "nameA": "Tpl Lilla Essingen",
+      "nameB": "Lilla Essingen › North-east: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438758",
+      "b": "wcio/windy:1663964698",
+      "distanceM": 0,
+      "nameA": "Tpl Västberga Södra",
+      "nameB": "Barvagen › North-east: Tpl Västberga Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438276",
+      "b": "wcio/windy:1566591767",
+      "distanceM": 0,
+      "nameA": "Solberga norra",
+      "nameB": "Hagerstensasen › North-east: Solberga norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438756",
+      "b": "wcio/windy:1663964694",
+      "distanceM": 0,
+      "nameA": "Tpl Västberga",
+      "nameB": "Vastberga › North-east: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438913",
+      "b": "wcio/windy:1664828644",
+      "distanceM": 0,
+      "nameA": "Tpl Viggbyholm Norra",
+      "nameB": "Bergtorp › South-west: Tpl Viggbyholm Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438740",
+      "b": "wcio/windy:1671135620",
+      "distanceM": 0,
+      "nameA": "Tpl Nyboda Östra",
+      "nameB": "Varubalen › North-west: Tpl Nyboda Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438736",
+      "b": "wcio/windy:1663964623",
+      "distanceM": 0,
+      "nameA": "Midsommarkransens Gymnasium",
+      "nameB": "Syllen › North-west: Midsommarkransens Gymnasium",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438748",
+      "b": "wcio/windy:1663964663",
+      "distanceM": 0,
+      "nameA": "Tpl Nyboda Södra",
+      "nameB": "Vildrosen › North-east: Tpl Nyboda Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438746",
+      "b": "wcio/windy:1538252495",
+      "distanceM": 0,
+      "nameA": "Tpl Nyboda",
+      "nameB": "Hagerstensasen › North-west: Tpl Nyboda",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500059",
+      "b": "windy/1475584817",
+      "distanceM": 0,
+      "nameA": "Ölandsbron Högbro västerut",
+      "nameB": "Kalmar: Ölandsbron Högbro västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438724",
+      "b": "wcio/windy:1680553223",
+      "distanceM": 0,
+      "nameA": "Tpl Gröndal Norra",
+      "nameB": "Storseglet › North-west: Tpl Gröndal Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438718",
+      "b": "wcio/windy:1680553210",
+      "distanceM": 0,
+      "nameA": "Tpl Stora Essingen Norra",
+      "nameB": "Stora Essingen › North-east: Tpl - Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438720",
+      "b": "wcio/windy:1683836419",
+      "distanceM": 0,
+      "nameA": "Tpl Stora Essingen",
+      "nameB": "Stora Essingen › North-east: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438722",
+      "b": "wcio/windy:1684182022",
+      "distanceM": 0,
+      "nameA": "Tpl Stora Essingen Södra",
+      "nameB": "Stora Essingen › North-west: Tpl - Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438716",
+      "b": "wcio/windy:1683836431",
+      "distanceM": 0,
+      "nameA": "Tpl Lilla Essingen Södra",
+      "nameB": "Lilla Essingen › North-east: Tpl - Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500067",
+      "b": "windy/1469458084",
+      "distanceM": 0,
+      "nameA": "Ljungarum västerut",
+      "nameB": "Kättilstorp: Ljungarum västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500061",
+      "b": "windy/1469458055",
+      "distanceM": 0,
+      "nameA": "Ölandsbron Svinö västerut",
+      "nameB": "Kalmar: Ölandsbron Svinö västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438929",
+      "b": "wcio/windy:1664828631",
+      "distanceM": 0,
+      "nameA": "Tpl Arninge S",
+      "nameB": "Hagernas: Tpl Arninge S",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438875",
+      "b": "wcio/windy:1663964549",
+      "distanceM": 0,
+      "nameA": "Danderyds kyrkogård",
+      "nameB": "Klingsta › South-east: Danderyds kyrkogård",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438879",
+      "b": "wcio/windy:1664828419",
+      "distanceM": 0,
+      "nameA": "Tpl Danderyds kyrka Norra",
+      "nameB": "Nora › South-west: Tpl Danderyds kyrka Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438863",
+      "b": "wcio/windy:1663964515",
+      "distanceM": 0,
+      "nameA": "Tpl Danderyds sjukhus",
+      "nameB": "Sekreteraren › South-west: Tpl Danderyds sjukhus",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_533",
+      "b": "wcio/windy:1469459304",
+      "distanceM": 0,
+      "nameA": "Tpl Danderyds sjukhus N",
+      "nameB": "Danderyd › South-east: Tpl Danderyds sjukhus N",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_269",
+      "b": "wcio/windy:1469458205",
+      "distanceM": 0,
+      "nameA": "Tpl Danderyds sjukhus S",
+      "nameB": "Danderyd › South-west: Tpl Danderyds sjukhus S",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500065",
+      "b": "windy/1469458064",
+      "distanceM": 0,
+      "nameA": "Ölandsleden TPL österut",
+      "nameB": "Kalmar: Ölandsleden TPL österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500063",
+      "b": "windy/1469458060",
+      "distanceM": 0,
+      "nameA": "Ölandsleden TPL norrut",
+      "nameB": "Kalmar: Ölandsleden TPL norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_517",
+      "b": "wcio/windy:1469459265",
+      "distanceM": 0,
+      "nameA": "Kungshamra västra",
+      "nameB": "Bergshamra › South-west: Kungshamra västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_548",
+      "b": "wcio/windy:1469459345",
+      "distanceM": 0,
+      "nameA": "Trafikplats Järva krog S",
+      "nameB": "Bergshamra › South-east: Trafikplats Järva krog S",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500003",
+      "b": "windy/1475584739",
+      "distanceM": 0,
+      "nameA": "Bulltofta västerut",
+      "nameB": "Oster: Bulltofta västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500004",
+      "b": "windy/1475584742",
+      "distanceM": 0,
+      "nameA": "Bulltofta österut",
+      "nameB": "Oster: Bulltofta österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438841",
+      "b": "wcio/windy:1624911621",
+      "distanceM": 0,
+      "nameA": "Tpl Rinkeby Södra",
+      "nameB": "Stora Ursvik › South-west: Tpl Rinkeby Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438842",
+      "b": "wcio/windy:1624479620",
+      "distanceM": 0,
+      "nameA": "Tpl Rinkeby Västra",
+      "nameB": "Rinkeby › South-east: Tpl - Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_512",
+      "b": "wcio/windy:1469459253",
+      "distanceM": 0,
+      "nameA": "Tpl Rinkeby mot Rissne",
+      "nameB": "Rinkeby-Kista stadsdelsomrade › South-west: Tpl Rinkeby mot ",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50439563",
+      "b": "wcio/windy:1673468430",
+      "distanceM": 0,
+      "nameA": "Tpl Hjulsta",
+      "nameB": "Lunda industriomrade: Tpl Hjulsta",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500068",
+      "b": "windy/1469458087",
+      "distanceM": 0,
+      "nameA": "Göteborgsbacken Haga nordost",
+      "nameB": "Kättilstorp: Göteborgsbacken Haga nordost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500069",
+      "b": "windy/1475584838",
+      "distanceM": 0,
+      "nameA": "Göteborgsbacken Haga söderut",
+      "nameB": "Kättilstorp: Göteborgsbacken Haga söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_267",
+      "b": "wcio/windy:1521019899",
+      "distanceM": 0,
+      "nameA": "Danderyds gymnasium",
+      "nameB": "Danderyd › South-west: Danderyds gymnasium",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500082",
+      "b": "windy/1469458159",
+      "distanceM": 0,
+      "nameA": "Glumslöv norrut",
+      "nameB": "Glumslöv: norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500083",
+      "b": "windy/1469458161",
+      "distanceM": 0,
+      "nameA": "Glumslöv söderut",
+      "nameB": "Glumslöv: söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500071",
+      "b": "windy/1469458110",
+      "distanceM": 0,
+      "nameA": "Göteborgsbacken Bårarp västerut",
+      "nameB": "Kättilstorp: Göteborgsbacken Bårarp västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500070",
+      "b": "windy/1469458107",
+      "distanceM": 0,
+      "nameA": "Göteborgsbacken Bårarp österut",
+      "nameB": "Kättilstorp: Göteborgsbacken Bårarp österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500072",
+      "b": "windy/1469458112",
+      "distanceM": 0,
+      "nameA": "Göteborgsbacken sydost",
+      "nameB": "Jönköping: Göteborgsbacken sydost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500073",
+      "b": "windy/1469458115",
+      "distanceM": 0,
+      "nameA": "Göteborgsbacken norrut",
+      "nameB": "Jönköping: Göteborgsbacken norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438847",
+      "b": "wcio/windy:1629750016",
+      "distanceM": 0,
+      "nameA": "Tpl Hjulsta Västra",
+      "nameB": "Barkarbystaden › South-east: Tpl Hjulsta Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500086",
+      "b": "windy/1469458170",
+      "distanceM": 0,
+      "nameA": "Kropp Södra norrut",
+      "nameB": "Allerum: Kropp Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500078",
+      "b": "windy/1469458128",
+      "distanceM": 0,
+      "nameA": "Hurva norrut",
+      "nameB": "Hurva: norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500079",
+      "b": "windy/1469458131",
+      "distanceM": 0,
+      "nameA": "Hurva söderut",
+      "nameB": "Hurva: söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500089",
+      "b": "windy/1469458178",
+      "distanceM": 0,
+      "nameA": "Spillepengen norrut",
+      "nameB": "Malmö: Norr: Spillepengen norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500090",
+      "b": "windy/1469458181",
+      "distanceM": 0,
+      "nameA": "Gårdstånga österut",
+      "nameB": "Eslöv: Gårdstånga österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500091",
+      "b": "windy/1469458185",
+      "distanceM": 0,
+      "nameA": "Gårdstånga västerut",
+      "nameB": "Eslöv: Gårdstånga västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_368000120",
+      "b": "wcio/windy:1562271767",
+      "distanceM": 0,
+      "nameA": "Tegelbacken N",
+      "nameB": "Stockholm › North-west: Tegelbacken N",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_580",
+      "b": "wcio/windy:1469459441",
+      "distanceM": 0,
+      "nameA": "Ålkistan södra",
+      "nameB": "Bergshamra › South-east: Ålkistan södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_581",
+      "b": "wcio/windy:1469459443",
+      "distanceM": 0,
+      "nameA": "Ålkistan norra",
+      "nameB": "Bergshamra › South-east: Ålkistan norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50439533",
+      "b": "windy/1681849202",
+      "distanceM": 0,
+      "nameA": "Hammarbyrondellen",
+      "nameB": "Branslestationen: Hammarbyrondellen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500075",
+      "b": "windy/1469458120",
+      "distanceM": 0,
+      "nameA": "Hedenstorp norrut",
+      "nameB": "Jönköping: Hedenstorp norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_590",
+      "b": "wcio/windy:1469459464",
+      "distanceM": 0,
+      "nameA": "Tpl Haga södra",
+      "nameB": "Bergshamra › South-east: Tpl Haga södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50439327",
+      "b": "wcio/windy:1693858838",
+      "distanceM": 0,
+      "nameA": "Täby kyrkby",
+      "nameB": "Lovbrunna › North-east: Täby kyrkby",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50439062",
+      "b": "wcio/windy:1693858966",
+      "distanceM": 0,
+      "nameA": "Täby kyrkby väster",
+      "nameB": "Valla › North-east: Täby kyrkby väster",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_594",
+      "b": "wcio/windy:1469459475",
+      "distanceM": 0,
+      "nameA": "Tumba centrum",
+      "nameB": "Lill-Tumba › North-east: Tumba centrum",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450338",
+      "b": "wcio/windy:1701462080",
+      "distanceM": 0,
+      "nameA": "Tpl Hagbylund Västra",
+      "nameB": "Kocktorp › North-east: Tpl Hagbylund Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_587",
+      "b": "windy/1469459458",
+      "distanceM": 0,
+      "nameA": "Trafikplats Älta",
+      "nameB": "Skarpnacks stadsdelsomrade: Trafikplats Älta",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_591",
+      "b": "wcio/windy:1469459467",
+      "distanceM": 0,
+      "nameA": "Haga södra grindar",
+      "nameB": "Bergshamra › South-east: Haga södra grindar",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438317",
+      "b": "wcio/windy:1554150009",
+      "distanceM": 0,
+      "nameA": "Betalstation Norrtull",
+      "nameB": "Stockholm › North-west: Betalstation Norrtull",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50439331",
+      "b": "wcio/windy:1693858831",
+      "distanceM": 0,
+      "nameA": "Cpl Mossen V",
+      "nameB": "Mossen › South-west: Cpl - V",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50439054",
+      "b": "wcio/windy:1693945244",
+      "distanceM": 0,
+      "nameA": "Cpl Mossen Ö",
+      "nameB": "Ullna strand › South-west: Cpl Mossen Ö",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50439329",
+      "b": "wcio/windy:1695784807",
+      "distanceM": 0,
+      "nameA": "Väster Löttingetunneln",
+      "nameB": "Lottingelund › North-east: Väster Löttingetunneln",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_538",
+      "b": "wcio/windy:1469459319",
+      "distanceM": 0,
+      "nameA": "Ulriksdals golfbana",
+      "nameB": "Bergshamra › South-east: Ulriksdals golfbana",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450334",
+      "b": "wcio/windy:1701462044",
+      "distanceM": 0,
+      "nameA": "Norrsättra Östra",
+      "nameB": "Hagby › North-east: Norrsättra Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50439061",
+      "b": "wcio/windy:1693858917",
+      "distanceM": 0,
+      "nameA": "Väster Täby kyrkby",
+      "nameB": "Valla › North-east: Väster Täby kyrkby",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_529",
+      "b": "wcio/windy:1469459298",
+      "distanceM": 0,
+      "nameA": "Trafikplats Fittja",
+      "nameB": "Tullinge › North-east: Trafikplats Fittja",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_545",
+      "b": "wcio/windy:1469459337",
+      "distanceM": 0,
+      "nameA": "Stora Frösunda",
+      "nameB": "Bergshamra › South-east: Stora Frösunda",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_543",
+      "b": "wcio/windy:1469459331",
+      "distanceM": 0,
+      "nameA": "Trafikplats Frösunda",
+      "nameB": "Bergshamra › South-west: Trafikplats Frösunda",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_544",
+      "b": "wcio/windy:1469459334",
+      "distanceM": 0,
+      "nameA": "Trafikplats Frösunda S",
+      "nameB": "Bergshamra › South-west: Trafikplats Frösunda S",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_542",
+      "b": "wcio/windy:1469459328",
+      "distanceM": 0,
+      "nameA": "Trafikplats Frösunda N",
+      "nameB": "Bergshamra › South: Trafikplats Frösunda N",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_528",
+      "b": "wcio/windy:1469459296",
+      "distanceM": 0,
+      "nameA": "Trafikplats Vårby",
+      "nameB": "Varby › South-east: Trafikplats",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_511",
+      "b": "wcio/windy:1469459251",
+      "distanceM": 0,
+      "nameA": "Tpl Ärvinge södra",
+      "nameB": "Rinkeby-Kista stadsdelsomrade › North-east: Tpl Ärvinge södr",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450342",
+      "b": "wcio/windy:1701462098",
+      "distanceM": 0,
+      "nameA": "Tpl Hagbylund Östra",
+      "nameB": "Hagby › East: Tpl Hagbylund Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_50450340",
+      "b": "wcio/windy:1469458374",
+      "distanceM": 0,
+      "nameA": "Tpl Hagbylund",
+      "nameB": "Rebbegarden › North-east: Tpl Hagbylund",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450330",
+      "b": "wcio/windy:1701462033",
+      "distanceM": 0,
+      "nameA": "Norrsättra Västra",
+      "nameB": "Eriksberg › North-east: Norrsättra Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_589",
+      "b": "windy/1469459462",
+      "distanceM": 0,
+      "nameA": "Stallarholmsbron",
+      "nameB": "Stallarholmen: Stallarholmsbron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_546",
+      "b": "wcio/windy:1469459339",
+      "distanceM": 0,
+      "nameA": "Trafikplats Haga norra",
+      "nameB": "Bergshamra › South-east: Trafikplats Haga norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450505",
+      "b": "wcio/windy:1732652427",
+      "distanceM": 0,
+      "nameA": "Tpl Häggvik Västra",
+      "nameB": "Haggvik › South-east: Tpl - Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450509",
+      "b": "wcio/windy:1732306825",
+      "distanceM": 0,
+      "nameA": "Bögs Gård",
+      "nameB": "Klasro › South-east: Bögs Gård",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450503",
+      "b": "wcio/windy:1731702048",
+      "distanceM": 0,
+      "nameA": "Tpl Häggvik",
+      "nameB": "Haggvik › South-west: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_461",
+      "b": "wcio/windy:1350078019",
+      "distanceM": 0,
+      "nameA": "Tpl Åbyvägen mot Södra länken",
+      "nameB": "Stockholm › East: Tpl Åbyvägen mot Södra länken",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_553",
+      "b": "windy/1469459359",
+      "distanceM": 0,
+      "nameA": "Hagaberg norra",
+      "nameB": "Viksäter: Hagaberg norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_551",
+      "b": "windy/1469459353",
+      "distanceM": 0,
+      "nameA": "Fornhöjden norra",
+      "nameB": "Viksäter: Fornhöjden norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_552",
+      "b": "windy/1469459356",
+      "distanceM": 0,
+      "nameA": "Fornhöjden södra",
+      "nameB": "Viksäter: Fornhöjden södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_348",
+      "b": "windy/1469458360",
+      "distanceM": 0,
+      "nameA": "Marinstaden",
+      "nameB": "Boo: Marinstaden",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_526",
+      "b": "windy/1469459290",
+      "distanceM": 0,
+      "nameA": "Tpl Länna",
+      "nameB": "Larkstaden: Tpl Länna",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438292",
+      "b": "wcio/windy:1566591665",
+      "distanceM": 0,
+      "nameA": "Fruängen södra",
+      "nameB": "Hagerstensasen › East: Fruängen södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_50435736",
+      "b": "windy/1469458362",
+      "distanceM": 0,
+      "nameA": "Svindersvik",
+      "nameB": "Boo: Svindersvik",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_568",
+      "b": "windy/1469459393",
+      "distanceM": 0,
+      "nameA": "Tpl Saltskog norra",
+      "nameB": "Tveta: Tpl Saltskog norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_569",
+      "b": "windy/1469459395",
+      "distanceM": 0,
+      "nameA": "Trafikplats Saltskog",
+      "nameB": "Tveta: Trafikplats Saltskog",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_571",
+      "b": "windy/1469459403",
+      "distanceM": 0,
+      "nameA": "Tpl Saltskog västra",
+      "nameB": "Tveta: Tpl Saltskog västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_390",
+      "b": "windy/1360298515",
+      "distanceM": 0,
+      "nameA": "Motorvägsbron",
+      "nameB": "Tveta: Motorvägsbron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_567",
+      "b": "windy/1469459390",
+      "distanceM": 0,
+      "nameA": "Motorvägsbron södra",
+      "nameB": "Tveta: Motorvägsbron södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_560",
+      "b": "windy/1469459369",
+      "distanceM": 0,
+      "nameA": "Tpl Sickla mot Nacka",
+      "nameB": "Boo: Tpl Sickla mot Nacka",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_560",
+      "b": "windy/1469459374",
+      "distanceM": 16,
+      "nameA": "Tpl Sickla mot Nacka",
+      "nameB": "Boo: Tpl Sickla mot E4/E20",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_561",
+      "b": "windy/1469459374",
+      "distanceM": 0,
+      "nameA": "Tpl Sickla mot E4/E20",
+      "nameB": "Boo: Tpl Sickla mot E4/E20",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438253",
+      "b": "windy/1530303666",
+      "distanceM": 0,
+      "nameA": "Sicklalänken V",
+      "nameB": "Sodermalms stadsdelsomrade: Sicklalänken V",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438255",
+      "b": "windy/1530735706",
+      "distanceM": 0,
+      "nameA": "Sicklalänken Ö",
+      "nameB": "Sodermalms stadsdelsomrade: Sicklalänken Ö",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_522",
+      "b": "windy/1469459280",
+      "distanceM": 0,
+      "nameA": "Tpl Skogås",
+      "nameB": "Stockholm: Tpl Skogås",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_574",
+      "b": "wcio/windy:1469459418",
+      "distanceM": 0,
+      "nameA": "Tpl Linvävartorpet",
+      "nameB": "Bergshamra › South-east: Tpl Linvävartorpet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_575",
+      "b": "wcio/windy:1469459423",
+      "distanceM": 0,
+      "nameA": "Tpl Linvävartorpet södra",
+      "nameB": "Bergshamra › South-east: Tpl Linvävartorpet södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_572",
+      "b": "wcio/windy:1469459408",
+      "distanceM": 0,
+      "nameA": "Haga norra grindar",
+      "nameB": "Bergshamra › South-east: Haga norra grindar",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_573",
+      "b": "wcio/windy:1469459413",
+      "distanceM": 0,
+      "nameA": "Tpl Linvävartorpet norra",
+      "nameB": "Bergshamra › South-east: Tpl Linvävartorpet norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_341",
+      "b": "windy/1350078040",
+      "distanceM": 0,
+      "nameA": "Ålstäket",
+      "nameB": "Gustavsberg: Ålstäket",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_389",
+      "b": "windy/1469458451",
+      "distanceM": 0,
+      "nameA": "Motorvägsbron Norra",
+      "nameB": "Tveta: Motorvägsbron Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_565",
+      "b": "windy/1469459384",
+      "distanceM": 0,
+      "nameA": "Trafikplats Skvaltan",
+      "nameB": "Boo: Trafikplats Skvaltan",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_357",
+      "b": "wcio/windy:1350078047",
+      "distanceM": 0,
+      "nameA": "Trafikplats Tunberget",
+      "nameB": "Stockholm › South-west: Trafikplats Tunberget",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_566",
+      "b": "windy/1469459388",
+      "distanceM": 0,
+      "nameA": "Ektorp",
+      "nameB": "Boo: Ektorp",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_559",
+      "b": "windy/1469459366",
+      "distanceM": 0,
+      "nameA": "Viksängen",
+      "nameB": "Tveta: Viksängen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_554",
+      "b": "windy/1469459362",
+      "distanceM": 0,
+      "nameA": "Hagaberg södra",
+      "nameB": "Viksäter: Hagaberg södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_558",
+      "b": "windy/1469459364",
+      "distanceM": 0,
+      "nameA": "Sofiehill",
+      "nameB": "Tvetaberg: Sofiehill",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_345",
+      "b": "windy/1469458352",
+      "distanceM": 0,
+      "nameA": "Tpl Nacka",
+      "nameB": "Boo: Tpl Nacka",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_316",
+      "b": "windy/1346151001",
+      "distanceM": 0,
+      "nameA": "Danvikstull",
+      "nameB": "Stockholm: Danvikstull",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_570",
+      "b": "windy/1469459399",
+      "distanceM": 0,
+      "nameA": "Tpl Saltskog östra",
+      "nameB": "Tveta: Tpl Saltskog östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_402",
+      "b": "windy/1469458647",
+      "distanceM": 0,
+      "nameA": "Pershagen",
+      "nameB": "Pershagen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_430",
+      "b": "windy/1469458720",
+      "distanceM": 0,
+      "nameA": "Nedre Söderby",
+      "nameB": "Salem: Nedre Söderby",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_386",
+      "b": "wcio/windy:1469458444",
+      "distanceM": 0,
+      "nameA": "Tpl Nybygget",
+      "nameB": "Altuna › North-east: Tpl Nybygget",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438726",
+      "b": "wcio/windy:1538166098",
+      "distanceM": 0,
+      "nameA": "Tpl Gröndal",
+      "nameB": "Hagerstensasen › North-west: Tpl Gröndal",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_419",
+      "b": "wcio/windy:1469458694",
+      "distanceM": 0,
+      "nameA": "Botkyrka kyrka",
+      "nameB": "Eriksberg › North-east: Botkyrka kyrka",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_412",
+      "b": "wcio/windy:1469458672",
+      "distanceM": 0,
+      "nameA": "Tpl Kungens kurva",
+      "nameB": "Skarholmens stadsdelsomrade › North-east: Tpl Kungens kurva",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_350",
+      "b": "windy/1469458365",
+      "distanceM": 0,
+      "nameA": "Tpl Lugnet",
+      "nameB": "Sodermalms stadsdelsomrade: Tpl Lugnet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_431",
+      "b": "windy/1469458723",
+      "distanceM": 0,
+      "nameA": "Övre Söderby",
+      "nameB": "Salem: Övre Söderby",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_452",
+      "b": "wcio/windy:1469459152",
+      "distanceM": 0,
+      "nameA": "Tpl Kista mot Rinkeby",
+      "nameB": "Viby › South-west: Tpl Kista mot Rinkeby",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450732",
+      "b": "wcio/windy:1748463623",
+      "distanceM": 0,
+      "nameA": "Tpl Kista Västra",
+      "nameB": "Kista › South-west: Tpl - Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_342",
+      "b": "windy/1469458346",
+      "distanceM": 0,
+      "nameA": "Grisslinge",
+      "nameB": "Gustavsberg: Grisslinge",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_441",
+      "b": "windy/1354476616",
+      "distanceM": 0,
+      "nameA": "Tpl Almnäs",
+      "nameB": "Alvsjo: Tpl Almnäs",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_50450344",
+      "b": "wcio/windy:1469458383",
+      "distanceM": 0,
+      "nameA": "Hagby Kontrollplats ",
+      "nameB": "Rebbegarden › North-east: Hagby Kontrollplats",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_448",
+      "b": "wcio/windy:1469458757",
+      "distanceM": 0,
+      "nameA": "Stäketbron öst",
+      "nameB": "Staket › North-west: Stäketbron öst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_489",
+      "b": "windy/1469459189",
+      "distanceM": 0,
+      "nameA": "Ersboda",
+      "nameB": "Umea: Ersboda",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438572",
+      "b": "wcio/windy:1615580419",
+      "distanceM": 0,
+      "nameA": "Tpl Lidatorp Norra",
+      "nameB": "Lill-Lida › North-east: Tpl Lidatorp Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_326",
+      "b": "wcio/windy:1469458309",
+      "distanceM": 0,
+      "nameA": "Tpl Åbyvägen mot E4/E20",
+      "nameB": "Enskede-Arsta-Vantors stadsdelsomrade › West: Tpl Åbyvägen m",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_388",
+      "b": "wcio/windy:1469458447",
+      "distanceM": 0,
+      "nameA": "Tpl Ösmo",
+      "nameB": "Osmo › North-east: Tpl Ösmo",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_463",
+      "b": "windy/1350078036",
+      "distanceM": 0,
+      "nameA": "Sicklatunneln mynning",
+      "nameB": "Stockholm: Sicklatunneln mynning",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_505",
+      "b": "windy/1469459234",
+      "distanceM": 0,
+      "nameA": "Tuvängen",
+      "nameB": "Viksäter: Tuvängen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_497",
+      "b": "windy/1469459211",
+      "distanceM": 0,
+      "nameA": "Moraberg norra",
+      "nameB": "Viksäter: Moraberg norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_466",
+      "b": "wcio/windy:1350078011",
+      "distanceM": 0,
+      "nameA": "Tpl Hallunda",
+      "nameB": "Stockholm › North-east: Tpl Hallunda",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_503",
+      "b": "windy/1469459228",
+      "distanceM": 0,
+      "nameA": "Tullan södra",
+      "nameB": "Viksäter: Tullan södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_491",
+      "b": "windy/1469459195",
+      "distanceM": 0,
+      "nameA": "Getasjön norra",
+      "nameB": "Viksäter: Getasjön norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000829",
+      "b": "wcio/windy:1663965793",
+      "distanceM": 0,
+      "nameA": "Gerumstunneln Södra mynning",
+      "nameB": "Fossum › North-west: Gerumstunneln Södra mynning",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000830",
+      "b": "wcio/windy:1734726025",
+      "distanceM": 0,
+      "nameA": "Gerumstunneln Södrabom norrgående",
+      "nameB": "Fossum › South-east: Gerumstunneln Södrabom norrgående",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_507",
+      "b": "wcio/windy:1469459240",
+      "distanceM": 0,
+      "nameA": "Traneberg mot Kungsholmen",
+      "nameB": "Bromma stadsdelsomrade › North-east: Traneberg mot Kungsholm",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002026",
+      "b": "wcio/windy:1663964659",
+      "distanceM": 0,
+      "nameA": "Söderleden Sisjömotet västerut",
+      "nameB": "Askim › West: Söderleden Sisjömotet västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002023",
+      "b": "wcio/windy:1663965501",
+      "distanceM": 0,
+      "nameA": "Söderleden Sisjömotet Västra västerut",
+      "nameB": "Askim › North-west: Söderleden Sisjömotet Västra västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001739",
+      "b": "wcio/windy:1663965804",
+      "distanceM": 0,
+      "nameA": "Marieholmstunneln Östra",
+      "nameB": "Gamlestaden › South-east: Marieholmstunneln Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003873",
+      "b": "wcio/windy:1742502018",
+      "distanceM": 0,
+      "nameA": "Marieholmstunneln Östra Mynning västerut",
+      "nameB": "Gamlestaden › West: Marieholmstunneln Östra Mynning västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002848",
+      "b": "wcio/windy:1698178814",
+      "distanceM": 0,
+      "nameA": "Vikansmotet norrut",
+      "nameB": "Arendal › North-east: Vikansmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001935",
+      "b": "wcio/windy:1663964823",
+      "distanceM": 0,
+      "nameA": "Gullbergstunneln Bom Påfart Ö ",
+      "nameB": "Stampen › North-west: Gullbergstunneln Bom Påfart Ö",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002605",
+      "b": "wcio/windy:1663964953",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Ivarsberg GC-bom",
+      "nameB": "Arendal › South-east: Älvsborgsbron Ivarsberg GC-bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002668",
+      "b": "wcio/windy:1663964953",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Ivarsberg GC-bom",
+      "nameB": "Arendal › South-east: Älvsborgsbron Ivarsberg GC-bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500091",
+      "b": "wcio/windy:1469458997",
+      "distanceM": 0,
+      "nameA": "Rödastensmotet norrut",
+      "nameB": "Lundby › North-west: Rödastensmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500052",
+      "b": "wcio/windy:1469458903",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Södra norrut",
+      "nameB": "Lundby › North: Älvsborgsbron Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500050",
+      "b": "wcio/windy:1469458898",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Norra norrut",
+      "nameB": "Lundby › South-west: Älvsborgsbron Norra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002667",
+      "b": "wcio/windy:1663964978",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Ivarsberg E6.20 bom",
+      "nameB": "Arendal › North-west: Älvsborgsbron Ivarsberg E6.20 bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002611",
+      "b": "wcio/windy:1663965002",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Ivarsbergsmotet påfart bom",
+      "nameB": "Arendal › South-west: Älvsborgsbron Ivarsbergsmotet påfart b",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001866",
+      "b": "wcio/windy:1565986828",
+      "distanceM": 0,
+      "nameA": "Bräckemotet Syd",
+      "nameB": "Vastra Hisingen › South: Bräckemotet Syd",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001868",
+      "b": "wcio/windy:1565986828",
+      "distanceM": 0,
+      "nameA": "Bräckemotet Syd",
+      "nameB": "Vastra Hisingen › South: Bräckemotet Syd",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001867",
+      "b": "wcio/windy:1565986828",
+      "distanceM": 0,
+      "nameA": "Bräckemotet Syd",
+      "nameB": "Vastra Hisingen › South: Bräckemotet Syd",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002021",
+      "b": "wcio/windy:1663965479",
+      "distanceM": 0,
+      "nameA": "Järnbrottsmotet Östra",
+      "nameB": "Askim › West: Järnbrottsmotet Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002020",
+      "b": "wcio/windy:1663965479",
+      "distanceM": 0,
+      "nameA": "Järnbrottsmotet Östra",
+      "nameB": "Askim › West: Järnbrottsmotet Östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003153",
+      "b": "windy/1696969229",
+      "distanceM": 0,
+      "nameA": "Lerbomotet",
+      "nameB": "Bua: Lerbomotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003153",
+      "b": "windy/1697055625",
+      "distanceM": 0,
+      "nameA": "Lerbomotet",
+      "nameB": "Bua: Lerbomotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003152",
+      "b": "windy/1696969229",
+      "distanceM": 0,
+      "nameA": "Lerbomotet",
+      "nameB": "Bua: Lerbomotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003152",
+      "b": "windy/1697055625",
+      "distanceM": 0,
+      "nameA": "Lerbomotet",
+      "nameB": "Bua: Lerbomotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002051",
+      "b": "windy/1663965763",
+      "distanceM": 0,
+      "nameA": "Åbromotet Västra",
+      "nameB": "Aby: Åbromotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002051",
+      "b": "windy/1663965747",
+      "distanceM": 0,
+      "nameA": "Åbromotet Västra",
+      "nameB": "Aby: Åbromotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002050",
+      "b": "windy/1663965763",
+      "distanceM": 0,
+      "nameA": "Åbromotet Västra",
+      "nameB": "Aby: Åbromotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002050",
+      "b": "windy/1663965747",
+      "distanceM": 0,
+      "nameA": "Åbromotet Västra",
+      "nameB": "Aby: Åbromotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002039",
+      "b": "wcio/windy:1663965666",
+      "distanceM": 0,
+      "nameA": "Fässbergsmotet Västra",
+      "nameB": "Eklanda › East: Fässbergsmotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002038",
+      "b": "wcio/windy:1663965666",
+      "distanceM": 0,
+      "nameA": "Fässbergsmotet Västra",
+      "nameB": "Eklanda › East: Fässbergsmotet Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001590",
+      "b": "windy/1663965860",
+      "distanceM": 0,
+      "nameA": "Sörvikstunneln Norra",
+      "nameB": "Kurverod: Sörvikstunneln Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002603",
+      "b": "wcio/windy:1663964945",
+      "distanceM": 0,
+      "nameA": "Älvsborgsbron Bräckemotet Väst bom",
+      "nameB": "Arendal › East: Älvsborgsbron Bräckemotet Väst bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_421",
+      "b": "wcio/windy:1469458699",
+      "distanceM": 0,
+      "nameA": "Hammarby prästgård",
+      "nameB": "Eriksberg › North-east: Hammarby prästgård",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001744",
+      "b": "wcio/windy:1663965822",
+      "distanceM": 0,
+      "nameA": "Marieholmstunneln Västra",
+      "nameB": "Brunnsbo › South-west: Marieholmstunneln Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002564",
+      "b": "wcio/windy:1663964906",
+      "distanceM": 0,
+      "nameA": "Tingstadsmotet Norra",
+      "nameB": "Brunnsbo › North-east: Tingstadsmotet Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002565",
+      "b": "wcio/windy:1663964906",
+      "distanceM": 0,
+      "nameA": "Tingstadsmotet Norra",
+      "nameB": "Brunnsbo › North-east: Tingstadsmotet Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001991",
+      "b": "wcio/windy:1663965158",
+      "distanceM": 0,
+      "nameA": "Fiskebäcksmotet Södra2",
+      "nameB": "Skattegarden › North-west: Fiskebäcksmotet Södra2",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001990",
+      "b": "wcio/windy:1663965158",
+      "distanceM": 0,
+      "nameA": "Fiskebäcksmotet Södra2",
+      "nameB": "Skattegarden › North-west: Fiskebäcksmotet Södra2",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_440",
+      "b": "wcio/windy:1469458746",
+      "distanceM": 0,
+      "nameA": "Tpl Kungsängen",
+      "nameB": "Bro › South-east: Tpl Kungsängen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_490",
+      "b": "windy/1469459193",
+      "distanceM": 0,
+      "nameA": "Getan",
+      "nameB": "Viksäter: Getan",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_433",
+      "b": "windy/1469458728",
+      "distanceM": 0,
+      "nameA": "Salem norra",
+      "nameB": "Salem: norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_494",
+      "b": "windy/1469459202",
+      "distanceM": 0,
+      "nameA": "Hallsta",
+      "nameB": "Hållsta: Hallsta",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_506",
+      "b": "windy/1469459237",
+      "distanceM": 0,
+      "nameA": "Moraberg södra",
+      "nameB": "Viksäter: Moraberg södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003147",
+      "b": "windy/1697055737",
+      "distanceM": 0,
+      "nameA": "Stallbackabron Södra sydöst",
+      "nameB": "Stallbacka: Stallbackabron Södra sydöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003146",
+      "b": "windy/1697055724",
+      "distanceM": 0,
+      "nameA": "Stallbackabron Södra nordväst",
+      "nameB": "Stallbacka: Stallbackabron Södra nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002728",
+      "b": "wcio/windy:1698783601",
+      "distanceM": 0,
+      "nameA": "Askims Torgs norrut",
+      "nameB": "Askim › North-east: Askims Torgs norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_502",
+      "b": "windy/1469459225",
+      "distanceM": 0,
+      "nameA": "Tullan norra",
+      "nameB": "Salems kommun: Tullan norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003546",
+      "b": "windy/1705263656",
+      "distanceM": 0,
+      "nameA": "Varberg Nord söderut",
+      "nameB": "Tofta: Varberg Nord söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003545",
+      "b": "windy/1705263630",
+      "distanceM": 0,
+      "nameA": "Varberg Nord norrut",
+      "nameB": "Tofta: Varberg Nord norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003143",
+      "b": "windy/1697142006",
+      "distanceM": 0,
+      "nameA": "Stallbackabron Norra norrut",
+      "nameB": "Overby: Stallbackabron Norra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003704",
+      "b": "windy/1705695620",
+      "distanceM": 0,
+      "nameA": "Ödsmålsbron norrut",
+      "nameB": "Myren: Ödsmålsbron norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003705",
+      "b": "windy/1705695637",
+      "distanceM": 0,
+      "nameA": "Ödsmålsbron söderut",
+      "nameB": "Myren: Ödsmålsbron söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002738",
+      "b": "windy/1705695603",
+      "distanceM": 0,
+      "nameA": "Torrekullamotet söderut",
+      "nameB": "Alvered: Torrekullamotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002737",
+      "b": "windy/1705782026",
+      "distanceM": 0,
+      "nameA": "Torrekullamotet norrut",
+      "nameB": "Alvered: Torrekullamotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003625",
+      "b": "windy/1705695657",
+      "distanceM": 0,
+      "nameA": "Sandsjöbacka rastplats norrut",
+      "nameB": "Jagebacka: Sandsjöbacka rastplats norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003626",
+      "b": "windy/1705695672",
+      "distanceM": 0,
+      "nameA": "Sandsjöbacka rastplats söderut",
+      "nameB": "Jagebacka: Sandsjöbacka rastplats söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000572",
+      "b": "wcio/windy:1521020064",
+      "distanceM": 0,
+      "nameA": "Lundbytunneln Öst bom österut",
+      "nameB": "Lundby › East: Lundbytunneln Öst bom österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003568",
+      "b": "windy/1712866835",
+      "distanceM": 0,
+      "nameA": "Halmstad Norra norrut",
+      "nameB": "Karleken: Halmstad Norra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001082",
+      "b": "windy/1521019975",
+      "distanceM": 0,
+      "nameA": "Halmstad Norra söderut",
+      "nameB": "Halmstad: Norra söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001066",
+      "b": "wcio/windy:1521020112",
+      "distanceM": 0,
+      "nameA": "Rödastensmotet nordost",
+      "nameB": "Lundby › North-east: Rödastensmotet nordost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001314",
+      "b": "windy/1565986970",
+      "distanceM": 0,
+      "nameA": "Kållered Söderut",
+      "nameB": "Kållered: Söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001313",
+      "b": "windy/1565986968",
+      "distanceM": 0,
+      "nameA": "Kållered Norrut",
+      "nameB": "Kållered: Norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001381",
+      "b": "windy/1565987011",
+      "distanceM": 0,
+      "nameA": "Rådasjön Väst",
+      "nameB": "Landvetter: Rådasjön Väst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001381",
+      "b": "windy/1565987013",
+      "distanceM": 0,
+      "nameA": "Rådasjön Väst",
+      "nameB": "Landvetter: Rådasjön Väst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001382",
+      "b": "windy/1565987011",
+      "distanceM": 0,
+      "nameA": "Rådasjön Väst",
+      "nameB": "Landvetter: Rådasjön Väst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001382",
+      "b": "windy/1565987013",
+      "distanceM": 0,
+      "nameA": "Rådasjön Väst",
+      "nameB": "Landvetter: Rådasjön Väst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001079",
+      "b": "windy/1521020031",
+      "distanceM": 0,
+      "nameA": "Kvibille",
+      "nameB": "Kvibille",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001079",
+      "b": "windy/1521020030",
+      "distanceM": 0,
+      "nameA": "Kvibille",
+      "nameB": "Kvibille",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001078",
+      "b": "windy/1521020031",
+      "distanceM": 0,
+      "nameA": "Kvibille",
+      "nameB": "Kvibille",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001078",
+      "b": "windy/1521020030",
+      "distanceM": 0,
+      "nameA": "Kvibille",
+      "nameB": "Kvibille",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001013",
+      "b": "wcio/windy:1521020094",
+      "distanceM": 0,
+      "nameA": "Olskroksmotet Södra nordväst",
+      "nameB": "Orgryte-Harlanda › North-west: Olskroksmotet Södra nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001077",
+      "b": "windy/1521019982",
+      "distanceM": 0,
+      "nameA": "Heberg nordväst",
+      "nameB": "Heberg: nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001063",
+      "b": "wcio/windy:1521020293",
+      "distanceM": 0,
+      "nameA": "Örgrytemotet Södra norrut",
+      "nameB": "Orgryte-Harlanda › North: Örgrytemotet Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003572",
+      "b": "windy/1710534040",
+      "distanceM": 0,
+      "nameA": "Getinge nordväst",
+      "nameB": "Rävinge: Getinge nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001083",
+      "b": "windy/1521019933",
+      "distanceM": 0,
+      "nameA": "Getinge sydost",
+      "nameB": "Halmstad: Getinge sydost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003555",
+      "b": "windy/1710534079",
+      "distanceM": 0,
+      "nameA": "Skottorp söderut",
+      "nameB": "Allarp: Skottorp söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001073",
+      "b": "windy/1521020132",
+      "distanceM": 0,
+      "nameA": "Skottorp norrut",
+      "nameB": "Laholm: Skottorp norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003576",
+      "b": "windy/1712866814",
+      "distanceM": 0,
+      "nameA": "Slöinge nordväst",
+      "nameB": "Slöinge: nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001084",
+      "b": "windy/1530735710",
+      "distanceM": 0,
+      "nameA": "Slöinge sydöst",
+      "nameB": "Eftra: Slöinge sydöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500147",
+      "b": "windy/1475585217",
+      "distanceM": 0,
+      "nameA": "Åbromotet Södra söderut",
+      "nameB": "Tulebo: Åbromotet Södra söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500146",
+      "b": "windy/1475585215",
+      "distanceM": 0,
+      "nameA": "Åbromotet Södra norrut",
+      "nameB": "Tulebo: Åbromotet Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003861",
+      "b": "windy/1711570830",
+      "distanceM": 0,
+      "nameA": "Klaramotet österut",
+      "nameB": "Strand: Klaramotet österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003860",
+      "b": "windy/1711570812",
+      "distanceM": 0,
+      "nameA": "Klaramotet västerut",
+      "nameB": "Strand: Klaramotet västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500142",
+      "b": "windy/1469459146",
+      "distanceM": 0,
+      "nameA": "Kissleberg västerut",
+      "nameB": "Vasemyren: Kissleberg västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500141",
+      "b": "windy/1469459144",
+      "distanceM": 0,
+      "nameA": "Kissleberg österut",
+      "nameB": "Vasemyren: Kissleberg österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003592",
+      "b": "wcio/windy:1726690852",
+      "distanceM": 0,
+      "nameA": "Gustaf Larsons väg söderut",
+      "nameB": "Norra Biskopsgarden › South-west: Gustaf Larsons väg söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001051",
+      "b": "wcio/windy:1521020008",
+      "distanceM": 0,
+      "nameA": "Järntorget västerut",
+      "nameB": "Gothenburg › West: Järntorget västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001050",
+      "b": "wcio/windy:1521020006",
+      "distanceM": 0,
+      "nameA": "Järntorget sydöst",
+      "nameB": "Gothenburg › South-east: Järntorget sydöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001215",
+      "b": "wcio/windy:1521019954",
+      "distanceM": 0,
+      "nameA": "Götatunneln mynning Järntorget",
+      "nameB": "Gothenburg › East: Götatunneln mynning Järntorget",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificWest_4500139",
+      "b": "wcio/windy:1469459137",
+      "distanceM": 0,
+      "nameA": "Delsjömotet Västra nordväst",
+      "nameB": "Orgryte-Harlanda › North-west: Delsjömotet Västra nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001214",
+      "b": "windy/1587154823",
+      "distanceM": 0,
+      "nameA": "Kungsbacka Centrum",
+      "nameB": "Hönsaryd: Kungsbacka Centrum",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001214",
+      "b": "windy/1565987114",
+      "distanceM": 0,
+      "nameA": "Kungsbacka Centrum",
+      "nameB": "Onsala kyrkby: Kungsbacka Centrum",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000630",
+      "b": "windy/1587154823",
+      "distanceM": 0,
+      "nameA": "Kungsbacka Centrum",
+      "nameB": "Hönsaryd: Kungsbacka Centrum",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000630",
+      "b": "windy/1565987114",
+      "distanceM": 0,
+      "nameA": "Kungsbacka Centrum",
+      "nameB": "Onsala kyrkby: Kungsbacka Centrum",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001307",
+      "b": "wcio/windy:1565987061",
+      "distanceM": 0,
+      "nameA": "Säven Norrleden västerut",
+      "nameB": "Norra Hisingen › South-west: Säven Norrleden västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500002",
+      "b": "wcio/windy:1469458765",
+      "distanceM": 0,
+      "nameA": "Rödbomotet Norra",
+      "nameB": "Norra Hisingen › South-east: Rödbomotet Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500001",
+      "b": "wcio/windy:1469458765",
+      "distanceM": 0,
+      "nameA": "Rödbomotet Norra",
+      "nameB": "Norra Hisingen › South-east: Rödbomotet Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003595",
+      "b": "wcio/windy:1740082809",
+      "distanceM": 0,
+      "nameA": "Kålseredsmotet söderut",
+      "nameB": "Lansmansgarden › South-west: Kålseredsmotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001076",
+      "b": "windy/1521020149",
+      "distanceM": 0,
+      "nameA": "Susedalen",
+      "nameB": "Stenstorp: Susedalen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001076",
+      "b": "windy/1521020148",
+      "distanceM": 0,
+      "nameA": "Susedalen",
+      "nameB": "Stenstorp: Susedalen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001168",
+      "b": "windy/1521020149",
+      "distanceM": 0,
+      "nameA": "Susedalen",
+      "nameB": "Stenstorp: Susedalen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001168",
+      "b": "windy/1521020148",
+      "distanceM": 0,
+      "nameA": "Susedalen",
+      "nameB": "Stenstorp: Susedalen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001074",
+      "b": "windy/1521020136",
+      "distanceM": 0,
+      "nameA": "Snapparp",
+      "nameB": "Halmstad: Snapparp",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001074",
+      "b": "windy/1521020137",
+      "distanceM": 0,
+      "nameA": "Snapparp",
+      "nameB": "Halmstad: Snapparp",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001169",
+      "b": "windy/1521020136",
+      "distanceM": 0,
+      "nameA": "Snapparp",
+      "nameB": "Halmstad: Snapparp",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001169",
+      "b": "windy/1521020137",
+      "distanceM": 0,
+      "nameA": "Snapparp",
+      "nameB": "Halmstad: Snapparp",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001075",
+      "b": "windy/1521019977",
+      "distanceM": 0,
+      "nameA": "Halmstad Syd norrut",
+      "nameB": "Halmstad: Syd norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001950",
+      "b": "windy/1587068411",
+      "distanceM": 0,
+      "nameA": "Halmstad Syd söderut",
+      "nameB": "Andersberg: Halmstad Syd söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003149",
+      "b": "windy/1698178902",
+      "distanceM": 0,
+      "nameA": "Saltkällemotet norrut",
+      "nameB": "Valbo-Ryrs distrikt: Saltkällemotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003150",
+      "b": "windy/1698178868",
+      "distanceM": 0,
+      "nameA": "Saltkällemotet söderut",
+      "nameB": "Valbo-Ryrs distrikt: Saltkällemotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001218",
+      "b": "wcio/windy:1530735660",
+      "distanceM": 0,
+      "nameA": "Jordfallsbron Öst västerut",
+      "nameB": "Norra Hisingen › North-west: Jordfallsbron Öst västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001060",
+      "b": "wcio/windy:1537474840",
+      "distanceM": 0,
+      "nameA": "Jordfallsbron Väst västerut",
+      "nameB": "Norra Hisingen › North-west: Jordfallsbron Väst västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001335",
+      "b": "wcio/windy:1617222020",
+      "distanceM": 0,
+      "nameA": "Bohusmotet söderut",
+      "nameB": "Bohus › South: Bohusmotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000557",
+      "b": "windy/1521019865",
+      "distanceM": 0,
+      "nameA": "Alingsås Svearondellen",
+      "nameB": "Alingsas distrikt: Alingsås Svearondellen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075000557",
+      "b": "windy/1521019862",
+      "distanceM": 0,
+      "nameA": "Alingsås Svearondellen",
+      "nameB": "Alingsas distrikt: Alingsås Svearondellen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001217",
+      "b": "windy/1521019865",
+      "distanceM": 0,
+      "nameA": "Alingsås Svearondellen",
+      "nameB": "Alingsas distrikt: Alingsås Svearondellen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001217",
+      "b": "windy/1521019862",
+      "distanceM": 0,
+      "nameA": "Alingsås Svearondellen",
+      "nameB": "Alingsas distrikt: Alingsås Svearondellen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_492",
+      "b": "windy/1469459198",
+      "distanceM": 0,
+      "nameA": "Getasjön södra",
+      "nameB": "Viksäter: Getasjön södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001297",
+      "b": "windy/1663964451",
+      "distanceM": 0,
+      "nameA": "Uddevallabron Södra",
+      "nameB": "Sundsvik: Uddevallabron Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001219",
+      "b": "windy/1530735695",
+      "distanceM": 0,
+      "nameA": "Nyängsrondellen nordost",
+      "nameB": "Grums: Nyängsrondellen nordost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003582",
+      "b": "windy/1698783659",
+      "distanceM": 0,
+      "nameA": "Nyängsrondellen sydväst",
+      "nameB": "Nyangen: Nyängsrondellen sydväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500094",
+      "b": "windy/1469459003",
+      "distanceM": 0,
+      "nameA": "Åbromotet söderut",
+      "nameB": "Tulebo: Åbromotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500096",
+      "b": "windy/1469459007",
+      "distanceM": 0,
+      "nameA": "Åbromotet Norra norrut",
+      "nameB": "Tulebo: Åbromotet Norra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500093",
+      "b": "windy/1469459001",
+      "distanceM": 0,
+      "nameA": "Åbromotet norrut",
+      "nameB": "Tulebo: Åbromotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500095",
+      "b": "windy/1469459005",
+      "distanceM": 0,
+      "nameA": "Åbromotet västerut",
+      "nameB": "Tulebo: Åbromotet västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500097",
+      "b": "windy/1469459009",
+      "distanceM": 0,
+      "nameA": "Åbromotet Norra söderut",
+      "nameB": "Tulebo: Åbromotet Norra söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002137",
+      "b": "windy/1750882820",
+      "distanceM": 0,
+      "nameA": "Åbromotet Mobil",
+      "nameB": "Eriksberg: Åbromotet Mobil",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438284",
+      "b": "wcio/windy:1566591832",
+      "distanceM": 0,
+      "nameA": "Tpl Västertorp",
+      "nameB": "Hagerstensasen › South-east: Tpl Västertorp",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438286",
+      "b": "wcio/windy:1566937444",
+      "distanceM": 0,
+      "nameA": "Tpl Västertorp södra",
+      "nameB": "Hagerstensasen › South-east: Tpl Västertorp södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_586",
+      "b": "windy/1469459455",
+      "distanceM": 0,
+      "nameA": "Kungsörsbron",
+      "nameB": "Valskog: Kungsörsbron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500019",
+      "b": "windy/1469458821",
+      "distanceM": 0,
+      "nameA": "Kålleredsmotet norrut",
+      "nameB": "Kållered: Kålleredsmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500023",
+      "b": "windy/1469458832",
+      "distanceM": 0,
+      "nameA": "Kålleredsmotet söderut",
+      "nameB": "Kållered: Kålleredsmotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_335",
+      "b": "windy/1350078026",
+      "distanceM": 0,
+      "nameA": "Skogskyrkogården",
+      "nameB": "Stockholm: Skogskyrkogården",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500069",
+      "b": "windy/1469458948",
+      "distanceM": 0,
+      "nameA": "Herrestad västerut",
+      "nameB": "Vasemyren: Herrestad västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500070",
+      "b": "windy/1469458950",
+      "distanceM": 0,
+      "nameA": "Herrestad österut",
+      "nameB": "Vasemyren: Herrestad österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500082",
+      "b": "windy/1469458977",
+      "distanceM": 0,
+      "nameA": "Brattåsmotet norrut",
+      "nameB": "Sörvik: Brattåsmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500083",
+      "b": "windy/1469458980",
+      "distanceM": 0,
+      "nameA": "Brattåsmotet söderut",
+      "nameB": "Sörvik: Brattåsmotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500084",
+      "b": "windy/1469458982",
+      "distanceM": 0,
+      "nameA": "Brattåsmotet västerut",
+      "nameB": "Sörvik: Brattåsmotet västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500085",
+      "b": "windy/1469458984",
+      "distanceM": 0,
+      "nameA": "Brattåsmotet österut",
+      "nameB": "Sörvik: Brattåsmotet österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438241",
+      "b": "wcio/windy:1561580525",
+      "distanceM": 0,
+      "nameA": "Tpl Storängsleden",
+      "nameB": "Huddinge › North-east: Tpl Storängsleden",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500086",
+      "b": "windy/1469458986",
+      "distanceM": 0,
+      "nameA": "Torpmotet norrut",
+      "nameB": "Vasemyren: Torpmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500087",
+      "b": "windy/1469458988",
+      "distanceM": 0,
+      "nameA": "Torpmotet österut",
+      "nameB": "Vasemyren: Torpmotet österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438897",
+      "b": "wcio/windy:1664828435",
+      "distanceM": 0,
+      "nameA": "Tpl Roslags-Näsby Södra",
+      "nameB": "Roslags-Nasby › South-west: Tpl - Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_265",
+      "b": "wcio/windy:1521020214",
+      "distanceM": 0,
+      "nameA": "Tpl Roslags Näsby",
+      "nameB": "Viggby kulle 1 › South-west: Tpl Roslags Näsby",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_527",
+      "b": "wcio/windy:1469459293",
+      "distanceM": 0,
+      "nameA": "Tpl Rosersberg",
+      "nameB": "Rosersberg › South-west: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_514",
+      "b": "wcio/windy:1469459257",
+      "distanceM": 0,
+      "nameA": "Tpl Tensta östra",
+      "nameB": "Rinkeby-Kista stadsdelsomrade › South-east: Tpl Tensta östra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001304",
+      "b": "wcio/windy:1565987004",
+      "distanceM": 0,
+      "nameA": "Partille Allum",
+      "nameB": "Ojersjo › North-east: Partille Allum",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001305",
+      "b": "wcio/windy:1565987004",
+      "distanceM": 0,
+      "nameA": "Partille Allum",
+      "nameB": "Ojersjo › North-east: Partille Allum",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500060",
+      "b": "windy/1530735666",
+      "distanceM": 0,
+      "nameA": "Kungsbacka syd NV",
+      "nameB": "Onsala kyrkby: Kungsbacka syd NV",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500061",
+      "b": "windy/1530735669",
+      "distanceM": 0,
+      "nameA": "Kungsbacka Syd SO",
+      "nameB": "Onsala kyrkby: Kungsbacka Syd SO",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450491",
+      "b": "wcio/windy:1731702076",
+      "distanceM": 0,
+      "nameA": "Töjnan Södra",
+      "nameB": "Tojnan › South-east: Södra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450489",
+      "b": "wcio/windy:1731529219",
+      "distanceM": 0,
+      "nameA": "Tpl Tureberg Norra",
+      "nameB": "Tureberg › South-east: Tpl - Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001322",
+      "b": "wcio/windy:1587068406",
+      "distanceM": 0,
+      "nameA": "Delsjömotet Östra österut",
+      "nameB": "Kalleback › East: Delsjömotet Östra österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001317",
+      "b": "wcio/windy:1587154812",
+      "distanceM": 0,
+      "nameA": "Klareberg Norra norrut",
+      "nameB": "Karra › North-west: Klareberg Norra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001319",
+      "b": "wcio/windy:1587068425",
+      "distanceM": 0,
+      "nameA": "Rollsbomotet norrut",
+      "nameB": "Ullstorp › North-west: Rollsbomotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001328",
+      "b": "wcio/windy:1587068449",
+      "distanceM": 0,
+      "nameA": "Viaredsmotet västerut",
+      "nameB": "Lundaskog › West: Viaredsmotet västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500026",
+      "b": "windy/1469458841",
+      "distanceM": 0,
+      "nameA": "Flygplatsmotet NV",
+      "nameB": "Skalmered: Flygplatsmotet NV",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500042",
+      "b": "wcio/windy:1530735643",
+      "distanceM": 0,
+      "nameA": "Hjällbo söderut",
+      "nameB": "Angered › South: Hjällbo söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001326",
+      "b": "windy/1587068421",
+      "distanceM": 0,
+      "nameA": "Lindåsmotet söderut",
+      "nameB": "Billdal: Lindåsmotet söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001325",
+      "b": "windy/1587068420",
+      "distanceM": 0,
+      "nameA": "Lindåsmotet norrut",
+      "nameB": "Billdal: Lindåsmotet norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500046",
+      "b": "wcio/windy:1530735649",
+      "distanceM": 0,
+      "nameA": "Jonseredsmotet ost",
+      "nameB": "Kahog › East: Jonseredsmotet ost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002373",
+      "b": "wcc/tjorn-tjornbron-west-pylon-west",
+      "distanceM": 0,
+      "nameA": "Tjörnbron Västra Pylon västerut",
+      "nameB": "Tjörn, Tjörnbron, västra pylon med vy västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002374",
+      "b": "wcc/tjorn-tjornbron-west-pylon-east",
+      "distanceM": 0,
+      "nameA": "Tjörnbron Västra Pylon österut",
+      "nameB": "Tjörn, Tjörnbron, västra pylon med vy österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002376",
+      "b": "wcc/tjorn-tjornbron-east-pylon-west",
+      "distanceM": 0,
+      "nameA": "Tjörnbron Östra Pylon västerut",
+      "nameB": "Tjörn, Tjörnbron, östra pylon med vy västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002376",
+      "b": "windy/1663964502",
+      "distanceM": 0,
+      "nameA": "Tjörnbron Östra Pylon västerut",
+      "nameB": "Stenungsön: Tjörnbron Östra Pylon västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002377",
+      "b": "wcc/tjorn-tjornbron-east-pylon-east",
+      "distanceM": 0,
+      "nameA": "Tjörnbron Östra Pylon österut",
+      "nameB": "Tjörn, Tjörnbron, östra pylon med vy österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002377",
+      "b": "windy/1663965072",
+      "distanceM": 0,
+      "nameA": "Tjörnbron Östra Pylon österut",
+      "nameB": "Stenungsön: Tjörnbron Östra Pylon österut",
+      "status": "review"
+    },
+    {
+      "a": "wcc/tjorn-tjornbron-east-pylon-east",
+      "b": "windy/1663965072",
+      "distanceM": 0,
+      "nameA": "Tjörn, Tjörnbron, östra pylon med vy österut",
+      "nameB": "Stenungsön: Tjörnbron Östra Pylon österut",
+      "status": "review"
+    },
+    {
+      "a": "wcc/tjorn-tjornbron-east-pylon-west",
+      "b": "windy/1663964502",
+      "distanceM": 0,
+      "nameA": "Tjörn, Tjörnbron, östra pylon med vy västerut",
+      "nameB": "Stenungsön: Tjörnbron Östra Pylon västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001332",
+      "b": "wcio/windy:1587068431",
+      "distanceM": 0,
+      "nameA": "Sävedalen österut",
+      "nameB": "Savedalen › North-east: österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500028",
+      "b": "windy/1469458846",
+      "distanceM": 0,
+      "nameA": "Lindomemotet",
+      "nameB": "Hällesås: Lindomemotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438901",
+      "b": "wcio/windy:1664828444",
+      "distanceM": 0,
+      "nameA": "Tpl Roslags-Näsby Norra",
+      "nameB": "Grindtorp › South-west: Tpl Roslags-Näsby Norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500047",
+      "b": "wcio/windy:1530735686",
+      "distanceM": 0,
+      "nameA": "Lärjemotet nordväst",
+      "nameB": "Angered › North-west: Lärjemotet nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002329",
+      "b": "windy/1617222031",
+      "distanceM": 0,
+      "nameA": "Bårhultsmotet österut",
+      "nameB": "Roset: Bårhultsmotet österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002328",
+      "b": "windy/1617222028",
+      "distanceM": 0,
+      "nameA": "Bårhultsmotet västerut",
+      "nameB": "Roset: Bårhultsmotet västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500105",
+      "b": "wcio/windy:1469459033",
+      "distanceM": 0,
+      "nameA": "Ulricehamnstunneln österut",
+      "nameB": "Ulricehamns distrikt › East: Ulricehamnstunneln österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500085",
+      "b": "windy/1469458168",
+      "distanceM": 0,
+      "nameA": "Kropp österut",
+      "nameB": "Allerum: Kropp österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500084",
+      "b": "windy/1469458165",
+      "distanceM": 0,
+      "nameA": "Kropp västerut",
+      "nameB": "Allerum: Kropp västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_485",
+      "b": "wcio/windy:1469459177",
+      "distanceM": 0,
+      "nameA": "Tpl Stäket",
+      "nameB": "Staket › South-east: Tpl",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_510",
+      "b": "wcio/windy:1469459249",
+      "distanceM": 0,
+      "nameA": "Tpl Ärvinge norra",
+      "nameB": "Rinkeby-Kista stadsdelsomrade › North-east: Tpl Ärvinge norr",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_523",
+      "b": "windy/1469459282",
+      "distanceM": 0,
+      "nameA": "Vega",
+      "nameB": "Svartbäcken: Vega",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438296",
+      "b": "wcio/windy:1566591798",
+      "distanceM": 0,
+      "nameA": "Tpl Bredäng",
+      "nameB": "Hagerstensasen › North-east: Tpl Bredäng",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50438294",
+      "b": "wcio/windy:1566591801",
+      "distanceM": 0,
+      "nameA": "Tpl Bredäng norra",
+      "nameB": "Hagerstensasen › North-east: Tpl Bredäng norra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_599",
+      "b": "wcio/windy:1483561699",
+      "distanceM": 0,
+      "nameA": "Tomteboda Postterminal",
+      "nameB": "Bergshamra › North-west: Tomteboda Postterminal",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623395",
+      "b": "windy/1711484405",
+      "distanceM": 0,
+      "nameA": "Sätaröd österut",
+      "nameB": "Sätaröd: österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623394",
+      "b": "windy/1711484452",
+      "distanceM": 0,
+      "nameA": "Sätaröd västerut",
+      "nameB": "Sätaröd: västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500076",
+      "b": "windy/1469458122",
+      "distanceM": 0,
+      "nameA": "Olseröd söderut",
+      "nameB": "Ahus: Olseröd söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_PacificSouth_2500077",
+      "b": "windy/1469458125",
+      "distanceM": 0,
+      "nameA": "Olseröd norrut",
+      "nameB": "Ahus: Olseröd norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_401",
+      "b": "windy/1350078050",
+      "distanceM": 0,
+      "nameA": "Tpl Skuru",
+      "nameB": "Stockholm: Tpl Skuru",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002725",
+      "b": "windy/1663965893",
+      "distanceM": 0,
+      "nameA": "Brottkärrsmotet",
+      "nameB": "Billdal: Brottkärrsmotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002725",
+      "b": "windy/1663965901",
+      "distanceM": 0,
+      "nameA": "Brottkärrsmotet",
+      "nameB": "Billdal: Brottkärrsmotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002726",
+      "b": "windy/1663965893",
+      "distanceM": 0,
+      "nameA": "Brottkärrsmotet",
+      "nameB": "Billdal: Brottkärrsmotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002726",
+      "b": "windy/1663965901",
+      "distanceM": 0,
+      "nameA": "Brottkärrsmotet",
+      "nameB": "Billdal: Brottkärrsmotet",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075001587",
+      "b": "windy/1664050929",
+      "distanceM": 0,
+      "nameA": "Kärratunneln Norra Mynning Bom",
+      "nameB": "Kissleberg: Kärratunneln Norra Mynning Bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500018",
+      "b": "wcio/windy:1469458817",
+      "distanceM": 0,
+      "nameA": "Kallebäcksmotet Östra Österut",
+      "nameB": "Orgryte-Harlanda › South-east: Kallebäcksmotet Östra Österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002561",
+      "b": "wcio/windy:1617135603",
+      "distanceM": 0,
+      "nameA": "Backadalsmotet Södra norrut",
+      "nameB": "Skalltorp › North-east: Backadalsmotet Södra norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_4500112",
+      "b": "wcio/windy:1469459048",
+      "distanceM": 0,
+      "nameA": "Leråkersmotet nordöst",
+      "nameB": "Lundby › North-east: Leråkersmotet nordöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075002133",
+      "b": "wcio/windy:1617222047",
+      "distanceM": 0,
+      "nameA": "Kallebäcksmotet Södra söderut",
+      "nameB": "Kalleback › South-east: Kallebäcksmotet Södra söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500014",
+      "b": "wcio/windy:1475584762",
+      "distanceM": 0,
+      "nameA": "Lund Södra Nordöst",
+      "nameB": "Lilla Bjallerup › North-east: Lund Södra Nordöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_603",
+      "b": "windy/1485721836",
+      "distanceM": 0,
+      "nameA": "Tpl Ropsten mot Norra Länken",
+      "nameB": "Ostermalms stadsdelsomrade: Tpl Ropsten mot Norra Länken",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_588",
+      "b": "windy/1469459460",
+      "distanceM": 0,
+      "nameA": "Hjulstabron",
+      "nameB": "Bredsand: Hjulstabron",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_380",
+      "b": "wcio/windy:1469458428",
+      "distanceM": 0,
+      "nameA": "Tpl Glädjen",
+      "nameB": "Bisslinge › South: Tpl Glädjen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_600",
+      "b": "wcio/windy:1483561701",
+      "distanceM": 0,
+      "nameA": "Tpl Karlberg Västra",
+      "nameB": "Bergshamra › North-west: Tpl Karlberg Västra",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_336",
+      "b": "windy/1350078013",
+      "distanceM": 0,
+      "nameA": "Sockenvägen",
+      "nameB": "Stockholm: Sockenvägen",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_520",
+      "b": "windy/1469459273",
+      "distanceM": 0,
+      "nameA": "Tpl Larsboda",
+      "nameB": "Farsta stadsdelsomrade: Tpl Larsboda",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_487",
+      "b": "wcio/windy:1469459182",
+      "distanceM": 0,
+      "nameA": "Tpl Jakobsberg",
+      "nameB": "Vastra Jakobsberg › South-east: Tpl Jakobsberg",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_427",
+      "b": "windy/1469458713",
+      "distanceM": 0,
+      "nameA": "Hovsta",
+      "nameB": "Hovsta",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_376",
+      "b": "wcio/windy:1469458416",
+      "distanceM": 0,
+      "nameA": "Tpl Märsta",
+      "nameB": "Starrmossen › North-east: Tpl Märsta",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Pacific_534",
+      "b": "windy/1469459307",
+      "distanceM": 0,
+      "nameA": "VMS Strängnäs",
+      "nameB": "Härad: VMS Strängnäs",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500016",
+      "b": "windy/1475584767",
+      "distanceM": 0,
+      "nameA": "Kronetorp Sydväst",
+      "nameB": "Arlövgården: Kronetorp Sydväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500017",
+      "b": "windy/1475584769",
+      "distanceM": 0,
+      "nameA": "Kronetorp Nordost",
+      "nameB": "Arlövgården: Kronetorp Nordost",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_VViS_1210_K1",
+      "b": "wcio/opencctv:trafikverket-SE_STA_CAMERA_Geni_4869_K1",
+      "distanceM": 3,
+      "nameA": "Malmö Ö",
+      "nameB": "Malmö Ö",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500030",
+      "b": "windy/1469457892",
+      "distanceM": 0,
+      "nameA": "Flädie norrut",
+      "nameB": "Fjelie: Flädie norrut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500031",
+      "b": "windy/1469457896",
+      "distanceM": 0,
+      "nameA": "Flädie söderut",
+      "nameB": "Fjelie: Flädie söderut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500034",
+      "b": "windy/1475584793",
+      "distanceM": 0,
+      "nameA": "Löddeköpinge nordväst",
+      "nameB": "Sandskogen: Löddeköpinge nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_2500035",
+      "b": "windy/1475584795",
+      "distanceM": 0,
+      "nameA": "Löddeköpinge sydöst",
+      "nameB": "Sandskogen: Löddeköpinge sydöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_50450326",
+      "b": "wcio/windy:1700338828",
+      "distanceM": 0,
+      "nameA": "Tpl Flemingsberg",
+      "nameB": "Visattra › North-east: Tpl Flemingsberg",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003107",
+      "b": "windy/1743798018",
+      "distanceM": 0,
+      "nameA": "Skultorpstunneln Norra Mynning",
+      "nameB": "Sjogerstad-Radene distrikt: Skultorpstunneln Norra Mynning",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003108",
+      "b": "windy/1743711606",
+      "distanceM": 0,
+      "nameA": "Skultorpstunneln Norra Bom",
+      "nameB": "Sjogerstad-Radene distrikt: Skultorpstunneln Norra Bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003106",
+      "b": "windy/1743711619",
+      "distanceM": 0,
+      "nameA": "Skultorpstunneln Södra Bom",
+      "nameB": "Sjogerstad-Radene distrikt: Skultorpstunneln Södra Bom",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003105",
+      "b": "windy/1743798015",
+      "distanceM": 0,
+      "nameA": "Skultorpstunneln Södra Mynning",
+      "nameB": "Sjogerstad-Radene distrikt: Skultorpstunneln Södra Mynning",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003937",
+      "b": "wcio/windy:1746562818",
+      "distanceM": 0,
+      "nameA": "Lerum C nordöst",
+      "nameB": "Lerums distrikt › North-east: Lerum C nordöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003692",
+      "b": "windy/1749673225",
+      "distanceM": 0,
+      "nameA": "Flygplatsmotet Västra västerut",
+      "nameB": "Knös: Flygplatsmotet Västra västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003693",
+      "b": "windy/1749673215",
+      "distanceM": 0,
+      "nameA": "Flygplatsmotet Västra österut",
+      "nameB": "Knös: Flygplatsmotet Västra österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003695",
+      "b": "windy/1749673230",
+      "distanceM": 0,
+      "nameA": "Kullamotet Västra nordväst",
+      "nameB": "Sjobo: Kullamotet Västra nordväst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1075003696",
+      "b": "windy/1749932415",
+      "distanceM": 0,
+      "nameA": "Kullamotet Västra sydöst",
+      "nameB": "Sjobo: Kullamotet Västra sydöst",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_Orion_50435494",
+      "b": "windy/1469458655",
+      "distanceM": 0,
+      "nameA": "VMS Ullundatunneln",
+      "nameB": "Ullunda: VMS Ullundatunneln",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623282",
+      "b": "windy/1793910947",
+      "distanceM": 0,
+      "nameA": "Karlskrona Rosenholm västerut",
+      "nameB": "Allatorp: Karlskrona Rosenholm västerut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_0_1610623283",
+      "b": "windy/1793910948",
+      "distanceM": 0,
+      "nameA": "Karlskrona Rosenholm österut",
+      "nameB": "Allatorp: Karlskrona Rosenholm österut",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_VViS_2539_K1",
+      "b": "windy/1621926063",
+      "distanceM": 10,
+      "nameA": "Klöverträsk",
+      "nameB": "Klöverträsk",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_VViS_2580_K1",
+      "b": "wcio/opencctv:trafikverket-SE_STA_CAMERA_Geni_5025_K1",
+      "distanceM": 29,
+      "nameA": "Kiruna",
+      "nameB": "Kiruna",
+      "status": "review"
+    },
+    {
+      "a": "SE_STA_CAMERA_VViS_326_K1",
+      "b": "wcio/opencctv:trafikverket-SE_STA_CAMERA_Geni_5000_K1",
+      "distanceM": 10,
+      "nameA": "Uppsala",
+      "nameB": "Uppsala",
+      "status": "review"
+    },
+    {
+      "a": "wcc/jukkasjarvi",
+      "b": "worldcam/13993",
+      "distanceM": 33,
+      "nameA": "Jukkasjärvi, ICEHOTEL",
+      "nameB": "Jukkasjärvi - Icehotel",
+      "status": "review"
+    },
+    {
+      "a": "wcc/stockholm-stureplan",
+      "b": "worldcam/5225",
+      "distanceM": 64,
+      "nameA": "Stockholm, Stureplan",
+      "nameB": "Stockholm - Stureplan",
+      "status": "review"
+    }
+  ]
+}

@@ -35,7 +35,12 @@
   const STATIC_TRAFFIC_URL = './data/trafikverket-cameras.json';
   const STATIC_SAFETY_URL = './data/trafikverket-safety-cameras.json';
   const STATIC_WEBCAM_URL = './data/osm-webcams.json';
-  const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
+  const OVERPASS_URLS = [
+    'https://overpass-api.de/api/interpreter',
+    'https://overpass.kumi.systems/api/interpreter',
+    'https://overpass.private.coffee/api/interpreter',
+    'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
+  ];
   const WINDY_WEBCAMS_URL = 'https://api.windy.com/webcams/api/v3/webcams';
 const HUTS_URL = './data/osm-huts.json';
 
@@ -85,6 +90,7 @@ const HUTS_URL = './data/osm-huts.json';
     statsContent: document.getElementById('stats-content'),
     recentList: document.getElementById('recent-list'),
     clearFavs: document.getElementById('clear-favs'),
+    clearRecents: document.getElementById('clear-recents'),
     lanList: document.getElementById('lan-list'),
     lanAll: document.getElementById('lan-all'),
     lanNone: document.getElementById('lan-none'),
@@ -211,7 +217,7 @@ const HUTS_URL = './data/osm-huts.json';
       'search.metaFor':'for "{q}"','search.metaBrokenHidden':'broken hidden','search.metaImageOnly':'image only','search.metaFavsOnly':'favorites',
       'viewer.imgLoadFail':'Could not load the image. Try refreshing or open the source.','viewer.meta':'Shown: {time} | Scroll to zoom, drag to pan',
       'overlay.loadingMap':'Loading map…','map.styleAuto':'Map: Auto','map.styleLight':'Map: Light','map.styleDark':'Map: Dark','map.styleSatellite':'Map: Satellite',
-      'whatsnew.item1':'SV/EN language switcher','whatsnew.item2':'Near me + radius filter (saved in the link)','whatsnew.item3':'Live Pulse + watch favorites','whatsnew.item4':'Better health badges, performance and CI/E2E'
+      'whatsnew.item1':'SV/EN language switcher','whatsnew.item2':'Near me + radius filter (saved in the link)','whatsnew.item3':'Live Pulse + watch favorites','whatsnew.item4':'Better health badges, performance and CI/E2E','aria.sidebar':'Sidebar','aria.showMenu':'Show menu','aria.explorer':'Explorer','aria.map':'Map with cameras','aria.explorerPanel':'Camera explorer','aria.sort':'Sorting'
     }
   };
   function t(key, fallback='', vars) {
@@ -244,6 +250,12 @@ const HUTS_URL = './data/osm-huts.json';
       const v = lang === 'sv' ? (el.getAttribute('data-i18n-sv-title') ?? el.dataset.i18nTitleOrig) : dict[k];
       if (v != null) el.setAttribute('title', v);
     });
+    document.querySelectorAll('[data-i18n-aria-label]').forEach(el => {
+      if (el.dataset.i18nAriaOrig == null) el.dataset.i18nAriaOrig = el.getAttribute('aria-label') || '';
+      const k = el.getAttribute('data-i18n-aria-label');
+      const v = lang === 'sv' ? el.dataset.i18nAriaOrig : dict[k];
+      if (v != null) el.setAttribute('aria-label', v);
+    });
     if (els.langToggle) els.langToggle.textContent = lang === 'sv' ? 'EN' : 'SV';
     if (els.themeToggle) els.themeToggle.textContent = state.dark ? t('toolbar.theme.light','Ljust läge') : t('toolbar.theme.dark','Mörkt läge');
     // Dynamic counters/labels are set from JS (they carry {n} or state);
@@ -252,7 +264,51 @@ const HUTS_URL = './data/osm-huts.json';
     updateFsEnhance();
   }
   // --- Utilities ---
+  // English renderings of status-log messages (the log() call sites stay
+  // Swedish; matching is by regex so interpolated values are preserved).
+  const LOG_EN = [
+    [/^"(.+)" finns redan i multivisning\.$/, '"$1" is already in multi view.'],
+    [/^Lade till "(.+)" i multivisning\.$/, 'Added "$1" to multi view.'],
+    [/^Genvägar: \/ sök, T mörkt läge, S dela länk, Esc stäng$/, 'Shortcuts: / search, T dark mode, S share link, Esc close'],
+    [/^Laddade (\d+) trafikkameror \((\d+) visas med aktuellt filter\)\.$/, 'Loaded $1 traffic cameras ($2 shown with current filter).'],
+    [/^Laddade (\d+) trafiksäkerhetskameror \((\d+) visas\)\.$/, 'Loaded $1 traffic safety cameras ($2 shown).'],
+    [/^Laddade (\d+) stugor\/vindskydd \(OSM\)\.$/, 'Loaded $1 cabins/shelters (OSM).'],
+    [/^Kunde inte ladda stugor\/vindskydd: (.+)$/, 'Could not load cabins/shelters: $1'],
+    [/^Laddade (\d+) inbyggda webbkameror \((\d+) visas\)\.$/, 'Loaded $1 built-in webcams ($2 shown).'],
+    [/^Hämtar publika webbkameror från OpenStreetMap \(Overpass\)\.\.\.$/, 'Fetching public webcams from OpenStreetMap (Overpass)...'],
+    [/^Hämtade (\d+) webbkameror från OpenStreetMap live \((\d+) totalt, (\d+) visas\)\.$/, 'Fetched $1 webcams from OpenStreetMap live ($2 total, $3 shown).'],
+    [/^Inga webbkameror hämtades från Overpass\.$/, 'No webcams fetched from Overpass.'],
+    [/^Kunde inte hämta OSM-webbkameror: (.+?)\. Du kan försöka igen senare\.$/, 'Could not fetch OSM webcams: $1. Try again later.'],
+    [/^Live-uppdatering av OSM-webbkameror misslyckades: (.+?)\. Visar inbyggda webbkameror\.$/, 'Live OSM webcam update failed: $1. Showing built-in webcams.'],
+    [/^Hämtar webbkameror från Windy\.\.\.$/, 'Fetching webcams from Windy...'],
+    [/^Hämtade (\d+) webbkameror från Windy \((\d+) visas med aktuellt filter\)\.$/, 'Fetched $1 webcams from Windy ($2 shown with current filter).'],
+    [/^Kunde inte hämta Windy-webbkameror: (.+)$/, 'Could not fetch Windy webcams: $1'],
+    [/^Laddade hälsodata för (\d+) kameror \((\d+) svarar\)\.$/, 'Loaded health data for $1 cameras ($2 responding).'],
+    [/^Inga kameror i vy att slumpa\.$/, 'No cameras in view to shuffle.'],
+    [/^Kunde inte fokusera karta: (.+)$/, 'Could not focus map: $1'],
+    [/^Trafikverket-nyckel rensad\.$/, 'Trafikverket key cleared.'],
+    [/^Windy-nyckel rensad\.$/, 'Windy key cleared.'],
+    [/^Kunde inte importera favoriter: (.+)$/, 'Could not import favorites: $1'],
+    [/^Länk kopierad till urklipp\.$/, 'Link copied to clipboard.'],
+    [/^Multivisningen rensades\.$/, 'Multi view cleared.'],
+    [/^Uppdaterade alla kameror i multivisning\.$/, 'Refreshed all cameras in multi view.'],
+    [/^Geolokalisering stöds inte i din webbläsare\.$/, 'Geolocation is not supported in your browser.'],
+    [/^Hämtar din position\.\.\.$/, 'Getting your position...'],
+    [/^Visar kameror nära din position\.$/, 'Showing cameras near your position.'],
+    [/^Kunde inte hämta position: (.+)$/, 'Could not get position: $1'],
+    [/^Ingen Trafikverket-nyckel sparad\..*$/, 'No Trafikverket key saved. Showing built-in cameras if available, otherwise add a free key for live data.'],
+    [/^Fokuserar kamera: (.+)$/, 'Focusing camera: $1'],
+    [/^Kameralänk hittades men saknar position: (.+)$/, 'Camera link found but has no position: $1'],
+    [/^Kameralänk hittades inte: (.+)$/, 'Camera link not found: $1'],
+    [/^Klar\. Skåne visas först.*$/, 'Ready. Skåne is shown first - click a county to load more cameras.'],
+  ];
+  function translateLog(message) {
+    if ((state.lang || 'sv') !== 'en') return message;
+    for (const [re, en] of LOG_EN) { if (re.test(String(message))) return String(message).replace(re, en); }
+    return message;
+  }
   function log(message, type = 'info') {
+    message = translateLog(message);
     const entry = document.createElement('div');
     entry.className = `status-entry ${type}`.trim();
     const time = new Date().toLocaleTimeString('sv-SE', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
@@ -1024,12 +1080,20 @@ out center tags;`;
   }
 
   async function fetchWebcams() {
-    const res = await fetch(OVERPASS_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
-      body: buildOverpassQuery()
-    });
-    if (!res.ok) throw new Error(`Overpass HTTP ${res.status}`);
+    const body = buildOverpassQuery();
+    let res = null, lastErr = null;
+    for (const u of OVERPASS_URLS) {
+      try {
+        const r = await fetch(u, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+          body
+        });
+        if (r.ok) { res = r; break; }
+        lastErr = new Error(`Overpass HTTP ${r.status}`);
+      } catch (e) { lastErr = e; }
+    }
+    if (!res) throw lastErr || new Error('Overpass unavailable');
     const data = await res.json();
     const elements = Array.isArray(data.elements) ? data.elements : [];
     const seen = new Set();
@@ -2134,6 +2198,7 @@ out center tags;`;
 
   // --- Favorites events ---
   els.clearFavs?.addEventListener('click', () => { state.favorites=[]; saveFavs(); renderFavs(); checkFavoriteAlerts(); });
+  els.clearRecents?.addEventListener('click', () => { state.recents=[]; saveRecents(); renderRecents(); });
   els.clearBrokenFavs?.addEventListener('click', () => {
     const before = state.favorites.length;
     state.favorites = state.favorites.filter(f => {

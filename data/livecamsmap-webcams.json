@@ -1,25 +1,5 @@
 [
   {
-    "id": "lcm/pajala-east-soltorget-live-1216891584",
-    "lat": 67.21257,
-    "lon": 23.36728,
-    "name": "Pajala › East: Soltorget (Live)",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1216891584/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/pajala-east-soltorget-live-1216891584"
-  },
-  {
-    "id": "lcm/stockholm-west-tegelbacken-s-1562271770",
-    "lat": 59.32903,
-    "lon": 18.05873,
-    "name": "Stockholm › West: Tegelbacken S",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1562271770/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/stockholm-west-tegelbacken-s-1562271770"
-  },
-  {
     "id": "lcm/hotagen-south-ro-rvattnets-fiskecamp-1376203645",
     "lat": 63.96286,
     "lon": 14.06724,
@@ -28,26 +8,6 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/hotagen-south-ro-rvattnets-fiskecamp-1376203645"
-  },
-  {
-    "id": "lcm/na-tra-district-east-ulvo-hamn-ho-ga-kusten-1375510916",
-    "lat": 63.01606,
-    "lon": 18.63268,
-    "name": "Nätra District › East: Ulvöhamn, Höga Kusten",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1375510916/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/na-tra-district-east-ulvo-hamn-ho-ga-kusten-1375510916"
-  },
-  {
-    "id": "lcm/vaxjo-va-xjo-linne-gallerian-1346260812",
-    "lat": 56.87862,
-    "lon": 14.80807,
-    "name": "Vaxjo: Växjö Linnégallerian",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1346260812/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/vaxjo-va-xjo-linne-gallerian-1346260812"
   },
   {
     "id": "lcm/lilla-beddinge-bedinge-golfklubb-2-1265220414",
@@ -90,16 +50,6 @@
     "website": "https://livecamsmap.com/webcam/sweden/vaster-east-resund-bridge-1482439900"
   },
   {
-    "id": "lcm/njurunda-district-nolbybacken-nolby-sundsvall-1325447819",
-    "lat": 62.30013,
-    "lon": 17.37408,
-    "name": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1325447819/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/njurunda-district-nolbybacken-nolby-sundsvall-1325447819"
-  },
-  {
     "id": "lcm/utby-west-ra-ttvik-town-center-1548537059",
     "lat": 60.87592,
     "lon": 15.14916,
@@ -118,16 +68,6 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/ingatorp-north-west-valbackens-alpina-1547822137"
-  },
-  {
-    "id": "lcm/safsen-alpin-skidbacken-1352471740",
-    "lat": 60.12351,
-    "lon": 14.42965,
-    "name": "Safsen: Alpin Skidbacken",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1352471740/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/safsen-alpin-skidbacken-1352471740"
   },
   {
     "id": "lcm/solvesborg-north-east-ha-lleviks-fiskemuseum-1598476586",
@@ -150,26 +90,6 @@
     "website": "https://livecamsmap.com/webcam/sweden/alvsbyn-a-lvsby-flygklubb-ho-gheden-1342106998"
   },
   {
-    "id": "lcm/ekero-sommarstad-south-west-tappstro-msbron-1469459149",
-    "lat": 59.29336,
-    "lon": 17.81109,
-    "name": "Ekero sommarstad › South-west: Tappströmsbron",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1469459149/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/ekero-sommarstad-south-west-tappstro-msbron-1469459149"
-  },
-  {
-    "id": "lcm/laxvik-north-west-pa-arp-norrut-1530562873",
-    "lat": 56.60223,
-    "lon": 12.92133,
-    "name": "Laxvik › North-west: Påarp norrut",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1530562873/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/laxvik-north-west-pa-arp-norrut-1530562873"
-  },
-  {
     "id": "lcm/klippan-east-ljungbyheds-flygklubb-1661417895",
     "lat": 56.08301,
     "lon": 13.19228,
@@ -178,26 +98,6 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/klippan-east-ljungbyheds-flygklubb-1661417895"
-  },
-  {
-    "id": "lcm/lund-north-east-hja-rup-nordo-st-1469457869",
-    "lat": 55.65922,
-    "lon": 13.14427,
-    "name": "Lund › North-east: Hjärup nordöst",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1469457869/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/lund-north-east-hja-rup-nordo-st-1469457869"
-  },
-  {
-    "id": "lcm/rydbo-south-west-1521020108",
-    "lat": 59.45293,
-    "lon": 18.18887,
-    "name": "Rydbo › South-west",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1521020108/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/rydbo-south-west-1521020108"
   },
   {
     "id": "lcm/lundby-north-west-ivarsbergsmotet-norrut-1469458993",
@@ -210,16 +110,6 @@
     "website": "https://livecamsmap.com/webcam/sweden/lundby-north-west-ivarsbergsmotet-norrut-1469458993"
   },
   {
-    "id": "lcm/sunningen-south-east-uddevallabron-s-1663964459",
-    "lat": 58.32853,
-    "lon": 11.83725,
-    "name": "Sunningen › South-east: Uddevallabron S",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1663964459/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/sunningen-south-east-uddevallabron-s-1663964459"
-  },
-  {
     "id": "lcm/norra-hisingen-north-west-ba-ckebolsmotet-norrut-1469458867",
     "lat": 57.75806,
     "lon": 11.99215,
@@ -228,16 +118,6 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/norra-hisingen-north-west-ba-ckebolsmotet-norrut-1469458867"
-  },
-  {
-    "id": "lcm/salem-north-east-tpl-1469458731",
-    "lat": 59.21243,
-    "lon": 17.75451,
-    "name": "Salem › North-east: Tpl",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1469458731/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/salem-north-east-tpl-1469458731"
   },
   {
     "id": "lcm/morby-south-tpl-centrum-norra-1664050801",
@@ -258,16 +138,6 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/tureberg-south-west-tpl-ha-ggvik-so-dra-1731615613"
-  },
-  {
-    "id": "lcm/eriksberg-north-west-ivarsbergsmotet-mobil-1750882820",
-    "lat": 57.69709,
-    "lon": 11.89766,
-    "name": "Eriksberg › North-west: Ivarsbergsmotet Mobil",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1750882820/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/eriksberg-north-west-ivarsbergsmotet-mobil-1750882820"
   },
   {
     "id": "lcm/ukraine-live-cam-from-kyiv-odessa-kharkiv-kramatorsk-sloviansk-donetsk-dnipro-yt-e2gC37ILQmk",
@@ -380,16 +250,6 @@
     "website": "https://livecamsmap.com/webcam/sweden/lulea-north-ormberget-stadium-1568055502"
   },
   {
-    "id": "lcm/stoten-i-sa-len-vy-fra-n-toppen-1353055474",
-    "lat": 61.26545,
-    "lon": 12.8849,
-    "name": "Stoten: i Sälen, vy från toppen",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1353055474/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/stoten-i-sa-len-vy-fra-n-toppen-1353055474"
-  },
-  {
     "id": "lcm/medview-flottsbro-huddinge-yt-asYoYsQu42k",
     "lat": 59.242946,
     "lon": 17.866452,
@@ -490,26 +350,6 @@
     "website": "https://livecamsmap.com/webcam/sweden/vastra-goteborg-north-east-gnista-ngstunneln-norrut-1521019936"
   },
   {
-    "id": "lcm/frillesa-s-west-vendelso-1793912530",
-    "lat": 57.31505,
-    "lon": 12.14774,
-    "name": "Frillesås › West: Vendelsö",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1793912530/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/frillesa-s-west-vendelso-1793912530"
-  },
-  {
-    "id": "lcm/arjeplogs-kommun-jokkmokk-lappland-sverige-1350040811",
-    "lat": 65.9,
-    "lon": 18.06667,
-    "name": "Arjeplogs kommun: Jokkmokk - Lappland Sverige",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1350040811/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/arjeplogs-kommun-jokkmokk-lappland-sverige-1350040811"
-  },
-  {
     "id": "lcm/porjus-1349785807",
     "lat": 66.95927,
     "lon": 19.82071,
@@ -520,16 +360,6 @@
     "website": "https://livecamsmap.com/webcam/sweden/porjus-1349785807"
   },
   {
-    "id": "lcm/skedet-ombergsliden-1389645140",
-    "lat": 58.35741,
-    "lon": 14.6841,
-    "name": "Skedet: Ombergsliden",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1389645140/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/skedet-ombergsliden-1389645140"
-  },
-  {
     "id": "lcm/sannelund-south-east-ho-kerumsmotet-1743020412",
     "lat": 57.81943,
     "lon": 13.28614,
@@ -538,16 +368,6 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/sannelund-south-east-ho-kerumsmotet-1743020412"
-  },
-  {
-    "id": "lcm/boo-south-west-vikdalen-1469458355",
-    "lat": 59.31246,
-    "lon": 18.15507,
-    "name": "Boo › South-west: Vikdalen",
-    "url": "https://imgproxy.windy.com/_/preview/plain/current/1469458355/original.jpg",
-    "description": "Källa: LiveCamsMap",
-    "operator": "",
-    "website": "https://livecamsmap.com/webcam/sweden/boo-south-west-vikdalen-1469458355"
   },
   {
     "id": "lcm/medview-hofga-rds-golfklubb-yt-xrdLSLipQ1g",
