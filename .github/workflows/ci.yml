@@ -23,6 +23,8 @@ jobs:
         run: node --check app.js
       - name: Validate data
         run: python scripts/validate_data.py
+      - name: Web Push encryption test
+        run: node cloudflare/test-webpush.mjs
       - name: Install test deps
         run: npm ci --no-audit --no-fund
       - name: Install Playwright browser

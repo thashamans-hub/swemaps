@@ -1,0 +1,25 @@
+name = "swemaps"
+main = "worker.js"
+compatibility_date = "2026-12-18"
+
+[vars]
+APP_URL = "https://thashamans-hub.github.io/swemaps"
+VAPID_PUBLIC_KEY = "BBr78iX9KCilSOpqpfSE7XWUkf3MaYVabQtkfZXFhz7AKNhYRMdmWRQLT4xGnolqQmVs66mwfXbxqtCMccsW9KA"
+VAPID_SUBJECT = "mailto:admin@example.com"
+
+# Create the KV namespace first:
+#   npx wrangler kv namespace create FAVS
+# then paste the id below.
+[[kv_namespaces]]
+binding = "FAVS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# Every 6 hours: check watched favorites and send Web Push for broken cameras.
+[triggers]
+crons = ["0 */6 * * *"]
+
+# Secrets (set once, never committed):
+#   npx wrangler secret put GITHUB_CLIENT_ID
+#   npx wrangler secret put GITHUB_CLIENT_SECRET
+#   npx wrangler secret put SESSION_SECRET
+#   npx wrangler secret put VAPID_PRIVATE_KEY

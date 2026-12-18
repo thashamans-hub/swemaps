@@ -1,11 +1,13 @@
 // SweMaps Cloudflare Worker
-// - /api/image-proxy?url=      image proxy (existing)
+// - /api/image-proxy?url=      image proxy
 // - /auth/github              GitHub OAuth start  (env: GITHUB_CLIENT_ID)
 // - /auth/github/callback      OAuth callback     (env: GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, APP_URL, SESSION_SECRET)
 // - /api/favorites            GET/PUT synced favorites (Bearer token, KV: FAVS)
 // - /api/collections          POST {name,cams} -> {id}; GET ?id= -> collection (KV: FAVS)
-// - /api/push/subscribe       POST push subscription (KV: FAVS, for future web-push sending)
-// Bindings: FAVS (KV namespace). Secrets: see above.
+// - /api/push/subscribe       POST push subscription + watched favorite ids (KV: FAVS)
+// - scheduled()              cron: check watched favorites against health.json and send Web Push
+// Bindings: FAVS (KV namespace). Vars/secrets: GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET,
+// SESSION_SECRET, APP_URL, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT (mailto:...).
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -16,28 +18,42 @@ const json = (data, status = 200) => new Response(JSON.stringify(data), {
   status, headers: { 'Content-Type': 'application/json', ...CORS },
 });
 
-function b64url(str) {
+const enc = new TextEncoder();
+const b64uEncode = bytes => {
   let b = '';
-  for (const ch of new TextEncoder().encode(str)) b += String.fromCharCode(ch);
+  for (const x of bytes) b += String.fromCharCode(x);
   return btoa(b).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-}
+};
+const b64uDecode = s => {
+  const b = atob(String(s).replace(/-/g, '+').replace(/_/g, '/'));
+  const u = new Uint8Array(b.length);
+  for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
+  return u;
+};
+const concat = (...arrays) => {
+  const len = arrays.reduce((a, x) => a + x.length, 0);
+  const out = new Uint8Array(len);
+  let off = 0;
+  for (const a of arrays) { out.set(a, off); off += a.length; }
+  return out;
+};
+
 async function hmac(secret, msg) {
-  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret),
+  const key = await crypto.subtle.importKey('raw', enc.encode(secret),
     { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
-  const sig = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(msg));
+  const sig = await crypto.subtle.sign('HMAC', key, enc.encode(msg));
   return [...new Uint8Array(sig)].map(x => x.toString(16).padStart(2, '0')).join('');
 }
 async function makeToken(secret, login) {
-  const payload = b64url(`${login}.${Date.now()}`);
+  const payload = b64uEncode(enc.encode(`${login}.${Date.now()}`));
   return `${payload}.${await hmac(secret, payload)}`;
 }
 async function verifyToken(secret, token) {
   const [payload, sig] = String(token || '').split('.');
   if (!payload || !sig) return null;
   if (await hmac(secret, payload) !== sig) return null;
-  const decoded = atob(payload.replace(/-/g, '+').replace(/_/g, '/'));
-  const login = decoded.split('.')[0];
-  return login || null;
+  const decoded = new TextDecoder().decode(b64uDecode(payload));
+  return decoded.split('.')[0] || null;
 }
 function bearer(request) {
   const h = request.headers.get('Authorization') || '';
@@ -47,6 +63,61 @@ function shortId() {
   const chars = 'abcdefghjkmnpqrstuvwxyz23456789';
   const bytes = crypto.getRandomValues(new Uint8Array(6));
   return [...bytes].map(b => chars[b % chars.length]).join('');
+}
+
+async function hkdf(ikm, salt, info, length) {
+  const key = await crypto.subtle.importKey('raw', ikm, 'HKDF', false, ['deriveBits']);
+  const bits = await crypto.subtle.deriveBits(
+    { name: 'HKDF', hash: 'SHA-256', salt, info }, key, length * 8);
+  return new Uint8Array(bits);
+}
+
+// RFC 8291 (aes128gcm) payload encryption for Web Push.
+export async function webpushEncrypt(subscription, payload) {
+  const uaPublic = b64uDecode(subscription.keys.p256dh);
+  const authSecret = b64uDecode(subscription.keys.auth);
+  const eph = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
+  const asPublic = new Uint8Array(await crypto.subtle.exportKey('raw', eph.publicKey));
+  const uaKey = await crypto.subtle.importKey('raw', uaPublic, { name: 'ECDH', namedCurve: 'P-256' }, false, []);
+  const shared = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: uaKey }, eph.privateKey, 256));
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const prk = await hkdf(shared, authSecret,
+    concat(enc.encode('WebPush: info\x00'), uaPublic, asPublic), 32);
+  const cek = await hkdf(prk, salt, enc.encode('Content-Encoding: aes128gcm\x00'), 16);
+  const nonce = await hkdf(prk, salt, enc.encode('Content-Encoding: nonce\x00'), 12);
+  const padded = concat(payload, new Uint8Array([2]));
+  const aesKey = await crypto.subtle.importKey('raw', cek, 'AES-GCM', false, ['encrypt']);
+  const ciphertext = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: nonce }, aesKey, padded));
+  const rs = new Uint8Array([0, 0, 0x10, 0x00]); // record size 4096
+  const idlen = new Uint8Array([asPublic.length]);
+  return concat(salt, rs, idlen, asPublic, ciphertext);
+}
+
+async function vapidHeaders(endpoint, env) {
+  const pub = b64uDecode(env.VAPID_PUBLIC_KEY);
+  const d = b64uDecode(env.VAPID_PRIVATE_KEY);
+  const x = b64uEncode(pub.slice(1, 33)), y = b64uEncode(pub.slice(33, 65));
+  const key = await crypto.subtle.importKey('jwk',
+    { kty: 'EC', crv: 'P-256', x, y, d: b64uEncode(d) }, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const aud = new URL(endpoint).origin;
+  const header = b64uEncode(enc.encode(JSON.stringify({ typ: 'JWT', alg: 'ES256' })));
+  const claims = b64uEncode(enc.encode(JSON.stringify({
+    aud, exp: Math.floor(Date.now() / 1000) + 12 * 3600,
+    sub: env.VAPID_SUBJECT || 'mailto:admin@example.com'
+  })));
+  const sig = new Uint8Array(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, key, enc.encode(`${header}.${claims}`)));
+  return {
+    Authorization: `vapid t=${header}.${claims}.${b64uEncode(sig)}, k=${env.VAPID_PUBLIC_KEY}`,
+    TTL: '86400',
+    'Content-Encoding': 'aes128gcm',
+    'Content-Type': 'application/octet-stream',
+  };
+}
+
+export async function sendWebPush(subscription, payload, env) {
+  const body = await webpushEncrypt(subscription, payload);
+  const headers = await vapidHeaders(subscription.endpoint, env);
+  return fetch(subscription.endpoint, { method: 'POST', headers, body });
 }
 
 export default {
@@ -134,10 +205,49 @@ export default {
       const body = await request.json().catch(() => null);
       if (!body || !body.endpoint) return json({ error: 'endpoint required' }, 400);
       const id = (await hmac('pushid', body.endpoint)).slice(0, 24);
-      await env.FAVS.put(`push:${id}`, JSON.stringify({ ...body, savedAt: Date.now() }), { expirationTtl: 60 * 60 * 24 * 90 });
+      const rec = {
+        endpoint: body.endpoint, keys: body.keys || {},
+        favIds: Array.isArray(body.favIds) ? body.favIds.slice(0, 200) : [],
+        savedAt: Date.now(),
+      };
+      await env.FAVS.put(`push:${id}`, JSON.stringify(rec), { expirationTtl: 60 * 60 * 24 * 90 });
       return json({ ok: true, id });
     }
 
     return new Response('SweMaps worker', { status: 200, headers: CORS });
+  },
+
+  // Cron: check watched favorites against health.json and send Web Push.
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil((async () => {
+      const app = String(env.APP_URL || '').replace(/\/+$/, '');
+      if (!app || !env.VAPID_PRIVATE_KEY || !env.VAPID_PUBLIC_KEY) return;
+      let health = {};
+      try {
+        const r = await fetch(`${app}/data/health.json`, { cf: { cacheTtl: 300 } });
+        health = ((await r.json()).cams) || {};
+      } catch (_) { return; }
+      let cursor, pages = 0;
+      do {
+        const list = await env.FAVS.list({ prefix: 'push:', cursor });
+        cursor = list.cursor;
+        for (const k of list.keys) {
+          const sub = await env.FAVS.get(k.name, 'json');
+          if (!sub || !sub.endpoint || !sub.favIds?.length) continue;
+          const broken = sub.favIds.filter(id => health[id] && health[id].ok === false);
+          if (!broken.length) continue;
+          const payload = enc.encode(JSON.stringify({
+            title: 'SweMaps',
+            body: `${broken.length} bevakad(e) kamera(or) svarar inte`,
+            url: `${app}/`,
+          }));
+          try {
+            const res = await sendWebPush(sub, payload, env);
+            if (res.status === 404 || res.status === 410) await env.FAVS.delete(k.name);
+          } catch (_) {}
+        }
+        pages++;
+      } while (cursor && pages < 10);
+    })());
   }
 };

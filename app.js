@@ -2292,7 +2292,8 @@ out center tags;`;
       const reg = await navigator.serviceWorker?.ready;
       if (!reg) return;
       const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: Uint8Array.from(atob(vapid.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0)) });
-      await fetch(workerBase() + '/api/push/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(sub) });
+      const favIds = state.favorites.map(f => String(f.id || (f.key || '').split(':').slice(1).join(':')));
+      await fetch(workerBase() + '/api/push/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...sub.toJSON(), favIds }) });
     } catch (_) {}
   }
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && state.livePulse) updateLivePulseStatus(); });
