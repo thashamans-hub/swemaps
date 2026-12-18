@@ -7,6 +7,26 @@
   window.addEventListener('error', (e) => { try { const el=document.getElementById('status'); if(el){ const d=document.createElement('div'); d.className='status-entry error'; d.textContent='JS-fel: '+(e.message||e.error||'okänt'); el.prepend(d);} } catch(_){} });
   window.addEventListener('unhandledrejection', (e) => { try { const el=document.getElementById('status'); if(el){ const d=document.createElement('div'); d.className='status-entry error'; d.textContent='Promise-fel: '+(e.reason?.message||e.reason||'okänt'); el.prepend(d);} } catch(_){} });
 
+  // Image fallback: on a failed hotlink, retry once through an image proxy
+  // (user-configured prefix or wsrv.nl), then show the no-image placeholder.
+  window.swemapsImgFallback = function (img) {
+    try {
+      if (!img || !img.src) return;
+      if (img.dataset.proxyTried !== '1' && /^https?:/i.test(img.src)) {
+        img.dataset.proxyTried = '1';
+        const base = (localStorage.getItem(STORAGE_KEY_PROXY) || '').trim() || 'https://wsrv.nl/?url=';
+        img.src = base.includes('{url}') ? base.replace('{url}', encodeURIComponent(img.src)) : base + encodeURIComponent(img.src);
+        return;
+      }
+      const div = document.createElement('div');
+      div.className = 'no-img';
+      div.textContent = (window.SweMaps && window.SweMaps.t) ? window.SweMaps.t('popup.imgLoadFail', 'Kunde inte ladda bild') : 'Kunde inte ladda bild';
+      img.replaceWith(div);
+    } catch (_) {
+      try { img.style.display = 'none'; } catch (__) {}
+    }
+  };
+
   const STORAGE_KEY = 'swemaps.trafikverket.key';
   const STORAGE_KEY_WINDY = 'swemaps.windy.key';
   const STORAGE_KEY_PROXY = 'swemaps.img.proxy';
@@ -128,12 +148,13 @@ const HUTS_URL = './data/osm-huts.json';
     windyWebcams: [],
     search: '',
     onlyActive: true,
-    hideBroken: false,
+    hideBroken: localStorage.getItem('swemaps.hideBroken') !== '0',
     onlyImage: false,
     onlyFavs: false,
     sourceFilter: '',
     categoryFilter: '',
     health: {},
+    healthHistory: {},
     dark: false,
     favorites: [],
     recents: [],
@@ -489,7 +510,7 @@ const HUTS_URL = './data/osm-huts.json';
     if (!safeUrl) return `<div class="no-img">${t('popup.noPreview','Ingen förhandsvisning tillgänglig')}</div>`;
     if (cam.kind === 'traffic' || isImageUrl(safeUrl)) {
       const cls = large ? 'cam-img cam-img-large' : 'cam-img';
-      return `<img class="${cls}" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>${escapeHtml(t('popup.imgLoadFail','Kunde inte ladda bild'))}</div>'">`;
+      return `<img class="${cls}" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="swemapsImgFallback(this)">`;
     }
     return `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
   }
@@ -571,7 +592,7 @@ const HUTS_URL = './data/osm-huts.json';
       container.innerHTML = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(withFreshSrc(src))}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${escapeHtml(title)}"></iframe></div>`;
       return true;
     }
-    container.innerHTML = `<img class="cam-img cam-img-large" src="${escapeHtml(withFreshSrc(src))}" alt="${escapeHtml(title)}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>${escapeHtml(t('popup.imgLoadFail','Kunde inte ladda bild'))}</div>'">`;
+    container.innerHTML = `<img class="cam-img cam-img-large" src="${escapeHtml(withFreshSrc(src))}" alt="${escapeHtml(title)}" loading="lazy" decoding="async" onerror="swemapsImgFallback(this)">`;
     return true;
   }
 
@@ -795,10 +816,10 @@ const HUTS_URL = './data/osm-huts.json';
     const time = cam.PhotoTime ? new Date(cam.PhotoTime).toLocaleString('sv-SE') : '';
     const photo = cam.PhotoUrl ? String(cam.PhotoUrl) : '';
     const safePhoto = photo.startsWith('http://') || photo.startsWith('https://') ? photo : '';
-    const health = camHealthLabel(cam);
+    const health = camHealthLabel(cam) + healthSparkline(cam);
     const metaParts = [active, loc, dir, time, health].filter(Boolean);
     const img = safePhoto
-      ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>${escapeHtml(t('popup.imgLoadFail','Kunde inte ladda bild'))}</div>'">`
+      ? `<img class="cam-img cam-img-large" src="${escapeHtml(safePhoto)}" alt="${name}" loading="lazy" decoding="async" onerror="swemapsImgFallback(this)">`
       : `<div class="no-img">${t('popup.noImage','Ingen bild tillgänglig')}</div>`;
     const mediaWrap = `<div class="cam-media" data-src="${escapeHtml(safePhoto)}" data-kind="image" data-title="${name}">${img}</div>`;
     const id = escapeHtml(String(cam.Id || ''));
@@ -1079,7 +1100,7 @@ out center tags;`;
     const rawUrl = cam.url || '';
     const safeUrl = /^https?:\/\//i.test(rawUrl) ? rawUrl : '';
     const safeWebsite = (cam.website && /^https?:\/\//i.test(cam.website) && cam.website !== rawUrl) ? cam.website : '';
-    const health = camHealthLabel(cam);
+    const health = camHealthLabel(cam) + healthSparkline(cam);
     const h = state.health[camHealthId(cam)];
     const checked = h?.checkedAt ? new Date(h.checkedAt * 1000).toLocaleString('sv-SE') : '';
     const status = camStatusLabel(cam);
@@ -1094,7 +1115,7 @@ out center tags;`;
     if (safeUrl) {
       if (isImageUrl(safeUrl) || cam.kind === 'traffic') {
         mediaKind = 'image';
-        media = `<img class="cam-img cam-img-large" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'no-img\\'>${escapeHtml(t('popup.imgLoadFail','Kunde inte ladda bild'))}</div>'">`;
+        media = `<img class="cam-img cam-img-large" src="${escapeHtml(safeUrl)}" alt="${name}" loading="lazy" decoding="async" onerror="swemapsImgFallback(this)">`;
       } else {
         mediaKind = 'iframe';
         media = `<div class="cam-embed-wrap"><iframe class="cam-embed" src="${escapeHtml(safeUrl)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" title="${name}"></iframe></div>`;
@@ -1533,6 +1554,13 @@ out center tags;`;
     if (lat == null || lon == null) return false;
     return distKm(state.userPos.lat, state.userPos.lon, lat, lon) <= state.radiusKm;
   }
+  function healthSparkline(cam) {
+    const hist = state.healthHistory && state.healthHistory[camHealthId(cam)];
+    if (!hist || typeof hist !== 'string') return '';
+    const dots = [...hist].slice(-14).map(ch => `<i class="hs-dot ${ch === 'o' ? 'ok' : ch === 'x' ? 'bad' : 'na'}"></i>`).join('');
+    const okN = [...hist].slice(-14).filter(ch => ch === 'o').length;
+    return `<span class="health-spark" title="${okN}/${Math.min(14, hist.length)} OK senaste dagarna">${dots}</span>`;
+  }
   function camHealthLabel(cam) {
     const h = state.health[camHealthId(cam)];
     if (!h) return '';
@@ -1567,6 +1595,14 @@ out center tags;`;
       const ok = Object.values(state.health).filter(x => x && x.ok).length;
       log(`Laddade hälsodata för ${Object.keys(state.health).length} kameror (${ok} svarar).`, 'ok');
       checkFavoriteAlerts();
+      // Uptime history (written daily by health_check.py) for popup sparklines.
+      try {
+        const hres = await fetch('./data/health-history.json', { cache: 'no-store' });
+        if (hres.ok) {
+          const hd = await hres.json();
+          state.healthHistory = (hd && hd.cams && typeof hd.cams === 'object') ? hd.cams : {};
+        }
+      } catch (_) {}
       return true;
     } catch (_) {
       return false;
@@ -1674,12 +1710,12 @@ out center tags;`;
     showToast(t('msg.randomOk','Slumpade en kamera i vy.'));
   }
   function resetFilters() {
-    state.search = ''; state.onlyImage = false; state.onlyFavs = false; state.hideBroken = false; state.sourceFilter = ''; state.categoryFilter = '';
+    state.search = ''; state.onlyImage = false; state.onlyFavs = false; state.hideBroken = true; state.sourceFilter = ''; state.categoryFilter = '';
     if (els.search) els.search.value = '';
     if (els.globalSearch) els.globalSearch.value = '';
     if (els.onlyImage) els.onlyImage.checked = false;
     if (els.onlyFavs) els.onlyFavs.checked = false;
-    if (els.hideBroken) els.hideBroken.checked = false;
+    if (els.hideBroken) els.hideBroken.checked = true;
     if (els.sourceFilter) els.sourceFilter.value = '';
     if (els.categoryFilter) els.categoryFilter.value = '';
     rerenderAll();
@@ -1795,7 +1831,7 @@ out center tags;`;
   els.toggleSafety.addEventListener('change', () => { updateLayerVisibility(); renderSafety(); });
   els.toggleWebcam.addEventListener('change', () => { updateLayerVisibility(); renderWebcams(); });
   els.onlyActive.addEventListener('change', () => { state.onlyActive = els.onlyActive.checked; renderTraffic(); });
-  els.hideBroken?.addEventListener('change', () => { state.hideBroken = !!els.hideBroken.checked; rerenderAll(); });
+  els.hideBroken?.addEventListener('change', () => { state.hideBroken = !!els.hideBroken.checked; localStorage.setItem('swemaps.hideBroken', state.hideBroken ? '1' : '0'); rerenderAll(); });
   els.onlyImage?.addEventListener('change', () => { state.onlyImage = !!els.onlyImage.checked; renderWebcams(); renderLanButtons(); });
   els.onlyFavs?.addEventListener('change', () => { state.onlyFavs = !!els.onlyFavs.checked; rerenderAll(); });
   els.sourceFilter?.addEventListener('change', () => { state.sourceFilter = els.sourceFilter.value || ''; renderWebcams(); renderLanButtons(); updateHud(Number(els.countTraffic.textContent||0), Number(els.countSafety.textContent||0), Number(els.countWebcam.textContent||0)); updateSearchMeta(Number(els.countTraffic.textContent||0)+Number(els.countSafety.textContent||0)+Number(els.countWebcam.textContent||0)); schedulePermalink(); });
@@ -2203,12 +2239,22 @@ out center tags;`;
       if (p.get('img') === '1') { state.onlyImage = true; if (els.onlyImage) els.onlyImage.checked = true; }
       if (p.get('favs') === '1') { state.onlyFavs = true; if (els.onlyFavs) els.onlyFavs.checked = true; }
       if (p.get('broken') === '1') { state.hideBroken = true; if (els.hideBroken) els.hideBroken.checked = true; }
+      else if (p.get('broken') === '0') { state.hideBroken = false; if (els.hideBroken) els.hideBroken.checked = false; }
       const src = p.get('src'); if (src) { state.sourceFilter = src; }
       const cat = p.get('cat'); if (cat) { state.categoryFilter = cat; if (els.categoryFilter) els.categoryFilter.value = cat; }
       const r = Number(p.get('r')); if (Number.isFinite(r) && r > 0) { state.radiusKm = r; if (els.radiusFilter) els.radiusFilter.value = String(r); }
       if (p.get('huts') === '1') state.hutsOn = true;
       else if (p.get('huts') === '0') state.hutsOn = false;
       const cam = p.get('cam'); if (cam) state.focusCam = cam;
+      const lang = p.get('lang'); if (lang === 'en' || lang === 'sv') { state.lang = lang; applyLang(); }
+      const layers = p.get('layers');
+      if (layers && els.toggleTraffic && els.toggleSafety && els.toggleWebcam) {
+        els.toggleTraffic.checked = layers.includes('t');
+        els.toggleSafety.checked = layers.includes('s');
+        els.toggleWebcam.checked = layers.includes('w');
+      }
+      const st = p.get('style');
+      if (st) { state.mapStyle = st; if (els.basemapSelect) els.basemapSelect.value = st; try { applyBaseLayer(); } catch (_) {} }
     } catch (_) {}
   }
   let _plinkTimer = null;
@@ -2228,6 +2274,11 @@ out center tags;`;
       if (state.categoryFilter) p.set('cat', state.categoryFilter);
       if (state.radiusKm > 0) p.set('r', String(state.radiusKm));
       if (!state.hutsOn) p.set('huts', '0');
+      if (state.lang !== 'sv') p.set('lang', state.lang);
+      if (els.toggleTraffic && els.toggleSafety && els.toggleWebcam) {
+        p.set('layers', (els.toggleTraffic.checked ? 't' : '') + (els.toggleSafety.checked ? 's' : '') + (els.toggleWebcam.checked ? 'w' : ''));
+      }
+      if (state.mapStyle && state.mapStyle !== 'auto') p.set('style', state.mapStyle);
       const url = `${location.pathname}?${p.toString()}`;
       history.replaceState(null, '', url);
     } catch (_) {}
@@ -2245,6 +2296,7 @@ out center tags;`;
     if (savedProxy && els.imgProxy) els.imgProxy.value = savedProxy;
 
     readPermalink();
+    if (els.hideBroken) els.hideBroken.checked = state.hideBroken;
     loadFavs(); loadRecents(); renderFavs(); renderRecents();
     updateLayerVisibility();
     if (els.basemapSelect) els.basemapSelect.value = state.mapStyle || 'auto';

@@ -902,3 +902,10 @@ body.dark ::-webkit-scrollbar-thumb { background: rgba(94,227,143,0.18); border:
 body.dark .cam-popup .cam-kind.hut { background: rgba(215,184,168,0.12); color:#d7b8a8; }
 .hut-cluster.marker-cluster-small div, .hut-cluster.marker-cluster-medium div, .hut-cluster.marker-cluster-large div { background: linear-gradient(135deg, #a1887f, #5d4037) !important; }
 @media (prefers-reduced-motion: reduce) { .hut-marker { transition:none !important; } }
+
+/* Health sparkline (uptime dots in popups) */
+.health-spark { display:inline-flex; gap:2px; vertical-align:middle; margin-left:5px; }
+.health-spark .hs-dot { width:5px; height:9px; border-radius:2px; background:#9aa7a1; opacity:.45; display:inline-block; }
+.health-spark .hs-dot.ok { background:#2fbf71; opacity:.95; }
+.health-spark .hs-dot.bad { background:#e5484d; opacity:1; }
+.health-spark .hs-dot.na { background:#c2cbc6; opacity:.35; }

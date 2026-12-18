@@ -24,7 +24,7 @@ def is_image_like(url: str) -> bool:
 def load_cams():
     cams = []
     for p in DATA.glob("*.json"):
-        if p.name in ("health.json", "discovered-sources.json", "quality-report.json", "camera.schema.json", "osm-huts.json"):
+        if p.name in ("health.json", "health-history.json", "discovered-sources.json", "quality-report.json", "camera.schema.json", "osm-huts.json"):
             continue
         try:
             d = json.loads(p.read_text(encoding="utf-8"))
@@ -116,6 +116,19 @@ def main():
     out = {"generatedAt": int(time.time()), "total": len(results), "ok": sum(1 for v in results.values() if v.get("ok")), "cams": results}
     OUT.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {OUT} ok={out['ok']}/{out['total']}")
+
+    # Rolling uptime history (o = ok, x = fail) for popup sparklines.
+    HIST = DATA / "health-history.json"
+    try:
+        prev_hist = json.loads(HIST.read_text(encoding="utf-8")).get("cams", {}) if HIST.exists() else {}
+    except Exception:
+        prev_hist = {}
+    hist = {}
+    for cid, info in results.items():
+        old = str(prev_hist.get(cid) or "")
+        hist[cid] = (old + ("o" if info.get("ok") else "x"))[-14:]
+    HIST.write_text(json.dumps({"generatedAt": int(time.time()), "cams": hist}, ensure_ascii=False), encoding="utf-8")
+    print(f"Wrote {HIST} ({len(hist)} cams)")
 
 if __name__ == "__main__":
     main()
