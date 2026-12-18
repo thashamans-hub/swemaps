@@ -103,6 +103,22 @@ test('Explorer lists cameras in view', async ({ page }) => {
   await expect(page.locator('#explorer-list > *').first()).toBeVisible({ timeout: 15000 });
 });
 
+test('No critical accessibility violations', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('swemaps.onboarded', '1');
+    localStorage.setItem('swemaps.whatsnew.2026.12.04-mega', '1');
+  });
+  await page.goto('/?v=test');
+  await expect(page.locator('#hud-total')).toBeVisible({ timeout: 20000 });
+  await page.addScriptTag({ url: 'https://cdn.jsdelivr.net/npm/axe-core@4.10.2/axe.min.js' });
+  const violations = await page.evaluate(async () => {
+    const r = await window.axe.run(document, { resultTypes: ['violations'] });
+    return r.violations.map(v => ({ id: v.id, impact: v.impact, nodes: v.nodes.length }));
+  });
+  const critical = violations.filter(v => v.impact === 'critical');
+  expect(critical, JSON.stringify(critical)).toEqual([]);
+});
+
 test('Permalink keeps radius param', async ({ page }) => {
   await page.goto('/?v=test&r=25');
   await expect(page.locator('#radius-filter')).toHaveValue('25');

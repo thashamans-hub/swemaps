@@ -40,7 +40,7 @@ SweMaps är en snabb, statisk kartapp för svenska kameror – byggd för att hi
 - **Datakvalitet**: automatisk dubblettrensning (`scripts/dedupe_cameras.py`) och granskningskö i `data/dupe-review.json`.
 - **Källdashboard**: `dashboard.html` med kameror/hälsa per källa (`data/source-stats.json`).
 - **SEO**: statiska kamerasidor i `kamera/`, `sitemap.xml` och `robots.txt`.
-- **Fler tester**: E2E för stugor, permalänk och utforskaren; Lighthouse-a11y i CI.
+- **Fler tester**: E2E för stugor, permalänk och utforskaren; axe-core-tillgänglighetstest i CI.
 
 ## Kör lokalt (Windows)
 
