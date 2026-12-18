@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thashamans-hub.github.io/swemaps/sitemap.xml

@@ -192,6 +192,7 @@
           <button id="export-favs" class="btn" type="button" data-i18n="fav.export">Exportera</button>
           <button id="import-favs-btn" class="btn" type="button" data-i18n="fav.import">Importera</button>
           <button id="clear-favs" class="btn" type="button" data-i18n="fav.clear">Rensa</button>
+          <button id="offline-favs" class="btn" type="button" data-i18n="fav.offline">Offline</button>
           <button id="clear-broken-favs" class="btn" type="button" data-i18n="fav.clearBroken">Rensa trasiga</button>
           <input id="import-favs" type="file" accept="application/json" hidden>
         </div>
@@ -255,6 +256,9 @@
         <button id="menu-toggle" class="btn map-btn" type="button" aria-label="Visa meny" data-i18n-aria-label="aria.showMenu" data-i18n="map.menu">☰ Meny</button>
         <button id="near-me-map" class="btn map-btn" type="button" aria-label="Nära mig" data-i18n-aria-label="near.btn" data-i18n="near.btn" data-i18n-title="near.btn">📍 Nära mig</button>
         <button id="explorer-toggle" class="btn map-btn" type="button" aria-label="Utforskare" data-i18n-aria-label="aria.explorer" data-i18n="map.explore" data-i18n-title="explorer.title">🧭 Utforska</button>
+        <button id="heatmap-toggle" class="btn map-btn" type="button" title="Täthetskarta">🔥 Täthet</button>
+        <button id="measure-toggle" class="btn map-btn" type="button" title="Mät avstånd">📏 Mät</button>
+        <button id="embed-btn" class="btn map-btn" type="button" title="Bädda in karta">🔗 Bädda in</button>
         <select id="basemap-select" class="btn map-btn map-select" aria-label="Kartstil" data-i18n-aria-label="map.styleLabel" data-i18n-title="map.styleLabel">
           <option value="auto" data-i18n="map.styleAuto">Karta: Auto</option>
           <option value="light" data-i18n="map.styleLight">Karta: Ljus</option>
@@ -355,6 +359,7 @@
   </div>
   <div id="toast" class="toast hidden" aria-live="polite"></div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script>
 if ('serviceWorker' in navigator) {
@@ -388,6 +393,6 @@ if ('serviceWorker' in navigator) {
       </div>
     </div>
   </div>
-  <script src="app.js?v=mega-29"></script>
+  <script src="app.js?v=mega-30"></script>
 </body>
 </html>

@@ -913,3 +913,7 @@ body.dark .cam-popup .cam-kind.hut { background: rgba(215,184,168,0.12); color:#
 /* Panel heading with trailing action button */
 .panel-head-row { display:flex; align-items:center; justify-content:space-between; gap:8px; }
 .panel-head-row h2 { margin:0; }
+
+/* Map tool buttons (heatmap/measure) active state + measure tooltip */
+.map-btn.active { background:#2fbf71; color:#06210f; border-color:#2fbf71; }
+.measure-tip { background:#0f2b1b; color:#c9f7dd; border:1px solid #2fbf71; font-weight:600; }

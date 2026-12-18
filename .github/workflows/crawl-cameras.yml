@@ -20,12 +20,14 @@ jobs:
         run: python scripts/crawl_cameras.py
       - name: Rebuild lan chunks
         run: python scripts/split_by_lan.py
+      - name: Rebuild SEO pages
+        run: python scripts/build_seo_pages.py
       - name: Validate data
         run: python scripts/validate_data.py
       - name: Commit discovered data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data kamera sitemap.xml robots.txt
           git diff --cached --quiet || git commit -m "Update crawled camera data"
           git push

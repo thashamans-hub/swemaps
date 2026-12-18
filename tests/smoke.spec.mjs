@@ -32,9 +32,9 @@ test('SweMaps loads and key UI works', async ({ page }) => {
   await page.locator('#live-pulse').check();
   await expect(page.locator('#live-pulse-status')).toContainText(/På|On/);
 
-  // Language toggle
+  // Language toggle (cycles SV -> EN -> DE -> NO -> FI -> SV)
   await page.locator('#lang-toggle').click();
-  await expect(page.locator('#lang-toggle')).toContainText(/SV|EN/);
+  await expect(page.locator('#lang-toggle')).toHaveText(/^(EN|DE|NO|FI|SV)$/);
 
   // Stats
   await page.locator('#stats-toggle').click();
@@ -61,8 +61,8 @@ test('Language toggle is reversible (SV -> EN -> SV)', async ({ page }) => {
   const english = await tag.textContent();
   expect(english).not.toBe(original);
 
-  // EN -> SV must restore the original markup text
-  await page.locator('#lang-toggle').click();
+  // EN -> DE -> NO -> FI -> SV must restore the original markup text
+  for (let i = 0; i < 4; i++) await page.locator('#lang-toggle').click();
   await expect(tag).toHaveText(original);
 });
 
