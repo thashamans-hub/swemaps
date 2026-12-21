@@ -1,9 +1,9 @@
 {
-  "generatedAt": 1797618838,
-  "qualityScore": 87.5,
+  "generatedAt": 1797854443,
+  "qualityScore": 87.3,
   "stats": {
-    "files": 14,
-    "webcams": 2076,
+    "files": 15,
+    "webcams": 2096,
     "traffic": 1593,
     "safety": 2826,
     "badCoords": 0,
@@ -11,9 +11,9 @@
     "missingUrl": 0,
     "duplicateIds": 0,
     "duplicateCoords": 279,
-    "suspiciousDupes": 631,
+    "suspiciousDupes": 646,
     "placeholderCoords": 266,
-    "dupeClusters": 634
+    "dupeClusters": 649
   },
   "issues": [],
   "issueCount": 0,
@@ -289,6 +289,78 @@
       "b": "wcio/windy:1469459260",
       "nameA": "Tpl Hjulsta östra",
       "nameB": "Spanga-Tensta stadsdelsomrade › East: Tpl Hjulsta östra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 45,
+      "a": "lcm/pajala-east-soltorget-live-1216891584",
+      "b": "wcio/windy:1216891584",
+      "nameA": "Pajala › East: Soltorget (Live)",
+      "nameB": "Pajala › North-west: Soltorgets lekplats - Torggatan"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 63,
+      "a": "lcm/hunnebostrand-north-hunnebostrands-hamn-1349204841",
+      "b": "wcio/windy:1349204841",
+      "nameA": "Hunnebostrand › North: Hunnebostrands Hamn",
+      "nameB": "Hunnebostrand › North: Hamnkontor - Hunnebostrand gästhamn -"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 9,
+      "a": "lcm/vaxjo-va-xjo-linne-gallerian-1346260812",
+      "b": "wcio/windy:1346260812",
+      "nameA": "Vaxjo: Växjö Linnégallerian",
+      "nameB": "Vaxjo › North-west: Klostergatans lekplats - Storgatan 18 Fa"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 19,
+      "a": "lcm/hollviken-falsterbo-kanalen-1325846369",
+      "b": "windy/1325846369",
+      "nameA": "Hollviken: Falsterbo kanalen",
+      "nameB": "Höllviken: Falsterbokanalen husbilsparkering"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 23,
+      "a": "lcm/njurunda-district-nolbybacken-nolby-sundsvall-1325447819",
+      "b": "windy/1325447819",
+      "nameA": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
+      "nameB": "Njurunda District: Nolbybacken, Nolby, Sundsvall"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 110,
+      "a": "lcm/karingon-north-east-va-stra-go-taland-sweden-1498423130",
+      "b": "wcio/windy:1498423130",
+      "nameA": "Karingon › North-east: Västra Götaland, Sweden",
+      "nameB": "Karingon › East: Käringön Hamn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 115,
+      "a": "lcm/fyrudden-south-east-o-stergo-tland-sweden-2-1423920599",
+      "b": "windy/1423920599",
+      "nameA": "Fyrudden › South-east: Östergötland, Sweden 2",
+      "nameB": "Fyrudden: M/S Ellen af Harstena - Fyruddens Gästhamn"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "SE_STA_CAMERA_0_1075001298",
+      "b": "windy/1663964459",
+      "nameA": "Uddevallabron Norra",
+      "nameB": "Sunningen: Uddevallabron Norra"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "lcm/stoten-i-sa-len-vy-fra-n-toppen-1353055474",
+      "b": "windy/1353055474",
+      "nameA": "Stoten: i Sälen, vy från toppen",
+      "nameB": "Stöten: i Sälen, vy från toppen"
     },
     {
       "type": "suspicious_dupe",
@@ -4996,6 +5068,14 @@
     },
     {
       "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1620766273",
+      "b": "wcio/windy:1620766273",
+      "nameA": "Kiruna kommun: Nikkaluokta",
+      "nameB": "Kiruna kommun › North-east: Nikkaluokta"
+    },
+    {
+      "type": "suspicious_dupe",
       "distanceM": 10,
       "a": "SE_STA_CAMERA_VViS_2539_K1",
       "b": "windy/1621926063",
@@ -5017,14 +5097,6 @@
       "b": "wcio/opencctv:trafikverket-SE_STA_CAMERA_Geni_5000_K1",
       "nameA": "Uppsala",
       "nameB": "Uppsala"
-    },
-    {
-      "type": "suspicious_dupe",
-      "distanceM": 0,
-      "a": "SE_STA_CAMERA_0_1075001298",
-      "b": "windy/1663964459",
-      "nameA": "Uddevallabron Norra",
-      "nameB": "Sunningen: Uddevallabron Norra"
     },
     {
       "type": "suspicious_dupe",
@@ -5060,12 +5132,60 @@
     },
     {
       "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1216907981",
+      "b": "wcio/windy:1216907981",
+      "nameA": "Lövliden: Vilhelmina volgsjövägen",
+      "nameB": "Lovliden: Vilhelmina volgsjövägen"
+    },
+    {
+      "type": "suspicious_dupe",
       "distanceM": 28,
       "a": "windy/1440564477",
       "b": "worldcam/20634",
       "nameA": "Stora Herrestad: Ystad Beach",
       "nameB": "Ystad - Beach"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1286953613",
+      "b": "wcio/windy:1286953613",
+      "nameA": "Köpingsvik: se, Öland - Viken",
+      "nameB": "Kopingsvik: se, Öland - Viken"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1600353591",
+      "b": "wcio/opencctv:windy-1600353591",
+      "nameA": "Kungsbacka: Budskär",
+      "nameB": "Budskär, Kungsbacka Sweden"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1344953505",
+      "b": "wcio/windy:1344953505",
+      "nameA": "Ammenäs: Uddevalla",
+      "nameB": "Ammenas › South-west: Uddevalla"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1714455736",
+      "b": "wcio/windy:1714455736",
+      "nameA": "Harjedalens kommun",
+      "nameB": "Harjedalens kommun › North-west"
+    },
+    {
+      "type": "suspicious_dupe",
+      "distanceM": 0,
+      "a": "windy/1714455874",
+      "b": "wcio/windy:1714455874",
+      "nameA": "Are kommun",
+      "nameB": "Are kommun › South"
     }
   ],
-  "dupeIssueCount": 631
+  "dupeIssueCount": 646
 }

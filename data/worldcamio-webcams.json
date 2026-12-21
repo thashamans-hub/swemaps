@@ -4238,5 +4238,85 @@
     "description": "Källa: WorldCam.io",
     "operator": "opencctv",
     "website": "https://worldcam.io/cameras/opencctv%3Atrafikverket-SE_STA_CAMERA_Geni_5025_K1"
+  },
+  {
+    "id": "wcio/opencctv:windy-1521118933",
+    "lat": 56.55272,
+    "lon": 13.73523,
+    "name": "Stromsnasbruk: Kronoberg, Sweden",
+    "url": "https://worldcam.io/api/cameras/opencctv%3Awindy-1521118933/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "opencctv",
+    "website": "https://worldcam.io/cameras/opencctv%3Awindy-1521118933"
+  },
+  {
+    "id": "wcio/opencctv:windy-1600353591",
+    "lat": 57.51533,
+    "lon": 11.93825,
+    "name": "Budskär, Kungsbacka Sweden",
+    "url": "https://worldcam.io/api/cameras/opencctv%3Awindy-1600353591/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "opencctv",
+    "website": "https://worldcam.io/cameras/opencctv%3Awindy-1600353591"
+  },
+  {
+    "id": "wcio/windy:1216907981",
+    "lat": 64.62101,
+    "lon": 16.65905,
+    "name": "Lovliden: Vilhelmina volgsjövägen",
+    "url": "https://worldcam.io/api/cameras/windy%3A1216907981/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "windy",
+    "website": "https://worldcam.io/cameras/windy%3A1216907981"
+  },
+  {
+    "id": "wcio/windy:1286953613",
+    "lat": 56.88545,
+    "lon": 16.72302,
+    "name": "Kopingsvik: se, Öland - Viken",
+    "url": "https://worldcam.io/api/cameras/windy%3A1286953613/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "windy",
+    "website": "https://worldcam.io/cameras/windy%3A1286953613"
+  },
+  {
+    "id": "wcio/windy:1344953505",
+    "lat": 58.35214,
+    "lon": 11.93925,
+    "name": "Ammenas › South-west: Uddevalla",
+    "url": "https://worldcam.io/api/cameras/windy%3A1344953505/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "windy",
+    "website": "https://worldcam.io/cameras/windy%3A1344953505"
+  },
+  {
+    "id": "wcio/windy:1620766273",
+    "lat": 67.85999,
+    "lon": 19.02775,
+    "name": "Kiruna kommun › North-east: Nikkaluokta",
+    "url": "https://worldcam.io/api/cameras/windy%3A1620766273/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "windy",
+    "website": "https://worldcam.io/cameras/windy%3A1620766273"
+  },
+  {
+    "id": "wcio/windy:1714455736",
+    "lat": 62.69191,
+    "lon": 12.37455,
+    "name": "Harjedalens kommun › North-west",
+    "url": "https://worldcam.io/api/cameras/windy%3A1714455736/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "windy",
+    "website": "https://worldcam.io/cameras/windy%3A1714455736"
+  },
+  {
+    "id": "wcio/windy:1714455874",
+    "lat": 63.10767,
+    "lon": 13.75265,
+    "name": "Are kommun › South",
+    "url": "https://worldcam.io/api/cameras/windy%3A1714455874/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "windy",
+    "website": "https://worldcam.io/cameras/windy%3A1714455874"
   }
 ]

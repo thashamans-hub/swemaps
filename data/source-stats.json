@@ -1,6 +1,6 @@
 {
-  "generatedAt": 1797619511,
-  "total": 6495,
+  "generatedAt": 1797854443,
+  "total": 6515,
   "sources": [
     {
       "file": "trafikverket-safety-cameras.json",
@@ -26,13 +26,13 @@
     },
     {
       "file": "worldcamio-webcams.json",
-      "count": 424,
-      "withUrl": 424,
-      "healthChecked": 424,
-      "ok": 8,
-      "okPct": 1.9,
+      "count": 432,
+      "withUrl": 432,
+      "healthChecked": 427,
+      "ok": 14,
+      "okPct": 3.3,
       "categories": {
-        "other": 424
+        "other": 432
       }
     },
     {
@@ -62,8 +62,8 @@
       "count": 315,
       "withUrl": 315,
       "healthChecked": 315,
-      "ok": 273,
-      "okPct": 86.7,
+      "ok": 275,
+      "okPct": 87.3,
       "categories": {
         "other": 315
       }
@@ -73,8 +73,8 @@
       "count": 194,
       "withUrl": 194,
       "healthChecked": 194,
-      "ok": 47,
-      "okPct": 24.2,
+      "ok": 45,
+      "okPct": 23.2,
       "categories": {
         "other": 194
       }
@@ -112,22 +112,22 @@
     },
     {
       "file": "livecamsmap-webcams.json",
-      "count": 50,
-      "withUrl": 50,
-      "healthChecked": 50,
-      "ok": 50,
+      "count": 62,
+      "withUrl": 62,
+      "healthChecked": 57,
+      "ok": 57,
       "okPct": 100.0,
       "categories": {
-        "other": 50
+        "other": 62
       }
     },
     {
       "file": "webbkameror-se-webcams.json",
       "count": 15,
       "withUrl": 15,
-      "healthChecked": 0,
-      "ok": 0,
-      "okPct": null,
+      "healthChecked": 15,
+      "ok": 13,
+      "okPct": 86.7,
       "categories": {
         "other": 15
       }

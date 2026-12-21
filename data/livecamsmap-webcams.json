@@ -498,5 +498,125 @@
     "description": "Källa: LiveCamsMap",
     "operator": "",
     "website": "https://livecamsmap.com/webcam/sweden/bo-gs-ga-rd-south-west-norra-kolonnva-gen-1793920397"
+  },
+  {
+    "id": "lcm/pajala-east-soltorget-live-1216891584",
+    "lat": 67.21257,
+    "lon": 23.36728,
+    "name": "Pajala › East: Soltorget (Live)",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1216891584/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/pajala-east-soltorget-live-1216891584"
+  },
+  {
+    "id": "lcm/hunnebostrand-north-hunnebostrands-hamn-1349204841",
+    "lat": 58.43956,
+    "lon": 11.29377,
+    "name": "Hunnebostrand › North: Hunnebostrands Hamn",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1349204841/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/hunnebostrand-north-hunnebostrands-hamn-1349204841"
+  },
+  {
+    "id": "lcm/na-tra-district-east-ulvo-hamn-ho-ga-kusten-1375510916",
+    "lat": 63.01606,
+    "lon": 18.63268,
+    "name": "Nätra District › East: Ulvöhamn, Höga Kusten",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1375510916/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/na-tra-district-east-ulvo-hamn-ho-ga-kusten-1375510916"
+  },
+  {
+    "id": "lcm/vaxjo-va-xjo-linne-gallerian-1346260812",
+    "lat": 56.87862,
+    "lon": 14.80807,
+    "name": "Vaxjo: Växjö Linnégallerian",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1346260812/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/vaxjo-va-xjo-linne-gallerian-1346260812"
+  },
+  {
+    "id": "lcm/hollviken-falsterbo-kanalen-1325846369",
+    "lat": 55.4104,
+    "lon": 12.93261,
+    "name": "Hollviken: Falsterbo kanalen",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1325846369/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/hollviken-falsterbo-kanalen-1325846369"
+  },
+  {
+    "id": "lcm/njurunda-district-nolbybacken-nolby-sundsvall-1325447819",
+    "lat": 62.30013,
+    "lon": 17.37408,
+    "name": "Njurunda District: Nolbybacken, Nolby, Sundsvall",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1325447819/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/njurunda-district-nolbybacken-nolby-sundsvall-1325447819"
+  },
+  {
+    "id": "lcm/karingon-north-east-va-stra-go-taland-sweden-1498423130",
+    "lat": 58.11268,
+    "lon": 11.36358,
+    "name": "Karingon › North-east: Västra Götaland, Sweden",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1498423130/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/karingon-north-east-va-stra-go-taland-sweden-1498423130"
+  },
+  {
+    "id": "lcm/ronnebyhamn-north-east-ronneby-blekinge-la-n-sverige-ronneby-brunnspark-1436260817",
+    "lat": 56.1955,
+    "lon": 15.28537,
+    "name": "Ronnebyhamn › North-east: Ronneby - Blekinge län, Sverige: Ronneby Brunnspark",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1436260817/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/ronnebyhamn-north-east-ronneby-blekinge-la-n-sverige-ronneby-brunnspark-1436260817"
+  },
+  {
+    "id": "lcm/fyrudden-south-east-o-stergo-tland-sweden-2-1423920599",
+    "lat": 58.19209,
+    "lon": 16.85223,
+    "name": "Fyrudden › South-east: Östergötland, Sweden 2",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1423920599/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/fyrudden-south-east-o-stergo-tland-sweden-2-1423920599"
+  },
+  {
+    "id": "lcm/sunningen-south-east-uddevallabron-s-1663964459",
+    "lat": 58.32853,
+    "lon": 11.83725,
+    "name": "Sunningen › South-east: Uddevallabron S",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1663964459/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/sunningen-south-east-uddevallabron-s-1663964459"
+  },
+  {
+    "id": "lcm/eriksberg-north-west-ivarsbergsmotet-mobil-1750882820",
+    "lat": 57.69709,
+    "lon": 11.89766,
+    "name": "Eriksberg › North-west: Ivarsbergsmotet Mobil",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1750882820/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/eriksberg-north-west-ivarsbergsmotet-mobil-1750882820"
+  },
+  {
+    "id": "lcm/stoten-i-sa-len-vy-fra-n-toppen-1353055474",
+    "lat": 61.26545,
+    "lon": 12.8849,
+    "name": "Stoten: i Sälen, vy från toppen",
+    "url": "https://imgproxy.windy.com/_/preview/plain/current/1353055474/original.jpg",
+    "description": "Källa: LiveCamsMap",
+    "operator": "",
+    "website": "https://livecamsmap.com/webcam/sweden/stoten-i-sa-len-vy-fra-n-toppen-1353055474"
   }
 ]
