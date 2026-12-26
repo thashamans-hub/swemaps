@@ -2502,6 +2502,15 @@ out center tags;`;
   });
   map.on('popupopen', (e) => {
     const el = e.popup?.getElement();
+    if (el && !el.querySelector('.swemaps-popup-close')) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'swemaps-popup-close';
+      btn.setAttribute('aria-label', t('common.close', 'Close'));
+      btn.textContent = '✕';
+      btn.addEventListener('click', () => e.popup && e.popup.close());
+      el.appendChild(btn);
+    }
     const tog = el?.querySelector('[data-fav-toggle]');
     if (tog) {
       const key=tog.getAttribute('data-fav-toggle'); const kind=key.split(':')[0]; const id=key.split(':').slice(1).join(':');
