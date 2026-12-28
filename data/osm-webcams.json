@@ -3678,5 +3678,45 @@
     "description": "Källa: OpenStreetMap",
     "operator": "",
     "website": ""
+  },
+  {
+    "id": "osm/node/1417674641",
+    "lat": 69.897896,
+    "lon": 21.6070906,
+    "name": "E6 Kvænangsfjellet",
+    "url": "http://webkamera.vegvesen.no/kamera?id=100084",
+    "description": "Källa: OpenStreetMap",
+    "operator": "Statens vegvesen",
+    "website": ""
+  },
+  {
+    "id": "osm/node/11099604586",
+    "lat": 60.1478225,
+    "lon": 24.7545155,
+    "name": "Nokkalan Majakka Webcam",
+    "url": "https://www.webcamtaxi.com/en/finland/uusimaa/nokkalan-majakka-espoo.html",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/nokkalan-majakka-espoo.html"
+  },
+  {
+    "id": "osm/node/11099648010",
+    "lat": 60.1663455,
+    "lon": 24.9431946,
+    "name": "Erottaja Webcam",
+    "url": "https://www.webcamtaxi.com/en/finland/uusimaa/helsinki-erottaja-square.html",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/helsinki-erottaja-square.html"
+  },
+  {
+    "id": "osm/node/11099663809",
+    "lat": 60.3251896,
+    "lon": 24.7395693,
+    "name": "Serena Webcam",
+    "url": "https://www.webcamtaxi.com/en/finland/uusimaa/serena-waterpark-ski-cam.html",
+    "description": "Källa: OpenStreetMap",
+    "operator": "",
+    "website": "https://www.webcamtaxi.com/en/finland/uusimaa/serena-waterpark-ski-cam.html"
   }
 ]

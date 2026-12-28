@@ -4318,5 +4318,15 @@
     "description": "Källa: WorldCam.io",
     "operator": "windy",
     "website": "https://worldcam.io/cameras/windy%3A1714455874"
+  },
+  {
+    "id": "wcio/opencctv:kungsberget-bjornbuseland",
+    "lat": 60.75925,
+    "lon": 16.49773,
+    "name": "Kungsberget - Björnbuseland",
+    "url": "https://worldcam.io/api/cameras/opencctv%3Akungsberget-bjornbuseland/preview",
+    "description": "Källa: WorldCam.io",
+    "operator": "opencctv",
+    "website": "https://worldcam.io/cameras/opencctv%3Akungsberget-bjornbuseland"
   }
 ]
